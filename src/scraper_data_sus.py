@@ -17,11 +17,16 @@ Execucao:
                 POST "Mostra"  -> salva html + csv
     O periodo so muda quando a lista das selecoes acaba.
 
+Saida:
+    <out>/csv/LINHA-<x>/COLUNA-<y>/PERIODO-<z>/<AAAAMMDD_HHMMSS>__<FILTRO>-<ITEM>.csv
+    <out>/html/... (mesma estrutura)
+
 Exemplos:
     python scraper_data_sus.py
     python scraper_data_sus.py --linha "Imunobiológicos" --coluna "Ano/mês" --periodo 2022
     python scraper_data_sus.py --linha "Imunobiológicos" --coluna "Ano/mês" --periodo 2019 \
         --filtro "Unidade da Federação=Acre,São Paulo" --filtro "Dose" --yes
+    python scraper_data_sus.py ... --filtro "Unidade da Federação=cod:35"   # por codigo
     python scraper_data_sus.py ... --dry-run          # nao faz requisicoes
 
 Pre-requisitos: tabnet_scraper.py e create_tables_selecao.py ja executados
@@ -39,6 +44,7 @@ import sys
 import time
 import unicodedata
 from dataclasses import dataclass
+from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode, urljoin
@@ -170,11 +176,23 @@ class OptionResolver:
 
     @staticmethod
     def many(options: list[Option], spec: str) -> list[Option]:
-        """Vazio = todas. Aceita numeros, faixas 'a-b', texto exato ou parte do texto."""
+        """Vazio = todas. Aceita:
+            cod:35        -> pelo CODIGO do item (ex.: UF 35 = São Paulo)
+            3 | 2-5       -> posicao / faixa de posicoes na lista exibida
+            Acre | acr    -> texto exato ou parte do texto
+        """
         if not spec.strip():
             return list(options)
         picked: list[Option] = []
         for token in (t.strip() for t in spec.split(",") if t.strip()):
+            if token.lower().startswith("cod:"):
+                code = token[4:].strip()
+                found = [o for o in options
+                         if code and code in (c.strip() for c in o.code.split(","))]
+                if not found:
+                    raise ValueError(f"Nenhum item com código '{code}'")
+                picked.extend(found)
+                continue
             q = normalize(token)
             exact = [o for o in options if normalize(o.text) == q]
             rng = re.fullmatch(r"(\d+)\s*-\s*(\d+)", token)
@@ -252,15 +270,24 @@ class TabnetForm:
 # Cliente HTTP
 # --------------------------------------------------------------------------- #
 class TabnetClient:
-    def __init__(self, action_url: str, referer: str = DEFAULT_URL, timeout: int = 180,
-                 retries: int = 3, verify_ssl: bool = True):
+    """POST no 'Mostra' com timeouts separados, backoff exponencial e sessao nova a cada falha."""
+
+    def __init__(self, action_url: str, referer: str = DEFAULT_URL,
+                 connect_timeout: float = 20, read_timeout: float = 300,
+                 retries: int = 4, backoff: float = 5, verify_ssl: bool = True):
         self.action_url = action_url
         self.referer = referer
-        self.timeout = timeout
+        self.timeout = (connect_timeout, read_timeout)   # (conexao, leitura)
         self.retries = retries
+        self.backoff = backoff
         self.verify_ssl = verify_ssl
-        self.session = requests.Session()
-        self.session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; tabnet-scraper/1.0)"})
+        self.session = self._new_session()
+
+    @staticmethod
+    def _new_session() -> requests.Session:
+        session = requests.Session()
+        session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; tabnet-scraper/1.0)"})
+        return session
 
     @staticmethod
     def encode(pairs: list[tuple[str, str]]) -> str:
@@ -279,7 +306,13 @@ class TabnetClient:
                 return TabnetFetcher._decode(resp.content)
             except requests.RequestException as exc:
                 last_error = exc
-                time.sleep(2 * attempt)
+                self.session.close()
+                self.session = self._new_session()          # descarta conexao possivelmente quebrada
+                if attempt < self.retries:
+                    wait = self.backoff * 2 ** (attempt - 1)  # 5s, 10s, 20s...
+                    print(f"    tentativa {attempt}/{self.retries} falhou "
+                          f"({type(exc).__name__}); nova tentativa em {wait:.0f}s")
+                    time.sleep(wait)
         raise RuntimeError(f"Falha após {self.retries} tentativas: {last_error}")
 
 
@@ -422,32 +455,70 @@ class JobPlanner:
 
 
 class ResultStore:
+    """Organiza a saida em pastas:
+
+        <out>/csv/LINHA-<x>/COLUNA-<y>/PERIODO-<z>/<AAAAMMDD_HHMMSS>__<FILTRO>-<ITEM>.csv
+        <out>/html/...  (mesma estrutura, .html)
+
+    O nome do arquivo leva a data/hora da busca e o NOME do item de cada filtro
+    (ex.: UNIDADE_DA_FEDERACAO-ACRE), nao o codigo.
+    """
+
+    TS_FORMAT = "%Y%m%d_%H%M%S"
+
     def __init__(self, out_dir: str | Path):
-        self.csv_dir = Path(out_dir) / "csv"
-        self.html_dir = Path(out_dir) / "html"
+        self.csv_root = Path(out_dir) / "csv"
+        self.html_root = Path(out_dir) / "html"
+
+    # -- nomes ---------------------------------------------------------------
+    @staticmethod
+    def _name_token(text: str, max_len: int = 40) -> str:
+        token = FileNamer.slug(text)
+        if len(token) > max_len:
+            token = token[: max_len - 7] + "_" + hashlib.md5(text.encode()).hexdigest()[:6].upper()
+        return token or "X"
+
+    @classmethod
+    def _filters_part(cls, job: Job) -> str:
+        return "__".join(f"{FileNamer.slug(f.label)}-{cls._name_token(f.text)}" for f in job.filtros)
 
     @staticmethod
-    def stem(linha: Option, coluna: Option, job: Job) -> str:
-        parts = [f"LINHA-{FileNamer.slug(linha.text)}",
-                 f"COLUNA-{FileNamer.slug(coluna.text)}",
-                 f"PERIODO-{safe_token(job.periodo.text)}"]
-        parts += [f"{FileNamer.slug(f.label)}-{safe_token(f.code or f.text)}" for f in job.filtros]
-        return "__".join(parts)
+    def _subpath(linha: Option, coluna: Option, job: Job) -> Path:
+        return (Path(f"LINHA-{FileNamer.slug(linha.text)}")
+                / f"COLUNA-{FileNamer.slug(coluna.text)}"
+                / f"PERIODO-{safe_token(job.periodo.text)}")
 
-    def csv_path(self, stem: str) -> Path:
-        return self.csv_dir / f"{stem}.csv"
+    def stem(self, job: Job, moment: datetime) -> str:
+        part = self._filters_part(job)
+        stamp = moment.strftime(self.TS_FORMAT)
+        return f"{stamp}__{part}" if part else stamp
 
-    def save_html(self, stem: str, html: str) -> Path:
-        self.html_dir.mkdir(parents=True, exist_ok=True)
-        path = self.html_dir / f"{stem}.html"
+    # -- consulta ------------------------------------------------------------
+    def already_done(self, linha: Option, coluna: Option, job: Job) -> bool:
+        """Ja existe CSV desta combinacao (em qualquer data/hora)?"""
+        folder = self.csv_root / self._subpath(linha, coluna, job)
+        if not folder.is_dir():
+            return False
+        part = self._filters_part(job)
+        suffix = re.escape(f"__{part}") if part else ""
+        pattern = re.compile(rf"^\d{{8}}_\d{{6}}{suffix}\.csv$")
+        return any(pattern.match(f.name) for f in folder.iterdir())
+
+    # -- gravacao ------------------------------------------------------------
+    def save_html(self, linha: Option, coluna: Option, job: Job, stem: str, html: str) -> Path:
+        folder = self.html_root / self._subpath(linha, coluna, job)
+        folder.mkdir(parents=True, exist_ok=True)
+        path = folder / f"{stem}.html"
         path.write_text(html, encoding="utf-8")
         return path
 
-    def save_csv(self, stem: str, job: Job, table: ResultTable) -> Path:
-        self.csv_dir.mkdir(parents=True, exist_ok=True)
+    def save_csv(self, linha: Option, coluna: Option, job: Job, stem: str,
+                 table: ResultTable) -> Path:
+        folder = self.csv_root / self._subpath(linha, coluna, job)
+        folder.mkdir(parents=True, exist_ok=True)
         meta_header = ["periodo"] + [f"filtro_{FileNamer.slug(f.label).lower()}" for f in job.filtros]
         meta = [job.periodo.text] + [f.text for f in job.filtros]
-        path = self.csv_path(stem)
+        path = folder / f"{stem}.csv"
         with open(path, "w", newline="", encoding="utf-8-sig") as f:
             w = csv.writer(f)
             w.writerow(meta_header + table.header)
@@ -461,11 +532,13 @@ class ResultStore:
 # --------------------------------------------------------------------------- #
 class ScraperRunner:
     def __init__(self, form: TabnetForm, client: TabnetClient, store: ResultStore,
-                 linha: Option, coluna: Option, delay: float = 1.0,
-                 overwrite: bool = False):
+                 linha: Option, coluna: Option, delay: float = 2.0,
+                 overwrite: bool = False, cooldown: float = 60.0, max_errors: int = 5):
         self.form, self.client, self.store = form, client, store
         self.linha, self.coluna = linha, coluna
         self.delay, self.overwrite = delay, overwrite
+        self.cooldown, self.max_errors = cooldown, max_errors
+        self.failed: list[str] = []
 
     def payload_for(self, job: Job) -> list[tuple[str, str]]:
         overrides: dict[str, list[str]] = {
@@ -479,26 +552,38 @@ class ScraperRunner:
 
     def run(self, jobs: list[Job]) -> dict[str, int]:
         stats = {"ok": 0, "ignorados": 0, "sem_tabela": 0, "erros": 0}
+        consecutive_errors = 0
         for i, job in enumerate(jobs, 1):
-            stem = self.store.stem(self.linha, self.coluna, job)
             tag = f"[{i}/{len(jobs)}] {job.periodo.text} " + " ".join(f.text for f in job.filtros)
-            if self.store.csv_path(stem).exists() and not self.overwrite:
+            if not self.overwrite and self.store.already_done(self.linha, self.coluna, job):
                 print(f"{tag} -> já existe, ignorado")
                 stats["ignorados"] += 1
                 continue
+            stem = self.store.stem(job, datetime.now())   # data/hora da busca
             try:
                 html = self.client.post(self.payload_for(job))
             except RuntimeError as exc:
                 print(f"{tag} -> ERRO: {exc}")
                 stats["erros"] += 1
+                self.failed.append(tag)
+                consecutive_errors += 1
+                if consecutive_errors >= self.max_errors:
+                    print(f"\nInterrompido: {consecutive_errors} falhas seguidas "
+                          "(servidor indisponível ou limitando acessos). "
+                          "Rode o mesmo comando depois: o que já foi baixado é pulado.")
+                    break
+                if i < len(jobs):
+                    print(f"    aguardando {self.cooldown:.0f}s para o servidor se recuperar...")
+                    time.sleep(self.cooldown)
                 continue
-            self.store.save_html(stem, html)
+            consecutive_errors = 0
+            self.store.save_html(self.linha, self.coluna, job, stem, html)
             table = ResultTableParser.parse(html)
             if table is None or not table.rows:
                 print(f"{tag} -> sem tabela de dados (HTML salvo para análise)")
                 stats["sem_tabela"] += 1
             else:
-                self.store.save_csv(stem, job, table)
+                self.store.save_csv(self.linha, self.coluna, job, stem, table)
                 print(f"{tag} -> {len(table.rows)} linhas")
                 stats["ok"] += 1
             if i < len(jobs):
@@ -513,12 +598,13 @@ class Prompter:
     LIST_LIMIT = 60
 
     @classmethod
-    def show(cls, options: list[Option]) -> None:
+    def show(cls, options: list[Option], show_code: bool = False) -> None:
         shown = options if len(options) <= cls.LIST_LIMIT else options[:10]
         for n, o in enumerate(shown, 1):
-            print(f"  {n:>3}. {o.text}")
+            suffix = f"  [cod: {o.code}]" if show_code else ""
+            print(f"  {n:>3}. {o.text}{suffix}")
         if len(shown) < len(options):
-            print(f"  ... ({len(options)} itens; digite números, faixas 'a-b' ou parte do nome)")
+            print(f"  ... ({len(options)} itens; digite posições, faixas 'a-b', parte do nome ou cod:<código>)")
 
     @classmethod
     def choose_one(cls, title: str, options: list[Option]) -> Option:
@@ -533,11 +619,11 @@ class Prompter:
     @classmethod
     def choose_many(cls, title: str, options: list[Option]) -> list[Option]:
         print(f"\n{title}")
-        cls.show(options)
+        cls.show(options, show_code=True)
         while True:
             try:
                 return OptionResolver.many(
-                    options, input("Itens (Enter = todos | números, faixas, nomes separados por vírgula) > "))
+                    options, input("Itens (Enter = todos | posições, nomes ou cod:<código>, separados por vírgula) > "))
             except ValueError as exc:
                 print(f"  {exc}")
 
@@ -592,13 +678,22 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--periodo", help="período inicial (executa em ordem crescente a partir dele)")
     ap.add_argument("--periodo-fim", help="período final (padrão: último disponível)")
     ap.add_argument("--filtro", action="append",
-                    help="'Filtro' ou 'Filtro=item1,item2' (repetível; ordem = cascata)")
+                    help="'Filtro', 'Filtro=Acre,São Paulo' ou 'Filtro=cod:12,cod:35' "
+                         "(repetível; ordem = cascata)")
     ap.add_argument("--html", default=DEFAULT_HTML, help="pagina_principal.html")
     ap.add_argument("--depara-dir", default=DEFAULT_DEPARA_DIR)
-    ap.add_argument("--out", default=DEFAULT_OUT, help="pasta de saída (cria csv/ e html/)")
-    ap.add_argument("--delay", type=float, default=1.0, help="segundos entre requisições")
+    ap.add_argument("--out", default=DEFAULT_OUT,
+                    help="pasta de saída (csv/ e html/ > LINHA > COLUNA > PERIODO)")
+    ap.add_argument("--delay", type=float, default=2.0, help="segundos entre requisições")
+    ap.add_argument("--connect-timeout", type=float, default=20, help="timeout de conexão (s)")
+    ap.add_argument("--read-timeout", type=float, default=300, help="timeout de leitura da resposta (s)")
+    ap.add_argument("--retries", type=int, default=4, help="tentativas por requisição")
+    ap.add_argument("--backoff", type=float, default=5, help="espera inicial entre tentativas (s), dobra a cada falha")
+    ap.add_argument("--cooldown", type=float, default=60, help="pausa (s) após uma requisição que falhou de vez")
+    ap.add_argument("--max-errors", type=int, default=5, help="interrompe após N falhas seguidas")
     ap.add_argument("--action-url", help="sobrescreve a URL do POST (debug)")
-    ap.add_argument("--overwrite", action="store_true", help="refaz arquivos já existentes")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="refaz buscas já existentes (gera novo arquivo com nova data/hora)")
     ap.add_argument("--yes", action="store_true", help="não pede confirmação")
     ap.add_argument("--dry-run", action="store_true", help="mostra o plano e o 1º payload, sem requisições")
     ap.add_argument("--no-verify", action="store_true", help="desabilita verificação SSL")
@@ -637,9 +732,12 @@ def main() -> None:
     print(f"Total de requisições: {len(jobs)}")
 
     action_url = args.action_url or form.action_url
-    runner = ScraperRunner(form, TabnetClient(action_url, verify_ssl=not args.no_verify),
-                           ResultStore(args.out), linha, coluna,
-                           delay=args.delay, overwrite=args.overwrite)
+    client = TabnetClient(action_url, connect_timeout=args.connect_timeout,
+                          read_timeout=args.read_timeout, retries=args.retries,
+                          backoff=args.backoff, verify_ssl=not args.no_verify)
+    runner = ScraperRunner(form, client, ResultStore(args.out), linha, coluna,
+                           delay=args.delay, overwrite=args.overwrite,
+                           cooldown=args.cooldown, max_errors=args.max_errors)
 
     if args.dry_run:
         print(f"POST {action_url}")
@@ -650,6 +748,10 @@ def main() -> None:
 
     stats = runner.run(jobs)
     print(f"\nConcluído: {stats}  | saída em {Path(args.out).resolve()}")
+    if runner.failed:
+        print("Falharam (rode o mesmo comando para refazer só estas):")
+        for tag in runner.failed:
+            print(f"  {tag}")
     if stats["erros"] or stats["sem_tabela"]:
         sys.exit(1)
 
