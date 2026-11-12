@@ -1,0 +1,89 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S16,Imunobiológicos,SImunobiológicos,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S16,Imunobiológicos,SImunobiológicos,selecao,1,BCG (BCG),BCG (BCG)|02|2,02,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,2,BCG - Hanseníase (BCG),BCG - Hanseníase (BCG)|03|2,03,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,3,Febre Amarela (FA),Febre Amarela (FA)|06|2,06,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,4,Febre Tifóide (FT),Febre Tifóide (FT)|07|2,07,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,5,Haemophilus influenzae tipo b (Hib),Haemophilus influenzae tipo b (Hib)|09|2,09,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,6,Hepatite A (HA),"Hepatite A (HA)|88,45|2","88,45",2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,7,Hepatite B (HB),"Hepatite B (HB)|08,82|2","08,82",2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,8,Hepatite B não soroconversão,Hepatite B não soroconversão|67|2,67,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,9,Influenza (INF),Influenza (INF)|14|2,14,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,10,Influenza (Campanha) (INF),Influenza (Campanha) (INF)|22|2,22,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,11,Influenza (Gestantes) (INF),Influenza (Gestantes) (INF)|63|2,63,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,12,Influenza A - H1N1,Influenza A - H1N1|64|2,64,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,13,Influenza A - H1N1 (gestantes),Influenza A - H1N1 (gestantes)|86|2,86,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,14,Meningococo A/C (MnAC),Meningococo A/C (MnAC)|13|2,13,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,15,Meningococo B/C (MnBC),Meningococo B/C (MnBC)|11|2,11,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,16,Raiva Humana,Raiva Humana|01|2,01,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,17,Raiva - Cultivo Celular/Diplóide (RC),Raiva - Cultivo Celular/Diplóide (RC)|47|2,47,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,18,Raiva - Cultivo Celular/Vero (RV),Raiva - Cultivo Celular/Vero (RV)|58|2,58,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,19,Raiva - Cultivo Celular/Embrionário (RG),Raiva - Cultivo Celular/Embrionário (RG)|62|2,62,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,20,Rubéola,Rubéola|17|2,17,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,21,Sarampo,Sarampo|18|2,18,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,22,Varicela,Varicela|46|2,46,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,23,Dupla Adulto (dT),Dupla Adulto (dT)|04|2,04,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,24,Dupla Infantil (DT),Dupla Infantil (DT)|05|2,05,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,25,Dupla Viral (rotina) (SR),Dupla Viral (rotina) (SR)|23|2,23,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,26,Dupla Viral (mulheres idade fértil) (SR),Dupla Viral (mulheres idade fértil) (SR)|55|2,55,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,27,Dupla Viral (mulheres idade fértil campanha) (SR),Dupla Viral (mulheres idade fértil campanha) (SR)|68|2,68,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,28,Dupla Viral (homens) (SR),Dupla Viral (homens) (SR)|71|2,71,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,29,Dupla Viral (homens campanha) (SR),Dupla Viral (homens campanha) (SR)|69|2,69,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,30,Hexavalente (HX),Hexavalente (HX)|60|2,60,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,31,Poliomielite inativada (VIP),Poliomielite inativada (VIP)|49|2,49,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,32,Meningocócica Conjugada - C (MncC),Meningocócica Conjugada - C (MncC)|53|2,53,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,33,Oral Poliomielite (VOP),Oral Poliomielite (VOP)|16|2,16,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,34,Oral Poliomielite 1ª etapa campanha (VOP),Oral Poliomielite 1ª etapa campanha  (VOP)|50|2,50,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,35,Oral Poliomielite 2ª etapa campanha (VOP),Oral Poliomielite 2ª etapa campanha  (VOP)|51|2,51,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,36,Oral de Rotavírus Humano (VORH),Oral de Rotavírus Humano (VORH)|61|2,61,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,37,Pentavalente (DTP+HB+Hib) (PENTA),Pentavalente (DTP+HB+Hib) (PENTA)|52|2,52,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,38,Pneumocócica 10valente,Pneumocócica 10valente|12|2,12,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,39,Pneumocócica Conjugada 7 Valente (Pnc7),Pneumocócica Conjugada 7 Valente (Pnc7)|54|2,54,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,40,Pneumocócica Polissacarídica 23 Valente (Pn23),Pneumocócica Polissacarídica 23 Valente (Pn23)|15|2,15,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,41,Pneumocócica 13 valente,Pneumocócica 13 valente|81|2,81,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,42,Tetravalente (DTP/Hib) (TETRA),Tetravalente (DTP/Hib) (TETRA)|26|2,26,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,43,Toxóide Tetânico,Toxóide Tetânico|20|2,20,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,44,Tríplice Acelular (DTPa),Tríplice Acelular (DTPa)|48|2,48,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,45,Tríplice Bacteriana (DTP),Tríplice Bacteriana (DTP)|19|2,19,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,46,Tríplice Viral (SCR),"Tríplice Viral (SCR)|21,70,57|2","21,70,57",2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,47,Tríplice Viral (campanha) (SCR),Tríplice Viral (campanha) (SCR)|56|2,56,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,48,Tríplice Viral (homens campanha) (SCR),Tríplice Viral (homens campanha) (SCR)|66|2,66,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,49,Tríplice Viral (homens) (SCR),Tríplice Viral (homens) (SCR)|70|2,70,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,50,Tríplice Viral (implantação) (SRC),Tríplice Viral (implantação) (SRC)|24|2,24,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,51,Tríplice Viral (mulheres idade fértil camp) (SCR),Tríplice Viral (mulheres idade fértil camp) (SCR)|65|2,65,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,52,Tríplice Viral (mulheres idade fértil) (SCR),Tríplice Viral (mulheres idade fértil) (SCR)|57|2,57,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,53,Tríplice Viral (seguimento) (SRC),Tríplice Viral (seguimento) (SRC)|25|2,25,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,54,Imunoglobulina humana anti-Hepatite B (IGHAHB),Imunoglobulina humana anti-Hepatite B (IGHAHB)|27|2,27,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,55,Imunoglobulina humana anti-Rábica (IGHR),Imunoglobulina humana anti-Rábica (IGHR)|29|2,29,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,56,Imunoglobulina humana anti-Tetânica (IGHAT),Imunoglobulina humana anti-Tetânica (IGHAT)|28|2,28,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,57,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,Imunoglobulina humana anti-Varicela Zóster (IGHVZ|30|2,30,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,58,Soro anti-Aracnídico (AC),Soro anti-Aracnídico (AC)|39|2,39,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,59,Soro anti-Botrópico (BO),Soro anti-Botrópico (BO)|36|2,36,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,60,Soro anti-Botrópico-Crotálico (BC),Soro anti-Botrópico-Crotálico (BC)|34|2,34,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,61,Soro anti-Botrópico-Laquético (BL),Soro anti-Botrópico-Laquético (BL)|35|2,35,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,62,Soro anti-Botulínico (BTU),Soro anti-Botulínico (BTU)|59|2,59,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,63,Soro anti-Crotálico (CR),Soro anti-Crotálico (CR)|37|2,37,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,64,Soro anti-Diftérico (SAD),Soro anti-Diftérico (SAD)|32|2,32,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,65,Soro anti-Elapídico (LP),Soro anti-Elapídico (LP)|38|2,38,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,66,Soro anti-Escorpiônico (ES),Soro anti-Escorpiônico (ES)|40|2,40,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,67,Soro anti-Laquético,Soro anti-Laquético|41|2,41,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,68,Soro anti-Latrodectus (LT),Soro anti-Latrodectus (LT)|42|2,42,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,69,Soro anti-Lonomia (LN),Soro anti-Lonomia (LN)|43|2,43,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,70,Soro anti-Loxocélico (LX),Soro anti-Loxocélico (LX)|44|2,44,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,71,Soro anti-Rábico (RB),Soro anti-Rábico (RB)|33|2,33,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,72,Soro anti-Tetânico (SAT),Soro anti-Tetânico (SAT)|31|2,31,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,73,Cólera,Cólera|99|2,99,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,74,Esq.Seq. VIP/VOP,Esq.Seq. VIP/VOP|10|2,10,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,75,Penta inativada (DTPa/Hib/Vip),Penta inativada (DTPa/Hib/Vip)|90|2,90,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,76,"Tetraviral (sarampo, rubéola, caxumbae varicela)","Tetraviral (sarampo, rubéola, caxumbae varicela)|89|2",89,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,77,HPV Quadrivalente - Feminino,HPV Quadrivalente - Feminino|93|2,93,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,78,HPV Quadrivalente - Masculino,HPV Quadrivalente - Masculino|94|2,94,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,79,dT/dTpa Gestante,dT/dTpa Gestante|87|2,87,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,80,"HEPATITE A, B RECOMBINANTE","HEPATITE A, B RECOMBINANTE|91|2",91,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,81,Rotavírus pentavalente,Rotavírus pentavalente|92|2,92,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,82,Quadrupla viral,Quadrupla viral|97|2,97,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,83,Meningocócica ACWY135,Meningocócica ACWY135|83|2,83,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,84,HPV,HPV|84|2,84,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,85,dTpa,dTpa|96|2,96,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,86,Meningocócica B,Meningocócica  B|78|2,78,2,,False
+S16,Imunobiológicos,SImunobiológicos,selecao,87,VACINA HERPES-ZOSTER (RECOMBINANTE),VACINA HERPES-ZOSTER (RECOMBINANTE)|98|2,98,2,,False

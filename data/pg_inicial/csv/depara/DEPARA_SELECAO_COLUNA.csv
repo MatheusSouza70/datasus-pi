@@ -1,0 +1,10 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+C,Coluna,Coluna,coluna,0,Não ativa,--Não-Ativa--,,,,False
+C,Coluna,Coluna,coluna,1,Região,"Região|SUBSTR(FATO.CO_UF,1,1)|1|territorio\br_regiao.cnv","SUBSTR(FATO.CO_UF,1,1)",1,territorio\br_regiao.cnv,False
+C,Coluna,Coluna,coluna,2,Unidade da Federação,Unidade da Federação|FATO.CO_UF|1|territorio\br_ufsigla.cnv,FATO.CO_UF,1,territorio\br_ufsigla.cnv,False
+C,Coluna,Coluna,coluna,3,Capital,Capital|FATO.CO_MUNICIPIO|1|territorio\br_capital.cnv,FATO.CO_MUNICIPIO,1,territorio\br_capital.cnv,False
+C,Coluna,Coluna,coluna,4,Imunobiológicos,Imunobiológicos|FATO.CO_IMUNO|1|bd_pni\cnv\IMUNOC.CNV,FATO.CO_IMUNO,1,bd_pni\cnv\IMUNOC.CNV,False
+C,Coluna,Coluna,coluna,5,Dose,Dose|DISSEMINACAO.TB_TBN_PNI_DOSE.DS_DOSE  where FATO.CO_DOSE = DISSEMINACAO.TB_TBN_PNI_DOSE.CO_DOSE,DISSEMINACAO.TB_TBN_PNI_DOSE.DS_DOSE  where FATO.CO_DOSE = DISSEMINACAO.TB_TBN_PNI_DOSE.CO_DOSE,,,False
+C,Coluna,Coluna,coluna,6,Ano/mês,"Ano/mês|RPAD(FATO.CO_ANOMES,6,'0')|1|bd_pni\cnv\ANOMESC2.CNV","RPAD(FATO.CO_ANOMES,6,'0')",1,bd_pni\cnv\ANOMESC2.CNV,False
+C,Coluna,Coluna,coluna,7,Ano,Ano|CO_ANO|1|BD_pni\CNV\ANO.CNV,CO_ANO,1,BD_pni\CNV\ANO.CNV,False
+C,Coluna,Coluna,coluna,8,Faixa_Etária,Faixa_Etária|FATO.CO_FX_ETARIA|1|bd_pni\cnv\FXET.CNV,FATO.CO_FX_ETARIA,1,bd_pni\cnv\FXET.CNV,False

@@ -1,0 +1,1323 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1,13010 Manaus - AM,13010 Manaus - AM|130030|6,130030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,2,13010 Manaus - AM,13010 Manaus - AM|130110|6,130110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,3,13010 Manaus - AM,13010 Manaus - AM|130115|6,130115,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,4,13010 Manaus - AM,13010 Manaus - AM|130185|6,130185,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,5,13010 Manaus - AM,13010 Manaus - AM|130190|6,130190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,6,13010 Manaus - AM,13010 Manaus - AM|130200|6,130200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,7,13010 Manaus - AM,13010 Manaus - AM|130250|6,130250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,8,13010 Manaus - AM,13010 Manaus - AM|130255|6,130255,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,9,13010 Manaus - AM,"13010 Manaus - AM|130260,132603|6","130260,132603",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,10,13010 Manaus - AM,13010 Manaus - AM|130320|6,130320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,11,13010 Manaus - AM,13010 Manaus - AM|130353|6,130353,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,12,13010 Manaus - AM,13010 Manaus - AM|130356|6,130356,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,13,13010 Manaus - AM,13010 Manaus - AM|130400|6,130400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,14,14010 Capital - RR,14010 Capital - RR|140005|6,140005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,15,14010 Capital - RR,"14010 Capital - RR|140010,140100|6","140010,140100",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,16,14010 Capital - RR,14010 Capital - RR|140015|6,140015,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,17,14010 Capital - RR,14010 Capital - RR|140017|6,140017,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,18,14010 Capital - RR,14010 Capital - RR|140030|6,140030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,19,14020 Sul do Estado - RR,14020 Sul do Estado - RR|140023|6,140023,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,20,14020 Sul do Estado - RR,14020 Sul do Estado - RR|140047|6,140047,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,21,14020 Sul do Estado - RR,14020 Sul do Estado - RR|140050|6,140050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,22,14020 Sul do Estado - RR,14020 Sul do Estado - RR|140060|6,140060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,23,14030 Central - RR,14030 Central - RR|140020|6,140020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,24,14030 Central - RR,14030 Central - RR|140028|6,140028,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,25,15010 Belém - PA,15010 Belém - PA|150080|6,150080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,26,15010 Belém - PA,15010 Belém - PA|150140|6,150140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,27,15010 Belém - PA,15010 Belém - PA|150150|6,150150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,28,15010 Belém - PA,15010 Belém - PA|150240|6,150240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,29,15010 Belém - PA,15010 Belém - PA|150442|6,150442,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,30,15010 Belém - PA,15010 Belém - PA|150635|6,150635,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,31,15010 Belém - PA,15010 Belém - PA|150650|6,150650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,32,15020 Santarém - PA,15020 Santarém - PA|150145|6,150145,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,33,15020 Santarém - PA,15020 Santarém - PA|150475|6,150475,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,34,15020 Santarém - PA,15020 Santarém - PA|150680|6,150680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,35,16010 Macapá - AP,16010 Macapá - AP|160030|6,160030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,36,16010 Macapá - AP,16010 Macapá - AP|160060|6,160060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,37,17010 Palmas - TO,17010 Palmas - TO|170110|6,170110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,38,17010 Palmas - TO,17010 Palmas - TO|170310|6,170310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,39,17010 Palmas - TO,17010 Palmas - TO|170370|6,170370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,40,17010 Palmas - TO,17010 Palmas - TO|170755|6,170755,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,41,17010 Palmas - TO,17010 Palmas - TO|170980|6,170980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,42,17010 Palmas - TO,17010 Palmas - TO|171200|6,171200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,43,17010 Palmas - TO,17010 Palmas - TO|171320|6,171320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,44,17010 Palmas - TO,17010 Palmas - TO|171330|6,171330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,45,17010 Palmas - TO,17010 Palmas - TO|171360|6,171360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,46,17010 Palmas - TO,17010 Palmas - TO|171550|6,171550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,47,17010 Palmas - TO,17010 Palmas - TO|171610|6,171610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,48,17010 Palmas - TO,17010 Palmas - TO|171820|6,171820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,49,17010 Palmas - TO,17010 Palmas - TO|171845|6,171845,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,50,17010 Palmas - TO,17010 Palmas - TO|172065|6,172065,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,51,17010 Palmas - TO,17010 Palmas - TO|172100|6,172100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,52,17010 Palmas - TO,17010 Palmas - TO|172110|6,172110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,53,17020 Gurupi - TO,17020 Gurupi - TO|170035|6,170035,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,54,17020 Gurupi - TO,17020 Gurupi - TO|170070|6,170070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,55,17020 Gurupi - TO,17020 Gurupi - TO|170200|6,170200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,56,17020 Gurupi - TO,17020 Gurupi - TO|170386|6,170386,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,57,17020 Gurupi - TO,17020 Gurupi - TO|170625|6,170625,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,58,17020 Gurupi - TO,17020 Gurupi - TO|170730|6,170730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,59,17020 Gurupi - TO,17020 Gurupi - TO|170765|6,170765,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,60,17020 Gurupi - TO,17020 Gurupi - TO|170820|6,170820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,61,17020 Gurupi - TO,17020 Gurupi - TO|170950|6,170950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,62,17020 Gurupi - TO,17020 Gurupi - TO|171150|6,171150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,63,17020 Gurupi - TO,17020 Gurupi - TO|171190|6,171190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,64,17020 Gurupi - TO,17020 Gurupi - TO|171575|6,171575,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,65,17020 Gurupi - TO,17020 Gurupi - TO|171660|6,171660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,66,17020 Gurupi - TO,17020 Gurupi - TO|171884|6,171884,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,67,17020 Gurupi - TO,17020 Gurupi - TO|172025|6,172025,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,68,17020 Gurupi - TO,17020 Gurupi - TO|172049|6,172049,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,69,17020 Gurupi - TO,17020 Gurupi - TO|172085|6,172085,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,70,17020 Gurupi - TO,17020 Gurupi - TO|172097|6,172097,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,71,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210020|6,210020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,72,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210110|6,210110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,73,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210125|6,210125,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,74,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210237|6,210237,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,75,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210510|6,210510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,76,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210710|6,210710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,77,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210750|6,210750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,78,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210920|6,210920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,79,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210945|6,210945,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,80,21010 Grande São Luís - MA,21010 Grande São Luís - MA|210960|6,210960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,81,21010 Grande São Luís - MA,21010 Grande São Luís - MA|211020|6,211020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,82,21010 Grande São Luís - MA,21010 Grande São Luís - MA|211120|6,211120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,83,21010 Grande São Luís - MA,21010 Grande São Luís - MA|211130|6,211130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,84,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210235|6,210235,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,85,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210375|6,210375,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,86,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210455|6,210455,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,87,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210530|6,210530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,88,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210550|6,210550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,89,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210700|6,210700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,90,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|210955|6,210955,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,91,21020 Sudoeste Maranhense - MA,21020 Sudoeste Maranhense - MA|211176|6,211176,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,92,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|211220|6,211220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,93,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220040|6,220040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,94,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220160|6,220160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,95,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220273|6,220273,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,96,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220325|6,220325,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,97,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220330|6,220330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,98,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220550|6,220550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,99,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220555|6,220555,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,100,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220558|6,220558,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,101,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220630|6,220630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,102,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220640|6,220640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,103,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|220672|6,220672,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,104,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|221100|6,221100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,105,22010 Grande Teresina - PI/MA,22010 Grande Teresina - PI/MA|221110|6,221110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,106,23010 Fortaleza - CE,23010 Fortaleza - CE|230100|6,230100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,107,23010 Fortaleza - CE,23010 Fortaleza - CE|230350|6,230350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,108,23010 Fortaleza - CE,23010 Fortaleza - CE|230370|6,230370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,109,23010 Fortaleza - CE,23010 Fortaleza - CE|230395|6,230395,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,110,23010 Fortaleza - CE,23010 Fortaleza - CE|230428|6,230428,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,111,23010 Fortaleza - CE,23010 Fortaleza - CE|230440|6,230440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,112,23010 Fortaleza - CE,23010 Fortaleza - CE|230495|6,230495,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,113,23010 Fortaleza - CE,23010 Fortaleza - CE|230523|6,230523,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,114,23010 Fortaleza - CE,23010 Fortaleza - CE|230625|6,230625,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,115,23010 Fortaleza - CE,23010 Fortaleza - CE|230765|6,230765,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,116,23010 Fortaleza - CE,23010 Fortaleza - CE|230770|6,230770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,117,23010 Fortaleza - CE,23010 Fortaleza - CE|230960|6,230960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,118,23010 Fortaleza - CE,23010 Fortaleza - CE|230970|6,230970,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,119,23010 Fortaleza - CE,23010 Fortaleza - CE|231020|6,231020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,120,23010 Fortaleza - CE,23010 Fortaleza - CE|231025|6,231025,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,121,23010 Fortaleza - CE,23010 Fortaleza - CE|231085|6,231085,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,122,23010 Fortaleza - CE,23010 Fortaleza - CE|231240|6,231240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,123,23010 Fortaleza - CE,23010 Fortaleza - CE|231260|6,231260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,124,23010 Fortaleza - CE,23010 Fortaleza - CE|231350|6,231350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,125,23020 Cariri - CE,23020 Cariri - CE|230190|6,230190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,126,23020 Cariri - CE,23020 Cariri - CE|230320|6,230320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,127,23020 Cariri - CE,23020 Cariri - CE|230420|6,230420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,128,23020 Cariri - CE,23020 Cariri - CE|230430|6,230430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,129,23020 Cariri - CE,23020 Cariri - CE|230710|6,230710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,130,23020 Cariri - CE,23020 Cariri - CE|230730|6,230730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,131,23020 Cariri - CE,23020 Cariri - CE|230840|6,230840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,132,23020 Cariri - CE,23020 Cariri - CE|230920|6,230920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,133,23020 Cariri - CE,23020 Cariri - CE|231210|6,231210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,134,24010 Natal - RN,24010 Natal - RN|240260|6,240260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,135,24010 Natal - RN,24010 Natal - RN|240325|6,240325,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,136,24010 Natal - RN,24010 Natal - RN|240360|6,240360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,137,24010 Natal - RN,24010 Natal - RN|240710|6,240710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,138,24010 Natal - RN,24010 Natal - RN|240750|6,240750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,139,24010 Natal - RN,24010 Natal - RN|240780|6,240780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,140,24010 Natal - RN,24010 Natal - RN|240810|6,240810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,141,24010 Natal - RN,24010 Natal - RN|240820|6,240820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,142,24010 Natal - RN,24010 Natal - RN|241200|6,241200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,143,24010 Natal - RN,24010 Natal - RN|241220|6,241220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,144,24010 Natal - RN,24010 Natal - RN|241480|6,241480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,145,25010 João Pessoa - PB,25010 João Pessoa - PB|250060|6,250060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,146,25010 João Pessoa - PB,25010 João Pessoa - PB|250180|6,250180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,147,25010 João Pessoa - PB,25010 João Pessoa - PB|250300|6,250300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,148,25010 João Pessoa - PB,25010 João Pessoa - PB|250320|6,250320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,149,25010 João Pessoa - PB,25010 João Pessoa - PB|250460|6,250460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,150,25010 João Pessoa - PB,25010 João Pessoa - PB|250490|6,250490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,151,25010 João Pessoa - PB,"25010 João Pessoa - PB|250750,257507|6","250750,257507",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,152,25010 João Pessoa - PB,25010 João Pessoa - PB|250860|6,250860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,153,25010 João Pessoa - PB,25010 João Pessoa - PB|251120|6,251120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,154,25010 João Pessoa - PB,25010 João Pessoa - PB|251190|6,251190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,155,25010 João Pessoa - PB,25010 João Pessoa - PB|251290|6,251290,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,156,25010 João Pessoa - PB,25010 João Pessoa - PB|251370|6,251370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,157,25020 Campina Grande - PB,25020 Campina Grande - PB|250053|6,250053,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,158,25020 Campina Grande - PB,25020 Campina Grande - PB|250130|6,250130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,159,25020 Campina Grande - PB,25020 Campina Grande - PB|250157|6,250157,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,160,25020 Campina Grande - PB,25020 Campina Grande - PB|250215|6,250215,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,161,25020 Campina Grande - PB,25020 Campina Grande - PB|250250|6,250250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,162,25020 Campina Grande - PB,"25020 Campina Grande - PB|250400,254009|6","250400,254009",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,163,25020 Campina Grande - PB,25020 Campina Grande - PB|250435|6,250435,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,164,25020 Campina Grande - PB,25020 Campina Grande - PB|250610|6,250610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,165,25020 Campina Grande - PB,25020 Campina Grande - PB|250625|6,250625,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,166,25020 Campina Grande - PB,25020 Campina Grande - PB|250720|6,250720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,167,25020 Campina Grande - PB,25020 Campina Grande - PB|250830|6,250830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,168,25020 Campina Grande - PB,25020 Campina Grande - PB|250920|6,250920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,169,25020 Campina Grande - PB,25020 Campina Grande - PB|250933|6,250933,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,170,25020 Campina Grande - PB,25020 Campina Grande - PB|250990|6,250990,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,171,25020 Campina Grande - PB,25020 Campina Grande - PB|251240|6,251240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,172,25020 Campina Grande - PB,25020 Campina Grande - PB|251250|6,251250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,173,25020 Campina Grande - PB,25020 Campina Grande - PB|251315|6,251315,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,174,25020 Campina Grande - PB,25020 Campina Grande - PB|251580|6,251580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,175,25020 Campina Grande - PB,25020 Campina Grande - PB|251700|6,251700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,176,25030 Guarabira - PB,"25030 Guarabira - PB|250050,250502|6","250050,250502",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,177,25030 Guarabira - PB,25030 Guarabira - PB|250080|6,250080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,178,25030 Guarabira - PB,25030 Guarabira - PB|250190|6,250190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,179,25030 Guarabira - PB,25030 Guarabira - PB|250270|6,250270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,180,25030 Guarabira - PB,25030 Guarabira - PB|250360|6,250360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,181,25030 Guarabira - PB,25030 Guarabira - PB|250520|6,250520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,182,25030 Guarabira - PB,25030 Guarabira - PB|250580|6,250580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,183,25030 Guarabira - PB,25030 Guarabira - PB|250630|6,250630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,184,25030 Guarabira - PB,25030 Guarabira - PB|250820|6,250820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,185,25030 Guarabira - PB,25030 Guarabira - PB|250855|6,250855,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,186,25030 Guarabira - PB,25030 Guarabira - PB|250980|6,250980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,187,25030 Guarabira - PB,25030 Guarabira - PB|251160|6,251160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,188,25030 Guarabira - PB,25030 Guarabira - PB|251170|6,251170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,189,25030 Guarabira - PB,25030 Guarabira - PB|251180|6,251180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,190,25030 Guarabira - PB,25030 Guarabira - PB|251560|6,251560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,191,25030 Guarabira - PB,25030 Guarabira - PB|251590|6,251590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,192,25030 Guarabira - PB,25030 Guarabira - PB|251593|6,251593,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,193,25040 Patos - PB,25040 Patos - PB|250115|6,250115,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,194,25040 Patos - PB,25040 Patos - PB|250340|6,250340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,195,25040 Patos - PB,25040 Patos - PB|250355|6,250355,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,196,25040 Patos - PB,25040 Patos - PB|250450|6,250450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,197,25040 Patos - PB,25040 Patos - PB|250540|6,250540,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,198,25040 Patos - PB,25040 Patos - PB|250550|6,250550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,199,25040 Patos - PB,25040 Patos - PB|250590|6,250590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,200,25040 Patos - PB,25040 Patos - PB|250780|6,250780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,201,25040 Patos - PB,25040 Patos - PB|250870|6,250870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,202,25040 Patos - PB,25040 Patos - PB|250880|6,250880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,203,25040 Patos - PB,25040 Patos - PB|250939|6,250939,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,204,25040 Patos - PB,25040 Patos - PB|251070|6,251070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,205,25040 Patos - PB,25040 Patos - PB|251080|6,251080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,206,25040 Patos - PB,25040 Patos - PB|251260|6,251260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,207,25040 Patos - PB,25040 Patos - PB|251300|6,251300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,208,25040 Patos - PB,25040 Patos - PB|251340|6,251340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,209,25040 Patos - PB,25040 Patos - PB|251380|6,251380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,210,25040 Patos - PB,25040 Patos - PB|251440|6,251440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,211,25040 Patos - PB,25040 Patos - PB|251460|6,251460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,212,25040 Patos - PB,25040 Patos - PB|251470|6,251470,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,213,25040 Patos - PB,25040 Patos - PB|251490|6,251490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,214,25040 Patos - PB,25040 Patos - PB|251670|6,251670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,215,25040 Patos - PB,25040 Patos - PB|251710|6,251710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,216,25050 Esperança - PB,25050 Esperança - PB|250040|6,250040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,217,25050 Esperança - PB,25050 Esperança - PB|250057|6,250057,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,218,25050 Esperança - PB,25050 Esperança - PB|250110|6,250110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,219,25050 Esperança - PB,25050 Esperança - PB|250120|6,250120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,220,25050 Esperança - PB,25050 Esperança - PB|250600|6,250600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,221,25050 Esperança - PB,25050 Esperança - PB|250950|6,250950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,222,25050 Esperança - PB,25050 Esperança - PB|251200|6,251200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,223,25050 Esperança - PB,25050 Esperança - PB|251270|6,251270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,224,25050 Esperança - PB,25050 Esperança - PB|251510|6,251510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,225,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250070|6,250070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,226,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250205|6,250205,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,227,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250220|6,250220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,228,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250240|6,250240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,229,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250330|6,250330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,230,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250370|6,250370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,231,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250410|6,250410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,232,25060 Cajazeiras - PB,25060 Cajazeiras - PB|250960|6,250960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,233,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251203|6,251203,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,234,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251207|6,251207,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,235,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251330|6,251330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,236,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251365|6,251365,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,237,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251450|6,251450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,238,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251680|6,251680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,239,25060 Cajazeiras - PB,25060 Cajazeiras - PB|251690|6,251690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,240,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250020|6,250020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,241,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250210|6,250210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,242,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250260|6,250260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,243,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250420|6,250420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,244,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250440|6,250440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,245,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250480|6,250480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,246,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250530|6,250530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,247,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250560|6,250560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,248,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250660|6,250660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,249,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|250700|6,250700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,250,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251020|6,251020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,251,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251130|6,251130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,252,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251335|6,251335,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,253,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251350|6,251350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,254,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251360|6,251360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,255,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251430|6,251430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,256,25070 Vale do Piancó - PB,25070 Vale do Piancó - PB|251570|6,251570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,257,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|250153|6,250153,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,258,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|250160|6,250160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,259,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|250510|6,250510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,260,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|250620|6,250620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,261,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|251010|6,251010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,262,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|251030|6,251030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,263,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|251140|6,251140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,264,25080 Barra de Santa Rosa - PB,25080 Barra de Santa Rosa - PB|251615|6,251615,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,265,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250140|6,250140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,266,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250523|6,250523,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,267,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250527|6,250527,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,268,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250710|6,250710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,269,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250730|6,250730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,270,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250890|6,250890,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,271,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250905|6,250905,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,272,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|250930|6,250930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,273,25090 Vale do Mamanguape - PB,25090 Vale do Mamanguape - PB|251272|6,251272,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,274,25100 Sousa - PB,25100 Sousa - PB|250077|6,250077,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,275,25100 Sousa - PB,25100 Sousa - PB|250840|6,250840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,276,25100 Sousa - PB,25100 Sousa - PB|250915|6,250915,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,277,25100 Sousa - PB,25100 Sousa - PB|251000|6,251000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,278,25100 Sousa - PB,25100 Sousa - PB|251320|6,251320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,279,25100 Sousa - PB,25100 Sousa - PB|251398|6,251398,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,280,25100 Sousa - PB,25100 Sousa - PB|251420|6,251420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,281,25100 Sousa - PB,25100 Sousa - PB|251620|6,251620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,282,25100 Sousa - PB,25100 Sousa - PB|251720|6,251720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,283,25110 Itabaiana - PB,25110 Itabaiana - PB|250380|6,250380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,284,25110 Itabaiana - PB,25110 Itabaiana - PB|250640|6,250640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,285,25110 Itabaiana - PB,25110 Itabaiana - PB|250680|6,250680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,286,25110 Itabaiana - PB,25110 Itabaiana - PB|250690|6,250690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,287,25110 Itabaiana - PB,25110 Itabaiana - PB|250760|6,250760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,288,25110 Itabaiana - PB,25110 Itabaiana - PB|250790|6,250790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,289,25110 Itabaiana - PB,25110 Itabaiana - PB|250940|6,250940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,290,25110 Itabaiana - PB,25110 Itabaiana - PB|251150|6,251150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,291,25110 Itabaiana - PB,25110 Itabaiana - PB|251275|6,251275,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,292,25110 Itabaiana - PB,25110 Itabaiana - PB|251310|6,251310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,293,25110 Itabaiana - PB,25110 Itabaiana - PB|251445|6,251445,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,294,25110 Itabaiana - PB,25110 Itabaiana - PB|251500|6,251500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,295,25120 Araruna - PB,25120 Araruna - PB|250100|6,250100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,296,25120 Araruna - PB,25120 Araruna - PB|250350|6,250350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,297,25120 Araruna - PB,25120 Araruna - PB|250535|6,250535,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,298,25120 Araruna - PB,25120 Araruna - PB|250570|6,250570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,299,25120 Araruna - PB,25120 Araruna - PB|251274|6,251274,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,300,25120 Araruna - PB,25120 Araruna - PB|251640|6,251640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,301,26010 Recife - PE,26010 Recife - PE|260005|6,260005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,302,26010 Recife - PE,26010 Recife - PE|260105|6,260105,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,303,26010 Recife - PE,26010 Recife - PE|260290|6,260290,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,304,26010 Recife - PE,26010 Recife - PE|260345|6,260345,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,305,26010 Recife - PE,26010 Recife - PE|260680|6,260680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,306,26010 Recife - PE,26010 Recife - PE|260720|6,260720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,307,26010 Recife - PE,26010 Recife - PE|260760|6,260760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,308,26010 Recife - PE,26010 Recife - PE|260775|6,260775,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,309,26010 Recife - PE,26010 Recife - PE|260790|6,260790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,310,26010 Recife - PE,26010 Recife - PE|260940|6,260940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,311,26010 Recife - PE,26010 Recife - PE|260960|6,260960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,312,26010 Recife - PE,26010 Recife - PE|261070|6,261070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,313,26010 Recife - PE,26010 Recife - PE|261160|6,261160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,314,26010 Recife - PE,26010 Recife - PE|261370|6,261370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,315,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|260875|6,260875,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,316,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|260980|6,260980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,317,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|261110|6,261110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,318,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|261260|6,261260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,319,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|290720|6,290720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,320,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|290990|6,290990,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,321,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|291840|6,291840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,322,26020 Petrolina/Juazeiro-PE/BA,26020 Petrolina/Juazeiro-PE/BA|293077|6,293077,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,323,27010 Maceió - AL,27010 Maceió - AL|270040|6,270040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,324,27010 Maceió - AL,27010 Maceió - AL|270050|6,270050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,325,27010 Maceió - AL,27010 Maceió - AL|270060|6,270060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,326,27010 Maceió - AL,27010 Maceió - AL|270220|6,270220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,327,27010 Maceió - AL,27010 Maceió - AL|270430|6,270430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,328,27010 Maceió - AL,27010 Maceió - AL|270470|6,270470,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,329,27010 Maceió - AL,27010 Maceió - AL|270520|6,270520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,330,27010 Maceió - AL,27010 Maceió - AL|270644|6,270644,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,331,27010 Maceió - AL,27010 Maceió - AL|270690|6,270690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,332,27010 Maceió - AL,27010 Maceió - AL|270770|6,270770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,333,27010 Maceió - AL,27010 Maceió - AL|270790|6,270790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,334,27010 Maceió - AL,27010 Maceió - AL|270890|6,270890,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,335,27020 Agreste - AL,27020 Agreste - AL|270030|6,270030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,336,27020 Agreste - AL,27020 Agreste - AL|270150|6,270150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,337,27020 Agreste - AL,27020 Agreste - AL|270200|6,270200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,338,27020 Agreste - AL,27020 Agreste - AL|270235|6,270235,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,339,27020 Agreste - AL,27020 Agreste - AL|270260|6,270260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,340,27020 Agreste - AL,27020 Agreste - AL|270290|6,270290,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,341,27020 Agreste - AL,27020 Agreste - AL|270370|6,270370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,342,27020 Agreste - AL,27020 Agreste - AL|270400|6,270400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,343,27020 Agreste - AL,27020 Agreste - AL|270410|6,270410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,344,27020 Agreste - AL,27020 Agreste - AL|270420|6,270420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,345,27020 Agreste - AL,27020 Agreste - AL|270590|6,270590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,346,27020 Agreste - AL,27020 Agreste - AL|270820|6,270820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,347,27020 Agreste - AL,27020 Agreste - AL|270880|6,270880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,348,27020 Agreste - AL,27020 Agreste - AL|270910|6,270910,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,349,27020 Agreste - AL,27020 Agreste - AL|270920|6,270920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,350,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270020|6,270020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,351,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270100|6,270100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,352,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270130|6,270130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,353,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270170|6,270170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,354,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270190|6,270190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,355,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270480|6,270480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,356,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270490|6,270490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,357,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270660|6,270660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,358,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270700|6,270700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,359,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270760|6,270760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,360,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270900|6,270900,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,361,27030 Vale do Paraíba - AL,27030 Vale do Paraíba - AL|270940|6,270940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,362,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270110|6,270110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,363,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270135|6,270135,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,364,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270210|6,270210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,365,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270280|6,270280,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,366,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270300|6,270300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,367,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270350|6,270350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,368,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270380|6,270380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,369,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270390|6,270390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,370,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270510|6,270510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,371,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270550|6,270550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,372,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270560|6,270560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,373,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270730|6,270730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,374,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270810|6,270810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,375,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270830|6,270830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,376,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270850|6,270850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,377,27040 Zona da Mata - AL,27040 Zona da Mata - AL|270930|6,270930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,378,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270080|6,270080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,379,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270120|6,270120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,380,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270255|6,270255,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,381,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270310|6,270310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,382,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270440|6,270440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,383,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270530|6,270530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,384,27050 Palmeira dos Índios - AL,27050 Palmeira dos Índios - AL|270630|6,270630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,385,27060 Caetés - AL,27060 Caetés - AL|270140|6,270140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,386,27060 Caetés - AL,27060 Caetés - AL|270230|6,270230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,387,27060 Caetés - AL,27060 Caetés - AL|270780|6,270780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,388,27060 Caetés - AL,27060 Caetés - AL|270860|6,270860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,389,27060 Caetés - AL,27060 Caetés - AL|270915|6,270915,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,390,27070 Sertão - AL,27070 Sertão - AL|270010|6,270010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,391,27070 Sertão - AL,27070 Sertão - AL|270240|6,270240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,392,27070 Sertão - AL,27070 Sertão - AL|270330|6,270330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,393,27070 Sertão - AL,27070 Sertão - AL|270500|6,270500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,394,27070 Sertão - AL,27070 Sertão - AL|270580|6,270580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,395,27070 Sertão - AL,27070 Sertão - AL|270642|6,270642,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,396,27070 Sertão - AL,27070 Sertão - AL|270710|6,270710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,397,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270180|6,270180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,398,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270250|6,270250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,399,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270460|6,270460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,400,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270570|6,270570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,401,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270600|6,270600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,402,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270610|6,270610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,403,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270720|6,270720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,404,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270800|6,270800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,405,27080 Médio Sertão - AL,27080 Médio Sertão - AL|270895|6,270895,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,406,28010 Aracaju - SE,28010 Aracaju - SE|280030|6,280030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,407,28010 Aracaju - SE,28010 Aracaju - SE|280060|6,280060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,408,28010 Aracaju - SE,28010 Aracaju - SE|280480|6,280480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,409,28010 Aracaju - SE,28010 Aracaju - SE|280670|6,280670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,410,29010 Salvador - BA,29010 Salvador - BA|290570|6,290570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,411,29010 Salvador - BA,29010 Salvador - BA|290650|6,290650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,412,29010 Salvador - BA,29010 Salvador - BA|291005|6,291005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,413,29010 Salvador - BA,29010 Salvador - BA|291610|6,291610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,414,29010 Salvador - BA,29010 Salvador - BA|291920|6,291920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,415,29010 Salvador - BA,29010 Salvador - BA|291992|6,291992,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,416,29010 Salvador - BA,29010 Salvador - BA|292100|6,292100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,417,29010 Salvador - BA,29010 Salvador - BA|292520|6,292520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,418,29010 Salvador - BA,29010 Salvador - BA|292740|6,292740,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,419,29010 Salvador - BA,29010 Salvador - BA|292920|6,292920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,420,29010 Salvador - BA,29010 Salvador - BA|292950|6,292950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,421,29010 Salvador - BA,29010 Salvador - BA|293070|6,293070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,422,29010 Salvador - BA,29010 Salvador - BA|293320|6,293320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,423,29021 Fde Santana - núc - BA,29021 Fde Santana - núc - BA|290110|6,290110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,424,29021 Fde Santana - núc - BA,29021 Fde Santana - núc - BA|290820|6,290820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,425,29021 Fde Santana - núc - BA,29021 Fde Santana - núc - BA|290850|6,290850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,426,29021 Fde Santana - núc - BA,29021 Fde Santana - núc - BA|291080|6,291080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,427,29021 Fde Santana - núc - BA,29021 Fde Santana - núc - BA|292930|6,292930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,428,29021 Fde Santana - núc - BA,29021 Fde Santana - núc - BA|293110|6,293110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,429,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|290150|6,290150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,430,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|290170|6,290170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,431,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|290640|6,290640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,432,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|290890|6,290890,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,433,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|291380|6,291380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,434,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|291450|6,291450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,435,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|292630|6,292630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,436,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|292750|6,292750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,437,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|292830|6,292830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,438,29022 F.de Santana - exp - BA,29022 F.de Santana - exp - BA|293040|6,293040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,439,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|310500|6,310500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,440,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|310620|6,310620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,441,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|310670|6,310670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,442,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|310900|6,310900,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,443,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|311000|6,311000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,444,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|311250|6,311250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,445,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|311787|6,311787,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,446,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|311860|6,311860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,447,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|312410|6,312410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,448,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|312600|6,312600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,449,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|312980|6,312980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,450,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313010|6,313010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,451,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313220|6,313220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,452,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313370|6,313370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,453,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313460|6,313460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,454,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313660|6,313660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,455,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313665|6,313665,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,456,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|313760|6,313760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,457,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|314015|6,314015,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,458,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|314070|6,314070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,459,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|314110|6,314110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,460,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|314480|6,314480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,461,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|314930|6,314930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,462,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|315390|6,315390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,463,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|315460|6,315460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,464,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|315480|6,315480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,465,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|315530|6,315530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,466,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|315670|6,315670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,467,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|315780|6,315780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,468,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|316292|6,316292,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,469,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|316295|6,316295,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,470,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|316553|6,316553,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,471,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|316830|6,316830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,472,31011 B.Horizonte - núcl - MG,31011 B.Horizonte - núcl - MG|317120|6,317120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,473,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|310540|6,310540,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,474,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|310640|6,310640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,475,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|310770|6,310770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,476,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|310810|6,310810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,477,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|312640|6,312640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,478,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|312720|6,312720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,479,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|313100|6,313100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,480,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|313190|6,313190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,481,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|313380|6,313380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,482,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|314230|6,314230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,483,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|314710|6,314710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,484,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|315360|6,315360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,485,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|315720|6,315720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,486,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|316190|6,316190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,487,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|316310|6,316310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,488,31012 BHorizonte - colar - MG,31012 BHorizonte - colar - MG|316720|6,316720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,489,31021 Vale do Aço - núcl - MG,31021 Vale do Aço - núcl - MG|311940|6,311940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,490,31021 Vale do Aço - núcl - MG,31021 Vale do Aço - núcl - MG|313130|6,313130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,491,31021 Vale do Aço - núcl - MG,31021 Vale do Aço - núcl - MG|315895|6,315895,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,492,31021 Vale do Aço - núcl - MG,31021 Vale do Aço - núcl - MG|316870|6,316870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,493,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|310050|6,310050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,494,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|310300|6,310300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,495,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|310630|6,310630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,496,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|310780|6,310780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,497,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|310880|6,310880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,498,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|310925|6,310925,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,499,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|311340|6,311340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,500,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|312000|6,312000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,501,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|312180|6,312180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,502,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|312250|6,312250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,503,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|312385|6,312385,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,504,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|312930|6,312930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,505,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|313115|6,313115,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,506,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|313500|6,313500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,507,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|313610|6,313610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,508,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|314030|6,314030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,509,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|314170|6,314170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,510,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|314435|6,314435,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,511,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|314995|6,314995,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,512,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|315053|6,315053,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,513,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|316260|6,316260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,514,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|316340|6,316340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,515,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|316770|6,316770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,516,31022 Vale do Aço - colar - MG,31022 Vale do Aço - colar - MG|317057|6,317057,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,517,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320130|6,320130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,518,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320220|6,320220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,519,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320240|6,320240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,520,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320500|6,320500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,521,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320510|6,320510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,522,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320520|6,320520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,523,32010 Grande Vitória - ES,32010 Grande Vitória - ES|320530|6,320530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,524,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330045|6,330045,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,525,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330080|6,330080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,526,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330170|6,330170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,527,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330185|6,330185,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,528,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330190|6,330190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,529,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330200|6,330200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,530,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330227|6,330227,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,531,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330250|6,330250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,532,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330270|6,330270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,533,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330285|6,330285,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,534,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330320|6,330320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,535,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330330|6,330330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,536,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330350|6,330350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,537,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330360|6,330360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,538,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330414|6,330414,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,539,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330430|6,330430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,540,33010 Rio de Janeiro - RJ,"33010 Rio de Janeiro - RJ|330455,334501-334530|6","330455,334501-334530",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,541,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330490|6,330490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,542,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330510|6,330510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,543,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330555|6,330555,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,544,33010 Rio de Janeiro - RJ,33010 Rio de Janeiro - RJ|330575|6,330575,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,545,35010 São Paulo - SP,35010 São Paulo - SP|350390|6,350390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,546,35010 São Paulo - SP,35010 São Paulo - SP|350570|6,350570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,547,35010 São Paulo - SP,35010 São Paulo - SP|350660|6,350660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,548,35010 São Paulo - SP,35010 São Paulo - SP|350900|6,350900,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,549,35010 São Paulo - SP,35010 São Paulo - SP|350920|6,350920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,550,35010 São Paulo - SP,35010 São Paulo - SP|351060|6,351060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,551,35010 São Paulo - SP,35010 São Paulo - SP|351300|6,351300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,552,35010 São Paulo - SP,35010 São Paulo - SP|351380|6,351380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,553,35010 São Paulo - SP,35010 São Paulo - SP|351500|6,351500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,554,35010 São Paulo - SP,35010 São Paulo - SP|351510|6,351510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,555,35010 São Paulo - SP,35010 São Paulo - SP|351570|6,351570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,556,35010 São Paulo - SP,35010 São Paulo - SP|351630|6,351630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,557,35010 São Paulo - SP,35010 São Paulo - SP|351640|6,351640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,558,35010 São Paulo - SP,35010 São Paulo - SP|351830|6,351830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,559,35010 São Paulo - SP,35010 São Paulo - SP|351880|6,351880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,560,35010 São Paulo - SP,35010 São Paulo - SP|352220|6,352220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,561,35010 São Paulo - SP,35010 São Paulo - SP|352250|6,352250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,562,35010 São Paulo - SP,35010 São Paulo - SP|352310|6,352310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,563,35010 São Paulo - SP,35010 São Paulo - SP|352500|6,352500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,564,35010 São Paulo - SP,35010 São Paulo - SP|352620|6,352620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,565,35010 São Paulo - SP,35010 São Paulo - SP|352850|6,352850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,566,35010 São Paulo - SP,35010 São Paulo - SP|352940|6,352940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,567,35010 São Paulo - SP,35010 São Paulo - SP|353060|6,353060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,568,35010 São Paulo - SP,35010 São Paulo - SP|353440|6,353440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,569,35010 São Paulo - SP,35010 São Paulo - SP|353910|6,353910,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,570,35010 São Paulo - SP,35010 São Paulo - SP|353980|6,353980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,571,35010 São Paulo - SP,35010 São Paulo - SP|354330|6,354330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,572,35010 São Paulo - SP,35010 São Paulo - SP|354410|6,354410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,573,35010 São Paulo - SP,35010 São Paulo - SP|354500|6,354500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,574,35010 São Paulo - SP,35010 São Paulo - SP|354680|6,354680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,575,35010 São Paulo - SP,35010 São Paulo - SP|354730|6,354730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,576,35010 São Paulo - SP,35010 São Paulo - SP|354780|6,354780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,577,35010 São Paulo - SP,35010 São Paulo - SP|354870|6,354870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,578,35010 São Paulo - SP,35010 São Paulo - SP|354880|6,354880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,579,35010 São Paulo - SP,35010 São Paulo - SP|354995|6,354995,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,580,35010 São Paulo - SP,"35010 São Paulo - SP|355030,358001-358058|6","355030,358001-358058",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,581,35010 São Paulo - SP,35010 São Paulo - SP|355250|6,355250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,582,35010 São Paulo - SP,35010 São Paulo - SP|355280|6,355280,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,583,35010 São Paulo - SP,35010 São Paulo - SP|355645|6,355645,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,584,35020 Baixada Santista - SP,35020 Baixada Santista - SP|350635|6,350635,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,585,35020 Baixada Santista - SP,35020 Baixada Santista - SP|351350|6,351350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,586,35020 Baixada Santista - SP,35020 Baixada Santista - SP|351870|6,351870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,587,35020 Baixada Santista - SP,35020 Baixada Santista - SP|352210|6,352210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,588,35020 Baixada Santista - SP,35020 Baixada Santista - SP|353110|6,353110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,589,35020 Baixada Santista - SP,35020 Baixada Santista - SP|353760|6,353760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,590,35020 Baixada Santista - SP,35020 Baixada Santista - SP|354100|6,354100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,591,35020 Baixada Santista - SP,35020 Baixada Santista - SP|354850|6,354850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,592,35020 Baixada Santista - SP,35020 Baixada Santista - SP|355100|6,355100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,593,35030 Campinas - SP,35030 Campinas - SP|350160|6,350160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,594,35030 Campinas - SP,35030 Campinas - SP|350380|6,350380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,595,35030 Campinas - SP,35030 Campinas - SP|350950|6,350950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,596,35030 Campinas - SP,35030 Campinas - SP|351280|6,351280,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,597,35030 Campinas - SP,35030 Campinas - SP|351515|6,351515,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,598,35030 Campinas - SP,35030 Campinas - SP|351905|6,351905,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,599,35030 Campinas - SP,35030 Campinas - SP|351907|6,351907,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,600,35030 Campinas - SP,35030 Campinas - SP|352050|6,352050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,601,35030 Campinas - SP,35030 Campinas - SP|352340|6,352340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,602,35030 Campinas - SP,35030 Campinas - SP|352470|6,352470,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,603,35030 Campinas - SP,35030 Campinas - SP|353180|6,353180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,604,35030 Campinas - SP,35030 Campinas - SP|353200|6,353200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,605,35030 Campinas - SP,35030 Campinas - SP|353340|6,353340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,606,35030 Campinas - SP,35030 Campinas - SP|353650|6,353650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,607,35030 Campinas - SP,35030 Campinas - SP|353710|6,353710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,608,35030 Campinas - SP,35030 Campinas - SP|354580|6,354580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,609,35030 Campinas - SP,35030 Campinas - SP|354800|6,354800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,610,35030 Campinas - SP,35030 Campinas - SP|355240|6,355240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,611,35030 Campinas - SP,35030 Campinas - SP|355620|6,355620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,612,35030 Campinas - SP,35030 Campinas - SP|355670|6,355670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,613,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|350850|6,350850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,614,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|352020|6,352020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,615,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|352440|6,352440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,616,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|352490|6,352490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,617,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|353170|6,353170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,618,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|353560|6,353560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,619,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|354600|6,354600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,620,35041 V.Paraíba/Lit Nort 1 -SP,35041 V.Paraíba/Lit Nort 1 -SP|354990|6,354990,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,621,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|350970|6,350970,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,622,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|352630|6,352630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,623,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|353230|6,353230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,624,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|353800|6,353800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,625,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|354230|6,354230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,626,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|354820|6,354820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,627,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|354860|6,354860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,628,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|355000|6,355000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,629,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|355410|6,355410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,630,35042 V.Paraíba/Lit Nort 2 -SP,35042 V.Paraíba/Lit Nort 2 -SP|355480|6,355480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,631,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|350250|6,350250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,632,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|350860|6,350860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,633,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|350995|6,350995,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,634,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|351360|6,351360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,635,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|351840|6,351840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,636,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|352720|6,352720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,637,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|353850|6,353850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,638,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|354075|6,354075,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,639,35043 V.Paraíba/Lit Nort 3 -SP,35043 V.Paraíba/Lit Nort 3 -SP|354430|6,354430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,640,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|350315|6,350315,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,641,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|350350|6,350350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,642,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|350490|6,350490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,643,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|351340|6,351340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,644,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|352660|6,352660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,645,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|354190|6,354190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,646,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|354960|6,354960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,647,35044 V.Paraíba/Lit Nort 4 -SP,35044 V.Paraíba/Lit Nort 4 -SP|355200|6,355200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,648,35045 V.Paraíba/Lit Nort 5 -SP,35045 V.Paraíba/Lit Nort 5 -SP|351050|6,351050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,649,35045 V.Paraíba/Lit Nort 5 -SP,35045 V.Paraíba/Lit Nort 5 -SP|352040|6,352040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,650,35045 V.Paraíba/Lit Nort 5 -SP,35045 V.Paraíba/Lit Nort 5 -SP|355070|6,355070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,651,35045 V.Paraíba/Lit Nort 5 -SP,35045 V.Paraíba/Lit Nort 5 -SP|355540|6,355540,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,652,35050 Jundiaí - SP,35050 Jundiaí - SP|350840|6,350840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,653,35050 Jundiaí - SP,35050 Jundiaí - SP|350960|6,350960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,654,35050 Jundiaí - SP,35050 Jundiaí - SP|352400|6,352400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,655,35050 Jundiaí - SP,35050 Jundiaí - SP|352520|6,352520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,656,35050 Jundiaí - SP,35050 Jundiaí - SP|352590|6,352590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,657,35050 Jundiaí - SP,35050 Jundiaí - SP|352730|6,352730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,658,35050 Jundiaí - SP,35050 Jundiaí - SP|355650|6,355650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,659,35060 Piracicaba - SP,35060 Piracicaba - SP|350060|6,350060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,660,35060 Piracicaba - SP,35060 Piracicaba - SP|350200|6,350200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,661,35060 Piracicaba - SP,35060 Piracicaba - SP|350330|6,350330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,662,35060 Piracicaba - SP,35060 Piracicaba - SP|351040|6,351040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,663,35060 Piracicaba - SP,35060 Piracicaba - SP|351170|6,351170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,664,35060 Piracicaba - SP,35060 Piracicaba - SP|351220|6,351220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,665,35060 Piracicaba - SP,35060 Piracicaba - SP|351240|6,351240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,666,35060 Piracicaba - SP,35060 Piracicaba - SP|351270|6,351270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,667,35060 Piracicaba - SP,35060 Piracicaba - SP|351490|6,351490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,668,35060 Piracicaba - SP,35060 Piracicaba - SP|352110|6,352110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,669,35060 Piracicaba - SP,35060 Piracicaba - SP|352140|6,352140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,670,35060 Piracicaba - SP,35060 Piracicaba - SP|352670|6,352670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,671,35060 Piracicaba - SP,35060 Piracicaba - SP|352690|6,352690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,672,35060 Piracicaba - SP,35060 Piracicaba - SP|353090|6,353090,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,673,35060 Piracicaba - SP,35060 Piracicaba - SP|353870|6,353870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,674,35060 Piracicaba - SP,35060 Piracicaba - SP|354210|6,354210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,675,35060 Piracicaba - SP,35060 Piracicaba - SP|354390|6,354390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,676,35060 Piracicaba - SP,35060 Piracicaba - SP|354400|6,354400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,677,35060 Piracicaba - SP,35060 Piracicaba - SP|354515|6,354515,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,678,35060 Piracicaba - SP,35060 Piracicaba - SP|354670|6,354670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,679,35060 Piracicaba - SP,35060 Piracicaba - SP|354700|6,354700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,680,35060 Piracicaba - SP,35060 Piracicaba - SP|355040|6,355040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,681,35070 Sorocaba - SP,35070 Sorocaba - SP|350075|6,350075,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,682,35070 Sorocaba - SP,35070 Sorocaba - SP|350115|6,350115,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,683,35070 Sorocaba - SP,35070 Sorocaba - SP|350275|6,350275,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,684,35070 Sorocaba - SP,35070 Sorocaba - SP|350290|6,350290,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,685,35070 Sorocaba - SP,35070 Sorocaba - SP|350700|6,350700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,686,35070 Sorocaba - SP,35070 Sorocaba - SP|351030|6,351030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,687,35070 Sorocaba - SP,35070 Sorocaba - SP|351150|6,351150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,688,35070 Sorocaba - SP,35070 Sorocaba - SP|351160|6,351160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,689,35070 Sorocaba - SP,35070 Sorocaba - SP|351970|6,351970,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,690,35070 Sorocaba - SP,35070 Sorocaba - SP|352100|6,352100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,691,35070 Sorocaba - SP,35070 Sorocaba - SP|352390|6,352390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,692,35070 Sorocaba - SP,35070 Sorocaba - SP|352585|6,352585,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,693,35070 Sorocaba - SP,35070 Sorocaba - SP|352840|6,352840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,694,35070 Sorocaba - SP,35070 Sorocaba - SP|353780|6,353780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,695,35070 Sorocaba - SP,35070 Sorocaba - SP|353790|6,353790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,696,35070 Sorocaba - SP,35070 Sorocaba - SP|354060|6,354060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,697,35070 Sorocaba - SP,35070 Sorocaba - SP|354520|6,354520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,698,35070 Sorocaba - SP,35070 Sorocaba - SP|354530|6,354530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,699,35070 Sorocaba - SP,35070 Sorocaba - SP|355020|6,355020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,700,35070 Sorocaba - SP,35070 Sorocaba - SP|355060|6,355060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,701,35070 Sorocaba - SP,35070 Sorocaba - SP|355110|6,355110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,702,35070 Sorocaba - SP,35070 Sorocaba - SP|355220|6,355220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,703,35070 Sorocaba - SP,35070 Sorocaba - SP|355350|6,355350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,704,35070 Sorocaba - SP,35070 Sorocaba - SP|355400|6,355400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,705,35070 Sorocaba - SP,35070 Sorocaba - SP|355450|6,355450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,706,35070 Sorocaba - SP,35070 Sorocaba - SP|355700|6,355700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,707,41010 Curitiba - PR,41010 Curitiba - PR|410020|6,410020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,708,41010 Curitiba - PR,41010 Curitiba - PR|410030|6,410030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,709,41010 Curitiba - PR,41010 Curitiba - PR|410040|6,410040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,710,41010 Curitiba - PR,41010 Curitiba - PR|410180|6,410180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,711,41010 Curitiba - PR,41010 Curitiba - PR|410230|6,410230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,712,41010 Curitiba - PR,41010 Curitiba - PR|410310|6,410310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,713,41010 Curitiba - PR,41010 Curitiba - PR|410400|6,410400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,714,41010 Curitiba - PR,41010 Curitiba - PR|410410|6,410410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,715,41010 Curitiba - PR,41010 Curitiba - PR|410420|6,410420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,716,41010 Curitiba - PR,41010 Curitiba - PR|410425|6,410425,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,717,41010 Curitiba - PR,41010 Curitiba - PR|410520|6,410520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,718,41010 Curitiba - PR,41010 Curitiba - PR|410580|6,410580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,719,41010 Curitiba - PR,41010 Curitiba - PR|410620|6,410620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,720,41010 Curitiba - PR,41010 Curitiba - PR|410690|6,410690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,721,41010 Curitiba - PR,41010 Curitiba - PR|410765|6,410765,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,722,41010 Curitiba - PR,41010 Curitiba - PR|411125|6,411125,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,723,41010 Curitiba - PR,41010 Curitiba - PR|411320|6,411320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,724,41010 Curitiba - PR,41010 Curitiba - PR|411430|6,411430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,725,41010 Curitiba - PR,41010 Curitiba - PR|411910|6,411910,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,726,41010 Curitiba - PR,41010 Curitiba - PR|411915|6,411915,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,727,41010 Curitiba - PR,41010 Curitiba - PR|411950|6,411950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,728,41010 Curitiba - PR,41010 Curitiba - PR|412080|6,412080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,729,41010 Curitiba - PR,41010 Curitiba - PR|412120|6,412120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,730,41010 Curitiba - PR,41010 Curitiba - PR|412220|6,412220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,731,41010 Curitiba - PR,41010 Curitiba - PR|412230|6,412230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,732,41010 Curitiba - PR,41010 Curitiba - PR|412550|6,412550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,733,41010 Curitiba - PR,41010 Curitiba - PR|412760|6,412760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,734,41010 Curitiba - PR,41010 Curitiba - PR|412788|6,412788,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,735,41010 Curitiba - PR,41010 Curitiba - PR|412863|6,412863,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,736,41020 Londrina - PR,41020 Londrina - PR|410080|6,410080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,737,41020 Londrina - PR,41020 Londrina - PR|410150|6,410150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,738,41020 Londrina - PR,41020 Londrina - PR|410190|6,410190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,739,41020 Londrina - PR,41020 Londrina - PR|410280|6,410280,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,740,41020 Londrina - PR,41020 Londrina - PR|410370|6,410370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,741,41020 Londrina - PR,41020 Londrina - PR|410510|6,410510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,742,41020 Londrina - PR,41020 Londrina - PR|410800|6,410800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,743,41020 Londrina - PR,41020 Londrina - PR|410920|6,410920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,744,41020 Londrina - PR,41020 Londrina - PR|410980|6,410980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,745,41020 Londrina - PR,41020 Londrina - PR|411190|6,411190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,746,41020 Londrina - PR,41020 Londrina - PR|411270|6,411270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,747,41020 Londrina - PR,41020 Londrina - PR|411370|6,411370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,748,41020 Londrina - PR,41020 Londrina - PR|411380|6,411380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,749,41020 Londrina - PR,41020 Londrina - PR|411600|6,411600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,750,41020 Londrina - PR,41020 Londrina - PR|411965|6,411965,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,751,41020 Londrina - PR,41020 Londrina - PR|412000|6,412000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,752,41020 Londrina - PR,41020 Londrina - PR|412033|6,412033,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,753,41020 Londrina - PR,41020 Londrina - PR|412050|6,412050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,754,41020 Londrina - PR,41020 Londrina - PR|412130|6,412130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,755,41020 Londrina - PR,41020 Londrina - PR|412240|6,412240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,756,41020 Londrina - PR,41020 Londrina - PR|412270|6,412270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,757,41020 Londrina - PR,41020 Londrina - PR|412640|6,412640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,758,41020 Londrina - PR,41020 Londrina - PR|412650|6,412650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,759,41020 Londrina - PR,41020 Londrina - PR|412667|6,412667,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,760,41020 Londrina - PR,41020 Londrina - PR|412840|6,412840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,761,41030 Maringá - PR,41030 Maringá - PR|410115|6,410115,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,762,41030 Maringá - PR,41030 Maringá - PR|410210|6,410210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,763,41030 Maringá - PR,41030 Maringá - PR|410220|6,410220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,764,41030 Maringá - PR,41030 Maringá - PR|410320|6,410320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,765,41030 Maringá - PR,41030 Maringá - PR|410380|6,410380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,766,41030 Maringá - PR,41030 Maringá - PR|410730|6,410730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,767,41030 Maringá - PR,41030 Maringá - PR|410780|6,410780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,768,41030 Maringá - PR,41030 Maringá - PR|410790|6,410790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,769,41030 Maringá - PR,41030 Maringá - PR|410810|6,410810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,770,41030 Maringá - PR,41030 Maringá - PR|411000|6,411000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,771,41030 Maringá - PR,41030 Maringá - PR|411110|6,411110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,772,41030 Maringá - PR,41030 Maringá - PR|411160|6,411160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,773,41030 Maringá - PR,41030 Maringá - PR|411210|6,411210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,774,41030 Maringá - PR,41030 Maringá - PR|411360|6,411360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,775,41030 Maringá - PR,41030 Maringá - PR|411410|6,411410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,776,41030 Maringá - PR,41030 Maringá - PR|411420|6,411420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,777,41030 Maringá - PR,41030 Maringá - PR|411480|6,411480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,778,41030 Maringá - PR,41030 Maringá - PR|411520|6,411520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,779,41030 Maringá - PR,41030 Maringá - PR|411630|6,411630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,780,41030 Maringá - PR,41030 Maringá - PR|411690|6,411690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,781,41030 Maringá - PR,41030 Maringá - PR|411740|6,411740,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,782,41030 Maringá - PR,41030 Maringá - PR|411750|6,411750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,783,41030 Maringá - PR,41030 Maringá - PR|412040|6,412040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,784,41030 Maringá - PR,41030 Maringá - PR|412340|6,412340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,785,41030 Maringá - PR,41030 Maringá - PR|412530|6,412530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,786,41030 Maringá - PR,41030 Maringá - PR|412625|6,412625,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,787,41040 Umuarama - PR,41040 Umuarama - PR|410050|6,410050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,788,41040 Umuarama - PR,41040 Umuarama - PR|410070|6,410070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,789,41040 Umuarama - PR,41040 Umuarama - PR|410337|6,410337,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,790,41040 Umuarama - PR,41040 Umuarama - PR|410347|6,410347,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,791,41040 Umuarama - PR,41040 Umuarama - PR|410560|6,410560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,792,41040 Umuarama - PR,41040 Umuarama - PR|410660|6,410660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,793,41040 Umuarama - PR,41040 Umuarama - PR|410725|6,410725,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,794,41040 Umuarama - PR,41040 Umuarama - PR|410752|6,410752,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,795,41040 Umuarama - PR,41040 Umuarama - PR|410832|6,410832,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,796,41040 Umuarama - PR,41040 Umuarama - PR|410990|6,410990,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,797,41040 Umuarama - PR,41040 Umuarama - PR|411060|6,411060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,798,41040 Umuarama - PR,41040 Umuarama - PR|411155|6,411155,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,799,41040 Umuarama - PR,41040 Umuarama - PR|411470|6,411470,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,800,41040 Umuarama - PR,41040 Umuarama - PR|411510|6,411510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,801,41040 Umuarama - PR,41040 Umuarama - PR|411720|6,411720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,802,41040 Umuarama - PR,41040 Umuarama - PR|411885|6,411885,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,803,41040 Umuarama - PR,41040 Umuarama - PR|411890|6,411890,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,804,41040 Umuarama - PR,41040 Umuarama - PR|412535|6,412535,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,805,41040 Umuarama - PR,41040 Umuarama - PR|412680|6,412680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,806,41040 Umuarama - PR,41040 Umuarama - PR|412690|6,412690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,807,41040 Umuarama - PR,41040 Umuarama - PR|412790|6,412790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,808,41040 Umuarama - PR,41040 Umuarama - PR|412810|6,412810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,809,41040 Umuarama - PR,41040 Umuarama - PR|412862|6,412862,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,810,41040 Umuarama - PR,41040 Umuarama - PR|412880|6,412880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,811,41050 Apucarana - PR,41050 Apucarana - PR|410140|6,410140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,812,41050 Apucarana - PR,41050 Apucarana - PR|410165|6,410165,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,813,41050 Apucarana - PR,41050 Apucarana - PR|410185|6,410185,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,814,41050 Apucarana - PR,41050 Apucarana - PR|410330|6,410330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,815,41050 Apucarana - PR,41050 Apucarana - PR|410350|6,410350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,816,41050 Apucarana - PR,41050 Apucarana - PR|410685|6,410685,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,817,41050 Apucarana - PR,41050 Apucarana - PR|410760|6,410760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,818,41050 Apucarana - PR,41050 Apucarana - PR|410855|6,410855,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,819,41050 Apucarana - PR,41050 Apucarana - PR|410870|6,410870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,820,41050 Apucarana - PR,41050 Apucarana - PR|411150|6,411150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,821,41050 Apucarana - PR,41050 Apucarana - PR|411250|6,411250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,822,41050 Apucarana - PR,41050 Apucarana - PR|411310|6,411310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,823,41050 Apucarana - PR,41050 Apucarana - PR|411342|6,411342,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,824,41050 Apucarana - PR,41050 Apucarana - PR|411375|6,411375,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,825,41050 Apucarana - PR,41050 Apucarana - PR|411490|6,411490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,826,41050 Apucarana - PR,41050 Apucarana - PR|411550|6,411550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,827,41050 Apucarana - PR,41050 Apucarana - PR|411575|6,411575,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,828,41050 Apucarana - PR,41050 Apucarana - PR|411729|6,411729,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,829,41050 Apucarana - PR,41050 Apucarana - PR|412210|6,412210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,830,41050 Apucarana - PR,41050 Apucarana - PR|412217|6,412217,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,831,41050 Apucarana - PR,41050 Apucarana - PR|412265|6,412265,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,832,41050 Apucarana - PR,41050 Apucarana - PR|412500|6,412500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,833,41050 Apucarana - PR,41050 Apucarana - PR|412580|6,412580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,834,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410045|6,410045,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,835,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410170|6,410170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,836,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410250|6,410250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,837,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410300|6,410300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,838,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410390|6,410390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,839,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410430|6,410430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,840,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410655|6,410655,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,841,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410750|6,410750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,842,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410755|6,410755,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,843,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410770|6,410770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,844,41060 Campo Mourão - PR,41060 Campo Mourão - PR|410860|6,410860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,845,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411080|6,411080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,846,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411220|6,411220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,847,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411295|6,411295,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,848,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411373|6,411373,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,849,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411400|6,411400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,850,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411610|6,411610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,851,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411680|6,411680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,852,41060 Campo Mourão - PR,41060 Campo Mourão - PR|411880|6,411880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,853,41060 Campo Mourão - PR,41060 Campo Mourão - PR|412065|6,412065,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,854,41060 Campo Mourão - PR,41060 Campo Mourão - PR|412110|6,412110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,855,41060 Campo Mourão - PR,41060 Campo Mourão - PR|412135|6,412135,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,856,41060 Campo Mourão - PR,41060 Campo Mourão - PR|412250|6,412250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,857,41060 Campo Mourão - PR,41060 Campo Mourão - PR|412720|6,412720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,858,41060 Campo Mourão - PR,41060 Campo Mourão - PR|412800|6,412800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,859,41070 Cascavel - PR,41070 Cascavel - PR|410105|6,410105,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,860,41070 Cascavel - PR,41070 Cascavel - PR|410305|6,410305,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,861,41070 Cascavel - PR,41070 Cascavel - PR|410335|6,410335,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,862,41070 Cascavel - PR,41070 Cascavel - PR|410345|6,410345,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,863,41070 Cascavel - PR,41070 Cascavel - PR|410405|6,410405,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,864,41070 Cascavel - PR,41070 Cascavel - PR|410460|6,410460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,865,41070 Cascavel - PR,41070 Cascavel - PR|410480|6,410480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,866,41070 Cascavel - PR,41070 Cascavel - PR|410500|6,410500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,867,41070 Cascavel - PR,41070 Cascavel - PR|410530|6,410530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,868,41070 Cascavel - PR,41070 Cascavel - PR|410630|6,410630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,869,41070 Cascavel - PR,41070 Cascavel - PR|410712|6,410712,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,870,41070 Cascavel - PR,41070 Cascavel - PR|410930|6,410930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,871,41070 Cascavel - PR,41070 Cascavel - PR|410975|6,410975,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,872,41070 Cascavel - PR,41070 Cascavel - PR|411005|6,411005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,873,41070 Cascavel - PR,41070 Cascavel - PR|411065|6,411065,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,874,41070 Cascavel - PR,41070 Cascavel - PR|411275|6,411275,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,875,41070 Cascavel - PR,41070 Cascavel - PR|411345|6,411345,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,876,41070 Cascavel - PR,41070 Cascavel - PR|411560|6,411560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,877,41070 Cascavel - PR,41070 Cascavel - PR|411670|6,411670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,878,41070 Cascavel - PR,41070 Cascavel - PR|412382|6,412382,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,879,41070 Cascavel - PR,41070 Cascavel - PR|412402|6,412402,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,880,41070 Cascavel - PR,41070 Cascavel - PR|412785|6,412785,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,881,41070 Cascavel - PR,41070 Cascavel - PR|412855|6,412855,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,882,41080 Toledo - PR,41080 Toledo - PR|410200|6,410200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,883,41080 Toledo - PR,41080 Toledo - PR|410715|6,410715,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,884,41080 Toledo - PR,41080 Toledo - PR|410753|6,410753,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,885,41080 Toledo - PR,41080 Toledo - PR|410880|6,410880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,886,41080 Toledo - PR,41080 Toledo - PR|411460|6,411460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,887,41080 Toledo - PR,41080 Toledo - PR|411535|6,411535,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,888,41080 Toledo - PR,41080 Toledo - PR|411585|6,411585,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,889,41080 Toledo - PR,41080 Toledo - PR|411722|6,411722,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,890,41080 Toledo - PR,41080 Toledo - PR|411745|6,411745,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,891,41080 Toledo - PR,41080 Toledo - PR|411790|6,411790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,892,41080 Toledo - PR,41080 Toledo - PR|411845|6,411845,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,893,41080 Toledo - PR,41080 Toledo - PR|412085|6,412085,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,894,41080 Toledo - PR,41080 Toledo - PR|412350|6,412350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,895,41080 Toledo - PR,41080 Toledo - PR|412545|6,412545,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,896,41080 Toledo - PR,41080 Toledo - PR|412575|6,412575,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,897,41080 Toledo - PR,41080 Toledo - PR|412740|6,412740,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,898,41080 Toledo - PR,41080 Toledo - PR|412770|6,412770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,899,41080 Toledo - PR,41080 Toledo - PR|412795|6,412795,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,900,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|420060|6,420060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,901,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|420120|6,420120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,902,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|420230|6,420230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,903,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|420540|6,420540,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,904,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|420600|6,420600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,905,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|421190|6,421190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,906,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|421570|6,421570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,907,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|421660|6,421660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,908,42011 Florianópolis - núc - SC,42011 Florianópolis - núc - SC|421725|6,421725,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,909,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|420070|6,420070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,910,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|420090|6,420090,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,911,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|420110|6,420110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,912,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|420370|6,420370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,913,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|420570|6,420570,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,914,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|420980|6,420980,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,915,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421020|6,421020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,916,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421150|6,421150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,917,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421230|6,421230,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,918,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421430|6,421430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,919,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421590|6,421590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,920,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421630|6,421630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,921,42012 Florianópolis - exp - SC,42012 Florianópolis - exp - SC|421800|6,421800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,922,42021 Vale Itajaí - núc - SC,42021 Vale Itajaí - núc - SC|420240|6,420240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,923,42021 Vale Itajaí - núc - SC,42021 Vale Itajaí - núc - SC|420590|6,420590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,924,42021 Vale Itajaí - núc - SC,42021 Vale Itajaí - núc - SC|420750|6,420750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,925,42021 Vale Itajaí - núc - SC,42021 Vale Itajaí - núc - SC|421320|6,421320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,926,42021 Vale Itajaí - núc - SC,42021 Vale Itajaí - núc - SC|421820|6,421820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,927,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420125|6,420125,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,928,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420170|6,420170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,929,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420220|6,420220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,930,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420270|6,420270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,931,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420290|6,420290,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,932,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420515|6,420515,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,933,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420630|6,420630,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,934,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|420710|6,420710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,935,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|421000|6,421000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,936,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|421470|6,421470,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,937,42022 Vale Itajaí - exp - SC,42022 Vale Itajaí - exp - SC|421510|6,421510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,938,42031 Norte/Nordest - núc - SC,42031 Norte/Nordest - núc - SC|420130|6,420130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,939,42031 Norte/Nordest - núc - SC,42031 Norte/Nordest - núc - SC|420910|6,420910,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,940,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420205|6,420205,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,941,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420210|6,420210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,942,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420213|6,420213,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,943,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420330|6,420330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,944,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420380|6,420380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,945,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420450|6,420450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,946,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420580|6,420580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,947,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420650|6,420650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,948,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420790|6,420790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,949,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420810|6,420810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,950,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420845|6,420845,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,951,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|420890|6,420890,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,952,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421010|6,421010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,953,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421030|6,421030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,954,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421060|6,421060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,955,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421110|6,421110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,956,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421220|6,421220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,957,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421360|6,421360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,958,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421500|6,421500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,959,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421580|6,421580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,960,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421620|6,421620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,961,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421635|6,421635,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,962,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421740|6,421740,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,963,42032 Norte/Nordest - exp - SC,42032 Norte/Nordest - exp - SC|421830|6,421830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,964,42041 Foz R.Itajaí - núc - SC,42041 Foz R.Itajaí - núc - SC|420200|6,420200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,965,42041 Foz R.Itajaí - núc - SC,42041 Foz R.Itajaí - núc - SC|420320|6,420320,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,966,42041 Foz R.Itajaí - núc - SC,42041 Foz R.Itajaí - núc - SC|420820|6,420820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,967,42041 Foz R.Itajaí - núc - SC,42041 Foz R.Itajaí - núc - SC|421130|6,421130,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,968,42041 Foz R.Itajaí - núc - SC,42041 Foz R.Itajaí - núc - SC|421250|6,421250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,969,42042 Foz R.Itajaí - exp - SC,42042 Foz R.Itajaí - exp - SC|420245|6,420245,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,970,42042 Foz R.Itajaí - exp - SC,42042 Foz R.Itajaí - exp - SC|420830|6,420830,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,971,42042 Foz R.Itajaí - exp - SC,42042 Foz R.Itajaí - exp - SC|421280|6,421280,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,972,42042 Foz R.Itajaí - exp - SC,42042 Foz R.Itajaí - exp - SC|421350|6,421350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,973,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|420425|6,420425,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,974,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|420460|6,420460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,975,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|420545|6,420545,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,976,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|420700|6,420700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,977,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|421120|6,421120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,978,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|421160|6,421160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,979,42051 Carbonífera - núc - SC,42051 Carbonífera - núc - SC|421760|6,421760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,980,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|420140|6,420140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,981,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|420195|6,420195,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,982,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|420207|6,420207,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,983,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|420519|6,420519,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,984,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|420870|6,420870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,985,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|420960|6,420960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,986,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421040|6,421040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,987,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421080|6,421080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,988,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421125|6,421125,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,989,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421225|6,421225,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,990,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421380|6,421380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,991,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421565|6,421565,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,992,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421640|6,421640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,993,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421770|6,421770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,994,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421810|6,421810,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,995,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421835|6,421835,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,996,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421880|6,421880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,997,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|421900|6,421900,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,998,42052 Carbonífera - exp - SC,42052 Carbonífera - exp - SC|422000|6,422000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,999,42061 Tubarão - núc - SC,42061 Tubarão - núc - SC|420395|6,420395,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1000,42061 Tubarão - núc - SC,42061 Tubarão - núc - SC|420620|6,420620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1001,42061 Tubarão - núc - SC,42061 Tubarão - núc - SC|421870|6,421870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1002,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420150|6,420150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1003,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420280|6,420280,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1004,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420610|6,420610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1005,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420720|6,420720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1006,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420730|6,420730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1007,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420880|6,420880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1008,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|420940|6,420940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1009,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421170|6,421170,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1010,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421240|6,421240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1011,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421265|6,421265,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1012,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421490|6,421490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1013,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421545|6,421545,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1014,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421560|6,421560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1015,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421700|6,421700,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1016,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421710|6,421710,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1017,42062 Tubarão - exp - SC,42062 Tubarão - exp - SC|421840|6,421840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1018,42071 Lages - núc - SC,42071 Lages - núc - SC|420455|6,420455,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1019,42071 Lages - núc - SC,42071 Lages - núc - SC|420930|6,420930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1020,42072 Lages - exp - SC,42072 Lages - exp - SC|420100|6,420100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1021,42072 Lages - exp - SC,42072 Lages - exp - SC|420243|6,420243,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1022,42072 Lages - exp - SC,42072 Lages - exp - SC|420250|6,420250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1023,42072 Lages - exp - SC,42072 Lages - exp - SC|420260|6,420260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1024,42072 Lages - exp - SC,42072 Lages - exp - SC|420325|6,420325,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1025,42072 Lages - exp - SC,42072 Lages - exp - SC|420340|6,420340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1026,42072 Lages - exp - SC,42072 Lages - exp - SC|420417|6,420417,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1027,42072 Lages - exp - SC,42072 Lages - exp - SC|420480|6,420480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1028,42072 Lages - exp - SC,42072 Lages - exp - SC|420555|6,420555,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1029,42072 Lages - exp - SC,42072 Lages - exp - SC|421175|6,421175,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1030,42072 Lages - exp - SC,42072 Lages - exp - SC|421189|6,421189,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1031,42072 Lages - exp - SC,42072 Lages - exp - SC|421205|6,421205,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1032,42072 Lages - exp - SC,42072 Lages - exp - SC|421330|6,421330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1033,42072 Lages - exp - SC,42072 Lages - exp - SC|421335|6,421335,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1034,42072 Lages - exp - SC,42072 Lages - exp - SC|421505|6,421505,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1035,42072 Lages - exp - SC,42072 Lages - exp - SC|421550|6,421550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1036,42072 Lages - exp - SC,42072 Lages - exp - SC|421605|6,421605,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1037,42072 Lages - exp - SC,42072 Lages - exp - SC|421650|6,421650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1038,42072 Lages - exp - SC,42072 Lages - exp - SC|421680|6,421680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1039,42072 Lages - exp - SC,42072 Lages - exp - SC|421890|6,421890,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1040,42072 Lages - exp - SC,42072 Lages - exp - SC|421895|6,421895,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1041,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420050|6,420050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1042,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420055|6,420055,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1043,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420165|6,420165,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1044,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420420|6,420420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1045,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420435|6,420435,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1046,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420440|6,420440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1047,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|420665|6,420665,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1048,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421140|6,421140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1049,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421145|6,421145,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1050,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421187|6,421187,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1051,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421290|6,421290,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1052,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421315|6,421315,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1053,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421600|6,421600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1054,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421730|6,421730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1055,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421750|6,421750,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1056,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421950|6,421950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1057,42081 Chapecó - núc - SC,42081 Chapecó - núc - SC|421970|6,421970,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1058,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|420410|6,420410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1059,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|420475|6,420475,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1060,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|420530|6,420530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1061,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|420800|6,420800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1062,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|420945|6,420945,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1063,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421055|6,421055,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1064,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421210|6,421210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1065,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421227|6,421227,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1066,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421340|6,421340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1067,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421420|6,421420,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1068,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421755|6,421755,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1069,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421775|6,421775,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1070,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421885|6,421885,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1071,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421910|6,421910,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1072,42082 Chapecó - exp - SC,42082 Chapecó - exp - SC|421960|6,421960,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1073,42091 Alto V.Itajaí - núc - SC,42091 Alto V.Itajaí - núc - SC|420690|6,420690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1074,42091 Alto V.Itajaí - núc - SC,42091 Alto V.Itajaí - núc - SC|420850|6,420850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1075,42091 Alto V.Itajaí - núc - SC,42091 Alto V.Itajaí - núc - SC|421480|6,421480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1076,42091 Alto V.Itajaí - núc - SC,42091 Alto V.Itajaí - núc - SC|421780|6,421780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1077,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420020|6,420020,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1078,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420030|6,420030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1079,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420180|6,420180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1080,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420190|6,420190,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1081,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420285|6,420285,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1082,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420419|6,420419,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1083,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420510|6,420510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1084,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420740|6,420740,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1085,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420915|6,420915,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1086,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420950|6,420950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1087,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|420990|6,420990,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1088,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421085|6,421085,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1089,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421270|6,421270,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1090,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421370|6,421370,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1091,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421400|6,421400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1092,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421410|6,421410,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1093,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421450|6,421450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1094,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421460|6,421460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1095,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421530|6,421530,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1096,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421567|6,421567,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1097,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421860|6,421860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1098,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421920|6,421920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1099,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421935|6,421935,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1100,42092 Alto V.Itajaí - exp - SC,42092 Alto V.Itajaí - exp - SC|421940|6,421940,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1101,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420208|6,420208,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1102,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420209|6,420209,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1103,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420215|6,420215,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1104,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420470|6,420470,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1105,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420490|6,420490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1106,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420500|6,420500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1107,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420535|6,420535,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1108,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420640|6,420640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1109,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420660|6,420660,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1110,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420765|6,420765,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1111,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420775|6,420775,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1112,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|420840|6,420840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1113,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421050|6,421050,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1114,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421223|6,421223,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1115,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421415|6,421415,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1116,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421520|6,421520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1117,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421555|6,421555,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1118,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421625|6,421625,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1119,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421670|6,421670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1120,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421720|6,421720,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1121,42101 Extremo Oeste - núc - SC,42101 Extremo Oeste - núc - SC|421875|6,421875,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1122,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420010|6,420010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1123,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420080|6,420080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1124,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420253|6,420253,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1125,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420257|6,420257,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1126,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420310|6,420310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1127,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420350|6,420350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1128,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420445|6,420445,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1129,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420517|6,420517,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1130,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420543|6,420543,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1131,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420560|6,420560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1132,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420768|6,420768,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1133,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420785|6,420785,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1134,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420895|6,420895,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1135,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|420917|6,420917,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1136,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421090|6,421090,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1137,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421100|6,421100,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1138,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421165|6,421165,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1139,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421185|6,421185,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1140,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421200|6,421200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1141,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421507|6,421507,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1142,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421535|6,421535,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1143,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421568|6,421568,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1144,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421569|6,421569,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1145,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421575|6,421575,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1146,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421610|6,421610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1147,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421690|6,421690,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1148,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421715|6,421715,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1149,42102 Extremo Oeste - exp - SC,42102 Extremo Oeste - exp - SC|421795|6,421795,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1150,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420005|6,420005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1151,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420040|6,420040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1152,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420075|6,420075,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1153,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420127|6,420127,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1154,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420160|6,420160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1155,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420287|6,420287,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1156,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420300|6,420300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1157,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420315|6,420315,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1158,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420360|6,420360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1159,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420390|6,420390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1160,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420400|6,420400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1161,42111 Contestado - núcleo - SC,"42111 Contestado - núcleo - SC|420415,420411|6","420415,420411",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1162,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420430|6,420430,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1163,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420520|6,420520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1164,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420550|6,420550,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1165,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420670|6,420670,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1166,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420675|6,420675,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1167,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420680|6,420680,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1168,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420757|6,420757,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1169,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420760|6,420760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1170,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420770|6,420770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1171,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420780|6,420780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1172,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420860|6,420860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1173,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420900|6,420900,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1174,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420920|6,420920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1175,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420970|6,420970,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1176,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|420985|6,420985,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1177,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421003|6,421003,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1178,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421005|6,421005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1179,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421070|6,421070,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1180,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421105|6,421105,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1181,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421180|6,421180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1182,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421260|6,421260,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1183,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421300|6,421300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1184,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421310|6,421310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1185,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421390|6,421390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1186,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421440|6,421440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1187,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421540|6,421540,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1188,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421790|6,421790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1189,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421825|6,421825,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1190,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421850|6,421850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1191,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421915|6,421915,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1192,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421917|6,421917,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1193,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421930|6,421930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1194,42111 Contestado - núcleo - SC,42111 Contestado - núcleo - SC|421985|6,421985,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1195,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430060|6,430060,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1196,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430087|6,430087,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1197,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430110|6,430110,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1198,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430310|6,430310,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1199,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430390|6,430390,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1200,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430460|6,430460,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1201,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430468|6,430468,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1202,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430535|6,430535,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1203,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430640|6,430640,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1204,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430676|6,430676,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1205,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430760|6,430760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1206,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430770|6,430770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1207,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430905|6,430905,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1208,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430920|6,430920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1209,43010 Porto Alegre - RS,43010 Porto Alegre - RS|430930|6,430930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1210,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431010|6,431010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1211,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431080|6,431080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1212,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431240|6,431240,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1213,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431306|6,431306,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1214,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431337|6,431337,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1215,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431340|6,431340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1216,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431405|6,431405,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1217,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431480|6,431480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1218,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431490|6,431490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1219,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431600|6,431600,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1220,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431760|6,431760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1221,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431840|6,431840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1222,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431870|6,431870,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1223,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431950|6,431950,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1224,43010 Porto Alegre - RS,43010 Porto Alegre - RS|431990|6,431990,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1225,43010 Porto Alegre - RS,43010 Porto Alegre - RS|432000|6,432000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1226,43010 Porto Alegre - RS,43010 Porto Alegre - RS|432120|6,432120,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1227,43010 Porto Alegre - RS,43010 Porto Alegre - RS|432200|6,432200,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1228,43010 Porto Alegre - RS,43010 Porto Alegre - RS|432300|6,432300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1229,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430105|6,430105,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1230,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430163|6,430163,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1231,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430463|6,430463,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1232,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430467|6,430467,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1233,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430471|6,430471,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1234,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430545|6,430545,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1235,43020 Litoral Norte - RS,43020 Litoral Norte - RS|430655|6,430655,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1236,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431033|6,431033,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1237,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431065|6,431065,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1238,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431173|6,431173,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1239,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431177|6,431177,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1240,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431244|6,431244,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1241,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431350|6,431350,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1242,43020 Litoral Norte - RS,43020 Litoral Norte - RS|431365|6,431365,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1243,43020 Litoral Norte - RS,43020 Litoral Norte - RS|432143|6,432143,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1244,43020 Litoral Norte - RS,43020 Litoral Norte - RS|432150|6,432150,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1245,43020 Litoral Norte - RS,43020 Litoral Norte - RS|432160|6,432160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1246,43020 Litoral Norte - RS,43020 Litoral Norte - RS|432166|6,432166,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1247,43020 Litoral Norte - RS,43020 Litoral Norte - RS|432183|6,432183,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1248,43020 Litoral Norte - RS,43020 Litoral Norte - RS|432380|6,432380,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1249,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430080|6,430080,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1250,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430210|6,430210,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1251,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430480|6,430480,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1252,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430510|6,430510,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1253,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430790|6,430790,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1254,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430820|6,430820,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1255,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|430860|6,430860,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1256,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|431043|6,431043,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1257,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|431238|6,431238,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1258,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|431308|6,431308,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1259,43030 Serra Gaúcha - RS,"43030 Serra Gaúcha - RS|431454,430145,431453|6","431454,430145,431453",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1260,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|431725|6,431725,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1261,43030 Serra Gaúcha - RS,43030 Serra Gaúcha - RS|431900|6,431900,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1262,43040 Sul - RS,43040 Sul - RS|430107|6,430107,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1263,43040 Sul - RS,43040 Sul - RS|430466|6,430466,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1264,43040 Sul - RS,43040 Sul - RS|431440|6,431440,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1265,43040 Sul - RS,43040 Sul - RS|431560|6,431560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1266,43040 Sul - RS,43040 Sul - RS|431850|6,431850,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1267,51011 Vale R.Cuiabá - núc - MT,51011 Vale R.Cuiabá - núc - MT|510340|6,510340,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1268,51011 Vale R.Cuiabá - núc - MT,51011 Vale R.Cuiabá - núc - MT|510610|6,510610,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1269,51011 Vale R.Cuiabá - núc - MT,51011 Vale R.Cuiabá - núc - MT|510780|6,510780,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1270,51011 Vale R.Cuiabá - núc - MT,51011 Vale R.Cuiabá - núc - MT|510840|6,510840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1271,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510010|6,510010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1272,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510160|6,510160,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1273,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510300|6,510300,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1274,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510490|6,510490,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1275,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510590|6,510590,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1276,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510620|6,510620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1277,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510645|6,510645,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1278,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510650|6,510650,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1279,51012 Vale R.Cuiabá - ent - MT,51012 Vale R.Cuiabá - ent - MT|510770|6,510770,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1280,52010 Goiânia - GO,52010 Goiânia - GO|520005|6,520005,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1281,52010 Goiânia - GO,52010 Goiânia - GO|520140|6,520140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1282,52010 Goiânia - GO,52010 Goiânia - GO|520180|6,520180,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1283,52010 Goiânia - GO,52010 Goiânia - GO|520330|6,520330,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1284,52010 Goiânia - GO,52010 Goiânia - GO|520355|6,520355,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1285,52010 Goiânia - GO,52010 Goiânia - GO|520360|6,520360,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1286,52010 Goiânia - GO,52010 Goiânia - GO|520455|6,520455,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1287,52010 Goiânia - GO,52010 Goiânia - GO|520520|6,520520,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1288,52010 Goiânia - GO,52010 Goiânia - GO|520840|6,520840,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1289,52010 Goiânia - GO,"52010 Goiânia - GO|520870,528707|6","520870,528707",6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1290,52010 Goiânia - GO,52010 Goiânia - GO|520880|6,520880,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1291,52010 Goiânia - GO,52010 Goiânia - GO|520920|6,520920,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1292,52010 Goiânia - GO,52010 Goiânia - GO|520970|6,520970,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1293,52010 Goiânia - GO,52010 Goiânia - GO|521000|6,521000,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1294,52010 Goiânia - GO,52010 Goiânia - GO|521450|6,521450,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1295,52010 Goiânia - GO,52010 Goiânia - GO|521500|6,521500,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1296,52010 Goiânia - GO,52010 Goiânia - GO|521973|6,521973,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1297,52010 Goiânia - GO,52010 Goiânia - GO|522045|6,522045,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1298,52010 Goiânia - GO,52010 Goiânia - GO|522119|6,522119,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1299,52010 Goiânia - GO,52010 Goiânia - GO|522140|6,522140,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1300,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|310930|6,310930,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1301,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|317040|6,317040,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1302,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520010|6,520010,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1303,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520017|6,520017,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1304,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520025|6,520025,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1305,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520030|6,520030,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1306,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520400|6,520400,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1307,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520549|6,520549,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1308,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520551|6,520551,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1309,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520580|6,520580,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1310,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520620|6,520620,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1311,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|520800|6,520800,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1312,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521250|6,521250,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1313,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521305|6,521305,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1314,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521523|6,521523,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1315,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521560|6,521560,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1316,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521730|6,521730,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1317,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521760|6,521760,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1318,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|521975|6,521975,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1319,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|522185|6,522185,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1320,53010 DF e Entorno - DF/GO/MG,53010 DF e Entorno - DF/GO/MG|522220|6,522220,6,,False
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1321,53010 DF e Entorno - DF/GO/MG,"53010 DF e Entorno - DF/GO/MG|530010,530000-530009,530011-539999|6","530010,530000-530009,530011-539999",6,,False

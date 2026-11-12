@@ -1,0 +1,30 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S2,Unidade da Federação,SUnidade da Federação,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S2,Unidade da Federação,SUnidade da Federação,selecao,1,Acre,Acre|12|2,12,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,2,Alagoas,Alagoas|27|2,27,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,3,Amapá,Amapá|16|2,16,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,4,Amazonas,Amazonas|13|2,13,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,5,Bahia,Bahia|29|2,29,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,6,Ceará,Ceará|23|2,23,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,7,Distrito Federal,Distrito Federal|53|2,53,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,8,Espírito Santo,Espírito Santo|32|2,32,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,9,Goiás,Goiás|52|2,52,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,10,Maranhão,Maranhão|21|2,21,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,11,Mato Grosso,Mato Grosso|51|2,51,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,12,Mato Grosso do Sul,Mato Grosso do Sul|50|2,50,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,13,Minas Gerais,Minas Gerais|31|2,31,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,14,Pará,Pará|15|2,15,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,15,Paraíba,Paraíba|25|2,25,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,16,Paraná,Paraná|41|2,41,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,17,Pernambuco,"Pernambuco|26,20|2","26,20",2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,18,Piauí,Piauí|22|2,22,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,19,Rio de Janeiro,Rio de Janeiro|33|2,33,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,20,Rio Grande do Norte,Rio Grande do Norte|24|2,24,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,21,Rio Grande do Sul,Rio Grande do Sul|43|2,43,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,22,Rondônia,Rondônia|11|2,11,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,23,Roraima,Roraima|14|2,14,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,24,Santa Catarina,Santa Catarina|42|2,42,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,25,São Paulo,São Paulo|35|2,35,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,26,Sergipe,Sergipe|28|2,28,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,27,Tocantins,Tocantins|17|2,17,2,,False
+S2,Unidade da Federação,SUnidade da Federação,selecao,28,Ignorado/exterior,Ignorado/exterior|00|2,00,2,,False

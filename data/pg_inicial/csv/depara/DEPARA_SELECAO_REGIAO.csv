@@ -1,0 +1,8 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S1,Região,SRegião,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S1,Região,SRegião,selecao,1,1 Região Norte,1 Região Norte|1|1,1,1,,False
+S1,Região,SRegião,selecao,2,2 Região Nordeste,2 Região Nordeste|2|1,2,1,,False
+S1,Região,SRegião,selecao,3,3 Região Sudeste,3 Região Sudeste|3|1,3,1,,False
+S1,Região,SRegião,selecao,4,4 Região Sul,4 Região Sul|4|1,4,1,,False
+S1,Região,SRegião,selecao,5,5 Região Centro-Oeste,5 Região Centro-Oeste|5|1,5,1,,False
+S1,Região,SRegião,selecao,6,0 Ignorado/Exterior,0 Ignorado/Exterior|0|1,0,1,,False
