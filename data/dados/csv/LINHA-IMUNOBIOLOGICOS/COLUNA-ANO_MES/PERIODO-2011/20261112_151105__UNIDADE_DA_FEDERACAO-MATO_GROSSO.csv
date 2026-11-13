@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2011/Jan,2011/Fev,2011/Mar,2011/Abr,2011/Mai,2011/Jun,2011/Jul,2011/Ago,2011/Out,2011/Nov,2011/Set,2011/Dez,Total
+2011,Mato Grosso,Total,119432,133336,136401,153236,172595,170721,170931,177376,147713,145149,179533,131045,1837468
+2011,Mato Grosso,BCG (BCG),4024,3703,4557,4915,5008,5069,3871,4503,3799,4069,4121,3526,51165
+2011,Mato Grosso,Febre Amarela (FA),8794,11105,11805,13370,16719,15293,14319,16249,12581,12540,16687,10903,160365
+2011,Mato Grosso,Febre Tifóide (FT),0,0,2,0,0,0,0,1,0,0,1,0,4
+2011,Mato Grosso,Haemophilus influenzae tipo b (Hib),1,5,30,33,155,28,76,10,82,41,45,9,515
+2011,Mato Grosso,Hepatite A (HA),19,21,50,108,34,109,253,42,38,116,120,12,922
+2011,Mato Grosso,Hepatite B (HB),16209,17404,20128,23561,25245,25295,23307,31479,25889,26553,30109,21373,286552
+2011,Mato Grosso,Hepatite B não soroconversão,0,0,10,0,0,0,0,0,0,0,0,0,10
+2011,Mato Grosso,Influenza (INF),209,242,651,401,10180,5996,5018,4107,1962,995,2279,0,32040
+2011,Mato Grosso,Influenza (Gestantes) (INF),0,6,4,0,594,533,125,85,130,53,99,0,1629
+2011,Mato Grosso,Meningococo A/C (MnAC),0,0,2,0,1,0,10,0,0,19,0,1,33
+2011,Mato Grosso,Raiva - Cultivo Celular/Vero (RV),1540,1885,1933,1776,1862,1857,2155,2052,2033,2012,2008,2049,23162
+2011,Mato Grosso,Varicela,29,45,109,141,92,315,275,115,200,205,228,102,1856
+2011,Mato Grosso,Dupla Adulto (dT),15292,18305,18953,21210,27387,24459,21788,24066,21784,20033,24307,17495,255079
+2011,Mato Grosso,Dupla Viral (rotina) (SR),2,15,24,8,1,26,0,4,65,7,102,2,256
+2011,Mato Grosso,Dupla Viral (mulheres idade fértil) (SR),0,2,0,0,2,3,0,1,2,0,4,0,14
+2011,Mato Grosso,Dupla Viral (homens) (SR),0,0,0,0,6,3,0,0,4,0,0,0,13
+2011,Mato Grosso,Hexavalente (HX),0,0,0,13,0,7,22,0,0,19,14,0,75
+2011,Mato Grosso,Poliomielite inativada (VIP),9,16,32,27,26,34,69,16,11,48,50,15,353
+2011,Mato Grosso,Meningocócica Conjugada - C (MncC),14137,16248,15404,15756,14194,12775,12985,12336,11495,11599,12119,11203,160251
+2011,Mato Grosso,Oral Poliomielite (VOP),14054,15613,14207,17069,16432,21684,20219,19452,16013,16467,21260,15720,208190
+2011,Mato Grosso,Oral de Rotavírus Humano (VORH),6744,6881,6725,7474,7147,7929,7643,8691,7952,7829,8302,7461,90778
+2011,Mato Grosso,Pentavalente (DTP+HB+Hib) (PENTA),7,64,86,77,207,99,80,159,41,39,144,71,1074
+2011,Mato Grosso,Pneumocócica 10valente,13638,13631,14980,15657,15813,14771,15687,15530,14395,13895,14739,14220,176956
+2011,Mato Grosso,Pneumocócica Conjugada 7 Valente (Pnc7),41,34,130,132,35,0,0,0,0,0,0,0,372
+2011,Mato Grosso,Pneumocócica Polissacarídica 23 Valente (Pn23),5,28,92,156,227,258,354,209,170,238,371,191,2299
+2011,Mato Grosso,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,0,51,0,0,51
+2011,Mato Grosso,Tetravalente (DTP/Hib) (TETRA),10852,11555,10762,12526,11565,12673,13059,13194,12164,12622,13236,12059,146267
+2011,Mato Grosso,Tríplice Acelular (DTPa),10,18,54,44,16,41,99,17,18,49,55,19,440
+2011,Mato Grosso,Tríplice Bacteriana (DTP),5680,7071,6174,7454,7969,8970,13213,9986,6903,6139,10510,5731,95800
+2011,Mato Grosso,Tríplice Viral (SCR),6907,8460,8356,10095,10169,11396,15447,14305,9278,8642,18107,8024,129186
+2011,Mato Grosso,Imunoglobulina humana anti-Hepatite B (IGHAHB),30,31,37,37,30,26,34,27,27,27,25,17,348
+2011,Mato Grosso,Imunoglobulina humana anti-Rábica (IGHR),2,0,0,4,0,0,1,0,1,1,3,1,13
+2011,Mato Grosso,Imunoglobulina humana anti-Tetânica (IGHAT),13,0,0,9,27,0,3,0,5,4,0,1,62
+2011,Mato Grosso,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,0,20,12,17,3,0,0,1,53
+2011,Mato Grosso,Soro anti-Aracnídico (AC),18,34,24,29,22,14,25,17,8,22,8,7,228
+2011,Mato Grosso,Soro anti-Botrópico (BO),667,497,564,605,677,578,261,305,225,323,178,396,5276
+2011,Mato Grosso,Soro anti-Botrópico-Crotálico (BC),125,84,151,165,123,31,64,58,48,91,61,47,1048
+2011,Mato Grosso,Soro anti-Botrópico-Laquético (BL),100,91,96,100,143,42,26,42,44,65,25,59,833
+2011,Mato Grosso,Soro anti-Crotálico (CR),28,25,50,58,43,59,29,19,21,26,47,19,424
+2011,Mato Grosso,Soro anti-Elapídico (LP),15,4,5,0,0,2,0,0,0,0,0,0,26
+2011,Mato Grosso,Soro anti-Escorpiônico (ES),59,68,48,44,96,93,85,69,54,63,38,60,777
+2011,Mato Grosso,Soro anti-Rábico (RB),95,69,107,69,137,77,172,137,146,159,78,164,1410
+2011,Mato Grosso,Soro anti-Tetânico (SAT),77,76,59,113,211,156,145,76,122,88,53,87,1263

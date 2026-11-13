@@ -1,0 +1,38 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,Sergipe,Total,62280,59856,67768,202034,74976,277996,62815,281497,69916,71482,76273,65549,1372442
+2005,Sergipe,BCG (BCG),3002,3265,3868,3940,3918,3852,3778,3616,3477,3412,3231,3079,42438
+2005,Sergipe,Febre Amarela (FA),122,145,147,345,234,187,91,141,147,172,133,411,2275
+2005,Sergipe,Febre Tifóide (FT),0,0,0,0,0,0,0,9,0,0,0,0,9
+2005,Sergipe,Haemophilus influenzae tipo b (Hib),13,12,0,19,23,18,15,21,5,18,10,12,166
+2005,Sergipe,Hepatite A (HA),16,10,7,10,20,0,0,9,7,10,8,3,100
+2005,Sergipe,Hepatite B (HB),13231,12685,14665,15751,15476,13919,13337,14143,13689,15345,21765,14766,178772
+2005,Sergipe,Influenza (INF),50,3,0,65,3261,607,533,690,100,59,206,95,5669
+2005,Sergipe,Influenza (Campanha) (INF),0,0,0,131556,0,0,0,0,0,0,0,0,131556
+2005,Sergipe,Raiva - Cultivo Celular/Vero (RV),675,763,679,653,847,768,841,877,862,767,757,750,9239
+2005,Sergipe,Varicela,23,17,13,2,1,2,2,3,7,8,12,14,104
+2005,Sergipe,Dupla Adulto (dT),10906,10110,13049,14251,16910,10449,10686,11367,11558,11651,12606,10177,143720
+2005,Sergipe,Dupla Viral (rotina) (SR),0,44,0,7,0,2,1,12,14,0,3,8,91
+2005,Sergipe,Poliomielite inativada (VIP),0,2,2,1,0,2,4,2,1,2,0,2,18
+2005,Sergipe,Meningocócica Conjugada - C (MncC),7,6,5,18,19,6,8,20,17,9,12,15,142
+2005,Sergipe,Oral Poliomielite (VOP),11754,11030,12012,11621,11033,14473,11065,15157,14703,13109,12440,11784,150181
+2005,Sergipe,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,204197,0,0,0,0,0,0,204197
+2005,Sergipe,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,204402,0,0,0,0,204402
+2005,Sergipe,Pentavalente (DTP+HB+Hib) (PENTA),0,1,1,0,1,2,0,1,0,3,2,5,16
+2005,Sergipe,Pneumocócica Conjugada 7 Valente (Pnc7),7,3,7,6,19,12,4,29,12,15,9,17,140
+2005,Sergipe,Pneumocócica Polissacarídica 23 Valente (Pn23),15,19,19,126,867,31,48,176,32,17,41,55,1446
+2005,Sergipe,Tetravalente (DTP/Hib) (TETRA),9081,8460,8946,8978,8303,8968,8666,10396,9015,10291,9639,9369,110112
+2005,Sergipe,Tríplice Acelular (DTPa),11,6,10,9,9,13,8,13,5,11,9,3,107
+2005,Sergipe,Tríplice Bacteriana (DTP),3288,3493,3982,3879,3513,8581,4023,7560,5470,4307,4245,3644,55985
+2005,Sergipe,Tríplice Viral (SCR),3242,3440,3719,4371,3988,5826,3721,5726,4392,4849,4169,3777,51220
+2005,Sergipe,Imunoglobulina humana anti-Hepatite B (IGHAHB),2,402,0,4,553,1,2,0,2,2,2,5,975
+2005,Sergipe,Imunoglobulina humana anti-Rábica (IGHR),0,3,0,1,0,0,2,1,0,1,0,3,11
+2005,Sergipe,Imunoglobulina humana anti-Tetânica (IGHAT),1,10,651,404,3,0,0,1,2,1,1,1,1075
+2005,Sergipe,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,1,0,1,0,0,0,0,2,0,0,0,4
+2005,Sergipe,Soro anti-Aracnídico (AC),4,0,0,0,0,0,2,0,4,0,0,0,10
+2005,Sergipe,Soro anti-Botrópico (BO),1,0,0,4,6,3,10,11,4,8,8,0,55
+2005,Sergipe,Soro anti-Botrópico-Crotálico (BC),1,0,0,28,27,5,5,0,15,1,4,10,96
+2005,Sergipe,Soro anti-Crotálico (CR),0,0,0,0,28,0,0,9,9,22,0,3,71
+2005,Sergipe,Soro anti-Escorpiônico (ES),0,1,0,11,0,2,0,1,1,3,0,0,19
+2005,Sergipe,Soro anti-Rábico (RB),5,0,0,1,18,25,10,33,14,5,42,0,153
+2005,Sergipe,Soro anti-Tetânico (SAT),865,508,137,7,335,126,312,485,571,833,614,1281,6074
+2005,Sergipe,Ignorado,5958,5417,5849,5965,5564,5919,5641,6586,5779,6551,6305,6260,71794

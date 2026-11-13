@@ -1,0 +1,42 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2010/Jan,2010/Fev,2010/Mar,2010/Abr,2010/Mai,2010/Jun,2010/Jul,2010/Ago,2010/Set,2010/Out,2010/Nov,2010/Dez,Total
+2010,Acre,Total,35054,38491,49855,91068,54318,146752,38928,143586,37490,36786,42920,45089,760337
+2010,Acre,BCG (BCG),1621,1615,1728,2220,1940,1928,1726,1952,1452,1846,1776,2106,21910
+2010,Acre,Febre Amarela (FA),3766,4454,5433,7764,8193,5740,3767,4832,3507,3503,4387,4332,59678
+2010,Acre,Febre Tifóide (FT),0,0,0,0,0,0,1,0,1,3,1,0,6
+2010,Acre,Haemophilus influenzae tipo b (Hib),12,12,20,7,12,108,10,8,2,0,0,0,191
+2010,Acre,Hepatite A (HA),24,40,33,66,44,29,12,26,28,30,43,36,411
+2010,Acre,Hepatite B (HB),6888,6888,10409,11148,10744,9359,7673,8784,7236,6745,8006,7926,101806
+2010,Acre,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,5,0,5
+2010,Acre,Influenza (INF),126,607,6,1232,407,614,365,53,52,77,44,6,3589
+2010,Acre,Influenza (Campanha) (INF),0,0,0,36444,0,0,0,0,0,0,0,0,36444
+2010,Acre,Influenza (Gestantes) (INF),1,32,0,23,0,1,0,0,0,1,1,0,59
+2010,Acre,Raiva - Cultivo Celular/Vero (RV),229,208,236,318,320,301,280,383,344,347,258,248,3472
+2010,Acre,Varicela,18,209,6,63,79,105,83,23,99,131,73,126,1015
+2010,Acre,Dupla Adulto (dT),5670,6529,9837,11725,12158,8370,6729,7146,6058,5712,6683,5718,92335
+2010,Acre,Dupla Viral (rotina) (SR),13,13,14,0,0,13,0,0,0,34,8,0,95
+2010,Acre,Dupla Viral (mulheres idade fértil) (SR),61,167,119,38,1,1,0,0,0,0,0,0,387
+2010,Acre,Dupla Viral (homens) (SR),22,108,40,0,0,0,0,0,0,0,3,0,173
+2010,Acre,Poliomielite inativada (VIP),1,33,0,0,2,0,0,2,2,6,12,1,59
+2010,Acre,Meningocócica Conjugada - C (MncC),22,18,16,16,9,9,9,19,0,20,430,2231,2799
+2010,Acre,Oral Poliomielite (VOP),5693,5797,7696,6251,5854,14066,6521,14519,6489,5850,5695,6115,90546
+2010,Acre,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,89451,0,0,0,0,0,0,89451
+2010,Acre,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,89155,0,0,0,0,89155
+2010,Acre,Oral de Rotavírus Humano (VORH),2231,1994,2391,1797,1917,2082,2024,2470,2130,1904,2264,2194,25398
+2010,Acre,Pentavalente (DTP+HB+Hib) (PENTA),10,32,4,29,3,54,52,8,46,37,32,4,311
+2010,Acre,Pneumocócica 10valente,0,0,0,0,159,1081,660,1302,1512,2030,3504,3669,13917
+2010,Acre,Pneumocócica Conjugada 7 Valente (Pnc7),58,65,57,62,42,142,39,39,42,28,26,180,780
+2010,Acre,Pneumocócica Polissacarídica 23 Valente (Pn23),69,180,46,215,73,157,287,98,74,105,166,36,1506
+2010,Acre,Tetravalente (DTP/Hib) (TETRA),3871,3659,4365,3868,4252,4400,3599,4440,3584,3449,4062,4341,47890
+2010,Acre,Tríplice Acelular (DTPa),13,17,22,6,15,11,18,15,15,20,29,66,247
+2010,Acre,Tríplice Bacteriana (DTP),2278,2499,3649,3714,3731,4544,2514,4110,2361,2515,2323,2583,36821
+2010,Acre,Tríplice Viral (SCR),2024,2988,3419,3776,4152,3994,2291,4042,2394,2320,2968,3039,37407
+2010,Acre,Imunoglobulina humana anti-Hepatite B (IGHAHB),32,31,36,73,0,52,32,47,28,54,33,0,418
+2010,Acre,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,0,0,0,0,1,0,0,0,0,1
+2010,Acre,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,0,6,8,5,11,6,3,0,39
+2010,Acre,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,1,0,0,0,0,1
+2010,Acre,Soro anti-Botrópico (BO),94,123,81,49,60,47,119,38,6,2,20,56,695
+2010,Acre,Soro anti-Botrópico-Crotálico (BC),2,0,0,0,0,0,0,2,0,0,2,0,6
+2010,Acre,Soro anti-Botrópico-Laquético (BL),104,66,120,94,32,65,91,27,15,6,41,59,720
+2010,Acre,Soro anti-Escorpiônico (ES),14,6,8,1,17,11,13,16,0,0,10,9,105
+2010,Acre,Soro anti-Rábico (RB),0,8,2,0,1,1,0,2,0,0,0,0,14
+2010,Acre,Soro anti-Tetânico (SAT),87,93,62,69,101,10,5,21,2,5,12,8,475

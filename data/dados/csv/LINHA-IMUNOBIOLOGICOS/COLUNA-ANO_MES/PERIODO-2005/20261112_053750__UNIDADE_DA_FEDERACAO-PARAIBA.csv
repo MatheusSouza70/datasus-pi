@@ -1,0 +1,40 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,Paraíba,Total,122238,107753,116976,445284,145253,494023,126168,564484,130265,139708,132385,117458,2641995
+2005,Paraíba,BCG (BCG),7074,7246,7428,7508,7634,7356,7508,8407,8781,8218,7616,6888,91664
+2005,Paraíba,Febre Amarela (FA),209,193,297,154,74,180,248,375,311,296,271,311,2919
+2005,Paraíba,Haemophilus influenzae tipo b (Hib),0,0,0,0,86,0,0,0,0,0,0,0,86
+2005,Paraíba,Hepatite B (HB),24300,21490,23687,26018,25076,25843,24900,35745,27965,28651,27464,23248,314387
+2005,Paraíba,Influenza (INF),56,0,0,4089,5171,563,83,285,149,1617,191,64,12268
+2005,Paraíba,Influenza (Campanha) (INF),0,0,0,308488,0,0,0,0,0,0,0,0,308488
+2005,Paraíba,Raiva Humana,0,23,19,15,0,0,0,0,0,2,7,5,71
+2005,Paraíba,Raiva - Cultivo Celular/Vero (RV),1634,1787,1685,1544,1902,1421,1891,1817,1999,2032,1825,1656,21193
+2005,Paraíba,Varicela,46,37,0,0,0,0,41,19,77,278,178,35,711
+2005,Paraíba,Dupla Adulto (dT),17037,15271,18189,29676,38671,20795,24232,31216,24152,26416,23401,18659,287715
+2005,Paraíba,Dupla Infantil (DT),0,0,0,0,0,1,0,0,0,0,0,0,1
+2005,Paraíba,Dupla Viral (rotina) (SR),2,18,12,14,19,27,20,22,79,32,35,22,302
+2005,Paraíba,Dupla Viral (mulheres idade fértil) (SR),9,0,11,61,3,1,1,205,28,26,17,1,363
+2005,Paraíba,Poliomielite inativada (VIP),0,0,0,0,0,0,0,4,7,0,0,0,11
+2005,Paraíba,Oral Poliomielite (VOP),24773,20571,20376,19826,20955,36294,21939,40273,19356,22957,23209,21847,292376
+2005,Paraíba,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,342459,0,0,0,0,0,0,342459
+2005,Paraíba,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,346458,0,0,0,0,346458
+2005,Paraíba,Pneumocócica Conjugada 7 Valente (Pnc7),0,0,0,0,36,1,0,0,0,0,0,0,37
+2005,Paraíba,Pneumocócica Polissacarídica 23 Valente (Pn23),0,10,0,89,196,63,43,9,459,258,110,47,1284
+2005,Paraíba,Tetravalente (DTP/Hib) (TETRA),19224,15993,16941,16426,16572,18907,16818,23656,14785,17941,17754,16913,211930
+2005,Paraíba,Tríplice Acelular (DTPa),0,0,0,0,0,1,0,1,7,1,1,1,12
+2005,Paraíba,Tríplice Bacteriana (DTP),7481,6811,7802,8067,6897,17000,7617,18994,6880,6786,7612,7584,109531
+2005,Paraíba,Tríplice Viral (SCR),7677,7500,8876,11812,10452,11140,9323,41641,14861,11980,10660,8220,154142
+2005,Paraíba,Imunoglobulina humana anti-Rábica (IGHR),1,3,2,4,1,7,0,6,3,7,6,0,40
+2005,Paraíba,Imunoglobulina humana anti-Tetânica (IGHAT),13,2,11,6,3,0,12,3,12,13,0,0,75
+2005,Paraíba,Soro anti-Aracnídico (AC),0,0,1,0,0,0,0,0,0,1,0,0,2
+2005,Paraíba,Soro anti-Botrópico (BO),22,24,65,39,49,38,42,59,42,63,62,49,554
+2005,Paraíba,Soro anti-Botrópico-Crotálico (BC),8,5,13,16,30,23,20,10,8,42,14,7,196
+2005,Paraíba,Soro anti-Botrópico-Laquético (BL),1,1,4,4,1,1,0,0,5,1,0,0,18
+2005,Paraíba,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,1,0,0,0,0,1
+2005,Paraíba,Soro anti-Crotálico (CR),26,4,33,21,14,31,12,7,15,20,2,0,185
+2005,Paraíba,Soro anti-Diftérico (SAD),0,31,1,0,0,0,0,1,0,3,0,0,36
+2005,Paraíba,Soro anti-Elapídico (LP),1,2,0,9,3,0,0,0,0,0,2,2,19
+2005,Paraíba,Soro anti-Escorpiônico (ES),1,4,8,8,1,3,10,5,2,3,7,0,52
+2005,Paraíba,Soro anti-Laquético,0,0,0,0,0,0,15,0,0,0,0,0,15
+2005,Paraíba,Soro anti-Rábico (RB),122,100,130,132,137,165,136,208,177,204,56,173,1740
+2005,Paraíba,Soro anti-Tetânico (SAT),514,498,562,532,625,353,456,536,632,595,409,418,6130
+2005,Paraíba,Ignorado,12007,10129,10823,10726,10645,11350,10801,14521,9473,11265,11476,11308,134524

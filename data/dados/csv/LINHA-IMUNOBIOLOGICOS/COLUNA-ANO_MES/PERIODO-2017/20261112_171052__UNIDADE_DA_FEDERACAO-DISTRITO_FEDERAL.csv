@@ -1,0 +1,49 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2017/Jan,2017/Fev,2017/Mar,2017/Abr,2017/Mai,2017/Jun,2017/Jul,2017/Ago,2017/Set,2017/Out,2017/Nov,2017/Dez,Total
+2017,Distrito Federal,Total,168801,145598,164966,114765,133368,100852,103342,102731,187748,106918,92611,89808,1511508
+2017,Distrito Federal,BCG (BCG),3470,2954,4214,3474,3942,3509,3284,3716,3986,3656,3172,3348,42725
+2017,Distrito Federal,BCG - Hanseníase (BCG),0,0,0,0,1,0,0,0,0,0,0,0,1
+2017,Distrito Federal,Febre Amarela (FA),45386,44457,34744,15484,9237,6608,5005,5412,7122,5491,5562,5601,190109
+2017,Distrito Federal,Febre Tifóide (FT),21,9,7,11,2,16,12,7,1,3,11,17,117
+2017,Distrito Federal,Haemophilus influenzae tipo b (Hib),51,43,60,50,64,51,56,60,42,30,22,31,560
+2017,Distrito Federal,Hepatite A (HA),3797,2788,3873,2771,3706,3055,3133,3496,6361,2960,2686,2655,41281
+2017,Distrito Federal,Hepatite B (HB),10394,10222,11705,9348,11124,9525,8229,9599,8739,8486,7927,7537,112835
+2017,Distrito Federal,Hepatite B não soroconversão,34,19,30,10,18,14,10,31,25,38,16,4,249
+2017,Distrito Federal,Influenza (INF),2,1,178,759,3837,891,187,113,70,46,37,183,6304
+2017,Distrito Federal,Influenza (Gestantes) (INF),36,24,0,326,790,81,13,19,41,60,38,11,1439
+2017,Distrito Federal,Meningococo A/C (MnAC),68,0,0,0,0,0,1,0,0,0,0,2,71
+2017,Distrito Federal,Raiva - Cultivo Celular/Vero (RV),224,184,213,213,246,233,284,235,218,296,253,257,2856
+2017,Distrito Federal,Varicela,152,67,70,76,68,106,118,79,870,2308,2153,937,7004
+2017,Distrito Federal,Dupla Adulto (dT),17232,16266,15370,10631,12066,9873,7372,8741,9844,7939,6705,6917,128956
+2017,Distrito Federal,Dupla Infantil (DT),1,0,0,1,0,0,0,0,0,0,1,0,3
+2017,Distrito Federal,Hexavalente (HX),83,143,122,77,121,134,177,86,32,217,221,207,1620
+2017,Distrito Federal,Poliomielite inativada (VIP),9910,7708,10966,8393,10480,8679,9914,9852,15209,10105,8894,8833,118943
+2017,Distrito Federal,Meningocócica Conjugada - C (MncC),11555,10220,14079,10929,12516,11199,10392,11432,26089,10688,9045,9083,147227
+2017,Distrito Federal,Oral Poliomielite (VOP),7383,5224,6736,5112,7852,5129,4550,5116,13377,4695,4045,4007,73226
+2017,Distrito Federal,Oral de Rotavírus Humano (VORH),6282,4832,7075,5345,7024,5899,6520,5009,11019,6947,5925,5822,77699
+2017,Distrito Federal,Pentavalente (DTP+HB+Hib) (PENTA),10040,7857,11116,8539,10641,3670,12714,10141,16784,10515,9204,9114,120335
+2017,Distrito Federal,Pneumocócica 10valente,9755,7617,10854,8263,10697,8792,9068,9609,14972,9665,8202,7954,115448
+2017,Distrito Federal,Pneumocócica Polissacarídica 23 Valente (Pn23),91,72,55,77,103,133,132,113,75,78,96,64,1089
+2017,Distrito Federal,Pneumocócica 13 valente,344,233,292,254,333,280,416,342,331,359,324,296,3804
+2017,Distrito Federal,Tríplice Acelular (DTPa),139,108,122,101,133,108,76,49,34,20,30,148,1068
+2017,Distrito Federal,Tríplice Bacteriana (DTP),7256,5077,6615,4964,6976,5161,4619,5159,10029,4683,4096,4022,68657
+2017,Distrito Federal,Tríplice Viral (SCR),10135,8933,11429,7627,8560,7064,5359,2344,11546,9246,7537,4854,94634
+2017,Distrito Federal,Imunoglobulina humana anti-Hepatite B (IGHAHB),6,1,4,2,1,0,3,1,3,1,2,1,25
+2017,Distrito Federal,Imunoglobulina humana anti-Rábica (IGHR),2,2,1,0,3,3,3,3,1,0,2,6,26
+2017,Distrito Federal,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,10,2,0,1,0,0,0,1,0,0,14
+2017,Distrito Federal,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,4,2,3,0,1,2,0,1,6,8,3,1,31
+2017,Distrito Federal,Soro anti-Aracnídico (AC),19,2,5,14,2,2,7,14,4,0,6,0,75
+2017,Distrito Federal,Soro anti-Botrópico (BO),1,2,0,10,0,8,0,0,0,1,0,4,26
+2017,Distrito Federal,Soro anti-Crotálico (CR),0,0,0,0,0,0,0,1,0,0,0,0,1
+2017,Distrito Federal,Soro anti-Escorpiônico (ES),0,0,0,0,0,2,0,0,0,0,0,0,2
+2017,Distrito Federal,Soro anti-Rábico (RB),44,16,25,114,77,31,70,35,41,72,102,91,718
+2017,Distrito Federal,Esq.Seq. VIP/VOP,157,107,163,133,167,129,123,139,58,117,61,52,1406
+2017,Distrito Federal,Penta inativada (DTPa/Hib/Vip),13,0,2,2,3,2,0,71,92,52,92,70,399
+2017,Distrito Federal,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3577,2668,3708,2730,3625,2718,2918,3407,4719,355,157,1391,31973
+2017,Distrito Federal,HPV Quadrivalente - Feminino,3878,2301,4277,3341,3285,2497,2149,2074,9156,2009,1491,1559,38017
+2017,Distrito Federal,HPV Quadrivalente - Masculino,3217,1932,2350,1870,1617,2189,3905,3153,13847,2573,1504,1707,39864
+2017,Distrito Federal,"HEPATITE A, B RECOMBINANTE",69,82,118,91,100,105,41,97,69,67,62,32,933
+2017,Distrito Federal,Rotavírus pentavalente,139,110,160,115,144,134,169,159,140,171,175,147,1763
+2017,Distrito Federal,Quadrupla viral,60,34,32,17,30,30,34,46,39,30,29,27,408
+2017,Distrito Federal,Meningocócica ACWY135,3,2,2,2,4,3,5,2,1,5,2,4,35
+2017,Distrito Federal,HPV,24,24,44,26,14,0,0,0,0,0,0,10,142
+2017,Distrito Federal,dTpa,3747,3255,4137,3461,3758,2786,2274,2768,2756,2925,2721,2802,37390

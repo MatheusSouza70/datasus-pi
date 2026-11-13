@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2008/Jan,2008/Fev,2008/Mar,2008/Abr,2008/Mai,2008/Jun,2008/Jul,2008/Ago,2008/Set,2008/Out,2008/Nov,2008/Dez,Total
+2008,Paraíba,Total,150260,114621,120420,457632,132306,482241,128276,1055138,177688,188614,187754,513457,3708407
+2008,Paraíba,BCG (BCG),6565,4830,6197,7902,6930,6340,6751,7050,7164,6375,5647,5057,76808
+2008,Paraíba,Febre Amarela (FA),9212,2367,1895,964,672,608,308,743,415,731,516,365,18796
+2008,Paraíba,Haemophilus influenzae tipo b (Hib),5,2,1,1,10,1,3,4,1,0,6,2,36
+2008,Paraíba,Hepatite A (HA),4,4,4,5,2,5,14,9,10,6,5,6,74
+2008,Paraíba,Hepatite B (HB),25068,20315,21957,25198,22654,25924,23740,25154,25507,22570,22585,18747,279419
+2008,Paraíba,Influenza (INF),219,1,0,537,6059,1228,961,406,76,57,18,84,9646
+2008,Paraíba,Influenza (Campanha) (INF),0,0,0,318668,0,0,0,0,0,0,0,0,318668
+2008,Paraíba,Influenza (Gestantes) (INF),0,0,0,0,6,3,0,0,0,0,0,0,9
+2008,Paraíba,Raiva - Cultivo Celular/Vero (RV),1864,1886,1831,1764,1700,1583,1943,1898,1931,1791,2016,1904,22111
+2008,Paraíba,Varicela,49,62,242,357,74,171,221,165,220,358,114,144,2177
+2008,Paraíba,Dupla Adulto (dT),23136,18016,19112,25207,24766,22070,20018,25948,22491,17956,21233,16569,256522
+2008,Paraíba,Dupla Infantil (DT),0,0,1,0,0,0,0,0,0,0,1,0,2
+2008,Paraíba,Dupla Viral (rotina) (SR),3526,342,309,548,247,252,189,194,645,131,58,101,6542
+2008,Paraíba,Dupla Viral (mulheres idade fértil) (SR),3924,1709,1627,4520,3369,5400,2521,10141,5806,1415,847,860,42139
+2008,Paraíba,Dupla Viral (mulheres idade fértil campanha) (SR),0,0,0,0,0,0,0,308465,18322,30273,30000,210401,597461
+2008,Paraíba,Dupla Viral (homens) (SR),543,1215,718,2414,2033,4465,1323,4140,3993,1267,472,345,22928
+2008,Paraíba,Dupla Viral (homens campanha) (SR),0,0,0,0,0,0,346,259067,19248,30256,28277,187142,524336
+2008,Paraíba,Poliomielite inativada (VIP),0,1,0,0,0,570,0,0,0,0,0,0,571
+2008,Paraíba,Meningocócica Conjugada - C (MncC),3,3,5,1,16,0,12,6,5,6,2,1,60
+2008,Paraíba,Oral Poliomielite (VOP),24351,19956,21281,20826,19404,29791,21034,26040,21143,21694,22372,18007,265899
+2008,Paraíba,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,320208,0,0,0,0,0,0,320208
+2008,Paraíba,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,314330,0,0,0,0,314330
+2008,Paraíba,Oral de Rotavírus Humano (VORH),9894,8428,8858,9093,8718,9505,10084,9888,9715,9979,9629,8442,112233
+2008,Paraíba,Pneumocócica Conjugada 7 Valente (Pnc7),9,3,10,3,13,7,17,11,5,14,7,1,100
+2008,Paraíba,Pneumocócica Polissacarídica 23 Valente (Pn23),25,58,160,198,203,87,41,312,178,272,78,114,1726
+2008,Paraíba,Tetravalente (DTP/Hib) (TETRA),18305,14687,15517,15795,14683,17454,16069,16849,15833,16493,16789,13839,192313
+2008,Paraíba,Tríplice Acelular (DTPa),0,6,6,3,6,18,11,15,4,4,14,2,89
+2008,Paraíba,Tríplice Bacteriana (DTP),10017,8681,8541,9086,8320,16658,9385,10893,8354,7994,9130,6794,113853
+2008,Paraíba,Tríplice Viral (SCR),12296,10436,11412,13794,11728,19555,12596,15588,12927,10517,11511,9236,151596
+2008,Paraíba,Tríplice Viral (homens campanha) (SCR),0,0,0,0,0,0,0,8219,1306,3722,2903,6869,23019
+2008,Paraíba,Tríplice Viral (mulheres idade fértil camp) (SCR),0,0,0,0,0,0,0,8835,1558,3999,2871,7733,24996
+2008,Paraíba,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,2,0,91,0,0,4,80,0,0,5,0,182
+2008,Paraíba,Imunoglobulina humana anti-Rábica (IGHR),0,0,7,0,71,50,67,0,0,5,0,0,200
+2008,Paraíba,Imunoglobulina humana anti-Tetânica (IGHAT),202,9,16,33,2,11,2,3,2,24,2,1,307
+2008,Paraíba,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,1,0,1,1,0,3
+2008,Paraíba,Soro anti-Botrópico (BO),38,99,45,92,82,70,67,43,102,34,40,42,754
+2008,Paraíba,Soro anti-Botrópico-Crotálico (BC),2,15,21,39,35,25,38,16,45,26,5,2,269
+2008,Paraíba,Soro anti-Crotálico (CR),0,7,27,55,35,0,14,14,32,3,4,7,198
+2008,Paraíba,Soro anti-Diftérico (SAD),5,0,0,0,0,0,0,0,49,0,0,0,54
+2008,Paraíba,Soro anti-Elapídico (LP),19,0,0,30,0,0,10,10,12,1,0,0,82
+2008,Paraíba,Soro anti-Escorpiônico (ES),0,5,10,0,0,10,5,3,10,9,10,0,62
+2008,Paraíba,Soro anti-Rábico (RB),413,388,126,37,74,57,95,275,64,104,163,136,1932
+2008,Paraíba,Soro anti-Tetânico (SAT),566,1088,484,371,394,115,387,323,515,527,423,504,5697

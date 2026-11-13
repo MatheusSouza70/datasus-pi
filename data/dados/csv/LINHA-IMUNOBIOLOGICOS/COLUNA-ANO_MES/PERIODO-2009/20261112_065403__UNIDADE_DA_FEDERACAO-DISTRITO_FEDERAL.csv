@@ -1,0 +1,50 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2009/Jan,2009/Fev,2009/Mar,2009/Abr,2009/Mai,2009/Jun,2009/Jul,2009/Ago,2009/Set,2009/Out,2009/Nov,2009/Dez,Total
+2009,Distrito Federal,Total,115291,94120,124558,298881,142516,324659,119879,109240,316655,102438,100355,101643,1950235
+2009,Distrito Federal,BCG (BCG),4218,3754,4730,4319,3667,4174,4126,3857,4405,4046,4077,4238,49611
+2009,Distrito Federal,Febre Amarela (FA),8374,6373,8159,12400,11671,8842,8281,7830,7918,7313,7539,8634,103334
+2009,Distrito Federal,Febre Tifóide (FT),42,42,40,12,5,11,28,84,21,26,19,7,337
+2009,Distrito Federal,Haemophilus influenzae tipo b (Hib),304,290,41,50,32,70,732,531,449,378,279,300,3456
+2009,Distrito Federal,Hepatite A (HA),662,537,368,432,649,463,579,654,445,605,483,618,6495
+2009,Distrito Federal,Hepatite B (HB),20483,17760,25207,22796,24472,23750,22084,19711,20043,19735,19282,18729,254052
+2009,Distrito Federal,Influenza (INF),185,197,2157,11786,18451,5121,2830,4541,1026,571,219,136,47220
+2009,Distrito Federal,Influenza (Campanha) (INF),0,0,0,163374,0,0,0,0,0,0,0,0,163374
+2009,Distrito Federal,Influenza (Gestantes) (INF),0,0,0,0,0,0,1,0,0,0,0,0,1
+2009,Distrito Federal,Meningococo A/C (MnAC),2,5,2,0,3,8,4,4,2,6,6,15,57
+2009,Distrito Federal,Raiva - Cultivo Celular/Vero (RV),2761,2266,2072,2023,1877,1962,2011,1848,1763,1752,1851,1937,24123
+2009,Distrito Federal,Varicela,261,235,389,578,239,231,181,385,416,453,321,354,4043
+2009,Distrito Federal,Dupla Adulto (dT),14890,12225,14882,19192,19238,14750,14394,12842,12275,12449,12092,11396,170625
+2009,Distrito Federal,Dupla Infantil (DT),0,0,0,0,3,0,52,0,2,1,2,0,60
+2009,Distrito Federal,Dupla Viral (rotina) (SR),30,7,25,29,37,33,14,16,11,19,11,10,242
+2009,Distrito Federal,Dupla Viral (mulheres idade fértil) (SR),429,311,501,486,407,240,192,154,115,170,245,117,3367
+2009,Distrito Federal,Dupla Viral (homens) (SR),148,61,318,211,103,117,95,60,64,133,44,38,1392
+2009,Distrito Federal,Hexavalente (HX),7,4,11,52,4,2,8,0,4,3,0,0,95
+2009,Distrito Federal,Poliomielite inativada (VIP),79,59,38,28,27,40,35,57,37,36,29,29,494
+2009,Distrito Federal,Meningocócica Conjugada - C (MncC),555,613,640,453,658,535,701,687,705,811,739,2388,9485
+2009,Distrito Federal,Oral Poliomielite (VOP),15731,12283,16326,13946,14107,15989,15396,14004,16344,13293,13282,13489,174190
+2009,Distrito Federal,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,198379,0,0,0,0,0,0,198379
+2009,Distrito Federal,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,0,202919,0,0,0,202919
+2009,Distrito Federal,Oral de Rotavírus Humano (VORH),7613,6198,7915,6892,6942,7538,7491,6901,7368,6690,6791,6823,85162
+2009,Distrito Federal,Pentavalente (DTP+HB+Hib) (PENTA),21,22,35,29,45,42,38,44,92,23,35,33,459
+2009,Distrito Federal,Pneumocócica 10valente,0,0,0,0,0,0,0,0,0,0,1,3,4
+2009,Distrito Federal,Pneumocócica Conjugada 7 Valente (Pnc7),1258,1093,1339,1090,1334,1161,1424,1342,1454,1566,1154,1199,15414
+2009,Distrito Federal,Pneumocócica Polissacarídica 23 Valente (Pn23),237,239,248,3887,3482,449,509,382,215,373,240,265,10526
+2009,Distrito Federal,Tetravalente (DTP/Hib) (TETRA),11501,9137,12224,10340,10582,11325,11395,10473,11568,10298,10247,10124,129214
+2009,Distrito Federal,Tríplice Acelular (DTPa),439,332,462,357,348,367,448,585,417,380,304,309,4748
+2009,Distrito Federal,Tríplice Bacteriana (DTP),6609,5156,6470,6017,6301,8651,7415,5588,7750,5425,5320,5155,75857
+2009,Distrito Federal,Tríplice Viral (SCR),10481,8618,11579,11005,10619,12702,11649,9637,10897,8708,8680,8428,123003
+2009,Distrito Federal,Imunoglobulina humana anti-Hepatite B (IGHAHB),52,37,59,72,56,47,84,49,39,48,41,42,626
+2009,Distrito Federal,Imunoglobulina humana anti-Rábica (IGHR),12,5,19,16,4,15,11,4,10,17,11,22,146
+2009,Distrito Federal,Imunoglobulina humana anti-Tetânica (IGHAT),40,24,24,23,35,29,16,27,41,14,29,19,321
+2009,Distrito Federal,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,3,8,4,2,7,6,5,11,2,15,13,8,84
+2009,Distrito Federal,Soro anti-Aracnídico (AC),0,0,0,2,0,0,0,0,0,0,0,0,2
+2009,Distrito Federal,Soro anti-Botrópico (BO),15,32,11,9,5,1,2,0,0,0,2,4,81
+2009,Distrito Federal,Soro anti-Botrópico-Crotálico (BC),0,0,0,1,8,0,0,0,0,0,1,2,12
+2009,Distrito Federal,Soro anti-Botulínico (BTU),0,0,0,0,3,0,0,0,0,0,0,0,3
+2009,Distrito Federal,Soro anti-Crotálico (CR),20,0,0,0,0,0,0,0,0,0,0,3,23
+2009,Distrito Federal,Soro anti-Diftérico (SAD),0,0,0,0,0,0,1,0,0,0,0,0,1
+2009,Distrito Federal,Soro anti-Elapídico (LP),1,0,0,0,0,0,0,0,0,0,0,0,1
+2009,Distrito Federal,Soro anti-Escorpiônico (ES),1,3,0,1,2,1,0,2,0,1,1,1,13
+2009,Distrito Federal,Soro anti-Rábico (RB),46,40,39,33,28,26,36,42,29,27,43,22,411
+2009,Distrito Federal,Soro anti-Tetânico (SAT),0,5,2,0,2,3,2,4,0,1,1,1,21
+2009,Distrito Federal,HPV Quadrivalente - Feminino,0,0,0,0,0,0,0,0,0,0,1,3,4
+2009,Distrito Federal,Ignorado,7781,6149,8222,6938,7063,7579,7609,6884,7809,7052,6920,6742,86748

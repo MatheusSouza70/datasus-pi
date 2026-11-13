@@ -1,0 +1,58 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2008/Jan,2008/Fev,2008/Mar,2008/Abr,2008/Mai,2008/Jun,2008/Jul,2008/Ago,2008/Set,2008/Out,2008/Nov,2008/Dez,Total
+2008,Rio Grande do Sul,Total,412679,338631,298224,1268011,395764,1119244,294184,2455944,1274657,540508,343534,917295,9658675
+2008,Rio Grande do Sul,BCG (BCG),10791,11076,11744,11859,11351,11595,11375,11015,11291,10554,10704,10985,134340
+2008,Rio Grande do Sul,Febre Amarela (FA),111348,66525,26890,23893,14443,9720,11815,8970,8309,5837,9998,267670,565418
+2008,Rio Grande do Sul,Febre Tifóide (FT),43,37,1,3,6,0,0,0,6,28,3,3,130
+2008,Rio Grande do Sul,Haemophilus influenzae tipo b (Hib),237,179,169,210,239,206,191,218,217,172,268,211,2517
+2008,Rio Grande do Sul,Hepatite A (HA),808,644,551,683,597,588,497,618,683,580,897,716,7862
+2008,Rio Grande do Sul,Hepatite B (HB),55159,51740,55202,61481,57843,54467,52601,61373,59941,51440,51545,47447,660239
+2008,Rio Grande do Sul,Hepatite B não soroconversão,0,0,0,21,7,22,37,28,20,62,31,62,290
+2008,Rio Grande do Sul,Influenza (INF),315,63,5,7193,99355,67993,13068,5889,1955,398,246,282,196762
+2008,Rio Grande do Sul,Influenza (Campanha) (INF),0,0,0,951250,0,0,0,0,0,0,0,0,951250
+2008,Rio Grande do Sul,Influenza (Gestantes) (INF),0,0,0,1,48,4,14,3,0,1,0,1,72
+2008,Rio Grande do Sul,Meningococo A/C (MnAC),10,5,4,8,4,3,3,6,3,5,14,7,72
+2008,Rio Grande do Sul,Meningococo B/C (MnBC),4,0,0,0,0,3,3,0,4,0,0,0,14
+2008,Rio Grande do Sul,Raiva - Cultivo Celular/Diplóide (RC),0,0,0,0,0,0,0,6,1,2,7,0,16
+2008,Rio Grande do Sul,Raiva - Cultivo Celular/Vero (RV),3848,3376,3329,3133,3176,2985,3419,3222,3864,3804,3904,3537,41597
+2008,Rio Grande do Sul,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,1,1,0,0,0,2
+2008,Rio Grande do Sul,Varicela,593,365,399,558,705,525,472,672,943,674,1238,698,7842
+2008,Rio Grande do Sul,Dupla Adulto (dT),65498,61003,60892,63900,68691,50290,55750,71516,63628,49899,53218,49190,713475
+2008,Rio Grande do Sul,Dupla Infantil (DT),0,1,3,2,0,0,4,2,4,0,81,3,100
+2008,Rio Grande do Sul,Dupla Viral (rotina) (SR),1374,736,269,190,218,190,149,472,140,250,57,79,4124
+2008,Rio Grande do Sul,Dupla Viral (mulheres idade fértil) (SR),6594,2979,2210,1967,1066,1866,931,5151,2448,1086,1748,3487,31533
+2008,Rio Grande do Sul,Dupla Viral (mulheres idade fértil campanha) (SR),0,0,0,0,0,0,67,747957,508556,140672,33708,210011,1640971
+2008,Rio Grande do Sul,Dupla Viral (homens) (SR),4164,1960,1732,2373,1090,1114,900,4516,2341,1002,938,3149,25279
+2008,Rio Grande do Sul,Dupla Viral (homens campanha) (SR),0,0,0,0,0,0,9,677708,468126,133104,31245,191028,1501220
+2008,Rio Grande do Sul,Hexavalente (HX),0,0,11,7,0,8,59,93,89,14,10,49,340
+2008,Rio Grande do Sul,Poliomielite inativada (VIP),395,360,324,347,363,424,350,393,403,325,473,362,4519
+2008,Rio Grande do Sul,Meningocócica Conjugada - C (MncC),728,480,460,527,469,431,472,594,644,437,600,648,6490
+2008,Rio Grande do Sul,Oral Poliomielite (VOP),44970,40638,40791,41869,41395,48735,42560,47219,41341,42159,43791,39517,514985
+2008,Rio Grande do Sul,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,738903,0,0,0,0,0,0,738903
+2008,Rio Grande do Sul,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,679595,0,0,0,0,679595
+2008,Rio Grande do Sul,Oral de Rotavírus Humano (VORH),19290,17934,18457,19352,19682,20717,21093,21250,20300,20425,20765,19130,238395
+2008,Rio Grande do Sul,Pentavalente (DTP+HB+Hib) (PENTA),66,38,105,54,73,95,159,101,78,168,185,104,1226
+2008,Rio Grande do Sul,Pneumocócica Conjugada 7 Valente (Pnc7),1042,907,873,807,664,650,659,839,1338,1024,1481,1134,11418
+2008,Rio Grande do Sul,Pneumocócica Polissacarídica 23 Valente (Pn23),539,553,459,1077,2221,1448,1168,1031,984,580,663,290,11013
+2008,Rio Grande do Sul,Tetravalente (DTP/Hib) (TETRA),33433,29933,30151,30806,30642,33428,32052,34284,31677,32792,33451,30231,382880
+2008,Rio Grande do Sul,Tríplice Acelular (DTPa),302,253,209,292,276,258,205,402,291,268,330,235,3321
+2008,Rio Grande do Sul,Tríplice Bacteriana (DTP),19936,19007,18021,18146,17652,34497,19224,25243,16779,15637,17885,15519,237546
+2008,Rio Grande do Sul,Tríplice Viral (SCR),30242,26835,23843,25065,23038,37849,24542,32243,22365,18497,21338,18476,304333
+2008,Rio Grande do Sul,Tríplice Viral (homens campanha) (SCR),0,0,0,0,0,0,0,6105,2506,4050,678,845,14184
+2008,Rio Grande do Sul,Tríplice Viral (mulheres idade fértil camp) (SCR),0,0,0,0,0,0,0,6953,2961,3970,769,1160,15813
+2008,Rio Grande do Sul,Imunoglobulina humana anti-Hepatite B (IGHAHB),19,50,45,31,31,30,41,25,50,32,30,22,406
+2008,Rio Grande do Sul,Imunoglobulina humana anti-Rábica (IGHR),42,15,45,14,19,24,25,20,45,45,18,17,329
+2008,Rio Grande do Sul,Imunoglobulina humana anti-Tetânica (IGHAT),19,18,8,16,18,3,6,4,15,9,8,6,130
+2008,Rio Grande do Sul,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,19,19,7,0,19,30,25,21,17,32,42,16,247
+2008,Rio Grande do Sul,Soro anti-Aracnídico (AC),42,84,33,131,21,22,10,57,55,46,107,56,664
+2008,Rio Grande do Sul,Soro anti-Botrópico (BO),557,567,708,527,189,66,173,76,175,356,776,699,4869
+2008,Rio Grande do Sul,Soro anti-Botrópico-Crotálico (BC),1,28,16,29,8,0,0,8,2,0,45,24,161
+2008,Rio Grande do Sul,Soro anti-Botrópico-Laquético (BL),9,0,48,0,0,0,0,0,0,0,0,0,57
+2008,Rio Grande do Sul,Soro anti-Botulínico (BTU),15,0,0,0,0,0,0,0,0,0,0,0,15
+2008,Rio Grande do Sul,Soro anti-Crotálico (CR),1,5,0,0,0,0,0,0,0,4,0,0,10
+2008,Rio Grande do Sul,Soro anti-Diftérico (SAD),0,0,0,6,8,0,10,0,0,0,0,0,24
+2008,Rio Grande do Sul,Soro anti-Elapídico (LP),0,5,1,0,0,0,0,0,0,5,0,0,11
+2008,Rio Grande do Sul,Soro anti-Escorpiônico (ES),0,3,0,0,0,0,0,0,0,0,0,0,3
+2008,Rio Grande do Sul,Soro anti-Lonomia (LN),12,43,15,31,5,1,0,0,1,0,20,6,134
+2008,Rio Grande do Sul,Soro anti-Loxocélico (LX),56,41,32,26,20,5,5,5,20,37,95,57,399
+2008,Rio Grande do Sul,Soro anti-Rábico (RB),35,35,37,45,60,24,32,33,26,11,45,61,444
+2008,Rio Grande do Sul,Soro anti-Tetânico (SAT),123,91,125,81,52,25,9,7,14,15,79,65,686

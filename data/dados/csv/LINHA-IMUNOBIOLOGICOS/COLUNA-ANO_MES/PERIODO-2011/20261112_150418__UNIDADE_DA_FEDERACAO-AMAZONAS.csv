@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2011/Jan,2011/Fev,2011/Mar,2011/Abr,2011/Mai,2011/Jun,2011/Jul,2011/Ago,2011/Out,2011/Nov,2011/Set,2011/Dez,Total
+2011,Amazonas,Total,196916,205619,200936,224945,273863,244462,224083,245690,210238,205894,222663,182915,2638224
+2011,Amazonas,BCG (BCG),7809,7299,7056,7316,8296,7529,7474,8013,7312,7477,7905,6953,90439
+2011,Amazonas,Febre Amarela (FA),18110,18585,18010,22514,27259,23547,22716,26323,22264,18938,22461,15811,256538
+2011,Amazonas,Febre Tifóide (FT),10,37,7,5,4,4,0,0,7,4,3,0,81
+2011,Amazonas,Haemophilus influenzae tipo b (Hib),5,8,0,0,0,0,0,0,0,2,0,0,15
+2011,Amazonas,Hepatite A (HA),287,231,233,112,91,117,0,149,54,267,139,50,1730
+2011,Amazonas,Hepatite B (HB),24267,25383,26565,29220,35542,31375,29904,33626,30288,30114,31663,26872,354819
+2011,Amazonas,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,24,0,0,24
+2011,Amazonas,Influenza (INF),720,1067,516,2485,12788,3582,2642,1425,180,186,3047,68,28706
+2011,Amazonas,Influenza (Gestantes) (INF),12,31,7,73,303,63,30,97,6,3,114,0,739
+2011,Amazonas,Raiva - Cultivo Celular/Vero (RV),1309,1362,1254,1336,1602,1667,1697,1914,1954,1719,1780,1750,19344
+2011,Amazonas,Varicela,456,585,990,444,1455,1393,906,1271,492,1027,421,462,9902
+2011,Amazonas,Dupla Adulto (dT),26256,26757,26068,29851,44462,33300,34225,34006,30490,26218,33082,22361,367076
+2011,Amazonas,Dupla Infantil (DT),0,0,0,0,0,0,1,0,0,0,0,0,1
+2011,Amazonas,Dupla Viral (rotina) (SR),16,0,0,18,21,0,0,0,0,0,0,0,55
+2011,Amazonas,Dupla Viral (mulheres idade fértil) (SR),2,0,0,0,0,0,0,0,0,0,0,0,2
+2011,Amazonas,Hexavalente (HX),37,38,43,30,34,29,0,0,20,28,51,18,328
+2011,Amazonas,Poliomielite inativada (VIP),82,75,2,3,0,0,2,0,1,1,2,1,169
+2011,Amazonas,Meningocócica Conjugada - C (MncC),16004,19621,19768,20602,20758,18864,17229,16913,14503,14962,15345,14634,209203
+2011,Amazonas,Oral Poliomielite (VOP),24944,25647,24545,26967,28373,26721,24746,27439,24695,26704,25528,23658,309967
+2011,Amazonas,Oral de Rotavírus Humano (VORH),10460,9676,9610,10465,8660,10635,8846,10384,9435,10156,9196,9448,116971
+2011,Amazonas,Pentavalente (DTP+HB+Hib) (PENTA),374,442,296,389,1253,579,471,998,217,324,533,113,5989
+2011,Amazonas,Pneumocócica 10valente,20048,21215,18706,20267,21505,21084,19462,20063,17742,18712,17949,17501,234254
+2011,Amazonas,Pneumocócica Conjugada 7 Valente (Pnc7),79,0,0,52,0,0,0,0,0,0,0,0,131
+2011,Amazonas,Pneumocócica Polissacarídica 23 Valente (Pn23),121,157,106,371,1582,1394,582,1549,489,2401,450,155,9357
+2011,Amazonas,Pneumocócica 13 valente,158,104,59,45,46,29,0,0,75,160,143,94,913
+2011,Amazonas,Tetravalente (DTP/Hib) (TETRA),18325,18008,17995,18585,18644,20884,19224,20036,17119,18037,17094,17151,221102
+2011,Amazonas,Tríplice Acelular (DTPa),17,23,3,7,8,3,0,2,9,3,7,1,83
+2011,Amazonas,Tríplice Bacteriana (DTP),11451,12026,11919,13869,17689,16824,14986,17615,12907,11798,15444,11329,167857
+2011,Amazonas,Tríplice Viral (SCR),14545,16156,15657,18924,22625,23862,18106,23030,19274,15788,19685,13587,221239
+2011,Amazonas,Imunoglobulina humana anti-Hepatite B (IGHAHB),71,62,101,2,1,1,0,61,1,0,1,0,301
+2011,Amazonas,Imunoglobulina humana anti-Rábica (IGHR),0,24,9,2,7,2,0,4,0,0,0,9,57
+2011,Amazonas,Imunoglobulina humana anti-Tetânica (IGHAT),1,0,110,0,0,0,0,0,0,0,0,0,111
+2011,Amazonas,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,19,16,0,0,0,0,0,0,0,0,0,0,35
+2011,Amazonas,Soro anti-Aracnídico (AC),15,18,19,22,23,34,6,27,5,0,2,10,181
+2011,Amazonas,Soro anti-Botrópico (BO),383,404,487,412,310,378,315,291,282,357,202,290,4111
+2011,Amazonas,Soro anti-Botrópico-Laquético (BL),371,418,594,389,325,395,299,234,196,282,184,417,4104
+2011,Amazonas,Soro anti-Botulínico (BTU),0,0,0,0,0,0,6,0,0,0,0,0,6
+2011,Amazonas,Soro anti-Crotálico (CR),0,0,0,0,0,0,0,0,0,5,10,0,15
+2011,Amazonas,Soro anti-Diftérico (SAD),6,0,0,0,0,0,0,2,0,0,0,0,8
+2011,Amazonas,Soro anti-Elapídico (LP),0,0,0,0,2,10,4,2,0,0,0,0,18
+2011,Amazonas,Soro anti-Escorpiônico (ES),31,20,37,34,79,45,33,36,49,35,12,33,444
+2011,Amazonas,Soro anti-Rábico (RB),98,107,147,110,90,92,139,158,158,156,190,131,1576
+2011,Amazonas,Soro anti-Tetânico (SAT),17,17,17,24,26,20,32,22,14,6,20,8,223

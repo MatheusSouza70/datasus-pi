@@ -1,0 +1,41 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2006/Jan,2006/Fev,2006/Mar,2006/Abr,2006/Mai,2006/Jun,2006/Jul,2006/Ago,2006/Set,2006/Out,2006/Nov,2006/Dez,Total
+2006,Distrito Federal,Total,90909,72423,104954,217951,120656,312845,101067,319445,87253,90350,85447,82887,1686187
+2006,Distrito Federal,BCG (BCG),4435,2600,5840,4421,4663,4133,4112,4570,4084,4192,3979,3928,50957
+2006,Distrito Federal,Febre Amarela (FA),6399,6116,6312,7424,10952,6416,7109,6797,5747,5868,5848,5962,80950
+2006,Distrito Federal,Febre Tifóide (FT),40,29,45,79,16,8,0,22,52,28,25,83,427
+2006,Distrito Federal,Haemophilus influenzae tipo b (Hib),331,290,383,290,372,278,306,316,270,336,298,319,3789
+2006,Distrito Federal,Hepatite A (HA),185,165,412,277,302,284,356,352,291,316,378,511,3829
+2006,Distrito Federal,Hepatite B (HB),17343,15244,21177,18187,20388,17995,19039,20204,17555,18555,17109,16030,218826
+2006,Distrito Federal,Influenza (INF),2932,325,2637,2388,8996,3531,5622,1408,582,451,517,452,29841
+2006,Distrito Federal,Influenza (Campanha) (INF),0,0,0,126519,0,0,0,0,0,0,0,0,126519
+2006,Distrito Federal,Meningococo A/C (MnAC),2,1,1,0,2,3,1,0,4,0,1,1,16
+2006,Distrito Federal,Raiva - Cultivo Celular/Vero (RV),2094,1676,1798,1681,1854,1728,1814,2031,2014,1906,1908,1790,22294
+2006,Distrito Federal,Varicela,89,70,316,337,356,406,597,1990,1086,247,209,196,5899
+2006,Distrito Federal,Dupla Adulto (dT),14230,12395,13514,14169,18438,12496,13420,14137,11834,11292,10930,11549,158404
+2006,Distrito Federal,Dupla Infantil (DT),3,0,6,27,2,0,0,0,0,3,1,2,44
+2006,Distrito Federal,Hexavalente (HX),0,0,0,0,46,0,0,0,0,6,0,0,52
+2006,Distrito Federal,Poliomielite inativada (VIP),99,66,100,97,67,72,66,60,59,98,71,78,933
+2006,Distrito Federal,Meningocócica Conjugada - C (MncC),217,217,768,649,561,466,496,534,525,549,477,623,6082
+2006,Distrito Federal,Oral Poliomielite (VOP),15862,12397,17919,13354,15761,15503,14880,17196,13410,15083,14244,13074,178683
+2006,Distrito Federal,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,216799,0,0,0,0,0,0,216799
+2006,Distrito Federal,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,213160,0,0,0,0,213160
+2006,Distrito Federal,Oral de Rotavírus Humano (VORH),39,22,5580,3852,7539,5044,7672,7523,6714,7261,6907,6526,64679
+2006,Distrito Federal,Pentavalente (DTP+HB+Hib) (PENTA),995,77,48,6,68,15,40,188,9,12,17,2,1477
+2006,Distrito Federal,Pneumocócica Conjugada 7 Valente (Pnc7),275,199,618,479,478,514,598,688,608,620,620,712,6409
+2006,Distrito Federal,Pneumocócica Polissacarídica 23 Valente (Pn23),1614,235,162,2459,4790,326,325,219,174,165,174,197,10840
+2006,Distrito Federal,Tetravalente (DTP/Hib) (TETRA),10788,9144,13253,10107,11884,10685,10941,12176,9864,11503,10763,9844,130952
+2006,Distrito Federal,Tríplice Acelular (DTPa),225,169,230,211,265,176,209,253,250,261,232,284,2765
+2006,Distrito Federal,Tríplice Bacteriana (DTP),6340,4803,6625,4959,5785,8809,6395,8142,6080,5477,5038,4720,73173
+2006,Distrito Federal,Tríplice Viral (SCR),6226,6055,7030,5861,6888,7042,6959,7282,5840,5905,5519,5817,76424
+2006,Distrito Federal,Imunoglobulina humana anti-Hepatite B (IGHAHB),41,44,47,37,25,20,24,40,38,56,62,80,514
+2006,Distrito Federal,Imunoglobulina humana anti-Rábica (IGHR),4,12,38,10,71,13,5,9,32,7,25,3,229
+2006,Distrito Federal,Imunoglobulina humana anti-Tetânica (IGHAT),50,45,63,39,44,37,28,111,36,84,52,55,644
+2006,Distrito Federal,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,9,2,4,0,7,19,23,9,60,51,8,9,201
+2006,Distrito Federal,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,0,0,1,0,1
+2006,Distrito Federal,Soro anti-Botrópico (BO),8,1,1,4,7,2,1,1,4,0,3,0,32
+2006,Distrito Federal,Soro anti-Botrópico-Crotálico (BC),3,0,0,0,0,0,0,0,0,0,0,0,3
+2006,Distrito Federal,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,10,0,0,0,10
+2006,Distrito Federal,Soro anti-Crotálico (CR),0,0,0,1,1,0,0,0,0,0,0,0,2
+2006,Distrito Federal,Soro anti-Escorpiônico (ES),0,0,1,0,0,0,1,1,0,0,1,0,4
+2006,Distrito Federal,Soro anti-Rábico (RB),31,24,26,27,27,25,28,26,20,18,30,40,322
+2006,Distrito Federal,Soro anti-Tetânico (SAT),0,0,0,0,1,0,0,0,1,0,0,0,2

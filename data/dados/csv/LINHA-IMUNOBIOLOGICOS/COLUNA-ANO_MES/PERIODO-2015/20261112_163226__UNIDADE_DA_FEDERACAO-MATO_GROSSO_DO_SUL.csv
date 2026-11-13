@@ -1,0 +1,52 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2015/Jan,2015/Fev,2015/Mar,2015/Abr,2015/Mai,2015/Jun,2015/Jul,2015/Ago,2015/Set,2015/Out,2015/Nov,2015/Dez,Total
+2015,Mato Grosso do Sul,Total,184324,150613,200265,158215,208468,146222,151775,252749,161392,142089,133045,98140,1987297
+2015,Mato Grosso do Sul,BCG (BCG),5487,5208,5425,4889,4675,4489,4536,5101,4595,3703,3712,3273,55093
+2015,Mato Grosso do Sul,BCG - Hanseníase (BCG),95,74,148,29,64,49,25,56,88,32,47,22,729
+2015,Mato Grosso do Sul,Febre Amarela (FA),13893,11660,16062,12272,19312,12823,12311,30093,15653,11589,11099,8703,175470
+2015,Mato Grosso do Sul,Febre Tifóide (FT),0,0,0,0,1,0,0,0,0,0,0,0,1
+2015,Mato Grosso do Sul,Haemophilus influenzae tipo b (Hib),2,2,5,1,0,0,1,45,125,92,94,141,508
+2015,Mato Grosso do Sul,Hepatite A (HA),4987,4529,5245,4265,4175,3220,4170,7900,3280,3082,2440,1434,48727
+2015,Mato Grosso do Sul,Hepatite B (HB),21224,18321,22474,18191,22692,17696,17470,17926,18088,15126,15463,10984,215655
+2015,Mato Grosso do Sul,Hepatite B não soroconversão,40,134,322,55,203,53,26,38,142,111,115,56,1295
+2015,Mato Grosso do Sul,Influenza (INF),50,7,59,464,25474,9679,4638,2741,1797,1343,588,361,47201
+2015,Mato Grosso do Sul,Influenza (Gestantes) (INF),13,1,0,9,446,122,53,94,191,215,133,77,1354
+2015,Mato Grosso do Sul,Meningococo A/C (MnAC),16,0,0,0,0,0,1,0,0,0,20,29,66
+2015,Mato Grosso do Sul,Raiva - Cultivo Celular/Vero (RV),1545,1226,1328,1903,2538,1446,1196,1398,1384,1167,1173,756,17060
+2015,Mato Grosso do Sul,Raiva - Cultivo Celular/Embrionário (RG),12,12,0,2,9,7,14,0,7,176,23,13,275
+2015,Mato Grosso do Sul,Varicela,292,225,309,246,388,215,229,899,244,329,1117,804,5297
+2015,Mato Grosso do Sul,Dupla Adulto (dT),23307,19171,23073,18251,27263,18278,17853,18879,18167,15197,14980,10319,224738
+2015,Mato Grosso do Sul,Dupla Infantil (DT),0,0,0,0,0,0,30,0,2,0,0,5,37
+2015,Mato Grosso do Sul,Hexavalente (HX),166,120,168,185,168,167,153,135,57,184,20,5,1528
+2015,Mato Grosso do Sul,Poliomielite inativada (VIP),4092,3355,4240,3847,4065,4371,4503,9232,3970,3950,3680,3000,52305
+2015,Mato Grosso do Sul,Meningocócica Conjugada - C (MncC),15613,11979,13405,11832,12393,10139,12354,20507,12003,10916,11025,8258,150424
+2015,Mato Grosso do Sul,Oral Poliomielite (VOP),4085,3321,4143,3594,5232,4087,4712,22415,4424,4126,4035,3049,67223
+2015,Mato Grosso do Sul,Oral de Rotavírus Humano (VORH),10796,8177,9552,8361,8639,7692,8240,12040,7638,7383,7118,5428,101064
+2015,Mato Grosso do Sul,Pentavalente (DTP+HB+Hib) (PENTA),16348,12639,14215,12265,12821,11174,12777,19727,11866,11588,11500,8642,155562
+2015,Mato Grosso do Sul,Pneumocócica 10valente,20967,16501,18172,15912,16919,14233,16241,26862,15009,14100,14202,10918,200036
+2015,Mato Grosso do Sul,Pneumocócica Polissacarídica 23 Valente (Pn23),122,125,206,109,544,352,307,324,193,192,131,121,2726
+2015,Mato Grosso do Sul,Pneumocócica 13 valente,222,186,225,226,240,232,243,226,162,252,188,133,2535
+2015,Mato Grosso do Sul,Tríplice Acelular (DTPa),4257,4014,4356,3728,4427,3272,3868,3493,4213,4160,4435,3655,47878
+2015,Mato Grosso do Sul,Tríplice Bacteriana (DTP),7863,5830,6757,5886,8185,5100,6013,21555,7033,5094,5110,3670,88096
+2015,Mato Grosso do Sul,Tríplice Viral (SCR),8709,7946,9020,7061,9162,6113,6807,14617,7158,6136,6738,4771,94238
+2015,Mato Grosso do Sul,Imunoglobulina humana anti-Hepatite B (IGHAHB),73,24,32,12,25,33,47,36,42,39,23,24,410
+2015,Mato Grosso do Sul,Imunoglobulina humana anti-Rábica (IGHR),19,21,63,27,20,18,4,6,0,4,0,3,185
+2015,Mato Grosso do Sul,Imunoglobulina humana anti-Tetânica (IGHAT),38,31,34,26,0,0,5,7,1,13,2,0,157
+2015,Mato Grosso do Sul,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,2,0,0,0,0,0,6,5,5,19
+2015,Mato Grosso do Sul,Soro anti-Aracnídico (AC),1,0,0,0,1,1,0,0,0,4,12,7,26
+2015,Mato Grosso do Sul,Soro anti-Botrópico (BO),92,90,127,84,42,26,39,66,50,61,43,93,813
+2015,Mato Grosso do Sul,Soro anti-Botrópico-Crotálico (BC),5,0,0,0,0,8,0,0,0,10,0,0,23
+2015,Mato Grosso do Sul,Soro anti-Botrópico-Laquético (BL),0,0,13,20,0,0,0,0,0,0,0,0,33
+2015,Mato Grosso do Sul,Soro anti-Botulínico (BTU),0,0,0,0,0,3,0,3,0,0,0,0,6
+2015,Mato Grosso do Sul,Soro anti-Crotálico (CR),26,39,17,48,0,0,2,4,2,5,16,5,164
+2015,Mato Grosso do Sul,Soro anti-Elapídico (LP),0,0,0,0,10,0,0,0,0,0,0,0,10
+2015,Mato Grosso do Sul,Soro anti-Escorpiônico (ES),9,4,11,2,2,10,2,3,6,7,6,0,62
+2015,Mato Grosso do Sul,Soro anti-Rábico (RB),92,73,52,58,138,23,42,39,46,88,53,37,741
+2015,Mato Grosso do Sul,Soro anti-Tetânico (SAT),49,48,24,34,29,23,13,4,17,13,7,7,268
+2015,Mato Grosso do Sul,Esq.Seq. VIP/VOP,13530,10479,11217,9406,10488,7005,8753,8609,9830,8001,8059,6217,111594
+2015,Mato Grosso do Sul,Penta inativada (DTPa/Hib/Vip),123,114,147,117,144,111,68,182,79,43,1,9,1138
+2015,Mato Grosso do Sul,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3711,3111,2395,2315,2448,1872,2306,5262,2646,1840,1415,1394,30715
+2015,Mato Grosso do Sul,HPV Quadrivalente - Feminino,2074,1664,26810,12239,4780,1860,1496,1950,10883,11500,4013,1609,80878
+2015,Mato Grosso do Sul,HPV Quadrivalente - Masculino,34,15,92,147,90,31,25,54,34,22,39,35,618
+2015,Mato Grosso do Sul,"HEPATITE A, B RECOMBINANTE",18,15,11,17,34,10,38,9,4,6,18,11,191
+2015,Mato Grosso do Sul,Rotavírus pentavalente,34,74,99,24,136,115,128,200,143,166,131,51,1301
+2015,Mato Grosso do Sul,HPV,192,48,212,54,46,64,36,12,120,18,16,6,824

@@ -1,0 +1,55 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2013/Jan,2013/Fev,2013/Mar,2013/Abr,2013/Mai,2013/Jun,2013/Jul,2013/Ago,2013/Set,2013/Out,2013/Nov,2013/Dez,Total
+2013,Amazonas,Total,191925,205359,251479,248675,274682,585699,628242,369809,358738,288758,248735,214511,3866612
+2013,Amazonas,BCG (BCG),7936,8214,8476,5893,4589,7613,7383,7728,8516,7926,8334,7359,89967
+2013,Amazonas,BCG - Hanseníase (BCG),38,24,36,82,57,50,155,56,52,85,83,124,842
+2013,Amazonas,Febre Amarela (FA),17084,17732,30945,30996,22810,29404,24903,34995,34331,25587,21637,19816,310240
+2013,Amazonas,Febre Tifóide (FT),0,7,2,0,0,0,0,0,0,0,0,0,9
+2013,Amazonas,Haemophilus influenzae tipo b (Hib),2,0,2,0,372,0,0,0,1,0,0,0,377
+2013,Amazonas,Hepatite A (HA),0,136,140,0,0,200,210,411,144,218,302,246,2007
+2013,Amazonas,Hepatite B (HB),17360,20127,25488,21372,15754,22955,26971,30179,32107,27462,26136,21423,287334
+2013,Amazonas,Hepatite B não soroconversão,0,0,0,0,0,0,876,194,334,157,344,88,1993
+2013,Amazonas,Influenza (INF),403,97,570,11175,2125,789,4109,5331,7996,11567,2178,223,46563
+2013,Amazonas,Influenza (Campanha) (INF),0,0,0,2584,100081,145197,186080,3483,0,0,0,0,437425
+2013,Amazonas,Influenza (Gestantes) (INF),41,0,9,550,7718,10149,13081,1687,1704,1849,880,12,37680
+2013,Amazonas,Raiva - Cultivo Celular/Vero (RV),2177,1783,1804,1473,918,2276,1892,2626,2018,2126,2213,1364,22670
+2013,Amazonas,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,19,5,14,0,42,12,92
+2013,Amazonas,Varicela,197,631,531,568,1873,787,391,695,786,489,401,418,7767
+2013,Amazonas,Dupla Adulto (dT),28932,34182,42485,40004,25849,39174,45747,54032,55081,45556,37758,35606,484406
+2013,Amazonas,Dupla Infantil (DT),0,0,0,0,0,0,0,55,0,0,94,27,176
+2013,Amazonas,Dupla Viral (rotina) (SR),36,0,0,0,0,0,0,0,0,0,0,0,36
+2013,Amazonas,Hexavalente (HX),0,65,72,0,0,0,22,79,71,96,66,50,521
+2013,Amazonas,Poliomielite inativada (VIP),399,287,233,423,331,324,168,350,170,122,416,341,3564
+2013,Amazonas,Meningocócica Conjugada - C (MncC),15451,16001,16909,15188,10912,17955,15656,20998,22768,17518,16495,14829,200680
+2013,Amazonas,Oral Poliomielite (VOP),10672,11219,10628,9241,6056,21861,2990,3051,2978,2195,2218,1536,84645
+2013,Amazonas,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,153023,191291,0,0,0,0,0,344314
+2013,Amazonas,Oral de Rotavírus Humano (VORH),10599,10205,11092,10277,6603,11618,9738,13052,12861,10764,11373,9749,127931
+2013,Amazonas,Pentavalente (DTP+HB+Hib) (PENTA),17719,17746,18565,17365,11623,20316,16619,21633,21885,17784,18502,16692,216449
+2013,Amazonas,Pneumocócica 10valente,19738,20023,20946,19752,13755,23322,19913,26676,27730,22131,21529,19592,255107
+2013,Amazonas,Pneumocócica Polissacarídica 23 Valente (Pn23),615,210,859,285,652,316,194,332,604,300,463,347,5177
+2013,Amazonas,Pneumocócica 13 valente,0,103,106,0,0,0,59,147,108,159,133,117,932
+2013,Amazonas,Tetravalente (DTP/Hib) (TETRA),704,394,306,323,114,139,0,0,0,0,0,0,1980
+2013,Amazonas,Tríplice Acelular (DTPa),2,4,26,2,2,1,71,43,90,13,127,35,416
+2013,Amazonas,Tríplice Bacteriana (DTP),11157,12266,14020,15151,10914,18829,11712,19932,24863,12214,10902,10068,172028
+2013,Amazonas,Tríplice Viral (SCR),15094,19294,30311,27696,18423,34490,23788,37805,48396,19387,18286,16758,309728
+2013,Amazonas,Imunoglobulina humana anti-Hepatite B (IGHAHB),53,35,38,0,78,1,1,13,93,1,2,5,320
+2013,Amazonas,Imunoglobulina humana anti-Rábica (IGHR),4,5,0,2,4,6,0,0,0,0,0,0,21
+2013,Amazonas,Imunoglobulina humana anti-Tetânica (IGHAT),21,15,0,0,55,8,0,7,59,0,0,9,174
+2013,Amazonas,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,0,0,33,0,0,0,0,0,33
+2013,Amazonas,Soro anti-Aracnídico (AC),3,5,17,8,12,10,0,18,3,5,3,0,84
+2013,Amazonas,Soro anti-Botrópico (BO),522,431,165,129,182,205,234,125,150,230,158,60,2591
+2013,Amazonas,Soro anti-Botrópico-Crotálico (BC),0,0,0,2,0,0,8,0,8,0,0,0,18
+2013,Amazonas,Soro anti-Botrópico-Laquético (BL),392,365,123,226,139,90,137,81,139,109,94,91,1986
+2013,Amazonas,Soro anti-Crotálico (CR),25,8,0,0,0,0,0,10,0,0,0,0,43
+2013,Amazonas,Soro anti-Diftérico (SAD),0,0,5,0,0,0,0,0,0,0,0,0,5
+2013,Amazonas,Soro anti-Elapídico (LP),0,0,8,0,24,0,0,10,0,0,0,0,42
+2013,Amazonas,Soro anti-Escorpiônico (ES),37,25,9,33,48,17,12,16,23,2,13,7,242
+2013,Amazonas,Soro anti-Rábico (RB),92,100,22,14,18,58,17,13,21,9,53,6,423
+2013,Amazonas,Soro anti-Tetânico (SAT),8,15,0,6,0,2,0,2,2,0,5,7,47
+2013,Amazonas,Esq.Seq. VIP/VOP,14412,13585,16489,17855,12591,24514,21017,32371,35314,23283,23149,21675,256255
+2013,Amazonas,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,10,64,53,62,45,46,280
+2013,Amazonas,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,41,67,1033,4694,4669,4157,14661
+2013,Amazonas,HPV Quadrivalente - Feminino,0,0,0,0,0,0,0,0,0,408,49,83,540
+2013,Amazonas,"HEPATITE A, B RECOMBINANTE",0,0,0,0,0,0,0,0,1,2,3,8,14
+2013,Amazonas,Rotavírus pentavalente,0,0,0,0,0,0,0,0,19,0,45,64,128
+2013,Amazonas,HPV,0,20,42,0,0,0,1208,51012,16008,34060,19110,10804,132264
+2013,Amazonas,dTpa,0,0,0,0,0,0,1486,425,204,188,425,657,3385

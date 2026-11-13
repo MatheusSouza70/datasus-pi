@@ -1,0 +1,50 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2016/Jan,2016/Fev,2016/Mar,2016/Abr,2016/Mai,2016/Jun,2016/Jul,2016/Ago,2016/Set,2016/Out,2016/Nov,2016/Dez,Total
+2016,Sergipe,Total,74255,64057,76252,74385,74046,62862,78789,79006,146445,66878,74407,50416,921798
+2016,Sergipe,BCG (BCG),2850,2818,2941,3447,3399,3224,3004,2314,2577,2433,2415,2271,33693
+2016,Sergipe,BCG - Hanseníase (BCG),19,28,16,8,46,11,23,5,22,68,31,10,287
+2016,Sergipe,Febre Amarela (FA),302,225,299,134,301,258,243,256,239,145,247,114,2763
+2016,Sergipe,Haemophilus influenzae tipo b (Hib),2,1,2,0,1,0,0,0,4,0,0,1,11
+2016,Sergipe,Hepatite A (HA),904,630,1151,1921,1888,1712,2676,2541,4570,1791,2249,1557,23590
+2016,Sergipe,Hepatite B (HB),7893,6806,8180,8210,8231,7103,7314,9176,6934,6053,6745,5202,87847
+2016,Sergipe,Hepatite B não soroconversão,46,165,31,56,40,7,107,335,48,41,92,6,974
+2016,Sergipe,Influenza (INF),175,44,62,1296,2648,2004,3051,1464,903,467,269,26,12409
+2016,Sergipe,Influenza (Gestantes) (INF),50,24,27,30,58,24,61,97,86,67,80,28,632
+2016,Sergipe,Raiva - Cultivo Celular/Vero (RV),391,406,319,306,275,246,218,260,267,260,235,204,3387
+2016,Sergipe,Raiva - Cultivo Celular/Embrionário (RG),3,1,7,14,10,7,0,2,0,19,6,1,70
+2016,Sergipe,Varicela,921,1083,1785,1982,1832,1527,2458,2400,4771,1731,2217,1486,24193
+2016,Sergipe,Dupla Adulto (dT),5569,4140,6412,6341,6847,5415,6505,7159,7997,5684,6265,3808,72142
+2016,Sergipe,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,0,11,0,0,11
+2016,Sergipe,Poliomielite inativada (VIP),6831,6298,7267,6137,6373,6176,7832,7900,11270,5983,7711,4703,84481
+2016,Sergipe,Meningocócica Conjugada - C (MncC),8468,7967,8358,7775,7013,6213,8161,7915,12351,5991,7437,4734,92383
+2016,Sergipe,Oral Poliomielite (VOP),3733,2632,2503,475,175,66,76,92,23868,4314,3457,2215,43606
+2016,Sergipe,Oral de Rotavírus Humano (VORH),5043,4460,5178,4558,4461,4425,5383,5540,7553,3999,4923,3232,58755
+2016,Sergipe,Pentavalente (DTP+HB+Hib) (PENTA),7802,6667,8240,7240,6890,6332,8006,8249,11666,6256,8131,5117,90596
+2016,Sergipe,Pneumocócica 10valente,8409,6734,7865,7307,6948,6599,8558,8413,12346,5970,7408,4800,91357
+2016,Sergipe,Pneumocócica Polissacarídica 23 Valente (Pn23),23,9,0,0,11,12,8,27,4,8,12,12,126
+2016,Sergipe,Pneumocócica 13 valente,0,0,0,0,4,0,0,0,0,1,0,0,5
+2016,Sergipe,Tríplice Acelular (DTPa),0,0,0,0,0,18,0,0,0,0,0,5,23
+2016,Sergipe,Tríplice Bacteriana (DTP),3563,3288,3927,4327,4349,2826,4335,4151,12908,3623,3715,2476,53488
+2016,Sergipe,Tríplice Viral (SCR),5295,5092,6707,7226,6953,5693,7197,7097,14050,6828,6697,5529,84364
+2016,Sergipe,Imunoglobulina humana anti-Hepatite B (IGHAHB),1,0,0,0,11,5,0,0,2,1,0,2,22
+2016,Sergipe,Imunoglobulina humana anti-Rábica (IGHR),0,28,0,0,5,0,0,5,0,0,0,30,68
+2016,Sergipe,Imunoglobulina humana anti-Tetânica (IGHAT),0,356,394,355,34,0,0,18,0,140,100,0,1397
+2016,Sergipe,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,0,0,0,0,0,0,1,1,2
+2016,Sergipe,Soro anti-Aracnídico (AC),1,14,1,0,14,3,19,2,29,8,5,6,102
+2016,Sergipe,Soro anti-Botrópico (BO),24,21,34,51,51,36,65,35,45,18,59,26,465
+2016,Sergipe,Soro anti-Botrópico-Crotálico (BC),7,0,9,3,4,0,0,0,5,0,4,0,32
+2016,Sergipe,Soro anti-Botrópico-Laquético (BL),3,2,0,10,5,0,1,0,4,0,0,0,25
+2016,Sergipe,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,1,0,0,0,0,1
+2016,Sergipe,Soro anti-Crotálico (CR),0,1,5,13,2,1,36,7,8,6,8,25,112
+2016,Sergipe,Soro anti-Elapídico (LP),1,0,2,10,0,0,0,0,20,0,0,5,38
+2016,Sergipe,Soro anti-Escorpiônico (ES),8,16,19,22,10,16,6,12,21,23,29,12,194
+2016,Sergipe,Soro anti-Lonomia (LN),0,0,0,0,0,5,0,0,0,0,0,0,5
+2016,Sergipe,Soro anti-Rábico (RB),78,84,80,92,56,54,73,36,105,111,107,155,1031
+2016,Sergipe,Soro anti-Tetânico (SAT),357,4,2,0,380,346,333,320,496,340,477,546,3601
+2016,Sergipe,Esq.Seq. VIP/VOP,1228,855,952,923,448,160,228,191,109,47,97,323,5561
+2016,Sergipe,Penta inativada (DTPa/Hib/Vip),0,0,11,0,68,11,0,0,3,0,4,0,97
+2016,Sergipe,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1135,596,294,259,206,157,215,199,146,86,81,65,3439
+2016,Sergipe,HPV Quadrivalente - Feminino,1689,1011,1402,2204,2616,976,1208,1287,9638,3272,1603,563,27469
+2016,Sergipe,HPV Quadrivalente - Masculino,6,0,0,2,1,0,0,0,57,4,1,1,72
+2016,Sergipe,"HEPATITE A, B RECOMBINANTE",0,0,0,9,0,0,0,0,0,0,0,0,9
+2016,Sergipe,Rotavírus pentavalente,0,7,0,0,0,0,0,0,0,0,0,0,7
+2016,Sergipe,dTpa,1425,1544,1770,1642,1382,1194,1389,1500,1323,1079,1489,1119,16856

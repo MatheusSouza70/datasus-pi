@@ -1,0 +1,46 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2012/Jan,2012/Fev,2012/Mar,2012/Abr,2012/Mai,2012/Jun,2012/Jul,2012/Ago,2012/Set,2012/Out,2012/Nov,2012/Dez,Total
+2012,Tocantins,Total,85741,72102,88953,72631,95930,88132,75393,109227,68679,76897,69941,56974,960600
+2012,Tocantins,BCG (BCG),2178,1892,2327,2698,2222,2329,2113,1842,2061,2281,2617,2474,27034
+2012,Tocantins,Febre Amarela (FA),7281,6219,8382,6581,10974,7634,5779,9111,6835,7377,6069,3998,86240
+2012,Tocantins,Febre Tifóide (FT),0,0,0,0,0,0,0,2,0,0,0,0,2
+2012,Tocantins,Haemophilus influenzae tipo b (Hib),12,0,8,3,0,0,2,12,16,9,12,14,88
+2012,Tocantins,Hepatite A (HA),13,13,5,44,5,2,0,0,0,0,0,0,82
+2012,Tocantins,Hepatite B (HB),11298,9683,12337,10654,12668,11006,8559,8356,6733,7021,6668,5545,110528
+2012,Tocantins,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,2,0,0,2
+2012,Tocantins,Influenza (INF),87,0,0,116,3033,1866,2088,2257,729,1612,1067,1888,14743
+2012,Tocantins,Influenza (Gestantes) (INF),0,0,0,3,88,144,194,362,212,402,554,477,2436
+2012,Tocantins,Meningococo A/C (MnAC),0,0,0,0,0,2,4,0,0,1,1,0,8
+2012,Tocantins,Raiva - Cultivo Celular/Vero (RV),1135,1117,1207,1007,1281,1102,968,1027,1163,1043,1197,1258,13505
+2012,Tocantins,Varicela,37,80,34,40,168,4179,3354,8312,31,284,47,51,16617
+2012,Tocantins,Dupla Adulto (dT),8456,7947,10145,8082,15028,9208,7412,9661,7532,8628,7679,4760,104538
+2012,Tocantins,Dupla Infantil (DT),0,0,0,0,4,0,0,1,1,1,10,0,17
+2012,Tocantins,Poliomielite inativada (VIP),7,13,12,5,9,7,313,47,59,100,75,92,739
+2012,Tocantins,Meningocócica Conjugada - C (MncC),7159,6145,6495,5497,6562,6173,5211,7372,5507,5817,5550,4258,71746
+2012,Tocantins,Oral Poliomielite (VOP),9524,7682,8753,6956,8660,7821,7041,7832,4649,4024,3075,1852,77869
+2012,Tocantins,Oral de Rotavírus Humano (VORH),4266,3543,4044,3290,3786,3580,3689,4388,3541,3935,3511,2970,44543
+2012,Tocantins,Pentavalente (DTP+HB+Hib) (PENTA),56,62,3,32,53,185,2585,5621,4732,6142,5174,4654,29299
+2012,Tocantins,Pneumocócica 10valente,8753,7466,8418,7165,8463,8372,7331,9831,6834,8034,7297,6023,93987
+2012,Tocantins,Pneumocócica Polissacarídica 23 Valente (Pn23),22,45,69,30,191,314,83,106,94,56,63,56,1129
+2012,Tocantins,Tetravalente (DTP/Hib) (TETRA),6936,5693,6665,5137,5719,4912,3151,1159,177,105,15,12,39681
+2012,Tocantins,Tríplice Acelular (DTPa),14,21,17,8,14,18,54,105,30,34,29,11,355
+2012,Tocantins,Tríplice Bacteriana (DTP),4186,3078,4196,3206,4297,5880,3429,8235,3288,3321,3276,2491,48883
+2012,Tocantins,Tríplice Viral (SCR),4884,3475,6842,4709,4242,5287,3687,11871,5301,4497,4788,3475,63058
+2012,Tocantins,Imunoglobulina humana anti-Hepatite B (IGHAHB),4,10,3,0,3,9,7,4,11,2,2,1,56
+2012,Tocantins,Imunoglobulina humana anti-Rábica (IGHR),0,4,1,2,11,0,0,8,10,0,0,0,36
+2012,Tocantins,Imunoglobulina humana anti-Tetânica (IGHAT),1,0,0,0,0,3,0,0,1,0,0,0,5
+2012,Tocantins,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,1,5,0,0,3,1,3,3,0,0,0,16
+2012,Tocantins,Soro anti-Aracnídico (AC),0,1,4,6,5,5,2,0,0,0,1,6,30
+2012,Tocantins,Soro anti-Botrópico (BO),194,121,197,135,285,139,138,48,67,69,163,126,1682
+2012,Tocantins,Soro anti-Botrópico-Crotálico (BC),10,16,1,16,15,28,1,26,6,0,0,0,119
+2012,Tocantins,Soro anti-Botrópico-Laquético (BL),0,0,0,9,6,1,8,0,0,8,1,0,33
+2012,Tocantins,Soro anti-Botulínico (BTU),0,3,0,0,0,0,0,0,10,1,0,0,14
+2012,Tocantins,Soro anti-Crotálico (CR),23,20,24,45,41,44,9,9,6,18,12,51,302
+2012,Tocantins,Soro anti-Diftérico (SAD),0,0,0,0,0,1,0,0,0,0,0,0,1
+2012,Tocantins,Soro anti-Elapídico (LP),9,0,20,1,0,0,0,0,0,0,7,0,37
+2012,Tocantins,Soro anti-Escorpiônico (ES),27,23,40,28,58,42,17,20,38,25,45,36,399
+2012,Tocantins,Soro anti-Latrodectus (LT),0,0,4,0,0,0,0,0,0,0,0,0,4
+2012,Tocantins,Soro anti-Rábico (RB),74,67,80,73,48,65,53,56,46,77,73,68,780
+2012,Tocantins,Soro anti-Tetânico (SAT),41,23,36,39,22,24,13,16,16,15,13,34,292
+2012,Tocantins,Esq.Seq. VIP/VOP,9,1,1,14,101,103,306,2357,2313,3721,3686,4060,16672
+2012,Tocantins,HPV Quadrivalente - Feminino,4424,3801,4203,3555,4145,4180,3849,4618,3440,4135,3709,3108,47167
+2012,Tocantins,Ignorado,4621,3837,4375,3445,3723,3464,3942,4552,3187,4100,3455,3125,45826

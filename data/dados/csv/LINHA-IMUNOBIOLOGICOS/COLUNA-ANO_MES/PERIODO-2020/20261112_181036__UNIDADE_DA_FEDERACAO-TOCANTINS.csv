@@ -1,0 +1,49 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Tocantins,Total,84009,79398,65573,56850,78009,77533,74367,74743,68418,107931,69346,49868,886045
+2020,Tocantins,BCG (BCG),1950,1832,2029,2144,2118,2141,2145,1899,1795,1807,1796,1639,23295
+2020,Tocantins,BCG - Hanseníase (BCG),18,1,17,19,14,35,18,21,32,19,39,21,254
+2020,Tocantins,Febre Amarela (FA),5117,8508,6280,3613,7123,6291,5732,5053,5060,12130,5943,3622,74472
+2020,Tocantins,Haemophilus influenzae tipo b (Hib),20,10,18,3,12,24,16,23,24,20,41,23,234
+2020,Tocantins,Hepatite A (HA),2324,1751,1499,1305,1853,1786,1773,1887,1794,2737,1781,1354,21844
+2020,Tocantins,Hepatite B (HB),4522,4735,4740,3817,4287,4375,4042,4241,3170,3691,3256,2542,47418
+2020,Tocantins,Hepatite B não soroconversão,8,4,6,5,7,6,10,9,6,4,5,4,74
+2020,Tocantins,Influenza (INF),1,16,778,845,1577,1198,826,767,75,324,87,13,6507
+2020,Tocantins,Raiva - Cultivo Celular/Vero (RV),153,128,130,83,95,170,226,152,118,152,222,133,1762
+2020,Tocantins,Raiva - Cultivo Celular/Embrionário (RG),0,1,2,2,4,1,2,0,4,2,0,2,20
+2020,Tocantins,Varicela,1650,1427,1138,840,1913,1618,1340,1292,2283,5018,2346,1828,22693
+2020,Tocantins,Dupla Adulto (dT),6347,7473,5826,3828,5809,5980,6091,7007,5071,7133,4221,2700,67486
+2020,Tocantins,Dupla Infantil (DT),0,0,0,0,1,0,0,0,2,0,0,1,4
+2020,Tocantins,Dupla Viral (rotina) (SR),0,1,0,0,962,872,924,747,272,322,58,6,4164
+2020,Tocantins,Hexavalente (HX),6,9,5,0,1,2,4,2,1,3,4,2,39
+2020,Tocantins,Poliomielite inativada (VIP),6912,4202,4563,4876,5547,6187,6308,6166,6087,6536,5959,4724,68067
+2020,Tocantins,Meningocócica Conjugada - C (MncC),9157,8551,5667,5422,6181,6198,6217,6123,6053,7470,5740,4599,77378
+2020,Tocantins,Oral Poliomielite (VOP),3276,2384,2269,2153,3966,3810,3248,3148,3144,7955,3766,2189,41308
+2020,Tocantins,Oral de Rotavírus Humano (VORH),4332,2669,2899,3162,3344,3937,3858,4140,3830,3772,3699,2881,42523
+2020,Tocantins,Pentavalente (DTP+HB+Hib) (PENTA),8546,5411,5188,5670,6156,7040,7042,6628,6554,7001,6322,4862,76420
+2020,Tocantins,Pneumocócica 10valente,6640,4458,4444,4765,5421,6101,6120,6121,6041,6759,5674,4442,66986
+2020,Tocantins,Pneumocócica Polissacarídica 23 Valente (Pn23),60,48,81,207,67,122,95,147,240,1277,1285,1361,4990
+2020,Tocantins,Pneumocócica 13 valente,2,2,2,0,0,3,0,2,0,1,1,2,15
+2020,Tocantins,Tríplice Acelular (DTPa),18,23,22,16,16,33,23,25,30,27,28,24,285
+2020,Tocantins,Tríplice Bacteriana (DTP),5035,3534,3036,2748,4837,4417,3906,3343,3437,7554,3745,2300,47892
+2020,Tocantins,Tríplice Viral (SCR),6380,10262,6745,4197,5601,5044,5436,7654,6454,8538,4424,3171,73906
+2020,Tocantins,Imunoglobulina humana anti-Hepatite B (IGHAHB),3,3,0,3,8,0,3,3,1,5,0,3,32
+2020,Tocantins,Imunoglobulina humana anti-Rábica (IGHR),2,3,1,0,1,2,13,11,13,6,14,9,75
+2020,Tocantins,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,0,1,0,0,0,0,0,0,0,2
+2020,Tocantins,Soro anti-Aracnídico (AC),18,6,11,10,5,30,3,0,7,0,13,3,106
+2020,Tocantins,Soro anti-Botrópico (BO),59,38,37,38,33,24,17,7,0,9,31,46,339
+2020,Tocantins,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,0,0,5,0,0,0,10,0,15
+2020,Tocantins,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,3,12,0,0,0,0,0,15
+2020,Tocantins,Soro anti-Crotálico (CR),45,0,20,8,10,45,20,0,0,0,0,10,158
+2020,Tocantins,Soro anti-Elapídico (LP),0,0,8,0,0,0,0,0,0,0,7,0,15
+2020,Tocantins,Soro anti-Escorpiônico (ES),4,29,21,16,4,5,0,2,0,3,9,0,93
+2020,Tocantins,Soro anti-Rábico (RB),24,20,18,7,5,11,14,7,4,6,1,3,120
+2020,Tocantins,Soro anti-Tetânico (SAT),2,1,1,0,0,2,0,0,0,0,0,0,6
+2020,Tocantins,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2388,1824,1541,1258,1794,1779,1645,1562,80,84,985,91,15031
+2020,Tocantins,HPV Quadrivalente - Feminino,2148,3332,1728,871,1606,1660,1514,1575,1240,5026,1775,958,23433
+2020,Tocantins,HPV Quadrivalente - Masculino,2549,3302,1729,889,1224,1007,957,873,1027,3802,1197,681,19237
+2020,Tocantins,dT/dTpa Gestante,2241,1741,1602,1813,1950,1672,1576,1344,1592,1569,1609,1466,20175
+2020,Tocantins,Rotavírus pentavalente,1,2,2,0,0,0,0,0,0,0,0,1,6
+2020,Tocantins,Meningocócica ACWY135,7,14,13,552,2513,2154,1643,1281,1394,5650,1655,836,17712
+2020,Tocantins,HPV,0,0,0,0,2,0,0,0,0,0,0,0,2
+2020,Tocantins,dTpa,2043,1643,1457,1665,1941,1747,1543,1480,1482,1519,1598,1316,19434
+2020,Tocantins,Meningocócica  B,0,0,0,0,0,1,0,1,1,0,0,0,3

@@ -1,0 +1,50 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Rio Grande do Norte,Total,117749,94124,115842,119497,111842,99019,132421,165542,114657,120357,105335,102440,1398825
+2018,Rio Grande do Norte,BCG (BCG),3376,4487,4711,4346,4467,4232,3590,4558,3368,3845,3225,4302,48507
+2018,Rio Grande do Norte,BCG - Hanseníase (BCG),57,44,9,16,22,89,17,16,604,6,3,6,889
+2018,Rio Grande do Norte,Febre Amarela (FA),8813,7044,5424,4391,3239,2239,2246,2009,1747,1711,1932,3390,44185
+2018,Rio Grande do Norte,Febre Tifóide (FT),0,0,0,0,0,0,0,0,0,0,0,28,28
+2018,Rio Grande do Norte,Haemophilus influenzae tipo b (Hib),3,2,1,3,5,6,13,5,20,11,25,18,112
+2018,Rio Grande do Norte,Hepatite A (HA),3443,2534,2679,3098,3074,2635,4406,5437,3727,3534,3271,3592,41430
+2018,Rio Grande do Norte,Hepatite B (HB),9697,9565,9634,10714,11538,9810,10651,13211,9883,10820,9994,9609,125126
+2018,Rio Grande do Norte,Hepatite B não soroconversão,188,238,30,104,110,88,137,298,153,123,78,59,1606
+2018,Rio Grande do Norte,Influenza (INF),30,62,44,23,121,146,622,691,305,173,48,35,2300
+2018,Rio Grande do Norte,Meningococo A/C (MnAC),0,1,0,0,1,0,0,0,0,0,0,0,2
+2018,Rio Grande do Norte,Raiva - Cultivo Celular/Vero (RV),566,487,213,240,466,467,486,340,863,649,486,429,5692
+2018,Rio Grande do Norte,Raiva - Cultivo Celular/Embrionário (RG),7,242,231,0,3,0,0,1,0,0,7,9,500
+2018,Rio Grande do Norte,Varicela,3368,2786,3052,3697,3704,2897,5064,5534,3463,5052,4497,3374,46488
+2018,Rio Grande do Norte,Dupla Adulto (dT),10596,8592,9318,10999,11907,9600,12295,13305,10791,11946,10039,7973,127361
+2018,Rio Grande do Norte,Hexavalente (HX),0,0,0,0,0,0,0,0,0,0,0,4052,4052
+2018,Rio Grande do Norte,Poliomielite inativada (VIP),11525,8692,9643,9831,9715,9392,12410,12789,10422,12294,10984,8532,126229
+2018,Rio Grande do Norte,Meningocócica Conjugada - C (MncC),12028,9533,17375,14914,11668,10302,13898,13704,11976,9965,9466,9304,144133
+2018,Rio Grande do Norte,Oral Poliomielite (VOP),4652,3406,3805,4536,4385,3832,6758,9939,4255,4524,4140,3164,57396
+2018,Rio Grande do Norte,Oral de Rotavírus Humano (VORH),7483,5661,6156,6409,6608,6111,8159,7820,6882,7845,6884,5470,81488
+2018,Rio Grande do Norte,Pentavalente (DTP+HB+Hib) (PENTA),11425,6894,6897,11396,10153,10493,12741,13832,11212,13259,11745,9932,129979
+2018,Rio Grande do Norte,Pneumocócica 10valente,10772,8491,9577,9311,9902,9310,12624,13190,10427,11382,10078,10732,125796
+2018,Rio Grande do Norte,Pneumocócica Polissacarídica 23 Valente (Pn23),43,43,29,32,89,52,83,47,74,241,134,421,1288
+2018,Rio Grande do Norte,Pneumocócica 13 valente,0,10,10,0,0,0,0,0,0,0,0,2555,2575
+2018,Rio Grande do Norte,Tríplice Acelular (DTPa),25,43,67,57,9,14,20,9,25,16,37,17,339
+2018,Rio Grande do Norte,Tríplice Bacteriana (DTP),5480,3997,4339,5146,4564,4202,7306,8803,5996,5211,4318,3595,62957
+2018,Rio Grande do Norte,Tríplice Viral (SCR),6392,5171,6009,6739,6710,5841,10925,29976,8086,9264,7645,5893,108651
+2018,Rio Grande do Norte,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,3,1,5,0,2,0,0,1,0,2,1,15
+2018,Rio Grande do Norte,Imunoglobulina humana anti-Rábica (IGHR),35,36,28,15,34,12,21,7,27,44,32,32,323
+2018,Rio Grande do Norte,Imunoglobulina humana anti-Tetânica (IGHAT),13,8,8,3,10,6,16,2,9,10,12,13,110
+2018,Rio Grande do Norte,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,4,11,1,6,1,1,3,15,10,7,5,3,67
+2018,Rio Grande do Norte,Soro anti-Aracnídico (AC),0,0,5,8,0,0,0,0,0,5,2,3,23
+2018,Rio Grande do Norte,Soro anti-Botrópico (BO),3,6,0,23,23,48,0,22,4,6,12,0,147
+2018,Rio Grande do Norte,Soro anti-Botrópico-Crotálico (BC),10,0,0,0,0,6,12,0,5,4,0,0,37
+2018,Rio Grande do Norte,Soro anti-Botrópico-Laquético (BL),0,0,12,0,10,10,0,0,0,0,0,0,32
+2018,Rio Grande do Norte,Soro anti-Crotálico (CR),0,10,15,0,0,9,0,0,0,10,0,0,44
+2018,Rio Grande do Norte,Soro anti-Escorpiônico (ES),0,2,1,0,0,5,0,0,0,0,0,0,8
+2018,Rio Grande do Norte,Soro anti-Loxocélico (LX),0,0,0,0,0,0,0,0,0,0,2,0,2
+2018,Rio Grande do Norte,Soro anti-Rábico (RB),47,24,15,40,19,34,50,16,26,52,18,48,389
+2018,Rio Grande do Norte,Soro anti-Tetânico (SAT),1,3,10,8,18,15,14,10,9,7,2,11,108
+2018,Rio Grande do Norte,Esq.Seq. VIP/VOP,5,0,0,0,3,0,17,0,0,0,0,4,29
+2018,Rio Grande do Norte,Penta inativada (DTPa/Hib/Vip),0,11,9,47,0,0,0,0,0,0,0,0,67
+2018,Rio Grande do Norte,"Tetraviral (sarampo, rubéola, caxumbae varicela)",307,530,641,244,138,1027,171,880,1043,167,79,877,6104
+2018,Rio Grande do Norte,HPV Quadrivalente - Feminino,2148,1558,6084,4667,3423,1907,2594,3423,3519,2834,1932,1279,35368
+2018,Rio Grande do Norte,HPV Quadrivalente - Masculino,2121,1316,7146,5554,3037,1831,2255,2727,3167,2439,1461,1108,34162
+2018,Rio Grande do Norte,"HEPATITE A, B RECOMBINANTE",5,0,0,0,18,0,0,0,0,0,0,170,193
+2018,Rio Grande do Norte,Rotavírus pentavalente,0,21,0,0,0,0,0,0,0,0,0,0,21
+2018,Rio Grande do Norte,Meningocócica ACWY135,0,0,0,0,0,0,0,1,0,0,0,0,1
+2018,Rio Grande do Norte,dTpa,3081,2560,2613,2875,2648,2348,2817,2925,2558,2901,2740,2400,32466

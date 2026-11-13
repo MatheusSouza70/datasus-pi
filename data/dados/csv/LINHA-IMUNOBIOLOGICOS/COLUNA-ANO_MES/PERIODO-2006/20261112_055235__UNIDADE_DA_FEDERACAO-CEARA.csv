@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2006/Jan,2006/Fev,2006/Mar,2006/Abr,2006/Mai,2006/Jun,2006/Jul,2006/Ago,2006/Set,2006/Out,2006/Nov,2006/Dez,Total
+2006,Ceará,Total,280099,266835,343834,961240,333790,1050054,269963,1201523,247819,255980,288254,244373,5743764
+2006,Ceará,BCG (BCG),19089,16908,19311,18133,19882,10418,14900,14920,13287,13331,13947,11742,185868
+2006,Ceará,Febre Amarela (FA),1496,1117,1007,792,1208,204,1565,861,910,870,1038,913,11981
+2006,Ceará,Febre Tifóide (FT),0,0,0,45,0,0,0,0,0,0,0,0,45
+2006,Ceará,Haemophilus influenzae tipo b (Hib),9,24,3,7,11,25,211,12,5,17,8,4,336
+2006,Ceará,Hepatite A (HA),17,4,7,7,7,1,0,0,0,0,0,0,43
+2006,Ceará,Hepatite B (HB),73075,88340,127813,96282,95996,53494,65915,76864,53343,61404,66572,53328,912426
+2006,Ceará,Influenza (INF),323,36,0,1914,9706,1867,500,522,162,476,237,355,16098
+2006,Ceará,Influenza (Campanha) (INF),0,0,0,658248,0,0,0,0,0,0,0,0,658248
+2006,Ceará,Influenza (Gestantes) (INF),0,0,0,0,0,18,0,0,0,8,0,0,26
+2006,Ceará,Raiva - Cultivo Celular/Diplóide (RC),63,20,15,0,0,0,0,0,0,0,0,0,98
+2006,Ceará,Raiva - Cultivo Celular/Vero (RV),5421,4906,4299,4630,5160,3036,4323,4731,4437,5129,5240,4642,55954
+2006,Ceará,Varicela,22,17,23,11,7,2,2,1,0,1,0,0,86
+2006,Ceará,Dupla Adulto (dT),48379,46019,52993,59452,66925,31941,46216,47407,39583,38861,42300,33035,553111
+2006,Ceará,Dupla Infantil (DT),1,0,0,0,3,2,1,2,3,0,7,1,20
+2006,Ceará,Dupla Viral (rotina) (SR),17,13,8,4,14,7,19,20,62,149,95,15,423
+2006,Ceará,Dupla Viral (mulheres idade fértil) (SR),69,92,0,26,15,226,66,144,77,135,203,143,1196
+2006,Ceará,Poliomielite inativada (VIP),15,16,11,11,16,1,0,0,0,1,0,0,71
+2006,Ceará,Meningocócica Conjugada - C (MncC),14,11,7,9,15,0,0,0,0,0,0,1,57
+2006,Ceará,Oral Poliomielite (VOP),52102,43010,51714,43122,46871,39796,47135,91466,50863,46835,49086,42993,604993
+2006,Ceará,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,820111,0,0,0,0,0,0,820111
+2006,Ceará,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,835719,0,0,0,0,835719
+2006,Ceará,Oral de Rotavírus Humano (VORH),0,0,4455,9833,13787,11944,15724,19937,15715,18076,18600,15417,143488
+2006,Ceará,Pentavalente (DTP+HB+Hib) (PENTA),0,0,0,0,0,0,0,0,0,0,0,1,1
+2006,Ceará,Pneumocócica Conjugada 7 Valente (Pnc7),51,58,60,58,70,43,0,10,6,4,2,1,363
+2006,Ceará,Pneumocócica Polissacarídica 23 Valente (Pn23),73,53,51,271,118,19,13,15,8,4,2,1,628
+2006,Ceará,Tetravalente (DTP/Hib) (TETRA),40043,32231,40006,32047,35079,26301,35289,41853,32507,35912,36984,32157,420409
+2006,Ceará,Tríplice Acelular (DTPa),37,45,49,30,36,10,16,18,6,23,15,6,291
+2006,Ceará,Tríplice Bacteriana (DTP),17212,14710,17731,14673,16316,30473,17183,37649,18187,14239,16424,15131,229928
+2006,Ceará,Tríplice Viral (SCR),22450,19019,24112,21490,22483,19988,20754,29258,18528,20343,37366,34363,290154
+2006,Ceará,Imunoglobulina humana anti-Hepatite B (IGHAHB),16,14,12,12,0,0,0,1,0,0,0,0,55
+2006,Ceará,Imunoglobulina humana anti-Rábica (IGHR),1,0,0,4,0,2,0,0,0,0,0,0,7
+2006,Ceará,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,2,0,0,0,0,0,0,0,0,0,2
+2006,Ceará,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,11,3,2,13,0,0,0,0,0,0,0,0,29
+2006,Ceará,Soro anti-Aracnídico (AC),0,0,1,0,1,1,0,5,0,0,0,0,8
+2006,Ceará,Soro anti-Botrópico (BO),7,48,21,27,39,21,38,10,11,30,21,5,278
+2006,Ceará,Soro anti-Botrópico-Crotálico (BC),2,4,4,4,1,0,15,15,13,4,16,0,78
+2006,Ceará,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,4,0,5,0,0,0,0,9
+2006,Ceará,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,0,2,0,0,2
+2006,Ceará,Soro anti-Crotálico (CR),0,0,0,8,0,0,0,0,0,0,4,0,12
+2006,Ceará,Soro anti-Elapídico (LP),1,0,0,0,0,0,0,0,1,0,0,0,2
+2006,Ceará,Soro anti-Escorpiônico (ES),6,12,8,1,0,4,2,2,3,0,1,0,39
+2006,Ceará,Soro anti-Rábico (RB),75,101,102,74,18,95,75,76,90,119,72,111,1008
+2006,Ceará,Soro anti-Tetânico (SAT),2,4,7,2,6,0,1,0,12,7,14,8,63

@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Amapá,Total,28849,25466,28784,26748,30522,33875,30230,37956,31614,33530,36512,31684,375770
+2022,Amapá,BCG (BCG),1363,1026,1251,1091,1564,1407,1421,944,982,777,1230,1157,14213
+2022,Amapá,BCG - Hanseníase (BCG),0,0,1,2,0,0,0,5,0,0,0,0,8
+2022,Amapá,Febre Amarela (FA),2043,2017,2374,2082,2139,2343,2007,3101,2587,2747,3299,2702,29441
+2022,Amapá,Haemophilus influenzae tipo b (Hib),0,0,1,0,0,0,0,0,0,0,1,1,3
+2022,Amapá,Hepatite A (HA),646,719,703,602,663,674,665,969,811,916,910,988,9266
+2022,Amapá,Hepatite B (HB),2110,1605,2088,1781,2144,2185,2083,2285,2070,2156,2245,2122,24874
+2022,Amapá,Hepatite B não soroconversão,0,0,0,1,0,1,1,0,0,0,0,0,3
+2022,Amapá,Influenza (INF),63,17,1,11,98,77,20,22,8,18,11,5,351
+2022,Amapá,Raiva - Cultivo Celular/Vero (RV),23,45,39,27,34,35,21,30,18,17,14,34,337
+2022,Amapá,Varicela,1175,1001,1166,1164,1090,1052,1044,1593,1262,1435,1592,806,14380
+2022,Amapá,Dupla Adulto (dT),1653,1436,1775,1384,1795,1751,1351,1765,1644,1617,1895,1549,19615
+2022,Amapá,Dupla Infantil (DT),2,0,0,0,0,0,3,1,1,1,0,0,8
+2022,Amapá,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,5,0,0,1,6
+2022,Amapá,Hexavalente (HX),15,27,23,16,12,20,23,100,32,32,34,40,374
+2022,Amapá,Poliomielite inativada (VIP),2477,2444,2595,2165,2959,2951,2617,3296,2650,2795,2699,2711,32359
+2022,Amapá,Meningocócica Conjugada - C (MncC),2133,2050,2359,2196,2205,2292,2206,2927,2585,2625,2623,2485,28686
+2022,Amapá,Oral Poliomielite (VOP),1157,1145,1031,1212,1212,1170,1095,1974,1583,1628,1650,1537,16394
+2022,Amapá,Oral de Rotavírus Humano (VORH),1481,1325,1481,1230,1261,1477,1352,1612,1375,1428,1353,1315,16690
+2022,Amapá,Pentavalente (DTP+HB+Hib) (PENTA),2556,2474,2677,2367,2833,2935,2613,3232,2636,2779,2813,2739,32654
+2022,Amapá,Pneumocócica 10valente,2081,2049,2307,2198,2167,2310,2182,2811,2431,2488,2498,2445,27967
+2022,Amapá,Pneumocócica Polissacarídica 23 Valente (Pn23),25,20,43,1,23,64,41,62,41,47,51,40,458
+2022,Amapá,Pneumocócica 13 valente,22,30,28,19,4,23,28,37,26,41,23,37,318
+2022,Amapá,Tríplice Acelular (DTPa),0,1,1,1,1,2,12,9,2,2,1,2,34
+2022,Amapá,Tríplice Bacteriana (DTP),1435,1341,1465,1265,1217,1219,1297,2002,1643,1655,2080,2002,18621
+2022,Amapá,Tríplice Viral (SCR),4069,2558,2916,3703,4443,6925,5639,5895,4211,4617,5395,2561,52932
+2022,Amapá,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,2,2,0,0,0,0,0,1,0,5
+2022,Amapá,Imunoglobulina humana anti-Rábica (IGHR),0,6,7,0,0,0,0,3,1,0,5,1,23
+2022,Amapá,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,0,0,1,0,2,0,0,0,0,3
+2022,Amapá,Soro anti-Aracnídico (AC),6,24,20,35,15,18,36,16,7,10,0,10,197
+2022,Amapá,Soro anti-Botrópico (BO),14,17,21,15,9,1,8,10,7,6,8,12,128
+2022,Amapá,Soro anti-Botrópico-Laquético (BL),0,0,0,3,0,0,6,0,0,0,0,0,9
+2022,Amapá,Soro anti-Crotálico (CR),0,10,0,0,0,0,0,0,0,0,0,0,10
+2022,Amapá,Soro anti-Escorpiônico (ES),13,7,0,4,2,4,6,1,2,3,3,0,45
+2022,Amapá,Soro anti-Rábico (RB),2,33,6,0,0,0,13,0,0,10,3,24,91
+2022,Amapá,Soro anti-Tetânico (SAT),1,1,0,2,0,0,1,0,0,1,2,0,8
+2022,Amapá,"Tetraviral (sarampo, rubéola, caxumbae varicela)",10,24,43,41,71,71,72,73,54,76,268,1153,1956
+2022,Amapá,HPV Quadrivalente - Feminino,487,369,458,498,619,649,593,823,680,842,960,791,7769
+2022,Amapá,HPV Quadrivalente - Masculino,313,248,345,252,388,402,347,492,600,837,1038,712,5974
+2022,Amapá,dT/dTpa Gestante,611,607,682,587,667,725,557,706,604,714,622,622,7704
+2022,Amapá,Rotavírus pentavalente,16,18,19,11,1,16,16,18,16,21,12,20,184
+2022,Amapá,Meningocócica ACWY135,277,247,289,243,329,412,346,522,445,558,611,505,4784
+2022,Amapá,dTpa,553,501,548,519,554,636,489,588,569,600,542,535,6634
+2022,Amapá,Meningocócica  B,17,24,21,18,1,27,19,30,26,31,20,20,254

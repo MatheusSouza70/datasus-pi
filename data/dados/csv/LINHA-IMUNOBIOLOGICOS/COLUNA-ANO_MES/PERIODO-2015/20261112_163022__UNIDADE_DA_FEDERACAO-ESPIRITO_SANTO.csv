@@ -1,0 +1,54 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2015/Jan,2015/Fev,2015/Mar,2015/Abr,2015/Mai,2015/Jun,2015/Jul,2015/Ago,2015/Set,2015/Out,2015/Nov,2015/Dez,Total
+2015,Espírito Santo,Total,162717,135208,212055,152302,201526,171019,181293,220302,182349,158071,132776,112053,2021671
+2015,Espírito Santo,BCG (BCG),5081,4602,4727,4466,4928,4542,4998,4625,4470,4565,4214,4340,55558
+2015,Espírito Santo,BCG - Hanseníase (BCG),70,44,97,87,132,78,118,107,106,44,75,69,1027
+2015,Espírito Santo,Febre Amarela (FA),1452,1078,1342,972,1287,1562,1885,1519,1193,1061,850,1324,15525
+2015,Espírito Santo,Febre Tifóide (FT),8,0,7,1,9,17,12,5,6,2,2,3,72
+2015,Espírito Santo,Haemophilus influenzae tipo b (Hib),10,3,12,12,10,6,0,55,52,67,64,71,362
+2015,Espírito Santo,Hepatite A (HA),4935,4663,5236,4959,5909,4934,5528,7995,3955,3126,1666,1029,53935
+2015,Espírito Santo,Hepatite B (HB),17919,16242,18202,15481,21923,19555,19477,17147,17353,14871,12883,7522,198575
+2015,Espírito Santo,Hepatite B não soroconversão,803,571,822,812,803,1113,916,768,779,789,715,333,9224
+2015,Espírito Santo,Influenza (INF),60,7,0,280,7479,8329,5028,3374,4209,2830,1564,1090,34250
+2015,Espírito Santo,Influenza (Gestantes) (INF),67,0,0,30,274,118,206,121,584,668,488,415,2971
+2015,Espírito Santo,Meningococo A/C (MnAC),173,17,192,21,43,47,311,31,31,26,17,26,935
+2015,Espírito Santo,Raiva - Cultivo Celular/Vero (RV),2065,1570,1071,941,1348,1436,1568,1740,1572,1376,1223,783,16693
+2015,Espírito Santo,Raiva - Cultivo Celular/Embrionário (RG),0,0,5,0,0,187,1,5,21,4,7,27,257
+2015,Espírito Santo,Varicela,408,242,277,295,423,323,928,2535,624,696,1715,1959,10425
+2015,Espírito Santo,Dupla Adulto (dT),24263,18667,21684,20429,39917,29254,29413,23554,21117,16487,13266,8712,266763
+2015,Espírito Santo,Dupla Infantil (DT),0,0,0,1,0,0,0,0,0,0,0,0,1
+2015,Espírito Santo,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,0,0,3,0,3
+2015,Espírito Santo,Hexavalente (HX),232,186,193,224,253,103,245,53,61,53,34,5,1642
+2015,Espírito Santo,Poliomielite inativada (VIP),1313,1056,1444,1216,1530,1622,2199,7669,2612,2667,2784,2781,28893
+2015,Espírito Santo,Meningocócica Conjugada - C (MncC),13339,11238,13211,11889,13757,12700,14913,19157,12981,12946,11958,10954,159043
+2015,Espírito Santo,Oral Poliomielite (VOP),1413,1136,1500,1507,2450,1691,2164,17416,2647,2847,3051,3007,40829
+2015,Espírito Santo,Oral de Rotavírus Humano (VORH),9806,7897,9543,8376,9195,8892,10132,11292,8891,9067,8255,7850,109196
+2015,Espírito Santo,Pentavalente (DTP+HB+Hib) (PENTA),14972,11816,13994,12266,13733,12812,14744,17826,13245,13964,12858,13088,165318
+2015,Espírito Santo,Pneumocócica 10valente,19079,15315,18316,16538,18725,17028,19622,25083,16747,17156,16114,15371,215094
+2015,Espírito Santo,Pneumocócica Polissacarídica 23 Valente (Pn23),64,74,92,45,594,330,189,131,107,43,78,43,1790
+2015,Espírito Santo,Pneumocócica 13 valente,284,206,269,298,312,257,303,251,275,217,137,190,2999
+2015,Espírito Santo,Tríplice Acelular (DTPa),5984,5425,6297,6020,7024,5279,5760,5181,5897,5735,5670,5779,70051
+2015,Espírito Santo,Tríplice Bacteriana (DTP),6899,5921,7344,6890,11139,7232,7731,20859,7519,5898,5832,4419,97683
+2015,Espírito Santo,Tríplice Viral (SCR),7069,6471,7727,6786,8901,9417,9257,14558,6916,6417,6802,6635,96956
+2015,Espírito Santo,Imunoglobulina humana anti-Hepatite B (IGHAHB),1,7,1,2,5,3,11,6,3,4,10,6,59
+2015,Espírito Santo,Imunoglobulina humana anti-Rábica (IGHR),8,33,15,12,37,7,13,5,5,2,0,5,142
+2015,Espírito Santo,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,16,92,1,1,3,2,0,1,4,1,121
+2015,Espírito Santo,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,14,10,0,0,6,0,1,5,0,37
+2015,Espírito Santo,Soro anti-Aracnídico (AC),0,10,0,8,3,2,3,5,6,9,3,2,51
+2015,Espírito Santo,Soro anti-Botrópico (BO),186,262,181,180,229,128,127,47,149,101,117,126,1833
+2015,Espírito Santo,Soro anti-Botrópico-Crotálico (BC),12,14,0,0,3,8,3,0,5,2,0,0,47
+2015,Espírito Santo,Soro anti-Botrópico-Laquético (BL),0,0,0,6,0,1,0,2,0,5,5,10,29
+2015,Espírito Santo,Soro anti-Botulínico (BTU),0,0,0,0,4,1,0,0,0,3,4,0,12
+2015,Espírito Santo,Soro anti-Crotálico (CR),0,0,0,3,0,0,1,0,1,0,0,0,5
+2015,Espírito Santo,Soro anti-Diftérico (SAD),0,0,0,0,3,0,0,0,0,0,0,0,3
+2015,Espírito Santo,Soro anti-Elapídico (LP),0,0,0,0,0,0,0,0,0,0,0,4,4
+2015,Espírito Santo,Soro anti-Escorpiônico (ES),85,107,87,65,97,124,86,92,86,76,39,56,1000
+2015,Espírito Santo,Soro anti-Rábico (RB),104,71,173,138,97,72,181,156,104,124,120,91,1431
+2015,Espírito Santo,Soro anti-Tetânico (SAT),23,13,15,17,4,8,3,11,6,9,4,5,118
+2015,Espírito Santo,Esq.Seq. VIP/VOP,18429,14750,17237,15632,19368,15780,17569,10121,14511,13764,12309,11189,180659
+2015,Espírito Santo,Penta inativada (DTPa/Hib/Vip),263,29,195,198,206,189,329,208,33,14,15,20,1699
+2015,Espírito Santo,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4425,3489,3487,3854,4609,3849,3564,4984,3502,2707,1604,733,40807
+2015,Espírito Santo,HPV Quadrivalente - Feminino,1041,1868,56944,11150,4545,1803,1648,1452,29881,17562,6162,1845,135901
+2015,Espírito Santo,HPV Quadrivalente - Masculino,20,66,33,7,108,85,3,97,16,1,21,84,541
+2015,Espírito Santo,"HEPATITE A, B RECOMBINANTE",91,33,65,72,88,75,75,40,48,47,11,46,691
+2015,Espírito Santo,Rotavírus pentavalente,14,3,2,10,9,19,24,11,23,15,16,5,151
+2015,Espírito Santo,HPV,246,6,0,0,2,0,2,0,0,2,2,0,260

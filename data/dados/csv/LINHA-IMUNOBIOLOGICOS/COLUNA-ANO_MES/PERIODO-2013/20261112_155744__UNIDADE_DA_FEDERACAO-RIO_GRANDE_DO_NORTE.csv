@@ -1,0 +1,51 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2013/Jan,2013/Fev,2013/Mar,2013/Abr,2013/Mai,2013/Jun,2013/Jul,2013/Ago,2013/Set,2013/Out,2013/Nov,2013/Dez,Total
+2013,Rio Grande do Norte,Total,119734,109859,127254,151793,193679,399542,438274,233015,200459,147431,133055,120564,2374659
+2013,Rio Grande do Norte,BCG (BCG),4584,4029,4585,4545,4189,3988,4438,4037,4820,4069,4114,3747,51145
+2013,Rio Grande do Norte,BCG - Hanseníase (BCG),446,49,167,37,87,162,50,227,219,103,501,75,2123
+2013,Rio Grande do Norte,Febre Amarela (FA),905,617,845,750,1010,897,1534,817,1250,693,691,1099,11108
+2013,Rio Grande do Norte,Febre Tifóide (FT),0,0,0,0,0,0,0,0,5,14,1,8,28
+2013,Rio Grande do Norte,Haemophilus influenzae tipo b (Hib),14,9,11,4,0,10,0,2,13,3,9,4,79
+2013,Rio Grande do Norte,Hepatite A (HA),107,17,20,21,0,13,69,130,314,253,252,191,1387
+2013,Rio Grande do Norte,Hepatite B (HB),17230,17780,23125,25640,21167,21326,25205,32494,31585,26731,22291,19837,284411
+2013,Rio Grande do Norte,Hepatite B não soroconversão,8,11,2,0,0,0,1537,2578,949,1236,1082,869,8272
+2013,Rio Grande do Norte,Influenza (INF),510,1,0,839,2508,3769,3251,3847,2735,2183,985,1359,21987
+2013,Rio Grande do Norte,Influenza (Campanha) (INF),0,0,0,3847,60999,184334,130989,43802,1497,0,0,0,425468
+2013,Rio Grande do Norte,Influenza (Gestantes) (INF),476,7,0,395,3006,10540,7965,2407,850,923,918,673,28160
+2013,Rio Grande do Norte,Meningococo A/C (MnAC),3,0,19,0,0,0,0,0,7,1,8,1,39
+2013,Rio Grande do Norte,Raiva - Cultivo Celular/Vero (RV),1375,1455,1437,1309,1394,1079,2043,1963,1819,1566,1555,1462,18457
+2013,Rio Grande do Norte,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,25,38,31,16,48,55,213
+2013,Rio Grande do Norte,Varicela,86,32,18,5,0,0,3,77,246,344,342,169,1322
+2013,Rio Grande do Norte,Dupla Adulto (dT),17230,17626,19996,27700,23494,19155,27788,30136,29630,27753,25355,23197,289060
+2013,Rio Grande do Norte,Dupla Infantil (DT),0,0,0,0,0,0,1,1,0,0,6,2,10
+2013,Rio Grande do Norte,Hexavalente (HX),0,0,0,0,0,0,0,32,85,33,91,39,280
+2013,Rio Grande do Norte,Poliomielite inativada (VIP),174,82,239,190,283,330,582,324,390,440,315,351,3700
+2013,Rio Grande do Norte,Meningocócica Conjugada - C (MncC),11313,10206,10712,11540,10378,10284,11540,12828,15080,14087,10655,9577,138200
+2013,Rio Grande do Norte,Oral Poliomielite (VOP),4693,3656,3410,3998,3211,4557,1939,1255,1162,873,543,744,30041
+2013,Rio Grande do Norte,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,61282,148968,0,0,0,0,1460,211710
+2013,Rio Grande do Norte,Oral de Rotavírus Humano (VORH),7852,6787,7009,7811,6883,6912,7315,8400,8867,8090,7494,6596,90016
+2013,Rio Grande do Norte,Pentavalente (DTP+HB+Hib) (PENTA),11638,10247,10992,11386,10897,10373,11296,13089,13564,11422,10963,10050,135917
+2013,Rio Grande do Norte,Pneumocócica 10valente,15343,13541,14780,15615,13646,14492,14703,16735,19007,14110,13771,12435,178178
+2013,Rio Grande do Norte,Pneumocócica Polissacarídica 23 Valente (Pn23),151,47,52,2,83,64,161,186,115,101,14,28,1004
+2013,Rio Grande do Norte,Pneumocócica 13 valente,0,0,0,0,0,0,42,78,109,66,139,99,533
+2013,Rio Grande do Norte,Tetravalente (DTP/Hib) (TETRA),657,394,375,113,185,152,0,0,0,0,0,0,1876
+2013,Rio Grande do Norte,Tríplice Acelular (DTPa),66,65,37,5,8,44,196,74,56,87,118,73,829
+2013,Rio Grande do Norte,Tríplice Bacteriana (DTP),6495,6195,6471,7871,6699,10671,7423,12466,14379,6089,5345,4762,94866
+2013,Rio Grande do Norte,Tríplice Viral (SCR),6773,6694,10752,15655,12297,21153,14197,26933,30716,8764,7373,5569,166876
+2013,Rio Grande do Norte,Imunoglobulina humana anti-Hepatite B (IGHAHB),26,53,31,0,0,0,0,0,1,4,0,0,115
+2013,Rio Grande do Norte,Imunoglobulina humana anti-Rábica (IGHR),30,41,46,0,0,0,0,0,0,0,0,0,117
+2013,Rio Grande do Norte,Imunoglobulina humana anti-Tetânica (IGHAT),21,14,14,1,0,0,0,0,0,5,1,0,56
+2013,Rio Grande do Norte,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,12,16,6,0,0,0,0,0,1,4,0,0,39
+2013,Rio Grande do Norte,Soro anti-Aracnídico (AC),0,0,0,6,0,0,0,0,10,0,0,0,16
+2013,Rio Grande do Norte,Soro anti-Botrópico (BO),4,10,22,90,26,11,35,2,34,17,0,0,251
+2013,Rio Grande do Norte,Soro anti-Botrópico-Crotálico (BC),3,20,15,21,85,8,17,49,8,4,7,4,241
+2013,Rio Grande do Norte,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,4,0,0,0,4
+2013,Rio Grande do Norte,Soro anti-Crotálico (CR),0,0,0,15,11,0,5,0,1,0,0,0,32
+2013,Rio Grande do Norte,Soro anti-Escorpiônico (ES),10,0,0,0,0,0,0,3,2,1,5,0,21
+2013,Rio Grande do Norte,Soro anti-Rábico (RB),27,35,27,20,32,13,51,28,55,31,113,50,482
+2013,Rio Grande do Norte,Soro anti-Tetânico (SAT),59,23,49,9,44,1,33,26,56,50,234,49,633
+2013,Rio Grande do Norte,Esq.Seq. VIP/VOP,11413,10100,11990,12353,11057,13922,14395,17174,19594,14465,14079,12501,163043
+2013,Rio Grande do Norte,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,105,28,92,33,52,80,390
+2013,Rio Grande do Norte,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,60,63,456,1969,3047,2807,8402
+2013,Rio Grande do Norte,Rotavírus pentavalente,0,0,0,0,0,0,0,0,4,7,0,0,11
+2013,Rio Grande do Norte,HPV,0,0,0,0,0,0,0,162,188,80,98,92,620
+2013,Rio Grande do Norte,dTpa,0,0,0,0,0,0,313,524,453,711,440,450,2891

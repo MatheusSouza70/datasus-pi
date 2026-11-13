@@ -1,0 +1,44 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2007/Jan,2007/Fev,2007/Mar,2007/Abr,2007/Mai,2007/Jun,2007/Jul,2007/Ago,2007/Set,2007/Out,2007/Nov,2007/Dez,Total
+2007,Pernambuco,Total,733118,315128,315701,992704,321628,1239945,321260,1348792,355937,298607,293620,267476,6803916
+2007,Pernambuco,BCG (BCG),14390,14154,14926,15771,15534,14924,15907,15658,14744,13746,13999,12907,176660
+2007,Pernambuco,Febre Amarela (FA),951,1546,1299,1406,838,867,1156,711,563,1802,1328,1343,13810
+2007,Pernambuco,Haemophilus influenzae tipo b (Hib),24,22,18,16,30,19,13,21,5,0,0,0,168
+2007,Pernambuco,Hepatite A (HA),2,21,15,10,0,21,16,12,2,2,0,0,101
+2007,Pernambuco,Hepatite B (HB),56555,50911,55971,52792,55670,58920,56054,65599,56870,53540,50611,48192,661685
+2007,Pernambuco,Influenza (INF),2311,602,0,4409,11211,10529,7491,3434,1581,1381,1072,700,44721
+2007,Pernambuco,Influenza (Campanha) (INF),0,0,0,690542,0,0,0,0,0,0,0,0,690542
+2007,Pernambuco,Influenza (Gestantes) (INF),0,0,0,0,0,0,0,0,0,1,0,0,1
+2007,Pernambuco,Raiva - Cultivo Celular/Diplóide (RC),1,0,0,0,0,1,0,0,2,0,0,0,4
+2007,Pernambuco,Raiva - Cultivo Celular/Vero (RV),6830,6226,6121,5996,6381,5946,7828,7461,7573,7599,7563,6110,81634
+2007,Pernambuco,Varicela,597,558,379,1631,1451,2765,3545,300,110,265,312,234,12147
+2007,Pernambuco,Dupla Adulto (dT),59407,57616,61069,66324,71042,61032,72292,72600,62563,56464,57458,54650,752517
+2007,Pernambuco,Dupla Infantil (DT),0,0,0,0,0,0,6,0,1,0,0,0,7
+2007,Pernambuco,Dupla Viral (rotina) (SR),268,7365,8389,1105,938,1095,430,18505,12570,960,510,423,52558
+2007,Pernambuco,Dupla Viral (mulheres idade fértil) (SR),773,6033,1707,1120,890,1200,1051,32392,20037,609,861,475,67148
+2007,Pernambuco,Poliomielite inativada (VIP),1,14,8,8,12,7,10,7,2,0,0,29,98
+2007,Pernambuco,Meningocócica Conjugada - C (MncC),51,39,18,11,25,0,33,25,5,0,0,0,207
+2007,Pernambuco,Oral Poliomielite (VOP),56915,47878,53784,49167,51646,81195,49045,81772,50452,50897,51581,46929,671261
+2007,Pernambuco,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,850572,0,0,0,0,0,0,850572
+2007,Pernambuco,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,865571,0,0,0,0,865571
+2007,Pernambuco,Oral de Rotavírus Humano (VORH),22093,18831,21285,19364,20540,21799,22314,25947,20778,22790,22609,20127,258477
+2007,Pernambuco,Pneumocócica Conjugada 7 Valente (Pnc7),1,0,0,0,3,0,0,0,0,1,0,0,5
+2007,Pernambuco,Pneumocócica Polissacarídica 23 Valente (Pn23),139,139,159,1767,1389,1015,693,723,155,294,399,312,7184
+2007,Pernambuco,Tetravalente (DTP/Hib) (TETRA),41838,35317,40239,36291,38288,41095,37043,46049,34825,38692,39544,35048,464269
+2007,Pernambuco,Tríplice Acelular (DTPa),19,19,19,14,14,37,14,35,9,3,1,24,208
+2007,Pernambuco,Tríplice Bacteriana (DTP),60116,19833,21107,20061,21373,49755,22396,38177,23918,19066,19734,17787,333323
+2007,Pernambuco,Tríplice Viral (SCR),408777,47214,28052,23902,23277,36063,22637,73034,48269,29874,25368,21152,787619
+2007,Pernambuco,Imunoglobulina humana anti-Hepatite B (IGHAHB),17,9,13,24,21,28,11,10,2,0,0,0,135
+2007,Pernambuco,Imunoglobulina humana anti-Rábica (IGHR),1,0,1,0,1,3,4,7,48,0,0,47,112
+2007,Pernambuco,Imunoglobulina humana anti-Tetânica (IGHAT),1,4,0,5,1,0,30,21,20,0,0,6,88
+2007,Pernambuco,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,18,8,2,1,11,1,10,2,0,0,0,0,53
+2007,Pernambuco,Soro anti-Aracnídico (AC),0,0,0,0,0,0,2,0,0,0,0,0,2
+2007,Pernambuco,Soro anti-Botrópico (BO),155,129,266,91,195,164,172,43,104,48,34,79,1480
+2007,Pernambuco,Soro anti-Botrópico-Crotálico (BC),0,4,60,35,79,68,90,36,35,72,28,20,527
+2007,Pernambuco,Soro anti-Botrópico-Laquético (BL),58,0,0,37,10,5,0,27,9,24,10,20,200
+2007,Pernambuco,Soro anti-Botulínico (BTU),0,0,1,0,0,0,0,0,0,0,0,0,1
+2007,Pernambuco,Soro anti-Crotálico (CR),72,25,24,88,43,55,81,0,64,5,10,74,541
+2007,Pernambuco,Soro anti-Diftérico (SAD),0,3,0,55,0,0,1,12,0,0,0,20,91
+2007,Pernambuco,Soro anti-Elapídico (LP),0,2,46,0,1,0,25,7,27,1,0,27,136
+2007,Pernambuco,Soro anti-Escorpiônico (ES),3,12,15,7,13,13,39,3,22,0,11,0,138
+2007,Pernambuco,Soro anti-Rábico (RB),357,238,326,288,288,349,337,425,215,260,247,431,3761
+2007,Pernambuco,Soro anti-Tetânico (SAT),377,356,382,366,413,402,484,166,357,211,330,310,4154

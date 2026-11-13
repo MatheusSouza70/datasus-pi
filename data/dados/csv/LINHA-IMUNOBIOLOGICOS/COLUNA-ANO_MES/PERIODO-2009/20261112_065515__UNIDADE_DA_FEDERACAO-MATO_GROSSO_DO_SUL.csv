@@ -1,0 +1,49 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2009/Jan,2009/Fev,2009/Mar,2009/Abr,2009/Mai,2009/Jun,2009/Jul,2009/Ago,2009/Set,2009/Out,2009/Nov,2009/Dez,Total
+2009,Mato Grosso do Sul,Total,113427,92079,112963,311878,168367,373798,114543,104958,332099,97214,102290,77925,2001541
+2009,Mato Grosso do Sul,BCG (BCG),4044,3562,4067,3965,3684,3631,3456,3307,3463,3201,3436,2796,42612
+2009,Mato Grosso do Sul,Febre Amarela (FA),9924,8297,9885,11112,12403,12913,8864,8114,9922,8221,8037,6452,114144
+2009,Mato Grosso do Sul,Febre Tifóide (FT),19,0,0,0,0,0,0,0,10,3,4,5,41
+2009,Mato Grosso do Sul,Haemophilus influenzae tipo b (Hib),59,25,19,17,24,26,61,24,99,96,88,63,601
+2009,Mato Grosso do Sul,Hepatite A (HA),123,103,71,130,100,184,191,122,120,117,157,148,1566
+2009,Mato Grosso do Sul,Hepatite B (HB),18262,15643,20224,26146,28682,27236,18946,16946,19079,18529,20925,13743,244361
+2009,Mato Grosso do Sul,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,1,0,1
+2009,Mato Grosso do Sul,Influenza (INF),1130,2123,1038,7435,39417,13167,8569,5712,3230,1759,948,790,85318
+2009,Mato Grosso do Sul,Influenza (Campanha) (INF),0,0,0,185684,0,0,0,0,0,0,0,0,185684
+2009,Mato Grosso do Sul,Influenza (Gestantes) (INF),2,2,0,0,101,2,20,2,2,3,2,0,136
+2009,Mato Grosso do Sul,Meningococo A/C (MnAC),3,2,0,13,16,312,3,3,0,1,5,2,360
+2009,Mato Grosso do Sul,Raiva - Cultivo Celular/Vero (RV),1548,1254,1311,1411,1279,1327,1312,1118,1326,1138,1083,1232,15339
+2009,Mato Grosso do Sul,Varicela,174,287,296,666,1871,851,535,539,643,531,466,341,7200
+2009,Mato Grosso do Sul,Dupla Adulto (dT),17478,14838,17640,20342,22525,22425,16750,15095,17139,14114,14552,11059,203957
+2009,Mato Grosso do Sul,Dupla Infantil (DT),3,0,0,0,56,2,0,1,0,2,1,0,65
+2009,Mato Grosso do Sul,Dupla Viral (rotina) (SR),22,6,36,0,29,6,2,19,20,1,12,15,168
+2009,Mato Grosso do Sul,Dupla Viral (mulheres idade fértil) (SR),571,677,990,566,641,417,363,384,336,226,210,238,5619
+2009,Mato Grosso do Sul,Dupla Viral (homens) (SR),213,223,313,299,171,534,104,464,219,118,130,39,2827
+2009,Mato Grosso do Sul,Hexavalente (HX),45,25,36,28,22,0,37,0,0,1,3,67,264
+2009,Mato Grosso do Sul,Poliomielite inativada (VIP),26,77,72,107,21,24,10,36,43,38,12,9,475
+2009,Mato Grosso do Sul,Meningocócica Conjugada - C (MncC),290,186,113,333,323,355,311,266,273,202,322,414,3388
+2009,Mato Grosso do Sul,Oral Poliomielite (VOP),16383,11410,15353,13562,13936,18083,14552,14181,15062,12681,13852,10717,169772
+2009,Mato Grosso do Sul,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,213902,0,0,0,0,0,0,213902
+2009,Mato Grosso do Sul,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,0,210889,0,0,0,210889
+2009,Mato Grosso do Sul,Oral de Rotavírus Humano (VORH),7664,5255,6929,6425,6560,7139,6512,6809,6596,5731,6515,4956,77091
+2009,Mato Grosso do Sul,Pentavalente (DTP+HB+Hib) (PENTA),65,59,64,93,75,77,102,15,10,64,71,15,710
+2009,Mato Grosso do Sul,Pneumocócica 10valente,0,0,0,0,0,0,0,0,0,0,0,1,1
+2009,Mato Grosso do Sul,Pneumocócica Conjugada 7 Valente (Pnc7),321,300,244,345,412,399,314,300,354,226,381,429,4025
+2009,Mato Grosso do Sul,Pneumocócica Polissacarídica 23 Valente (Pn23),512,406,411,1156,2607,1130,842,1102,1098,794,646,981,11685
+2009,Mato Grosso do Sul,Tetravalente (DTP/Hib) (TETRA),12886,8738,11653,10231,10594,11456,10070,10737,11276,9823,10658,8154,126276
+2009,Mato Grosso do Sul,Tríplice Acelular (DTPa),98,28,88,106,83,55,72,112,82,54,36,46,860
+2009,Mato Grosso do Sul,Tríplice Bacteriana (DTP),5347,4949,5777,5573,5434,13922,6607,5466,10510,5352,5221,3938,78096
+2009,Mato Grosso do Sul,Tríplice Viral (SCR),7092,7135,8101,8523,9866,16426,8896,6822,12707,7254,6790,5343,104955
+2009,Mato Grosso do Sul,Imunoglobulina humana anti-Hepatite B (IGHAHB),26,21,28,39,46,48,33,30,23,49,41,19,403
+2009,Mato Grosso do Sul,Imunoglobulina humana anti-Rábica (IGHR),60,38,34,55,5,10,46,0,7,2,5,4,266
+2009,Mato Grosso do Sul,Imunoglobulina humana anti-Tetânica (IGHAT),7,13,11,10,13,3,13,17,4,11,7,1,110
+2009,Mato Grosso do Sul,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,5,0,0,0,0,0,2,0,0,0,5,0,12
+2009,Mato Grosso do Sul,Soro anti-Aracnídico (AC),4,3,16,11,2,0,3,2,0,3,7,0,51
+2009,Mato Grosso do Sul,Soro anti-Botrópico (BO),196,262,238,293,122,83,56,101,124,204,212,185,2076
+2009,Mato Grosso do Sul,Soro anti-Botrópico-Crotálico (BC),45,4,14,16,7,0,0,1,23,16,10,0,136
+2009,Mato Grosso do Sul,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,0,0,0,0,0,0,8,8
+2009,Mato Grosso do Sul,Soro anti-Crotálico (CR),62,38,9,10,23,5,12,32,3,42,58,10,304
+2009,Mato Grosso do Sul,Soro anti-Elapídico (LP),0,0,0,4,0,0,2,1,0,10,0,0,17
+2009,Mato Grosso do Sul,Soro anti-Escorpiônico (ES),7,3,8,2,2,9,15,1,14,7,28,5,101
+2009,Mato Grosso do Sul,Soro anti-Rábico (RB),128,105,56,65,69,60,89,64,60,61,82,59,898
+2009,Mato Grosso do Sul,Soro anti-Tetânico (SAT),65,73,42,75,60,54,22,33,50,43,51,16,584
+2009,Mato Grosso do Sul,Ignorado,8518,5909,7776,7030,7086,7525,6749,6980,7283,6486,7220,5625,84187

@@ -1,0 +1,48 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Roraima,Total,43118,45397,107079,96022,72922,52105,61893,59952,39823,65675,63046,56998,764030
+2018,Roraima,BCG (BCG),1290,1049,1263,1237,1203,1267,1261,1304,1306,1474,1303,1367,15324
+2018,Roraima,BCG - Hanseníase (BCG),30,7,5,0,0,0,0,1,0,0,0,10,53
+2018,Roraima,Febre Amarela (FA),3206,3576,7040,6285,4476,3366,4195,3621,3171,10496,10584,10844,70860
+2018,Roraima,Haemophilus influenzae tipo b (Hib),2,5,6,5,2,8,4,14,4,5,7,9,71
+2018,Roraima,Hepatite A (HA),1013,1078,1159,902,922,698,1007,1069,763,975,1026,956,11568
+2018,Roraima,Hepatite B (HB),5348,5042,8674,9922,8754,6922,6319,6336,5346,5360,4535,4672,77230
+2018,Roraima,Hepatite B não soroconversão,0,0,105,195,611,0,122,153,143,24,139,137,1629
+2018,Roraima,Influenza (INF),750,1071,115,4759,3239,1975,2573,2162,904,584,553,668,19353
+2018,Roraima,Meningococo A/C (MnAC),0,2,0,0,0,0,0,0,0,0,0,0,2
+2018,Roraima,Raiva - Cultivo Celular/Vero (RV),250,261,262,105,262,185,246,171,71,100,31,36,1980
+2018,Roraima,Raiva - Cultivo Celular/Embrionário (RG),15,30,18,18,0,5,0,0,7,2,1,0,96
+2018,Roraima,Varicela,677,489,1584,1043,796,451,697,598,401,712,910,578,8936
+2018,Roraima,Dupla Adulto (dT),3435,5453,7943,10393,8966,5061,5832,5689,4807,10341,9885,7369,85174
+2018,Roraima,Dupla Infantil (DT),1,0,0,0,0,0,0,0,0,0,0,0,1
+2018,Roraima,Dupla Viral (rotina) (SR),0,8,119,0,0,0,0,0,0,0,0,0,127
+2018,Roraima,Hexavalente (HX),10,0,0,0,0,0,1,0,0,0,0,0,11
+2018,Roraima,Poliomielite inativada (VIP),2195,1967,2380,2297,2260,2003,2318,2487,2108,3060,2391,2335,27801
+2018,Roraima,Meningocócica Conjugada - C (MncC),3328,2731,4664,5841,4338,3120,3902,4095,2835,3695,3430,3270,45249
+2018,Roraima,Oral Poliomielite (VOP),1895,1901,2254,1818,1869,1564,2055,5022,1360,1973,2117,2002,25830
+2018,Roraima,Oral de Rotavírus Humano (VORH),1893,1725,1747,1738,2020,1644,1926,1766,1508,2112,1850,1753,21682
+2018,Roraima,Pentavalente (DTP+HB+Hib) (PENTA),3157,2668,2979,2842,3314,2704,3216,2942,2361,3574,2996,2994,35747
+2018,Roraima,Pneumocócica 10valente,3017,1913,3164,3000,3281,2678,3179,3091,2392,3435,3028,2874,35052
+2018,Roraima,Pneumocócica Polissacarídica 23 Valente (Pn23),165,76,187,191,216,143,160,191,34,91,219,150,1823
+2018,Roraima,Tríplice Acelular (DTPa),10,61,0,21,12,7,15,9,11,41,8,10,205
+2018,Roraima,Tríplice Bacteriana (DTP),1891,1815,2322,1776,1675,1282,1666,1896,1283,1767,2029,1996,21398
+2018,Roraima,Tríplice Viral (SCR),4129,7349,52098,35136,18056,11808,16398,11716,6672,12400,11989,9590,197341
+2018,Roraima,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,0,0,0,1,0,0,3,1,1,6
+2018,Roraima,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,2,0,0,0,2
+2018,Roraima,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,8,7,10,0,3,1,64,21,9,1,124
+2018,Roraima,Soro anti-Aracnídico (AC),13,3,0,0,5,3,5,11,0,0,15,3,58
+2018,Roraima,Soro anti-Botrópico (BO),45,53,37,0,156,122,18,15,0,32,0,0,478
+2018,Roraima,Soro anti-Botrópico-Crotálico (BC),10,10,58,0,45,36,0,2,10,5,0,10,186
+2018,Roraima,Soro anti-Botrópico-Laquético (BL),20,6,10,0,85,10,0,0,0,0,0,0,131
+2018,Roraima,Soro anti-Crotálico (CR),44,5,38,0,64,42,12,13,0,0,12,0,230
+2018,Roraima,Soro anti-Diftérico (SAD),0,0,0,0,20,0,0,0,0,0,0,0,20
+2018,Roraima,Soro anti-Elapídico (LP),10,5,2,0,0,36,0,0,0,0,0,0,53
+2018,Roraima,Soro anti-Escorpiônico (ES),0,12,0,0,5,10,0,2,0,0,0,0,29
+2018,Roraima,Soro anti-Rábico (RB),21,37,13,0,49,71,9,3,21,1,6,5,236
+2018,Roraima,Soro anti-Tetânico (SAT),3,0,10,0,62,20,0,0,0,0,0,0,95
+2018,Roraima,Esq.Seq. VIP/VOP,1176,1119,872,725,1411,1135,851,2018,263,396,898,667,11531
+2018,Roraima,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1041,1078,997,678,797,704,906,847,490,801,1207,1010,10556
+2018,Roraima,HPV Quadrivalente - Feminino,1426,1344,2097,2328,1848,1481,1418,941,501,839,653,540,15416
+2018,Roraima,HPV Quadrivalente - Masculino,1021,897,1947,2113,1336,934,918,943,448,613,468,496,12134
+2018,Roraima,"HEPATITE A, B RECOMBINANTE",0,8,0,0,0,0,7,0,0,0,0,0,15
+2018,Roraima,Meningocócica ACWY135,0,0,0,0,0,0,0,1,0,0,0,0,1
+2018,Roraima,dTpa,581,543,902,647,757,610,653,822,537,743,746,645,8186

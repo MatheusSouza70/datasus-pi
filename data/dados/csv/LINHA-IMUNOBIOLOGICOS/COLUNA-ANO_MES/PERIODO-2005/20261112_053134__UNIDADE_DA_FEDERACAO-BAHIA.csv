@@ -1,0 +1,47 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,Bahia,Total,450278,484487,509314,1456886,652013,2253423,604604,2292323,1021512,627121,571902,731793,11655656
+2005,Bahia,BCG (BCG),22025,24291,25766,27577,27650,29260,26152,26548,25340,23601,22867,25749,306826
+2005,Bahia,Febre Amarela (FA),30909,34075,37545,40109,79815,57782,36197,68791,89386,48284,42815,62231,627939
+2005,Bahia,Haemophilus influenzae tipo b (Hib),299,175,17,6,46,119,50,32,16,68,56,51,935
+2005,Bahia,Hepatite A (HA),8,3,29,14,118,63,7,13,11,56,43,33,398
+2005,Bahia,Hepatite B (HB),84951,89969,96550,96357,100730,124432,98918,146066,200758,135694,115679,141897,1432001
+2005,Bahia,Influenza (INF),1219,1104,40,3954,14197,19919,7446,5859,4040,2987,2517,6380,69662
+2005,Bahia,Influenza (Campanha) (INF),0,0,0,935563,0,0,0,0,0,0,0,0,935563
+2005,Bahia,Meningococo A/C (MnAC),0,0,15,10,8,11,7,18,11,8,0,0,88
+2005,Bahia,Meningococo B/C (MnBC),30,0,34,0,11,6,2,10,3,19,0,0,115
+2005,Bahia,Raiva Humana,10,0,0,11,0,4,0,0,0,0,0,0,25
+2005,Bahia,Raiva - Cultivo Celular/Diplóide (RC),0,0,0,0,0,0,0,8,0,0,13,2,23
+2005,Bahia,Raiva - Cultivo Celular/Vero (RV),7850,7885,7843,8705,8092,9747,8233,8842,9227,10622,9452,9139,105637
+2005,Bahia,Varicela,89,110,48,2,8,12,7,43,224,62,486,160,1251
+2005,Bahia,Dupla Adulto (dT),74138,81712,85628,92132,169823,111216,91656,128306,166385,116949,104980,135322,1358247
+2005,Bahia,Dupla Infantil (DT),7,2,2,0,0,7,2,5,3,3,1,1,33
+2005,Bahia,Dupla Viral (rotina) (SR),121,82,16,181,82,380,71,456,1170,123,228,268,3178
+2005,Bahia,Dupla Viral (mulheres idade fértil) (SR),176,258,75,95,42,56,124,316,363,349,65,188,2107
+2005,Bahia,Poliomielite inativada (VIP),16,5,6,11,54,416,4,10,48,20,8,13,611
+2005,Bahia,Meningocócica Conjugada - C (MncC),5,1,0,2,1,2,37,5,6,5,4,62,130
+2005,Bahia,Oral Poliomielite (VOP),80176,86225,90081,88760,88053,182192,151694,141119,173466,91329,91099,118103,1382297
+2005,Bahia,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,1443221,0,0,0,0,0,0,1443221
+2005,Bahia,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,1472061,0,0,0,0,1472061
+2005,Bahia,Pentavalente (DTP+HB+Hib) (PENTA),0,0,0,8,0,0,0,0,0,0,0,0,8
+2005,Bahia,Pneumocócica Conjugada 7 Valente (Pnc7),12,1,10,2,12,10,8,9,15,13,69,83,244
+2005,Bahia,Pneumocócica Polissacarídica 23 Valente (Pn23),617,243,12,12,780,329,252,304,170,216,281,198,3414
+2005,Bahia,Tetravalente (DTP/Hib) (TETRA),59383,62608,63293,62092,60782,79128,60252,74921,70272,63263,64702,73921,794617
+2005,Bahia,Tríplice Acelular (DTPa),13,5,8,2,9,3,13,17,22,17,47,15,171
+2005,Bahia,Tríplice Bacteriana (DTP),22185,25995,28982,27795,29076,87007,43372,53185,63534,25760,27582,44914,479387
+2005,Bahia,Tríplice Viral (SCR),27080,29067,31665,32318,32800,56853,41013,117941,173240,67391,47278,64697,721343
+2005,Bahia,Imunoglobulina humana anti-Hepatite B (IGHAHB),36,0,31,0,8,6,4,1,1,21,14,10,132
+2005,Bahia,Imunoglobulina humana anti-Rábica (IGHR),32,14,29,30,43,10,82,0,0,21,2,21,284
+2005,Bahia,Imunoglobulina humana anti-Tetânica (IGHAT),23,8,16,17,3,2,0,0,0,6,0,1,76
+2005,Bahia,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,0,1,0,1,0,0,13,17,0,33
+2005,Bahia,Soro anti-Aracnídico (AC),0,0,1,0,0,2,0,3,0,0,4,0,10
+2005,Bahia,Soro anti-Botrópico (BO),40,45,74,136,64,31,75,35,79,88,41,42,750
+2005,Bahia,Soro anti-Botrópico-Crotálico (BC),0,20,0,2,7,0,5,0,2,0,1,0,37
+2005,Bahia,Soro anti-Botrópico-Laquético (BL),0,0,1,0,0,0,1,0,0,0,5,0,7
+2005,Bahia,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,0,1,0,0,1
+2005,Bahia,Soro anti-Crotálico (CR),9,7,0,0,1,1,0,20,6,0,1,4,49
+2005,Bahia,Soro anti-Diftérico (SAD),1,4,0,0,1,10,0,0,0,22,0,5,43
+2005,Bahia,Soro anti-Elapídico (LP),5,0,0,0,0,0,0,0,6,0,0,0,11
+2005,Bahia,Soro anti-Escorpiônico (ES),45,50,31,48,58,35,49,32,41,50,48,16,503
+2005,Bahia,Soro anti-Rábico (RB),134,149,123,139,99,144,134,190,170,178,203,118,1781
+2005,Bahia,Soro anti-Tetânico (SAT),80,68,70,41,37,47,62,91,29,70,80,48,723
+2005,Bahia,Ignorado,38553,40306,41273,40755,39502,50960,38674,47066,43468,39812,41214,48101,509684

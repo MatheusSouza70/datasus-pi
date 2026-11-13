@@ -1,0 +1,47 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Rondônia,Total,59517,56483,68353,66301,85457,84605,74274,92484,76955,78127,73200,66655,882411
+2022,Rondônia,BCG (BCG),1665,1872,2212,2191,3216,3368,2663,2326,2159,1988,2211,2168,28039
+2022,Rondônia,BCG - Hanseníase (BCG),0,2,5,12,5,10,9,7,8,5,2,6,71
+2022,Rondônia,Febre Amarela (FA),5360,4983,5619,4812,6321,7239,6909,9357,7462,7235,7185,6978,79460
+2022,Rondônia,Haemophilus influenzae tipo b (Hib),2,8,8,27,27,35,12,8,33,33,43,41,277
+2022,Rondônia,Hepatite A (HA),1564,1421,1798,1628,2007,1758,1837,2600,2127,2152,2057,1795,22744
+2022,Rondônia,Hepatite B (HB),3076,3154,3664,4200,5540,5343,4512,4478,3842,3831,4138,3673,49451
+2022,Rondônia,Hepatite B não soroconversão,14,15,9,19,18,13,26,13,4,7,13,18,169
+2022,Rondônia,Influenza (INF),13,6,1,164,205,166,157,74,51,39,77,47,1000
+2022,Rondônia,Raiva - Cultivo Celular/Vero (RV),131,153,149,159,163,123,109,157,104,100,118,104,1570
+2022,Rondônia,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,1,1,1,0,5,1,1,4,1,15
+2022,Rondônia,Varicela,2988,2596,3199,2991,2819,3068,3622,5072,4317,4225,3398,1956,40251
+2022,Rondônia,Dupla Adulto (dT),4035,3637,3973,5172,6960,7356,5722,5743,4668,4758,4620,3681,60325
+2022,Rondônia,Dupla Infantil (DT),0,0,0,0,0,0,0,1,0,1,0,0,2
+2022,Rondônia,Hexavalente (HX),75,71,85,45,41,54,67,77,71,112,82,70,850
+2022,Rondônia,Poliomielite inativada (VIP),5003,5072,6171,4956,6764,6805,5915,6992,5870,6353,5753,5175,70829
+2022,Rondônia,Meningocócica Conjugada - C (MncC),4905,4931,6154,5386,6559,6043,5925,7001,6094,6251,5885,5172,70306
+2022,Rondônia,Oral Poliomielite (VOP),2954,2591,3330,3199,3934,3662,3420,6012,4689,4268,3700,3176,44935
+2022,Rondônia,Oral de Rotavírus Humano (VORH),3247,3119,3998,3402,3725,3992,3570,4191,3558,3830,3508,3140,43280
+2022,Rondônia,Pentavalente (DTP+HB+Hib) (PENTA),5031,5115,6209,5317,7096,6983,5905,6983,5842,6365,5741,5197,71784
+2022,Rondônia,Pneumocócica 10valente,4823,4912,5977,5339,6292,6160,5490,6824,5717,6000,5595,4941,68070
+2022,Rondônia,Pneumocócica Polissacarídica 23 Valente (Pn23),244,309,322,367,617,585,408,380,311,321,272,247,4383
+2022,Rondônia,Pneumocócica 13 valente,89,76,89,46,27,49,104,71,67,69,63,78,828
+2022,Rondônia,Tríplice Acelular (DTPa),14,4,33,6,5,11,17,18,10,17,14,7,156
+2022,Rondônia,Tríplice Bacteriana (DTP),3448,2935,3494,3230,4152,3955,3282,5686,4608,4460,4019,3959,47228
+2022,Rondônia,Tríplice Viral (SCR),4352,4071,5132,7359,9850,8907,6703,7932,6292,6396,5864,3856,76714
+2022,Rondônia,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,2,8,3,3,5,10,3,8,4,2,5,53
+2022,Rondônia,Imunoglobulina humana anti-Rábica (IGHR),5,0,19,17,20,7,34,8,0,0,23,6,139
+2022,Rondônia,Imunoglobulina humana anti-Tetânica (IGHAT),2,0,1,1,1,0,0,0,0,1,0,1,7
+2022,Rondônia,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,0,1,1,0,0,0,0,0,0,3
+2022,Rondônia,Soro anti-Aracnídico (AC),7,2,29,25,17,28,0,2,4,14,2,4,134
+2022,Rondônia,Soro anti-Botrópico (BO),7,22,8,38,18,30,13,0,4,9,0,32,181
+2022,Rondônia,Soro anti-Elapídico (LP),0,0,0,0,0,0,0,0,10,0,0,0,10
+2022,Rondônia,Soro anti-Escorpiônico (ES),0,0,0,2,0,0,1,0,0,0,0,0,3
+2022,Rondônia,Soro anti-Lonomia (LN),0,0,5,0,0,0,0,0,0,0,0,5,10
+2022,Rondônia,Soro anti-Rábico (RB),24,10,16,4,9,13,3,5,4,15,6,5,114
+2022,Rondônia,Soro anti-Tetânico (SAT),0,1,3,1,0,0,0,0,0,0,0,2,7
+2022,Rondônia,"Tetraviral (sarampo, rubéola, caxumbae varicela)",53,38,73,55,173,139,113,101,87,91,646,1841,3410
+2022,Rondônia,HPV Quadrivalente - Feminino,1394,911,1151,1156,2080,2103,1711,2329,1867,1933,1634,1901,20170
+2022,Rondônia,HPV Quadrivalente - Masculino,979,632,761,848,1478,1626,1248,1817,1971,2196,1823,2638,18017
+2022,Rondônia,dT/dTpa Gestante,1441,1556,1890,1626,1893,1683,1601,2008,1724,1637,1680,1543,20282
+2022,Rondônia,Rotavírus pentavalente,49,31,52,24,13,18,48,38,32,28,31,44,408
+2022,Rondônia,Meningocócica ACWY135,1082,644,793,866,1541,1577,1382,2054,1521,1638,1252,1493,15843
+2022,Rondônia,HPV,0,0,0,0,2,2,0,14,0,0,0,0,18
+2022,Rondônia,dTpa,1377,1526,1848,1579,1843,1612,1560,2004,1708,1666,1664,1577,19964
+2022,Rondônia,Meningocócica  B,63,55,65,28,21,75,166,93,110,78,75,72,901

@@ -1,0 +1,39 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2006/Jan,2006/Fev,2006/Mar,2006/Abr,2006/Mai,2006/Jun,2006/Jul,2006/Ago,2006/Set,2006/Out,2006/Nov,2006/Dez,Total
+2006,Pernambuco,Total,352272,287894,304877,988444,314839,1192756,288990,1203078,295703,283716,284906,264868,6062343
+2006,Pernambuco,BCG (BCG),24636,22800,24379,23352,23873,20319,15393,16468,15347,14942,15248,13695,230452
+2006,Pernambuco,Febre Amarela (FA),1387,660,752,1350,1271,2059,2074,1547,232,618,602,454,13006
+2006,Pernambuco,Haemophilus influenzae tipo b (Hib),0,0,2,0,1,2,0,1,1,0,2,0,9
+2006,Pernambuco,Hepatite A (HA),0,0,0,0,0,1,0,0,0,0,0,0,1
+2006,Pernambuco,Hepatite B (HB),61257,56320,59020,54802,57950,59732,55414,59826,52845,53238,55380,47760,673544
+2006,Pernambuco,Influenza (INF),832,0,0,2078,5807,4417,2411,3406,2372,1410,1266,1603,25602
+2006,Pernambuco,Influenza (Campanha) (INF),0,0,0,685957,0,0,0,0,0,0,0,0,685957
+2006,Pernambuco,Influenza (Gestantes) (INF),0,0,0,0,0,0,0,0,0,2,0,0,2
+2006,Pernambuco,Raiva - Cultivo Celular/Vero (RV),6637,6227,6282,6065,6093,5751,5808,6819,7275,7020,6513,6579,77069
+2006,Pernambuco,Varicela,0,11,108,219,106,28,7,206,20,1,157,48,911
+2006,Pernambuco,Dupla Adulto (dT),110227,67936,66348,73671,77174,56430,60919,62050,56888,55702,54134,46439,787918
+2006,Pernambuco,Poliomielite inativada (VIP),0,0,0,0,0,0,0,0,0,91,0,0,91
+2006,Pernambuco,Meningocócica Conjugada - C (MncC),0,0,0,0,0,0,0,0,0,0,1,0,1
+2006,Pernambuco,Oral Poliomielite (VOP),58014,51176,56461,49920,50451,80122,50713,82072,55082,52144,51492,46949,684596
+2006,Pernambuco,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,824870,0,0,0,0,0,0,824870
+2006,Pernambuco,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,836861,0,0,0,0,836861
+2006,Pernambuco,Oral de Rotavírus Humano (VORH),0,3,6678,8900,12916,17280,18475,21227,21044,20841,20858,18543,166765
+2006,Pernambuco,Pentavalente (DTP+HB+Hib) (PENTA),0,0,1,0,0,0,1,0,0,0,0,0,2
+2006,Pernambuco,Pneumocócica Conjugada 7 Valente (Pnc7),0,0,0,3,3,49,9,7,27,0,0,0,98
+2006,Pernambuco,Pneumocócica Polissacarídica 23 Valente (Pn23),14,794,235,4090,1159,1184,203,917,796,1632,996,124,12144
+2006,Pernambuco,Tetravalente (DTP/Hib) (TETRA),43342,37546,42183,37423,37175,41791,37502,46354,36545,39523,38982,35754,474120
+2006,Pernambuco,Tríplice Acelular (DTPa),3,0,11,1,4,11,1,4,1,29,5,0,70
+2006,Pernambuco,Tríplice Bacteriana (DTP),21414,21403,20920,19408,20077,49124,20418,37391,26262,17403,19050,18442,291312
+2006,Pernambuco,Tríplice Viral (SCR),23785,22439,21121,20590,20161,29155,19140,27481,20506,18809,19845,27841,270873
+2006,Pernambuco,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,42,0,0,0,11,67,120
+2006,Pernambuco,Imunoglobulina humana anti-Tetânica (IGHAT),0,63,42,0,0,0,0,0,0,33,4,69,211
+2006,Pernambuco,Soro anti-Aracnídico (AC),0,0,0,1,0,0,0,0,0,0,0,0,1
+2006,Pernambuco,Soro anti-Botrópico (BO),48,14,47,82,171,45,95,56,105,38,64,43,808
+2006,Pernambuco,Soro anti-Botrópico-Crotálico (BC),0,47,0,62,19,10,16,35,0,5,0,6,200
+2006,Pernambuco,Soro anti-Botrópico-Laquético (BL),0,0,4,0,0,0,0,0,6,0,0,0,10
+2006,Pernambuco,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,0,0,12,0,12
+2006,Pernambuco,Soro anti-Crotálico (CR),4,4,0,37,31,2,2,0,6,3,13,4,106
+2006,Pernambuco,Soro anti-Diftérico (SAD),5,0,0,0,0,0,0,0,0,0,0,0,5
+2006,Pernambuco,Soro anti-Elapídico (LP),15,0,0,1,32,15,0,0,0,0,0,0,63
+2006,Pernambuco,Soro anti-Escorpiônico (ES),3,10,4,15,0,2,15,7,2,0,5,0,63
+2006,Pernambuco,Soro anti-Rábico (RB),202,322,144,209,232,199,199,226,220,118,125,224,2420
+2006,Pernambuco,Soro anti-Tetânico (SAT),447,119,135,208,133,158,133,117,121,114,141,224,2050

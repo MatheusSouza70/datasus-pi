@@ -1,0 +1,52 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2015/Jan,2015/Fev,2015/Mar,2015/Abr,2015/Mai,2015/Jun,2015/Jul,2015/Ago,2015/Set,2015/Out,2015/Nov,2015/Dez,Total
+2015,Distrito Federal,Total,137367,143428,156474,145790,168156,152669,125253,175746,40263,28525,29138,22225,1325034
+2015,Distrito Federal,BCG (BCG),4084,3836,3854,4408,4590,4428,3543,3140,710,766,768,587,34714
+2015,Distrito Federal,BCG - Hanseníase (BCG),76,66,32,193,31,47,103,10,6,3,39,2,608
+2015,Distrito Federal,Febre Amarela (FA),9342,11791,12061,10254,18236,17164,11657,23714,2920,2036,2115,1597,122887
+2015,Distrito Federal,Febre Tifóide (FT),14,32,46,28,21,20,27,27,21,21,19,16,292
+2015,Distrito Federal,Haemophilus influenzae tipo b (Hib),2,4,4,0,0,0,0,147,9,24,16,47,253
+2015,Distrito Federal,Hepatite A (HA),4317,4431,4725,4187,4248,3995,3309,5070,1134,815,928,687,37846
+2015,Distrito Federal,Hepatite B (HB),20328,24130,25720,25647,27443,23963,20626,15576,8764,6511,4922,4151,207781
+2015,Distrito Federal,Hepatite B não soroconversão,278,235,404,909,397,502,644,301,79,139,134,55,4077
+2015,Distrito Federal,Influenza (INF),13,88,0,760,5480,2902,3040,685,3042,1557,283,238,18088
+2015,Distrito Federal,Influenza (Gestantes) (INF),1,0,0,5,61,70,417,107,26,26,29,10,752
+2015,Distrito Federal,Meningococo A/C (MnAC),11,5,5,7,3,0,0,5,0,0,13,17,66
+2015,Distrito Federal,Raiva - Cultivo Celular/Vero (RV),2259,2139,1490,2237,2251,2299,1997,1274,696,747,535,353,18277
+2015,Distrito Federal,Raiva - Cultivo Celular/Embrionário (RG),0,0,31,146,14,20,79,0,0,31,0,0,321
+2015,Distrito Federal,Varicela,506,353,372,350,323,377,797,1712,502,555,428,465,6740
+2015,Distrito Federal,Dupla Adulto (dT),13674,15865,16277,15664,17570,17590,13223,8434,3642,2859,2358,1415,128571
+2015,Distrito Federal,Dupla Infantil (DT),1,1,0,0,0,0,0,0,0,0,0,0,2
+2015,Distrito Federal,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,5,0,0,0,5
+2015,Distrito Federal,Hexavalente (HX),465,431,449,420,391,336,517,437,349,294,95,57,4241
+2015,Distrito Federal,Poliomielite inativada (VIP),328,455,805,75,28,25,29,3594,1,9,8,2,5359
+2015,Distrito Federal,Meningocócica Conjugada - C (MncC),10276,10057,11098,10305,10442,9986,8138,10952,2208,1329,2021,1581,88393
+2015,Distrito Federal,Oral Poliomielite (VOP),1087,1309,1648,924,1999,1140,964,22834,23,14,34,9,31985
+2015,Distrito Federal,Oral de Rotavírus Humano (VORH),7331,6834,8003,6944,6701,7069,6430,6118,1434,963,1365,961,60153
+2015,Distrito Federal,Pentavalente (DTP+HB+Hib) (PENTA),10201,9752,11564,9764,9981,10002,7721,10294,2063,1448,2155,1742,86687
+2015,Distrito Federal,Pneumocócica 10valente,14543,13845,15581,13568,13525,13579,10430,14558,2654,1670,2707,1808,118468
+2015,Distrito Federal,Pneumocócica Polissacarídica 23 Valente (Pn23),155,146,185,186,592,356,397,251,100,111,68,66,2613
+2015,Distrito Federal,Pneumocócica 13 valente,648,650,656,662,509,522,752,807,831,743,690,712,8182
+2015,Distrito Federal,Tríplice Acelular (DTPa),6055,6307,6120,6056,6853,6089,4896,2673,1299,901,1163,1040,49452
+2015,Distrito Federal,Tríplice Bacteriana (DTP),5689,5444,5854,4930,7941,5306,3870,15416,1078,498,766,463,57255
+2015,Distrito Federal,Tríplice Viral (SCR),6566,7141,7972,6322,6989,5938,6384,8804,1583,1348,1392,980,61419
+2015,Distrito Federal,Imunoglobulina humana anti-Hepatite B (IGHAHB),67,70,83,180,87,175,102,90,34,51,48,16,1003
+2015,Distrito Federal,Imunoglobulina humana anti-Rábica (IGHR),50,7,7,16,14,0,4,0,0,24,11,75,208
+2015,Distrito Federal,Imunoglobulina humana anti-Tetânica (IGHAT),74,47,54,65,25,38,31,1,0,0,1,0,336
+2015,Distrito Federal,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,8,4,9,5,9,12,22,7,13,36,2,1,128
+2015,Distrito Federal,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,0,5,0,1,6
+2015,Distrito Federal,Soro anti-Botrópico (BO),2,22,3,4,8,17,4,1,0,5,1,0,67
+2015,Distrito Federal,Soro anti-Botrópico-Crotálico (BC),0,0,13,13,0,0,0,0,0,0,0,0,26
+2015,Distrito Federal,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,3,0,0,0,0,0,0,3
+2015,Distrito Federal,Soro anti-Crotálico (CR),10,6,0,0,8,0,0,0,0,0,0,0,24
+2015,Distrito Federal,Soro anti-Escorpiônico (ES),0,7,0,6,4,2,2,2,1,0,0,1,25
+2015,Distrito Federal,Soro anti-Loxocélico (LX),0,0,0,0,0,0,0,0,0,1,0,0,1
+2015,Distrito Federal,Soro anti-Rábico (RB),27,63,44,99,99,27,27,105,48,17,75,7,638
+2015,Distrito Federal,Soro anti-Tetânico (SAT),0,0,0,1,0,0,0,0,2,0,0,0,3
+2015,Distrito Federal,Esq.Seq. VIP/VOP,13913,13208,14663,13651,15510,14151,11220,13942,3113,1805,2805,1950,119931
+2015,Distrito Federal,Penta inativada (DTPa/Hib/Vip),411,415,419,358,301,374,531,387,178,56,22,12,3464
+2015,Distrito Federal,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3374,3239,2840,3522,3817,3117,2290,3285,505,249,312,390,26940
+2015,Distrito Federal,HPV Quadrivalente - Feminino,631,539,2973,2566,1263,665,533,465,591,336,372,298,11232
+2015,Distrito Federal,HPV Quadrivalente - Masculino,8,32,14,13,78,35,7,56,29,22,31,22,347
+2015,Distrito Federal,"HEPATITE A, B RECOMBINANTE",51,59,42,44,45,50,51,78,89,61,63,45,678
+2015,Distrito Federal,Rotavírus pentavalente,347,361,354,296,269,278,439,387,481,439,344,346,4341
+2015,Distrito Federal,HPV,144,2,0,0,0,0,0,0,0,0,0,0,146

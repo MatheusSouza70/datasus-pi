@@ -1,0 +1,44 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2010/Jan,2010/Fev,2010/Mar,2010/Abr,2010/Mai,2010/Jun,2010/Jul,2010/Ago,2010/Set,2010/Out,2010/Nov,2010/Dez,Total
+2010,Alagoas,Total,117479,97894,119914,315424,122534,382464,130348,453807,111353,123561,143366,125821,2243965
+2010,Alagoas,BCG (BCG),4696,4329,4685,4808,5042,4382,5753,5320,4569,4514,4416,3961,56475
+2010,Alagoas,Febre Amarela (FA),926,770,354,513,712,549,551,682,649,505,630,522,7363
+2010,Alagoas,Haemophilus influenzae tipo b (Hib),10,0,0,0,0,0,0,0,0,0,0,0,10
+2010,Alagoas,Hepatite A (HA),0,0,0,0,0,0,1,2,0,0,0,0,3
+2010,Alagoas,Hepatite B (HB),23025,18545,22174,20673,24404,18610,24744,25239,20363,21209,23177,18342,260505
+2010,Alagoas,Influenza (INF),419,1059,353,0,198,33,4,59,11,208,0,0,2344
+2010,Alagoas,Influenza (Campanha) (INF),0,0,0,209591,0,0,0,0,0,0,0,0,209591
+2010,Alagoas,Influenza (Gestantes) (INF),0,0,5,4,0,0,0,0,0,0,9,0,18
+2010,Alagoas,Meningococo A/C (MnAC),0,0,0,0,0,0,0,1,0,0,0,0,1
+2010,Alagoas,Raiva - Cultivo Celular/Vero (RV),2262,1789,1861,1905,1743,1165,1941,2307,2084,2201,2526,2358,24142
+2010,Alagoas,Varicela,75,87,69,81,152,116,220,129,140,53,169,74,1365
+2010,Alagoas,Dupla Adulto (dT),20912,16471,22169,25228,29948,18802,23494,24549,19976,19344,20962,16860,258715
+2010,Alagoas,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,1,0,1
+2010,Alagoas,Dupla Viral (rotina) (SR),27,10,40,41,17,8,16,1,16,3,14,7,200
+2010,Alagoas,Dupla Viral (mulheres idade fértil) (SR),587,1057,778,80,7,32,28,6,10,13,0,0,2598
+2010,Alagoas,Dupla Viral (homens) (SR),173,433,508,10,4,0,0,0,0,2,0,0,1130
+2010,Alagoas,Poliomielite inativada (VIP),0,1,0,0,0,0,0,0,1,0,0,0,2
+2010,Alagoas,Meningocócica Conjugada - C (MncC),0,0,0,8,0,0,41,84,114,5061,12838,11913,30059
+2010,Alagoas,Oral Poliomielite (VOP),20428,16956,21131,16616,18422,17705,20093,22733,17133,18862,19184,17247,226510
+2010,Alagoas,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,280065,0,0,0,0,0,0,280065
+2010,Alagoas,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,304358,0,0,0,0,304358
+2010,Alagoas,Oral de Rotavírus Humano (VORH),8917,7316,8698,6723,7825,6931,8698,8635,7549,7425,8006,7597,94320
+2010,Alagoas,Pneumocócica 10valente,49,0,97,338,283,2192,10414,16327,7733,11694,15705,14670,79502
+2010,Alagoas,Pneumocócica Conjugada 7 Valente (Pnc7),6,2,4,21,0,34,82,36,2,4,0,0,191
+2010,Alagoas,Pneumocócica Polissacarídica 23 Valente (Pn23),49,111,174,48,138,129,171,75,44,62,103,27,1131
+2010,Alagoas,Tetravalente (DTP/Hib) (TETRA),15707,12724,15526,12101,13802,12032,15185,15723,13310,14557,14542,13219,168428
+2010,Alagoas,Tríplice Acelular (DTPa),18,5,5,2,0,0,2,45,0,3,6,0,86
+2010,Alagoas,Tríplice Bacteriana (DTP),8793,7236,9567,7597,9319,9551,8946,13150,7912,7358,8591,7549,105569
+2010,Alagoas,Tríplice Viral (SCR),9633,8177,10828,8399,9722,9525,9498,13569,8940,9721,12035,10737,120784
+2010,Alagoas,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,0,31,12,4,3,4,4,4,7,69
+2010,Alagoas,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,5,1,0,0,0,0,1,0,7
+2010,Alagoas,Imunoglobulina humana anti-Tetânica (IGHAT),0,4,9,20,7,4,17,6,5,4,0,14,90
+2010,Alagoas,Soro anti-Aracnídico (AC),0,5,5,1,8,0,0,0,0,11,0,0,30
+2010,Alagoas,Soro anti-Botrópico (BO),32,35,89,72,17,68,111,69,81,49,0,37,660
+2010,Alagoas,Soro anti-Botrópico-Crotálico (BC),20,6,5,0,40,11,0,0,26,26,0,0,134
+2010,Alagoas,Soro anti-Botrópico-Laquético (BL),31,18,18,0,0,21,0,10,20,24,0,0,142
+2010,Alagoas,Soro anti-Crotálico (CR),0,8,39,0,5,6,0,8,0,0,0,0,66
+2010,Alagoas,Soro anti-Diftérico (SAD),0,0,6,0,0,0,0,0,0,0,0,0,6
+2010,Alagoas,Soro anti-Elapídico (LP),94,0,30,0,10,9,0,0,15,25,0,15,198
+2010,Alagoas,Soro anti-Escorpiônico (ES),42,53,34,17,17,11,13,33,61,17,6,47,351
+2010,Alagoas,Soro anti-Rábico (RB),212,247,154,161,197,143,147,260,198,223,158,163,2263
+2010,Alagoas,Soro anti-Tetânico (SAT),336,440,499,366,459,317,174,388,387,379,283,455,4483

@@ -1,0 +1,43 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,Rio de Janeiro,Total,481630,447439,493680,1822879,591321,1979235,524458,1975128,509604,480800,461640,459020,10226834
+2005,Rio de Janeiro,BCG (BCG),38518,36773,41509,39560,43064,49978,45524,52161,42144,40083,38362,36921,504597
+2005,Rio de Janeiro,Febre Amarela (FA),4213,3307,5410,9603,16607,4583,4138,4190,5374,4124,5789,3305,70643
+2005,Rio de Janeiro,Febre Tifóide (FT),14,19,19,323,14,15,11,16,12,12,211,44,710
+2005,Rio de Janeiro,Haemophilus influenzae tipo b (Hib),96,131,160,120,357,78,112,123,231,513,344,433,2698
+2005,Rio de Janeiro,Hepatite A (HA),79,107,313,534,775,4,518,52,83,78,118,126,2787
+2005,Rio de Janeiro,Hepatite B (HB),92863,84813,94227,88804,99923,115227,104676,118369,99755,95000,91989,89293,1174939
+2005,Rio de Janeiro,Influenza (INF),1757,1169,4,9204,44775,34424,9839,8716,7291,2550,1778,1837,123344
+2005,Rio de Janeiro,Influenza (Campanha) (INF),0,0,0,1325022,0,0,0,0,0,0,0,0,1325022
+2005,Rio de Janeiro,Meningococo A/C (MnAC),1,2,0,0,0,1,0,2,0,3,0,0,9
+2005,Rio de Janeiro,Raiva - Cultivo Celular/Vero (RV),8574,7193,8258,7788,8147,8415,7968,10060,9512,8093,8625,8409,101042
+2005,Rio de Janeiro,Varicela,93,52,150,419,144,54,55,70,181,246,210,455,2129
+2005,Rio de Janeiro,Dupla Adulto (dT),99340,94909,104966,117045,136690,111710,113251,122934,109668,107302,93576,100138,1311529
+2005,Rio de Janeiro,Dupla Infantil (DT),3,2,2,3,0,3,1,2,4,6,1,3,30
+2005,Rio de Janeiro,Dupla Viral (rotina) (SR),43,29,26,40,34,15,31,56,33,16,64,15,402
+2005,Rio de Janeiro,Dupla Viral (mulheres idade fértil) (SR),71,6,4,4,139,70,118,4,43,0,4,0,463
+2005,Rio de Janeiro,Poliomielite inativada (VIP),64,59,78,55,53,58,73,31,43,61,71,59,705
+2005,Rio de Janeiro,Meningocócica Conjugada - C (MncC),58,105,74,93,115,74,112,113,322,79,121,97,1363
+2005,Rio de Janeiro,Oral Poliomielite (VOP),77258,70688,77047,70829,76682,170083,70559,163315,76673,73402,73283,71854,1071673
+2005,Rio de Janeiro,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,1250852,0,0,0,0,0,0,1250852
+2005,Rio de Janeiro,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,1256090,0,0,0,0,1256090
+2005,Rio de Janeiro,Pentavalente (DTP+HB+Hib) (PENTA),13,22,30,25,23,9,13,13,21,12,8,41,230
+2005,Rio de Janeiro,Pneumocócica Conjugada 7 Valente (Pnc7),217,207,53,248,60,10,451,303,426,424,374,441,3214
+2005,Rio de Janeiro,Pneumocócica Polissacarídica 23 Valente (Pn23),914,343,442,1549,3026,1778,1117,1252,524,722,666,666,12999
+2005,Rio de Janeiro,Tetravalente (DTP/Hib) (TETRA),58827,55140,58489,53468,56857,65670,57297,72968,55983,58379,55437,54420,702935
+2005,Rio de Janeiro,Tríplice Acelular (DTPa),57,53,75,109,100,70,73,84,74,55,72,63,885
+2005,Rio de Janeiro,Tríplice Bacteriana (DTP),33137,29680,33660,32779,35317,76894,38076,56354,30565,23020,26918,28336,444736
+2005,Rio de Janeiro,Tríplice Viral (SCR),26518,26289,29173,29063,30208,45533,32161,60469,34329,28416,26532,25732,394423
+2005,Rio de Janeiro,Imunoglobulina humana anti-Hepatite B (IGHAHB),257,230,312,345,343,319,251,438,285,311,288,279,3658
+2005,Rio de Janeiro,Imunoglobulina humana anti-Rábica (IGHR),32,26,5,20,20,19,19,31,25,29,30,16,272
+2005,Rio de Janeiro,Imunoglobulina humana anti-Tetânica (IGHAT),13,33,8,19,47,42,15,6,4,11,2,17,217
+2005,Rio de Janeiro,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,40,17,127,58,82,65,92,223,192,231,157,25,1309
+2005,Rio de Janeiro,Soro anti-Aracnídico (AC),24,9,11,11,45,32,28,9,10,31,22,39,271
+2005,Rio de Janeiro,Soro anti-Botrópico (BO),150,131,154,69,85,79,176,41,59,89,104,104,1241
+2005,Rio de Janeiro,Soro anti-Botrópico-Crotálico (BC),1,32,10,8,10,2,2,5,0,16,28,13,127
+2005,Rio de Janeiro,Soro anti-Crotálico (CR),5,0,0,0,0,0,0,0,5,0,0,0,10
+2005,Rio de Janeiro,Soro anti-Diftérico (SAD),0,0,0,2,0,0,0,0,0,4,0,0,6
+2005,Rio de Janeiro,Soro anti-Elapídico (LP),0,0,0,0,10,0,0,0,0,0,0,0,10
+2005,Rio de Janeiro,Soro anti-Escorpiônico (ES),30,24,17,35,32,24,31,17,44,29,52,30,365
+2005,Rio de Janeiro,Soro anti-Rábico (RB),87,96,123,103,76,113,110,91,108,89,87,99,1182
+2005,Rio de Janeiro,Soro anti-Tetânico (SAT),110,131,173,77,174,109,68,101,104,75,104,112,1338
+2005,Rio de Janeiro,Ignorado,38153,35612,38571,35445,37287,42823,37492,46419,35477,37289,36213,35598,456379
