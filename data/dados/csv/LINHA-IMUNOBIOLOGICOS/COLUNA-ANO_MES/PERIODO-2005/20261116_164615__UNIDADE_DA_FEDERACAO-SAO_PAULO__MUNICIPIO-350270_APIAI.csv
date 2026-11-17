@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,São Paulo,350270 APIAI,Total,895,876,897,3244,1091,3772,882,3952,777,971,1016,866,19239
+2005,São Paulo,350270 APIAI,BCG (BCG),42,30,30,54,39,37,45,82,38,50,68,48,563
+2005,São Paulo,350270 APIAI,Febre Amarela (FA),0,0,6,46,0,2,0,0,0,1,33,6,94
+2005,São Paulo,350270 APIAI,Hepatite B (HB),179,201,184,241,208,143,206,242,144,249,248,183,2428
+2005,São Paulo,350270 APIAI,Influenza (INF),0,0,0,2,50,0,0,0,0,0,0,0,52
+2005,São Paulo,350270 APIAI,Influenza (Campanha) (INF),0,0,0,2292,0,0,0,0,0,0,0,0,2292
+2005,São Paulo,350270 APIAI,Raiva - Cultivo Celular/Vero (RV),17,16,17,7,13,8,8,25,11,14,6,13,155
+2005,São Paulo,350270 APIAI,Varicela,0,0,0,0,0,0,0,0,0,10,0,0,10
+2005,São Paulo,350270 APIAI,Dupla Adulto (dT),99,118,115,107,280,92,127,146,86,130,139,100,1539
+2005,São Paulo,350270 APIAI,Oral Poliomielite (VOP),217,193,205,186,190,300,185,246,195,199,198,202,2516
+2005,São Paulo,350270 APIAI,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,2702,0,0,0,0,0,0,2702
+2005,São Paulo,350270 APIAI,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,2820,0,0,0,0,2820
+2005,São Paulo,350270 APIAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,2,0,0,0,0,0,0,0,2
+2005,São Paulo,350270 APIAI,Tetravalente (DTP/Hib) (TETRA),125,124,111,110,109,165,114,139,114,133,128,123,1495
+2005,São Paulo,350270 APIAI,Tríplice Acelular (DTPa),0,1,0,0,1,2,0,1,1,1,0,0,7
+2005,São Paulo,350270 APIAI,Tríplice Bacteriana (DTP),90,67,92,77,81,144,68,106,80,56,71,81,1013
+2005,São Paulo,350270 APIAI,Tríplice Viral (SCR),44,43,45,47,48,59,43,61,42,36,38,29,535
+2005,São Paulo,350270 APIAI,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,0,1,0,0,1
+2005,São Paulo,350270 APIAI,Soro anti-Botrópico (BO),1,2,3,2,0,0,0,0,0,0,0,2,10
+2005,São Paulo,350270 APIAI,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,0,0,0,0,0,0,2,0,2
+2005,São Paulo,350270 APIAI,Soro anti-Crotálico (CR),1,1,0,2,0,0,0,0,0,0,0,0,4
+2005,São Paulo,350270 APIAI,Soro anti-Rábico (RB),1,2,1,0,1,0,0,0,1,0,0,0,6
+2005,São Paulo,350270 APIAI,Ignorado,79,78,88,71,69,118,86,84,65,91,85,79,993

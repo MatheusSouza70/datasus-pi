@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,353770 PIACATU,Total,141,111,182,142,107,170,129,221,197,159,119,91,1769
+2022,São Paulo,353770 PIACATU,BCG (BCG),0,0,0,0,9,8,0,1,1,0,0,0,19
+2022,São Paulo,353770 PIACATU,Febre Amarela (FA),7,8,17,14,5,7,8,17,10,4,4,6,107
+2022,São Paulo,353770 PIACATU,Hepatite A (HA),8,4,7,2,3,4,3,6,7,7,2,0,53
+2022,São Paulo,353770 PIACATU,Hepatite B (HB),1,1,1,0,7,7,6,2,6,5,1,6,43
+2022,São Paulo,353770 PIACATU,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,1,3,4,4,0,0,0,12
+2022,São Paulo,353770 PIACATU,Varicela,13,7,13,8,5,7,7,14,14,10,4,3,105
+2022,São Paulo,353770 PIACATU,Dupla Adulto (dT),11,10,20,16,7,8,17,8,9,12,5,8,131
+2022,São Paulo,353770 PIACATU,Poliomielite inativada (VIP),13,10,13,12,11,14,9,22,12,15,12,12,155
+2022,São Paulo,353770 PIACATU,Meningocócica Conjugada - C (MncC),11,7,16,11,6,16,15,13,15,12,14,10,146
+2022,São Paulo,353770 PIACATU,Oral Poliomielite (VOP),13,6,13,9,4,7,7,14,12,10,3,3,101
+2022,São Paulo,353770 PIACATU,Oral de Rotavírus Humano (VORH),9,7,10,7,3,9,8,12,12,9,8,5,99
+2022,São Paulo,353770 PIACATU,Pentavalente (DTP+HB+Hib) (PENTA),12,10,13,11,11,14,8,22,12,15,12,12,152
+2022,São Paulo,353770 PIACATU,Pneumocócica 10valente,9,7,8,12,4,23,10,20,14,11,14,6,138
+2022,São Paulo,353770 PIACATU,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,2,0,3,1,1,0,0,0,7
+2022,São Paulo,353770 PIACATU,Tríplice Bacteriana (DTP),13,6,13,9,5,8,7,14,12,10,3,3,103
+2022,São Paulo,353770 PIACATU,Tríplice Viral (SCR),13,12,17,13,20,24,13,14,14,14,14,6,174
+2022,São Paulo,353770 PIACATU,HPV Quadrivalente - Feminino,4,2,2,5,3,3,3,9,2,3,3,1,40
+2022,São Paulo,353770 PIACATU,HPV Quadrivalente - Masculino,1,1,3,5,1,0,1,9,29,16,4,2,72
+2022,São Paulo,353770 PIACATU,dT/dTpa Gestante,1,6,7,2,0,5,0,4,5,1,6,3,40
+2022,São Paulo,353770 PIACATU,Meningocócica ACWY135,1,1,2,4,0,0,1,11,2,3,2,3,30
+2022,São Paulo,353770 PIACATU,dTpa,1,6,7,2,1,5,0,4,4,2,8,2,42

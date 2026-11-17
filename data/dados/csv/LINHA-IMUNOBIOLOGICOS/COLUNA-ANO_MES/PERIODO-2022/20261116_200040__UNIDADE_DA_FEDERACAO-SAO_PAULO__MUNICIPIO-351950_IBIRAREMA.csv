@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351950 IBIRAREMA,Total,174,173,182,213,187,160,205,272,137,189,172,147,2211
+2022,São Paulo,351950 IBIRAREMA,BCG (BCG),1,0,0,6,9,1,5,4,7,3,2,6,44
+2022,São Paulo,351950 IBIRAREMA,Febre Amarela (FA),16,12,12,15,10,10,18,23,7,13,9,11,156
+2022,São Paulo,351950 IBIRAREMA,Hepatite A (HA),4,10,3,6,5,5,8,11,1,4,4,5,66
+2022,São Paulo,351950 IBIRAREMA,Hepatite B (HB),2,3,2,2,11,2,3,0,0,2,4,2,33
+2022,São Paulo,351950 IBIRAREMA,Hepatite B não soroconversão,1,1,0,0,0,1,1,0,0,0,0,1,5
+2022,São Paulo,351950 IBIRAREMA,Raiva - Cultivo Celular/Vero (RV),1,1,0,1,0,0,0,0,0,0,1,0,4
+2022,São Paulo,351950 IBIRAREMA,Varicela,7,17,13,9,9,7,12,21,12,9,6,8,130
+2022,São Paulo,351950 IBIRAREMA,Dupla Adulto (dT),15,16,18,18,21,20,15,14,13,13,17,5,185
+2022,São Paulo,351950 IBIRAREMA,Hexavalente (HX),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,São Paulo,351950 IBIRAREMA,Poliomielite inativada (VIP),17,15,17,19,13,14,15,21,11,15,19,13,189
+2022,São Paulo,351950 IBIRAREMA,Meningocócica Conjugada - C (MncC),15,14,21,15,15,12,19,19,13,20,12,13,188
+2022,São Paulo,351950 IBIRAREMA,Oral Poliomielite (VOP),8,7,14,15,12,7,16,22,8,10,5,10,134
+2022,São Paulo,351950 IBIRAREMA,Oral de Rotavírus Humano (VORH),9,10,12,12,7,11,13,11,8,10,12,7,122
+2022,São Paulo,351950 IBIRAREMA,Pentavalente (DTP+HB+Hib) (PENTA),17,14,18,22,12,14,19,22,11,24,19,14,206
+2022,São Paulo,351950 IBIRAREMA,Pneumocócica 10valente,15,12,12,15,12,18,17,16,15,16,14,11,173
+2022,São Paulo,351950 IBIRAREMA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,0,0,0,0,8,0,9
+2022,São Paulo,351950 IBIRAREMA,Pneumocócica 13 valente,0,1,1,0,0,0,0,0,0,0,0,0,2
+2022,São Paulo,351950 IBIRAREMA,Tríplice Bacteriana (DTP),7,15,14,7,6,11,12,23,9,1,7,8,120
+2022,São Paulo,351950 IBIRAREMA,Tríplice Viral (SCR),17,18,15,36,20,19,17,31,13,18,20,16,240
+2022,São Paulo,351950 IBIRAREMA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,0,2,2
+2022,São Paulo,351950 IBIRAREMA,HPV Quadrivalente - Feminino,8,1,3,6,8,4,6,14,5,6,6,2,69
+2022,São Paulo,351950 IBIRAREMA,HPV Quadrivalente - Masculino,6,1,2,1,5,1,1,4,2,8,1,5,37
+2022,São Paulo,351950 IBIRAREMA,dT/dTpa Gestante,2,1,1,1,3,0,1,4,0,4,0,1,18
+2022,São Paulo,351950 IBIRAREMA,Meningocócica ACWY135,4,3,3,4,4,1,5,8,2,7,6,2,49
+2022,São Paulo,351950 IBIRAREMA,dTpa,2,1,1,3,5,1,1,4,0,6,0,5,29

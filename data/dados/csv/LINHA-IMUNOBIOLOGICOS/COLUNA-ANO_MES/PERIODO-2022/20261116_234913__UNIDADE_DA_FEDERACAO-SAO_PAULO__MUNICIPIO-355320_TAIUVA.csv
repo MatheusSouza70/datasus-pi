@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,355320 TAIUVA,Total,82,132,162,100,400,281,306,289,223,135,174,165,2449
+2022,São Paulo,355320 TAIUVA,BCG (BCG),2,1,7,1,10,7,7,3,10,3,5,3,59
+2022,São Paulo,355320 TAIUVA,Febre Amarela (FA),7,12,13,1,32,33,29,19,14,6,12,15,193
+2022,São Paulo,355320 TAIUVA,Hepatite A (HA),0,6,2,4,2,3,5,11,10,2,3,4,52
+2022,São Paulo,355320 TAIUVA,Hepatite B (HB),12,6,6,2,76,42,16,10,10,8,10,6,204
+2022,São Paulo,355320 TAIUVA,Influenza (INF),0,0,0,1,5,0,9,1,4,3,0,0,23
+2022,São Paulo,355320 TAIUVA,Varicela,1,10,9,4,3,7,21,21,13,5,8,10,112
+2022,São Paulo,355320 TAIUVA,Dupla Adulto (dT),12,8,14,5,54,25,16,37,13,11,11,10,216
+2022,São Paulo,355320 TAIUVA,Poliomielite inativada (VIP),7,11,12,11,23,18,19,16,17,12,16,11,173
+2022,São Paulo,355320 TAIUVA,Meningocócica Conjugada - C (MncC),6,8,13,4,26,17,21,17,11,10,12,20,165
+2022,São Paulo,355320 TAIUVA,Oral Poliomielite (VOP),1,11,9,4,3,6,21,19,11,5,8,10,108
+2022,São Paulo,355320 TAIUVA,Oral de Rotavírus Humano (VORH),6,8,7,10,11,12,13,11,8,9,13,6,114
+2022,São Paulo,355320 TAIUVA,Pentavalente (DTP+HB+Hib) (PENTA),7,11,13,11,26,18,23,16,17,12,16,10,180
+2022,São Paulo,355320 TAIUVA,Pneumocócica 10valente,6,9,12,12,23,20,20,14,10,12,16,13,167
+2022,São Paulo,355320 TAIUVA,Pneumocócica Polissacarídica 23 Valente (Pn23),2,0,0,0,2,2,0,0,0,0,0,0,6
+2022,São Paulo,355320 TAIUVA,Tríplice Bacteriana (DTP),1,11,9,4,6,7,25,22,12,5,10,10,122
+2022,São Paulo,355320 TAIUVA,Tríplice Viral (SCR),4,14,13,13,52,39,23,36,24,9,14,13,254
+2022,São Paulo,355320 TAIUVA,HPV Quadrivalente - Feminino,1,0,2,3,17,5,9,12,9,3,8,2,71
+2022,São Paulo,355320 TAIUVA,HPV Quadrivalente - Masculino,0,0,4,1,9,5,14,6,14,8,3,4,68
+2022,São Paulo,355320 TAIUVA,dT/dTpa Gestante,4,3,6,3,8,6,2,2,4,3,3,7,51
+2022,São Paulo,355320 TAIUVA,Meningocócica ACWY135,0,0,5,3,7,5,11,13,8,4,2,3,61
+2022,São Paulo,355320 TAIUVA,dTpa,3,3,6,3,5,4,2,3,4,5,4,8,50

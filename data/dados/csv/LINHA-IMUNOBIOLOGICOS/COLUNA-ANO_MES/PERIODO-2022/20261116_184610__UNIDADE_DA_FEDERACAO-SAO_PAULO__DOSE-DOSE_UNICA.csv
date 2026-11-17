@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,Dose única,Total,76050,41290,47434,99230,184929,129169,123962,155271,94516,87690,69905,74335,1183781
+2022,São Paulo,Dose única,BCG (BCG),34027,33639,38445,37373,53594,49277,45409,37924,34624,32368,35550,38139,470369
+2022,São Paulo,Dose única,BCG - Hanseníase (BCG),31,46,176,178,228,225,175,211,244,159,185,179,2037
+2022,São Paulo,Dose única,Haemophilus influenzae tipo b (Hib),16,10,38,13,3,11,12,33,21,21,17,11,206
+2022,São Paulo,Dose única,Hepatite A (HA),1,0,2,12,14,8,0,3,0,3,0,1,44
+2022,São Paulo,Dose única,Influenza (INF),35511,113,1225,37447,91192,62522,67595,91048,43977,27957,16998,12298,487883
+2022,São Paulo,Dose única,Meningocócica Conjugada - C (MncC),775,729,806,5093,2151,842,4093,19643,10984,18223,4843,3253,71435
+2022,São Paulo,Dose única,Pneumocócica 10valente,193,210,176,322,384,352,369,479,330,335,368,234,3752
+2022,São Paulo,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,4,55,12,3,3,6,11,5,1,101
+2022,São Paulo,Dose única,Pneumocócica 13 valente,2963,4356,4021,22,38,35,43,30,27,38,32,22,11627
+2022,São Paulo,Dose única,Tríplice Viral (SCR),546,422,483,16375,33580,12741,2794,2240,958,719,479,437,71774
+2022,São Paulo,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1329,1253,1514,1288,2596,2203,2156,2107,1750,1528,9666,18450,45840
+2022,São Paulo,Dose única,Meningocócica ACWY135,657,512,548,1103,1094,941,1313,1550,1595,6328,1762,1310,18713

@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,352330 ITARIRI,Total,363,253,319,348,339,868,545,689,412,453,409,259,5257
+2022,São Paulo,352330 ITARIRI,BCG (BCG),4,5,4,9,9,62,31,11,6,7,10,9,167
+2022,São Paulo,352330 ITARIRI,Febre Amarela (FA),30,16,23,26,18,67,33,50,28,29,25,15,360
+2022,São Paulo,352330 ITARIRI,Hepatite A (HA),7,11,8,7,3,13,19,22,8,13,14,9,134
+2022,São Paulo,352330 ITARIRI,Hepatite B (HB),14,9,11,14,30,33,26,23,12,11,11,12,206
+2022,São Paulo,352330 ITARIRI,Influenza (INF),0,0,0,1,11,7,4,19,0,0,1,1,44
+2022,São Paulo,352330 ITARIRI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,3,0,0,0,0,0,3
+2022,São Paulo,352330 ITARIRI,Varicela,23,18,19,15,7,37,35,46,25,27,19,14,285
+2022,São Paulo,352330 ITARIRI,Dupla Adulto (dT),22,16,16,19,26,38,27,34,12,23,17,15,265
+2022,São Paulo,352330 ITARIRI,Hexavalente (HX),0,0,0,0,0,0,0,1,0,0,0,0,1
+2022,São Paulo,352330 ITARIRI,Poliomielite inativada (VIP),24,31,32,33,32,113,41,57,42,45,36,28,514
+2022,São Paulo,352330 ITARIRI,Meningocócica Conjugada - C (MncC),43,18,34,33,36,69,39,53,44,37,40,18,464
+2022,São Paulo,352330 ITARIRI,Oral Poliomielite (VOP),20,16,21,11,5,39,37,57,29,28,26,8,297
+2022,São Paulo,352330 ITARIRI,Oral de Rotavírus Humano (VORH),20,15,17,26,17,45,27,39,29,29,23,16,303
+2022,São Paulo,352330 ITARIRI,Pentavalente (DTP+HB+Hib) (PENTA),51,49,45,42,31,118,41,53,45,46,35,29,585
+2022,São Paulo,352330 ITARIRI,Pneumocócica 10valente,24,17,20,34,30,93,36,67,41,36,37,21,456
+2022,São Paulo,352330 ITARIRI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,0,3,1,4,2,3,1,0,2,0,17
+2022,São Paulo,352330 ITARIRI,Tríplice Acelular (DTPa),0,0,0,1,0,0,0,1,0,0,0,0,2
+2022,São Paulo,352330 ITARIRI,Tríplice Bacteriana (DTP),3,4,3,7,9,8,45,55,25,29,24,16,228
+2022,São Paulo,352330 ITARIRI,Tríplice Viral (SCR),36,16,30,33,45,60,39,50,33,41,37,26,446
+2022,São Paulo,352330 ITARIRI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,1,2,0,1,10,8,11,6,0,6,0,46
+2022,São Paulo,352330 ITARIRI,HPV Quadrivalente - Feminino,10,4,9,10,11,19,22,15,6,9,9,3,127
+2022,São Paulo,352330 ITARIRI,HPV Quadrivalente - Masculino,9,1,5,5,3,11,11,6,3,16,6,7,83
+2022,São Paulo,352330 ITARIRI,dT/dTpa Gestante,0,0,0,0,3,2,4,3,5,4,11,1,33
+2022,São Paulo,352330 ITARIRI,Meningocócica ACWY135,12,3,2,5,7,13,10,7,6,17,8,9,99
+2022,São Paulo,352330 ITARIRI,dTpa,10,2,18,14,4,7,5,6,6,6,12,2,92

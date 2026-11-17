@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,São Paulo,350790 BROTAS,Total,634,510,614,2332,698,2560,663,2513,454,537,515,505,12535
+2005,São Paulo,350790 BROTAS,BCG (BCG),25,28,34,31,31,38,33,30,23,33,25,27,358
+2005,São Paulo,350790 BROTAS,Febre Amarela (FA),4,8,9,8,3,6,10,0,0,4,14,14,80
+2005,São Paulo,350790 BROTAS,Febre Tifóide (FT),0,0,2,26,3,0,0,0,0,0,0,0,31
+2005,São Paulo,350790 BROTAS,Hepatite B (HB),108,89,105,105,112,94,98,135,83,97,91,84,1201
+2005,São Paulo,350790 BROTAS,Influenza (INF),0,0,0,0,14,9,98,0,0,0,0,0,121
+2005,São Paulo,350790 BROTAS,Influenza (Campanha) (INF),0,0,0,1690,0,0,0,0,0,0,0,0,1690
+2005,São Paulo,350790 BROTAS,Raiva - Cultivo Celular/Vero (RV),14,11,21,38,23,32,14,14,27,12,23,33,262
+2005,São Paulo,350790 BROTAS,Varicela,0,0,0,0,0,9,13,4,1,0,0,0,27
+2005,São Paulo,350790 BROTAS,Dupla Adulto (dT),98,65,87,79,129,92,84,98,64,67,48,39,950
+2005,São Paulo,350790 BROTAS,Meningocócica Conjugada - C (MncC),0,1,0,0,0,0,0,0,0,0,0,0,1
+2005,São Paulo,350790 BROTAS,Oral Poliomielite (VOP),143,117,132,140,140,209,122,210,91,121,116,107,1648
+2005,São Paulo,350790 BROTAS,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,1723,0,0,0,0,0,0,1723
+2005,São Paulo,350790 BROTAS,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,1702,0,0,0,0,1702
+2005,São Paulo,350790 BROTAS,Pneumocócica Conjugada 7 Valente (Pnc7),0,1,0,0,0,0,0,0,0,0,0,0,1
+2005,São Paulo,350790 BROTAS,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,25,0,1,1,0,0,0,0,27
+2005,São Paulo,350790 BROTAS,Tetravalente (DTP/Hib) (TETRA),87,75,84,84,84,102,73,122,70,85,82,73,1021
+2005,São Paulo,350790 BROTAS,Tríplice Bacteriana (DTP),56,42,46,56,55,133,49,88,21,36,34,38,654
+2005,São Paulo,350790 BROTAS,Tríplice Viral (SCR),37,23,36,24,22,42,23,27,19,24,23,28,328
+2005,São Paulo,350790 BROTAS,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,1,0,0,0,1
+2005,São Paulo,350790 BROTAS,Soro anti-Botrópico (BO),0,0,0,0,0,0,0,1,0,0,0,0,1
+2005,São Paulo,350790 BROTAS,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,1,0,0,0,0,1,0,0,2
+2005,São Paulo,350790 BROTAS,Soro anti-Crotálico (CR),0,0,0,0,0,0,1,0,0,0,0,0,1
+2005,São Paulo,350790 BROTAS,Soro anti-Rábico (RB),2,2,0,0,0,2,0,1,6,1,6,9,29
+2005,São Paulo,350790 BROTAS,Soro anti-Tetânico (SAT),0,0,0,0,0,0,0,0,0,0,1,0,1
+2005,São Paulo,350790 BROTAS,Ignorado,60,48,58,51,56,69,44,80,48,56,52,53,675

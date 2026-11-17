@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,352090 IPAUSSU,Total,4,5,16,291,52,342,360,529,302,412,340,228,2881
+2022,São Paulo,352090 IPAUSSU,BCG (BCG),0,0,0,16,2,8,14,7,9,8,13,11,88
+2022,São Paulo,352090 IPAUSSU,Febre Amarela (FA),0,0,0,3,2,18,20,56,2,36,27,24,188
+2022,São Paulo,352090 IPAUSSU,Hepatite A (HA),0,0,0,11,2,12,13,13,11,13,8,9,92
+2022,São Paulo,352090 IPAUSSU,Hepatite B (HB),4,5,16,9,9,13,5,10,14,13,9,9,116
+2022,São Paulo,352090 IPAUSSU,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,3,1,0,0,0,4,2,10
+2022,São Paulo,352090 IPAUSSU,Varicela,0,0,0,21,5,14,22,36,14,22,14,6,154
+2022,São Paulo,352090 IPAUSSU,Dupla Adulto (dT),0,0,0,12,4,20,24,31,7,17,7,8,130
+2022,São Paulo,352090 IPAUSSU,Poliomielite inativada (VIP),0,0,0,25,3,35,33,39,40,45,50,18,288
+2022,São Paulo,352090 IPAUSSU,Meningocócica Conjugada - C (MncC),0,0,0,25,2,37,36,50,30,35,35,30,280
+2022,São Paulo,352090 IPAUSSU,Oral Poliomielite (VOP),0,0,0,24,5,16,18,41,16,17,9,10,156
+2022,São Paulo,352090 IPAUSSU,Oral de Rotavírus Humano (VORH),0,0,0,20,2,24,24,28,28,29,27,9,191
+2022,São Paulo,352090 IPAUSSU,Pentavalente (DTP+HB+Hib) (PENTA),0,0,0,25,2,35,34,39,39,51,57,24,306
+2022,São Paulo,352090 IPAUSSU,Pneumocócica 10valente,0,0,0,26,2,34,32,35,36,37,35,14,251
+2022,São Paulo,352090 IPAUSSU,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,6,0,2,0,0,0,8
+2022,São Paulo,352090 IPAUSSU,Tríplice Bacteriana (DTP),0,0,0,22,5,15,22,37,15,16,3,9,144
+2022,São Paulo,352090 IPAUSSU,Tríplice Viral (SCR),0,0,0,28,2,26,29,30,28,29,21,10,203
+2022,São Paulo,352090 IPAUSSU,Soro anti-Rábico (RB),0,0,0,0,0,1,0,0,0,0,0,0,1
+2022,São Paulo,352090 IPAUSSU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,0,6,6
+2022,São Paulo,352090 IPAUSSU,HPV Quadrivalente - Feminino,0,0,0,5,2,6,4,21,3,11,6,6,64
+2022,São Paulo,352090 IPAUSSU,HPV Quadrivalente - Masculino,0,0,0,4,0,7,7,27,3,26,5,7,86
+2022,São Paulo,352090 IPAUSSU,dT/dTpa Gestante,0,0,0,5,0,6,4,3,0,0,1,0,19
+2022,São Paulo,352090 IPAUSSU,Meningocócica ACWY135,0,0,0,4,2,3,4,20,2,2,3,10,50
+2022,São Paulo,352090 IPAUSSU,dTpa,0,0,0,6,1,9,8,6,3,5,6,6,50

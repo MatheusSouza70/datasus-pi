@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,354830 SANTO EXPEDITO,Total,40,60,55,93,110,130,155,93,86,87,89,89,1087
+2022,São Paulo,354830 SANTO EXPEDITO,BCG (BCG),4,2,3,0,2,2,5,4,4,3,3,3,35
+2022,São Paulo,354830 SANTO EXPEDITO,Febre Amarela (FA),2,6,5,5,4,10,11,14,5,7,8,4,81
+2022,São Paulo,354830 SANTO EXPEDITO,Hepatite A (HA),1,3,1,2,0,2,7,5,5,3,1,3,33
+2022,São Paulo,354830 SANTO EXPEDITO,Hepatite B (HB),1,0,1,0,1,2,5,2,3,5,7,5,32
+2022,São Paulo,354830 SANTO EXPEDITO,Varicela,2,5,3,5,4,9,11,10,5,6,5,6,71
+2022,São Paulo,354830 SANTO EXPEDITO,Dupla Adulto (dT),3,4,3,5,9,3,5,6,3,8,6,3,58
+2022,São Paulo,354830 SANTO EXPEDITO,Hexavalente (HX),0,0,0,0,0,0,0,0,1,0,0,0,1
+2022,São Paulo,354830 SANTO EXPEDITO,Poliomielite inativada (VIP),5,4,8,8,15,9,16,5,7,5,8,8,98
+2022,São Paulo,354830 SANTO EXPEDITO,Meningocócica Conjugada - C (MncC),2,11,6,10,12,20,14,3,6,8,7,7,106
+2022,São Paulo,354830 SANTO EXPEDITO,Oral Poliomielite (VOP),2,5,3,5,4,10,10,10,5,6,5,6,71
+2022,São Paulo,354830 SANTO EXPEDITO,Oral de Rotavírus Humano (VORH),4,3,6,6,2,7,6,1,6,5,6,7,59
+2022,São Paulo,354830 SANTO EXPEDITO,Pentavalente (DTP+HB+Hib) (PENTA),5,4,8,8,15,9,16,5,7,5,8,8,98
+2022,São Paulo,354830 SANTO EXPEDITO,Pneumocócica 10valente,4,3,1,10,6,18,11,1,11,8,9,11,93
+2022,São Paulo,354830 SANTO EXPEDITO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,1,0,0,0,1
+2022,São Paulo,354830 SANTO EXPEDITO,Tríplice Acelular (DTPa),0,0,0,0,0,1,0,0,0,0,0,0,1
+2022,São Paulo,354830 SANTO EXPEDITO,Tríplice Bacteriana (DTP),2,5,3,5,4,6,11,10,2,7,4,5,64
+2022,São Paulo,354830 SANTO EXPEDITO,Tríplice Viral (SCR),2,1,3,18,12,16,18,7,10,6,4,5,102
+2022,São Paulo,354830 SANTO EXPEDITO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,3,1,1,0,1,3,1,2,0,2,3,17
+2022,São Paulo,354830 SANTO EXPEDITO,HPV Quadrivalente - Feminino,0,1,0,1,4,1,2,9,3,2,2,1,26
+2022,São Paulo,354830 SANTO EXPEDITO,HPV Quadrivalente - Masculino,0,0,0,1,4,1,2,0,0,1,1,2,12
+2022,São Paulo,354830 SANTO EXPEDITO,dT/dTpa Gestante,0,0,0,1,3,1,0,0,0,0,1,1,7
+2022,São Paulo,354830 SANTO EXPEDITO,Meningocócica ACWY135,0,0,0,0,4,0,2,0,0,2,1,0,9
+2022,São Paulo,354830 SANTO EXPEDITO,dTpa,1,0,0,2,5,2,0,0,0,0,1,1,12

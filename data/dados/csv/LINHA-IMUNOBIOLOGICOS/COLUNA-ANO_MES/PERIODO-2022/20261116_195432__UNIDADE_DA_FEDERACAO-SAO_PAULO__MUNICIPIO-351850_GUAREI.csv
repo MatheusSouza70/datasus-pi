@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351850 GUAREI,Total,345,327,393,398,602,1039,555,543,392,443,353,361,5751
+2022,São Paulo,351850 GUAREI,BCG (BCG),0,1,0,2,20,53,14,4,6,4,4,0,108
+2022,São Paulo,351850 GUAREI,Febre Amarela (FA),23,28,27,30,43,89,31,41,23,27,31,29,422
+2022,São Paulo,351850 GUAREI,Hepatite A (HA),12,9,13,12,4,20,19,9,14,12,12,10,146
+2022,São Paulo,351850 GUAREI,Hepatite B (HB),5,3,2,10,109,146,29,24,13,11,19,9,380
+2022,São Paulo,351850 GUAREI,Hepatite B não soroconversão,0,0,0,3,1,1,1,2,1,0,2,0,11
+2022,São Paulo,351850 GUAREI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,3,4,1,2,4,1,15
+2022,São Paulo,351850 GUAREI,Varicela,23,26,25,29,8,33,30,38,26,22,15,20,295
+2022,São Paulo,351850 GUAREI,Dupla Adulto (dT),31,31,21,25,55,63,33,35,21,33,27,3,378
+2022,São Paulo,351850 GUAREI,Hexavalente (HX),0,0,0,0,0,0,0,2,0,0,0,0,2
+2022,São Paulo,351850 GUAREI,Poliomielite inativada (VIP),31,30,43,27,47,91,45,44,32,47,26,30,493
+2022,São Paulo,351850 GUAREI,Meningocócica Conjugada - C (MncC),37,25,28,35,34,70,42,43,38,34,32,30,448
+2022,São Paulo,351850 GUAREI,Oral Poliomielite (VOP),21,26,27,30,8,40,33,30,26,23,20,21,305
+2022,São Paulo,351850 GUAREI,Oral de Rotavírus Humano (VORH),23,13,26,19,32,29,24,31,18,27,14,19,275
+2022,São Paulo,351850 GUAREI,Pentavalente (DTP+HB+Hib) (PENTA),32,30,42,27,48,91,46,45,31,48,26,29,495
+2022,São Paulo,351850 GUAREI,Pneumocócica 10valente,33,19,32,31,46,70,33,48,30,37,23,28,430
+2022,São Paulo,351850 GUAREI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,5,2,0,1,0,3,0,0,13
+2022,São Paulo,351850 GUAREI,Pneumocócica 13 valente,0,0,0,0,1,0,0,1,0,0,0,0,2
+2022,São Paulo,351850 GUAREI,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,0,0,0,1,1
+2022,São Paulo,351850 GUAREI,Tríplice Bacteriana (DTP),21,24,28,29,8,40,31,30,28,22,20,24,305
+2022,São Paulo,351850 GUAREI,Tríplice Viral (SCR),19,40,41,45,84,142,74,61,47,44,29,28,654
+2022,São Paulo,351850 GUAREI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,2,1,0,0,4,0,0,1,0,4,3,15
+2022,São Paulo,351850 GUAREI,HPV Quadrivalente - Feminino,8,5,11,11,19,11,12,20,11,8,8,12,136
+2022,São Paulo,351850 GUAREI,HPV Quadrivalente - Masculino,7,1,5,5,9,15,7,4,10,4,6,9,82
+2022,São Paulo,351850 GUAREI,dT/dTpa Gestante,5,6,8,12,9,9,14,10,6,14,9,15,117
+2022,São Paulo,351850 GUAREI,Meningocócica ACWY135,9,3,5,2,4,9,19,8,3,9,5,12,88
+2022,São Paulo,351850 GUAREI,dTpa,5,5,8,12,8,11,15,8,6,12,17,28,135

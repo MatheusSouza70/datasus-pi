@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,355110 SARAPUI,Total,317,255,261,296,345,282,365,446,338,360,356,313,3934
+2022,São Paulo,355110 SARAPUI,BCG (BCG),2,2,0,3,1,0,0,2,0,1,0,0,11
+2022,São Paulo,355110 SARAPUI,Febre Amarela (FA),22,17,15,13,14,13,24,47,20,16,16,13,230
+2022,São Paulo,355110 SARAPUI,Hepatite A (HA),13,9,9,15,11,10,4,11,14,8,10,9,123
+2022,São Paulo,355110 SARAPUI,Hepatite B (HB),2,3,3,2,1,4,7,11,2,0,2,4,41
+2022,São Paulo,355110 SARAPUI,Raiva - Cultivo Celular/Vero (RV),2,5,1,0,4,1,4,3,1,1,2,2,26
+2022,São Paulo,355110 SARAPUI,Varicela,21,17,18,22,21,14,24,35,20,13,14,8,227
+2022,São Paulo,355110 SARAPUI,Dupla Adulto (dT),26,16,20,19,33,23,30,33,21,31,21,10,283
+2022,São Paulo,355110 SARAPUI,Poliomielite inativada (VIP),27,24,22,24,21,26,32,38,32,31,27,18,322
+2022,São Paulo,355110 SARAPUI,Meningocócica Conjugada - C (MncC),28,26,32,22,29,15,37,29,30,27,28,31,334
+2022,São Paulo,355110 SARAPUI,Oral Poliomielite (VOP),21,17,16,21,21,14,23,32,22,12,18,14,231
+2022,São Paulo,355110 SARAPUI,Oral de Rotavírus Humano (VORH),18,16,9,14,16,18,23,26,18,16,14,11,199
+2022,São Paulo,355110 SARAPUI,Pentavalente (DTP+HB+Hib) (PENTA),28,24,22,25,25,30,26,39,30,31,27,18,325
+2022,São Paulo,355110 SARAPUI,Pneumocócica 10valente,19,17,11,20,28,31,33,29,28,22,26,15,279
+2022,São Paulo,355110 SARAPUI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,1,2,2,0,0,8,13,0,27
+2022,São Paulo,355110 SARAPUI,Pneumocócica 13 valente,0,1,0,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,355110 SARAPUI,Tríplice Bacteriana (DTP),20,15,18,24,25,16,23,37,22,18,17,17,252
+2022,São Paulo,355110 SARAPUI,Tríplice Viral (SCR),27,30,34,45,53,41,32,31,24,26,36,27,406
+2022,São Paulo,355110 SARAPUI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,4,6,10
+2022,São Paulo,355110 SARAPUI,HPV Quadrivalente - Feminino,9,2,10,9,10,5,14,15,10,15,10,14,123
+2022,São Paulo,355110 SARAPUI,HPV Quadrivalente - Masculino,6,1,3,4,13,2,5,16,13,25,19,15,122
+2022,São Paulo,355110 SARAPUI,dT/dTpa Gestante,7,2,4,5,3,0,7,1,12,6,14,9,70
+2022,São Paulo,355110 SARAPUI,Meningocócica ACWY135,7,2,2,5,9,9,7,11,6,42,21,12,133
+2022,São Paulo,355110 SARAPUI,dTpa,12,9,12,3,6,8,8,0,13,11,17,60,159

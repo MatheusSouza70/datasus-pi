@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,353215 NANTES,Total,131,87,96,181,170,176,140,160,88,130,117,65,1541
+2022,São Paulo,353215 NANTES,BCG (BCG),0,3,5,4,8,10,3,3,2,1,8,4,51
+2022,São Paulo,353215 NANTES,Febre Amarela (FA),4,4,15,8,9,3,8,10,5,6,8,3,83
+2022,São Paulo,353215 NANTES,Hepatite A (HA),6,4,1,3,4,5,3,0,3,9,2,0,40
+2022,São Paulo,353215 NANTES,Hepatite B (HB),1,2,1,1,5,5,2,4,4,2,8,4,39
+2022,São Paulo,353215 NANTES,Influenza (INF),0,0,0,0,0,2,2,0,0,0,0,1,5
+2022,São Paulo,353215 NANTES,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,1,3,0,0,4
+2022,São Paulo,353215 NANTES,Varicela,8,6,9,4,7,6,6,6,3,11,4,2,72
+2022,São Paulo,353215 NANTES,Dupla Adulto (dT),8,4,3,7,6,11,4,7,6,8,4,5,73
+2022,São Paulo,353215 NANTES,Hexavalente (HX),0,1,0,1,0,0,0,0,0,1,0,0,3
+2022,São Paulo,353215 NANTES,Poliomielite inativada (VIP),13,5,5,12,13,18,12,16,6,9,12,4,125
+2022,São Paulo,353215 NANTES,Meningocócica Conjugada - C (MncC),9,7,10,6,12,15,18,5,13,5,8,11,119
+2022,São Paulo,353215 NANTES,Oral Poliomielite (VOP),7,7,9,4,8,6,6,6,3,10,4,2,72
+2022,São Paulo,353215 NANTES,Oral de Rotavírus Humano (VORH),5,4,5,11,8,8,7,9,3,4,8,2,74
+2022,São Paulo,353215 NANTES,Pentavalente (DTP+HB+Hib) (PENTA),13,5,5,12,13,18,12,14,6,9,12,5,124
+2022,São Paulo,353215 NANTES,Pneumocócica 10valente,7,8,4,11,10,17,16,10,4,6,11,6,110
+2022,São Paulo,353215 NANTES,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,São Paulo,353215 NANTES,Tríplice Bacteriana (DTP),7,6,9,4,8,5,6,6,3,10,4,2,70
+2022,São Paulo,353215 NANTES,Tríplice Viral (SCR),20,14,7,75,44,36,23,30,14,18,10,7,298
+2022,São Paulo,353215 NANTES,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,1,0,0,0,0,0,0,0,1
+2022,São Paulo,353215 NANTES,HPV Quadrivalente - Feminino,2,1,0,2,3,0,6,7,0,2,1,2,26
+2022,São Paulo,353215 NANTES,HPV Quadrivalente - Masculino,3,0,1,3,3,0,1,6,3,8,6,3,37
+2022,São Paulo,353215 NANTES,dT/dTpa Gestante,8,3,3,4,3,8,1,3,4,5,2,0,44
+2022,São Paulo,353215 NANTES,Meningocócica ACWY135,3,0,1,6,3,0,2,15,3,1,2,1,37
+2022,São Paulo,353215 NANTES,dTpa,7,3,3,3,2,3,1,3,2,2,3,1,33

@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350020 ADOLFO,Total,125,180,205,163,207,239,167,272,227,175,172,117,2249
+2022,São Paulo,350020 ADOLFO,BCG (BCG),1,1,0,3,6,11,2,2,2,1,2,5,36
+2022,São Paulo,350020 ADOLFO,Febre Amarela (FA),11,13,11,13,10,22,11,25,26,7,20,11,180
+2022,São Paulo,350020 ADOLFO,Hepatite A (HA),3,7,8,1,7,7,3,3,4,3,5,3,54
+2022,São Paulo,350020 ADOLFO,Hepatite B (HB),10,4,6,15,18,9,13,15,10,6,12,13,131
+2022,São Paulo,350020 ADOLFO,Hepatite B não soroconversão,0,0,2,0,0,0,0,0,2,0,0,0,4
+2022,São Paulo,350020 ADOLFO,Influenza (INF),0,0,0,0,0,1,1,1,0,0,0,0,3
+2022,São Paulo,350020 ADOLFO,Raiva - Cultivo Celular/Vero (RV),1,0,0,0,0,0,3,1,3,4,0,5,17
+2022,São Paulo,350020 ADOLFO,Varicela,10,12,10,6,10,11,2,13,10,6,7,4,101
+2022,São Paulo,350020 ADOLFO,Dupla Adulto (dT),2,18,22,21,19,10,25,30,28,15,14,12,216
+2022,São Paulo,350020 ADOLFO,Poliomielite inativada (VIP),11,13,17,12,15,21,11,19,10,8,9,7,153
+2022,São Paulo,350020 ADOLFO,Meningocócica Conjugada - C (MncC),9,18,14,9,16,16,15,15,11,5,9,7,144
+2022,São Paulo,350020 ADOLFO,Oral Poliomielite (VOP),10,12,10,5,10,11,7,14,9,5,7,5,105
+2022,São Paulo,350020 ADOLFO,Oral de Rotavírus Humano (VORH),5,7,9,14,9,14,11,11,3,4,5,4,96
+2022,São Paulo,350020 ADOLFO,Pentavalente (DTP+HB+Hib) (PENTA),11,13,16,16,12,22,11,20,10,8,9,7,155
+2022,São Paulo,350020 ADOLFO,Pneumocócica 10valente,5,10,10,16,12,20,10,13,8,6,9,7,126
+2022,São Paulo,350020 ADOLFO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,0,1,0,0,1,1,1,0,5
+2022,São Paulo,350020 ADOLFO,Pneumocócica 13 valente,0,0,0,0,0,1,0,0,1,0,0,0,2
+2022,São Paulo,350020 ADOLFO,Tríplice Bacteriana (DTP),10,12,11,5,10,11,7,14,10,5,8,4,107
+2022,São Paulo,350020 ADOLFO,Tríplice Viral (SCR),21,33,44,19,27,28,18,44,36,16,32,8,326
+2022,São Paulo,350020 ADOLFO,HPV Quadrivalente - Feminino,4,0,4,3,3,5,5,7,5,10,6,1,53
+2022,São Paulo,350020 ADOLFO,HPV Quadrivalente - Masculino,0,0,2,2,5,4,5,11,11,32,6,5,83
+2022,São Paulo,350020 ADOLFO,dT/dTpa Gestante,0,4,3,2,7,6,2,6,8,7,4,3,52
+2022,São Paulo,350020 ADOLFO,Meningocócica ACWY135,1,0,1,1,4,3,5,6,11,21,0,2,55
+2022,São Paulo,350020 ADOLFO,dTpa,0,3,4,0,7,5,0,2,8,5,7,4,45

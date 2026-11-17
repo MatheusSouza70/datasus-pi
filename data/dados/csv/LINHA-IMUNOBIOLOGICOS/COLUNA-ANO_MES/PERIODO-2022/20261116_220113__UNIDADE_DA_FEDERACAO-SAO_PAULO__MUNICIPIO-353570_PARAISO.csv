@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,353570 PARAISO,Total,28,169,226,131,363,348,289,204,508,218,173,157,2814
+2022,São Paulo,353570 PARAISO,BCG (BCG),1,1,0,0,4,40,27,6,4,3,4,3,93
+2022,São Paulo,353570 PARAISO,Febre Amarela (FA),2,13,15,8,12,19,22,15,48,17,6,11,188
+2022,São Paulo,353570 PARAISO,Hepatite A (HA),0,2,8,3,6,3,9,6,21,1,5,1,65
+2022,São Paulo,353570 PARAISO,Hepatite B (HB),1,2,4,4,6,8,4,7,5,4,6,7,58
+2022,São Paulo,353570 PARAISO,Hepatite B não soroconversão,0,0,0,1,0,2,4,0,2,0,3,0,12
+2022,São Paulo,353570 PARAISO,Influenza (INF),0,0,0,1,0,0,1,0,0,0,0,0,2
+2022,São Paulo,353570 PARAISO,Varicela,0,7,15,6,7,7,16,19,29,7,8,5,126
+2022,São Paulo,353570 PARAISO,Dupla Adulto (dT),0,18,28,22,21,28,11,15,10,19,17,9,198
+2022,São Paulo,353570 PARAISO,Poliomielite inativada (VIP),5,18,21,13,17,33,32,11,73,23,14,14,274
+2022,São Paulo,353570 PARAISO,Meningocócica Conjugada - C (MncC),4,15,23,10,18,25,16,15,36,13,17,18,210
+2022,São Paulo,353570 PARAISO,Oral Poliomielite (VOP),1,7,11,5,6,9,12,18,34,7,8,5,123
+2022,São Paulo,353570 PARAISO,Oral de Rotavírus Humano (VORH),2,16,15,7,13,16,15,7,12,14,6,9,132
+2022,São Paulo,353570 PARAISO,Pentavalente (DTP+HB+Hib) (PENTA),5,18,21,13,18,33,31,11,83,23,14,14,284
+2022,São Paulo,353570 PARAISO,Pneumocócica 10valente,2,19,8,10,20,27,21,11,39,22,11,16,206
+2022,São Paulo,353570 PARAISO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,7,1,1,0,1,1,0,1,0,0,13
+2022,São Paulo,353570 PARAISO,Tríplice Acelular (DTPa),0,0,1,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,353570 PARAISO,Tríplice Bacteriana (DTP),1,8,14,5,6,9,13,18,26,9,8,5,122
+2022,São Paulo,353570 PARAISO,Tríplice Viral (SCR),0,13,22,12,184,64,37,21,66,9,23,17,468
+2022,São Paulo,353570 PARAISO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,1,0,0,1
+2022,São Paulo,353570 PARAISO,HPV Quadrivalente - Feminino,1,1,4,3,3,9,5,6,5,8,3,5,53
+2022,São Paulo,353570 PARAISO,HPV Quadrivalente - Masculino,2,2,3,3,8,7,4,7,4,23,10,6,79
+2022,São Paulo,353570 PARAISO,dT/dTpa Gestante,0,3,0,0,1,0,2,3,2,1,1,4,17
+2022,São Paulo,353570 PARAISO,Meningocócica ACWY135,1,1,2,2,6,7,2,4,6,12,3,3,49
+2022,São Paulo,353570 PARAISO,dTpa,0,4,4,2,6,2,4,3,3,1,6,5,40

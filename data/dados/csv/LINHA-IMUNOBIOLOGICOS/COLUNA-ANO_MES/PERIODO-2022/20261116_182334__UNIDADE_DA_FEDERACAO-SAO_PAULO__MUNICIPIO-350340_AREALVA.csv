@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350340 AREALVA,Total,147,130,194,200,214,146,256,370,199,294,366,85,2601
+2022,São Paulo,350340 AREALVA,BCG (BCG),0,0,4,1,1,0,4,3,4,2,8,9,36
+2022,São Paulo,350340 AREALVA,Febre Amarela (FA),15,11,16,11,9,4,18,34,14,9,23,1,165
+2022,São Paulo,350340 AREALVA,Hepatite A (HA),4,4,8,8,4,6,10,15,4,14,11,1,89
+2022,São Paulo,350340 AREALVA,Hepatite B (HB),1,1,0,0,2,3,1,9,5,6,12,12,52
+2022,São Paulo,350340 AREALVA,Raiva - Cultivo Celular/Vero (RV),1,0,0,5,1,1,0,2,4,1,0,0,15
+2022,São Paulo,350340 AREALVA,Varicela,9,8,15,11,8,9,14,30,8,20,37,0,169
+2022,São Paulo,350340 AREALVA,Dupla Adulto (dT),22,12,12,11,23,19,23,31,14,26,19,5,217
+2022,São Paulo,350340 AREALVA,Hexavalente (HX),16,15,15,1,16,15,18,26,25,4,5,10,166
+2022,São Paulo,350340 AREALVA,Poliomielite inativada (VIP),5,1,2,21,3,0,2,0,0,21,20,0,75
+2022,São Paulo,350340 AREALVA,Meningocócica Conjugada - C (MncC),10,13,27,15,22,17,17,29,20,22,26,10,228
+2022,São Paulo,350340 AREALVA,Oral Poliomielite (VOP),9,7,14,11,8,9,15,32,8,19,21,1,154
+2022,São Paulo,350340 AREALVA,Oral de Rotavírus Humano (VORH),10,11,15,16,12,9,17,15,15,16,17,6,159
+2022,São Paulo,350340 AREALVA,Pentavalente (DTP+HB+Hib) (PENTA),5,1,2,21,3,0,2,0,0,21,22,0,77
+2022,São Paulo,350340 AREALVA,Pneumocócica 10valente,9,12,15,20,22,16,25,21,22,23,28,8,221
+2022,São Paulo,350340 AREALVA,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,0,1,0,2,0,0,18,9,2,33
+2022,São Paulo,350340 AREALVA,Tríplice Acelular (DTPa),0,0,0,0,0,1,0,0,0,0,0,0,1
+2022,São Paulo,350340 AREALVA,Tríplice Bacteriana (DTP),9,7,13,11,13,8,16,34,8,19,15,2,155
+2022,São Paulo,350340 AREALVA,Tríplice Viral (SCR),8,16,24,20,27,14,31,37,28,28,21,6,260
+2022,São Paulo,350340 AREALVA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,5,1,6
+2022,São Paulo,350340 AREALVA,HPV Quadrivalente - Feminino,5,0,1,2,5,4,5,18,4,4,10,1,59
+2022,São Paulo,350340 AREALVA,HPV Quadrivalente - Masculino,1,0,0,3,4,0,8,6,1,5,18,1,47
+2022,São Paulo,350340 AREALVA,dT/dTpa Gestante,3,6,5,5,14,6,12,10,4,6,8,3,82
+2022,São Paulo,350340 AREALVA,Meningocócica ACWY135,2,0,2,2,2,0,7,10,7,4,25,1,62
+2022,São Paulo,350340 AREALVA,dTpa,2,5,4,5,14,5,9,8,4,6,6,5,73

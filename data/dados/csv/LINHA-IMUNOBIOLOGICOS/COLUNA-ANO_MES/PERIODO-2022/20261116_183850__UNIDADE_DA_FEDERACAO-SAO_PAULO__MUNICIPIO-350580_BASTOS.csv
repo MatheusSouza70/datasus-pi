@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350580 BASTOS,Total,691,593,754,1348,1019,1170,988,1207,870,973,843,822,11278
+2022,São Paulo,350580 BASTOS,BCG (BCG),14,23,22,32,21,12,2,8,9,14,21,26,204
+2022,São Paulo,350580 BASTOS,Febre Amarela (FA),59,52,58,65,40,86,124,146,99,100,81,80,990
+2022,São Paulo,350580 BASTOS,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,2,1,0,0,0,3
+2022,São Paulo,350580 BASTOS,Hepatite A (HA),15,18,20,26,15,26,22,24,29,16,24,18,253
+2022,São Paulo,350580 BASTOS,Hepatite B (HB),25,25,13,62,64,37,58,41,48,49,45,65,532
+2022,São Paulo,350580 BASTOS,Hepatite B não soroconversão,1,1,0,0,0,1,0,0,0,0,0,2,5
+2022,São Paulo,350580 BASTOS,Influenza (INF),0,0,0,1,0,1,4,4,2,1,1,0,14
+2022,São Paulo,350580 BASTOS,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,2,0,0,0,0,2
+2022,São Paulo,350580 BASTOS,Varicela,34,35,39,53,27,57,48,50,48,41,33,29,494
+2022,São Paulo,350580 BASTOS,Dupla Adulto (dT),56,50,57,168,105,107,143,126,70,94,72,83,1131
+2022,São Paulo,350580 BASTOS,Hexavalente (HX),0,0,0,0,0,0,0,0,0,2,0,0,2
+2022,São Paulo,350580 BASTOS,Poliomielite inativada (VIP),60,46,66,52,56,73,48,91,50,68,61,54,725
+2022,São Paulo,350580 BASTOS,Meningocócica Conjugada - C (MncC),71,45,77,42,59,65,82,76,71,66,49,52,755
+2022,São Paulo,350580 BASTOS,Oral Poliomielite (VOP),35,34,36,49,28,57,44,49,48,39,44,40,503
+2022,São Paulo,350580 BASTOS,Oral de Rotavírus Humano (VORH),32,33,40,37,42,57,33,58,39,32,35,38,476
+2022,São Paulo,350580 BASTOS,Pentavalente (DTP+HB+Hib) (PENTA),60,45,68,56,56,73,48,91,51,68,58,54,728
+2022,São Paulo,350580 BASTOS,Pneumocócica 10valente,33,32,15,50,57,88,55,86,56,52,48,54,626
+2022,São Paulo,350580 BASTOS,Pneumocócica Polissacarídica 23 Valente (Pn23),3,17,12,18,11,28,35,17,5,11,10,4,171
+2022,São Paulo,350580 BASTOS,Tríplice Bacteriana (DTP),33,33,38,54,26,55,46,48,48,40,46,40,507
+2022,São Paulo,350580 BASTOS,Tríplice Viral (SCR),79,60,110,491,324,234,77,91,82,92,62,57,1759
+2022,São Paulo,350580 BASTOS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,13,11,24
+2022,São Paulo,350580 BASTOS,HPV Quadrivalente - Feminino,19,8,20,21,31,24,30,53,23,29,23,17,298
+2022,São Paulo,350580 BASTOS,HPV Quadrivalente - Masculino,13,6,18,24,20,28,32,50,38,99,64,40,432
+2022,São Paulo,350580 BASTOS,dT/dTpa Gestante,15,7,11,9,4,13,12,15,9,11,10,13,129
+2022,São Paulo,350580 BASTOS,Meningocócica ACWY135,10,4,13,24,19,26,27,54,22,26,23,20,268
+2022,São Paulo,350580 BASTOS,dTpa,24,19,21,14,14,22,18,25,22,23,20,25,247

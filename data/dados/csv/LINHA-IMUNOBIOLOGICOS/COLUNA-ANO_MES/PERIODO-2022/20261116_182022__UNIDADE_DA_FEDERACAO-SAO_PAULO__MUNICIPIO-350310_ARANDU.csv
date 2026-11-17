@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350310 ARANDU,Total,259,142,227,345,624,424,348,237,214,195,178,182,3375
+2022,São Paulo,350310 ARANDU,BCG (BCG),1,0,0,3,13,9,11,2,1,5,2,1,48
+2022,São Paulo,350310 ARANDU,Febre Amarela (FA),22,14,27,35,72,57,27,25,16,16,13,21,345
+2022,São Paulo,350310 ARANDU,Hepatite A (HA),12,7,6,12,17,16,7,4,9,9,7,4,110
+2022,São Paulo,350310 ARANDU,Hepatite B (HB),4,2,4,18,55,32,36,4,4,11,5,4,179
+2022,São Paulo,350310 ARANDU,Varicela,24,14,15,21,21,26,13,15,13,14,12,12,200
+2022,São Paulo,350310 ARANDU,Dupla Adulto (dT),11,8,22,32,32,23,15,13,9,5,9,16,195
+2022,São Paulo,350310 ARANDU,Poliomielite inativada (VIP),20,13,19,25,54,24,33,21,23,13,13,10,268
+2022,São Paulo,350310 ARANDU,Meningocócica Conjugada - C (MncC),23,12,21,27,33,31,24,32,15,15,12,14,259
+2022,São Paulo,350310 ARANDU,Oral Poliomielite (VOP),25,14,14,17,31,18,12,13,13,13,11,11,192
+2022,São Paulo,350310 ARANDU,Oral de Rotavírus Humano (VORH),14,8,15,16,22,14,21,13,12,7,6,7,155
+2022,São Paulo,350310 ARANDU,Pentavalente (DTP+HB+Hib) (PENTA),20,13,20,28,54,27,33,21,23,13,14,10,276
+2022,São Paulo,350310 ARANDU,Pneumocócica 10valente,13,8,7,26,40,21,33,21,19,11,12,17,228
+2022,São Paulo,350310 ARANDU,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,0,4,0,0,3,4,0,0,12
+2022,São Paulo,350310 ARANDU,Pneumocócica 13 valente,0,0,1,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,350310 ARANDU,Tríplice Bacteriana (DTP),24,13,13,17,31,18,12,13,13,14,11,11,190
+2022,São Paulo,350310 ARANDU,Tríplice Viral (SCR),31,15,25,45,106,73,56,17,26,21,25,17,457
+2022,São Paulo,350310 ARANDU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,3,0,0,0,0,0,0,0,3
+2022,São Paulo,350310 ARANDU,HPV Quadrivalente - Feminino,1,0,5,4,21,10,5,7,1,7,7,13,81
+2022,São Paulo,350310 ARANDU,HPV Quadrivalente - Masculino,2,0,3,8,4,6,3,5,6,5,7,7,56
+2022,São Paulo,350310 ARANDU,dT/dTpa Gestante,2,0,2,2,3,4,1,1,1,3,1,0,20
+2022,São Paulo,350310 ARANDU,Meningocócica ACWY135,2,0,4,4,9,7,3,5,5,5,7,5,56
+2022,São Paulo,350310 ARANDU,dTpa,8,1,3,5,3,4,3,5,2,4,4,2,44

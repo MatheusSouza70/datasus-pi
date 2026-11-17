@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350800 BURI,Total,671,611,893,847,1097,944,907,1795,1149,929,854,793,11490
+2022,São Paulo,350800 BURI,BCG (BCG),1,3,4,6,42,32,35,24,17,14,27,17,222
+2022,São Paulo,350800 BURI,Febre Amarela (FA),43,36,61,48,63,67,75,308,149,88,48,48,1034
+2022,São Paulo,350800 BURI,Hepatite A (HA),22,21,30,33,41,32,26,25,23,15,20,35,323
+2022,São Paulo,350800 BURI,Hepatite B (HB),8,9,8,14,53,38,42,30,26,18,32,22,300
+2022,São Paulo,350800 BURI,Hepatite B não soroconversão,0,0,0,1,0,0,0,0,0,0,0,0,1
+2022,São Paulo,350800 BURI,Influenza (INF),0,0,0,2,5,6,4,5,4,2,2,3,33
+2022,São Paulo,350800 BURI,Varicela,38,33,60,40,54,56,58,108,57,34,31,27,596
+2022,São Paulo,350800 BURI,Dupla Adulto (dT),34,30,33,43,58,36,45,76,53,68,51,27,554
+2022,São Paulo,350800 BURI,Hexavalente (HX),0,0,1,0,0,0,0,0,0,0,0,1,2
+2022,São Paulo,350800 BURI,Poliomielite inativada (VIP),68,67,92,66,118,89,78,95,76,92,87,77,1005
+2022,São Paulo,350800 BURI,Meningocócica Conjugada - C (MncC),69,81,95,72,80,89,67,92,94,78,81,77,975
+2022,São Paulo,350800 BURI,Oral Poliomielite (VOP),37,34,44,53,55,54,56,114,61,31,33,52,624
+2022,São Paulo,350800 BURI,Oral de Rotavírus Humano (VORH),52,45,54,50,47,51,44,61,51,63,44,36,598
+2022,São Paulo,350800 BURI,Pentavalente (DTP+HB+Hib) (PENTA),61,61,92,82,113,88,81,98,73,91,88,73,1001
+2022,São Paulo,350800 BURI,Pneumocócica 10valente,52,45,6,76,76,83,66,85,86,98,84,78,835
+2022,São Paulo,350800 BURI,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,4,0,0,2,0,1,5,3,16,0,32
+2022,São Paulo,350800 BURI,Pneumocócica 13 valente,7,10,41,0,0,0,0,0,0,1,0,0,59
+2022,São Paulo,350800 BURI,Tríplice Bacteriana (DTP),42,33,58,52,64,56,55,128,64,32,32,53,669
+2022,São Paulo,350800 BURI,Tríplice Viral (SCR),71,64,123,110,94,92,87,100,77,66,75,76,1035
+2022,São Paulo,350800 BURI,Soro anti-Aracnídico (AC),0,0,10,0,5,0,5,0,0,8,2,0,30
+2022,São Paulo,350800 BURI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,3,0,0,4,1,0,0,18,26
+2022,São Paulo,350800 BURI,HPV Quadrivalente - Feminino,11,0,9,16,24,14,19,133,39,14,10,7,296
+2022,São Paulo,350800 BURI,HPV Quadrivalente - Masculino,10,2,12,13,19,16,9,105,69,29,15,16,315
+2022,São Paulo,350800 BURI,dT/dTpa Gestante,20,19,23,31,38,19,22,26,22,30,33,22,305
+2022,São Paulo,350800 BURI,Meningocócica ACWY135,4,1,12,9,14,10,15,151,81,19,12,8,336
+2022,São Paulo,350800 BURI,dTpa,20,17,21,30,31,14,18,26,21,35,31,20,284

@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,352160 IRAPURU,Total,75,84,163,108,302,251,157,237,168,231,170,118,2064
+2022,São Paulo,352160 IRAPURU,BCG (BCG),0,1,5,1,15,14,4,8,4,1,3,3,59
+2022,São Paulo,352160 IRAPURU,Febre Amarela (FA),4,5,12,9,23,19,8,26,15,17,13,8,159
+2022,São Paulo,352160 IRAPURU,Hepatite A (HA),1,1,2,1,9,8,2,3,2,6,6,2,43
+2022,São Paulo,352160 IRAPURU,Hepatite B (HB),4,2,2,1,18,24,12,19,4,6,16,4,112
+2022,São Paulo,352160 IRAPURU,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,2,0,0,2,0,0,0,0,4
+2022,São Paulo,352160 IRAPURU,Varicela,1,4,9,8,16,10,4,10,7,12,6,5,92
+2022,São Paulo,352160 IRAPURU,Dupla Adulto (dT),12,7,7,8,23,18,12,16,9,11,13,6,142
+2022,São Paulo,352160 IRAPURU,Poliomielite inativada (VIP),6,7,19,9,29,22,18,15,14,19,13,14,185
+2022,São Paulo,352160 IRAPURU,Meningocócica Conjugada - C (MncC),9,8,17,10,18,12,15,35,30,20,21,15,210
+2022,São Paulo,352160 IRAPURU,Oral Poliomielite (VOP),1,4,9,8,16,11,5,10,5,13,7,5,94
+2022,São Paulo,352160 IRAPURU,Oral de Rotavírus Humano (VORH),3,5,9,7,7,12,11,11,8,14,6,6,99
+2022,São Paulo,352160 IRAPURU,Pentavalente (DTP+HB+Hib) (PENTA),6,7,19,9,29,22,16,15,14,19,13,14,183
+2022,São Paulo,352160 IRAPURU,Pneumocócica 10valente,8,9,15,10,18,15,14,16,14,22,10,9,160
+2022,São Paulo,352160 IRAPURU,Pneumocócica Polissacarídica 23 Valente (Pn23),2,4,10,2,2,2,2,1,1,15,0,0,41
+2022,São Paulo,352160 IRAPURU,Tríplice Bacteriana (DTP),1,4,9,8,16,11,2,12,6,14,7,5,95
+2022,São Paulo,352160 IRAPURU,Tríplice Viral (SCR),10,9,13,14,44,31,11,20,17,19,21,14,223
+2022,São Paulo,352160 IRAPURU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,1,6,0,2,0,1,2,1,13
+2022,São Paulo,352160 IRAPURU,HPV Quadrivalente - Feminino,1,0,0,2,7,4,3,7,5,7,3,2,41
+2022,São Paulo,352160 IRAPURU,HPV Quadrivalente - Masculino,0,0,1,0,0,0,0,0,2,5,5,0,13
+2022,São Paulo,352160 IRAPURU,dT/dTpa Gestante,3,3,3,0,5,6,0,1,1,1,1,2,26
+2022,São Paulo,352160 IRAPURU,Meningocócica ACWY135,2,0,0,1,2,1,1,7,8,5,2,0,29
+2022,São Paulo,352160 IRAPURU,dTpa,1,4,2,0,2,3,17,1,2,4,2,3,41
