@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Santa Catarina,3ª dose,Total,23337,21442,23639,23255,27436,25214,25988,28659,25964,26435,26616,20400,298385
+2022,Santa Catarina,3ª dose,Haemophilus influenzae tipo b (Hib),0,0,1,0,3,0,0,4,0,1,1,1,11
+2022,Santa Catarina,3ª dose,Hepatite B (HB),2723,2362,2727,4670,5263,4297,3317,3020,2511,3232,3450,2375,39947
+2022,Santa Catarina,3ª dose,Hepatite B não soroconversão,81,95,92,117,150,141,147,158,102,125,118,90,1416
+2022,Santa Catarina,3ª dose,Raiva - Cultivo Celular/Vero (RV),54,44,56,45,71,44,72,71,68,66,63,71,725
+2022,Santa Catarina,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,2,3,0,0,0,5
+2022,Santa Catarina,3ª dose,Dupla Adulto (dT),4273,3645,4381,5011,6209,5956,5197,5317,4538,4160,4194,2958,55839
+2022,Santa Catarina,3ª dose,Hexavalente (HX),448,403,482,359,428,402,481,546,561,666,608,685,6069
+2022,Santa Catarina,3ª dose,Poliomielite inativada (VIP),7052,6648,7059,5635,6813,6340,7525,8611,8008,8040,8048,6158,85937
+2022,Santa Catarina,3ª dose,Oral Poliomielite (VOP),56,40,38,45,69,35,51,374,196,43,42,25,1014
+2022,Santa Catarina,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),7211,6818,7184,6123,6845,6565,7565,8629,8062,8077,8149,6206,87434
+2022,Santa Catarina,3ª dose,Pneumocócica 10valente,17,14,10,11,14,15,12,17,13,15,17,15,170
+2022,Santa Catarina,3ª dose,Pneumocócica 13 valente,372,347,437,306,413,373,459,489,508,559,556,573,5392
+2022,Santa Catarina,3ª dose,Tetravalente (DTP/Hib) (TETRA),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,Santa Catarina,3ª dose,Tríplice Acelular (DTPa),3,1,2,0,2,0,2,2,2,2,1,1,18
+2022,Santa Catarina,3ª dose,Tríplice Bacteriana (DTP),23,29,19,10,31,17,25,47,40,33,26,15,315
+2022,Santa Catarina,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,0,0,1,0,0,1
+2022,Santa Catarina,3ª dose,HPV Quadrivalente - Feminino,95,83,115,95,100,73,89,100,88,92,97,93,1120
+2022,Santa Catarina,3ª dose,HPV Quadrivalente - Masculino,44,34,53,52,50,64,40,65,62,71,109,93,737
+2022,Santa Catarina,3ª dose,dT/dTpa Gestante,179,198,226,185,238,229,202,255,250,217,225,200,2604
+2022,Santa Catarina,3ª dose,Rotavírus pentavalente,265,237,288,186,282,231,290,318,327,367,336,358,3485
+2022,Santa Catarina,3ª dose,Meningocócica ACWY135,148,128,158,111,145,141,197,251,217,253,207,183,2139
+2022,Santa Catarina,3ª dose,dTpa,222,231,239,212,238,206,213,263,277,253,252,196,2802
+2022,Santa Catarina,3ª dose,Meningocócica  B,71,85,72,82,72,85,103,120,131,162,117,104,1204

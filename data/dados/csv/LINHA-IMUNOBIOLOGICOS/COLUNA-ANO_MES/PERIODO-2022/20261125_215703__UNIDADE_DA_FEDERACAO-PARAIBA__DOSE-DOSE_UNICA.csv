@@ -1,0 +1,13 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Paraíba,Dose única,Total,4042,3849,5005,7946,10708,8072,8029,6720,5661,4841,4823,4663,74359
+2022,Paraíba,Dose única,BCG (BCG),3532,3296,4431,4000,7741,6682,6502,5301,4483,4058,3999,3992,58017
+2022,Paraíba,Dose única,BCG - Hanseníase (BCG),6,2,11,2,3,3,0,1,11,0,43,58,140
+2022,Paraíba,Dose única,Haemophilus influenzae tipo b (Hib),0,0,1,0,0,1,0,0,0,0,0,1,3
+2022,Paraíba,Dose única,Influenza (INF),1,1,0,121,247,98,191,90,45,15,10,38,857
+2022,Paraíba,Dose única,Meningocócica Conjugada - C (MncC),43,46,47,65,94,81,220,317,322,174,194,66,1669
+2022,Paraíba,Dose única,Pneumocócica 10valente,12,9,8,21,9,6,15,24,36,33,10,15,198
+2022,Paraíba,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,2,0,0,2,0,0,0,0,0,0,4
+2022,Paraíba,Dose única,Pneumocócica 13 valente,2,0,1,2,7,13,4,9,6,2,5,6,57
+2022,Paraíba,Dose única,Tríplice Viral (SCR),11,6,8,2722,1312,471,155,98,75,21,21,11,4911
+2022,Paraíba,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",430,482,486,991,1289,706,916,852,657,482,525,455,8271
+2022,Paraíba,Dose única,Meningocócica ACWY135,5,7,10,22,6,9,26,28,26,56,16,21,232

@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Pará,Dose única,Total,10646,9349,9733,11919,19120,17260,15002,16294,13589,12732,12530,11903,160077
+2022,Pará,Dose única,BCG (BCG),9403,8222,8609,8278,11615,11352,10286,9753,8228,9097,9748,9924,114515
+2022,Pará,Dose única,BCG - Hanseníase (BCG),46,97,62,19,42,35,106,81,30,31,98,80,727
+2022,Pará,Dose única,Haemophilus influenzae tipo b (Hib),10,2,3,8,15,3,7,2,1,4,4,1,60
+2022,Pará,Dose única,Hepatite A (HA),0,0,0,0,0,1,0,1,0,0,0,0,2
+2022,Pará,Dose única,Influenza (INF),365,141,92,815,2174,1498,1332,1602,818,750,569,262,10418
+2022,Pará,Dose única,Meningocócica Conjugada - C (MncC),311,271,378,414,431,509,1030,2211,1218,767,519,480,8539
+2022,Pará,Dose única,Pneumocócica 10valente,56,71,111,117,96,91,100,141,141,151,200,132,1407
+2022,Pará,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,1,4,14,12,8,3,43
+2022,Pará,Dose única,Pneumocócica 13 valente,5,19,6,0,0,0,2,0,1,0,0,2,35
+2022,Pará,Dose única,Tríplice Viral (SCR),157,128,95,1714,3878,2871,1250,1443,824,995,355,287,13997
+2022,Pará,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",275,387,355,532,841,877,863,968,2256,891,980,669,9894
+2022,Pará,Dose única,Meningocócica ACWY135,18,11,22,22,28,22,25,88,58,34,49,63,440

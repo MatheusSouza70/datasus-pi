@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Amazonas,Dose única,Total,7645,6825,6912,10172,16848,15165,12171,9718,14607,7705,11016,8727,127511
+2022,Amazonas,Dose única,BCG (BCG),7094,6357,6395,8897,13893,12299,10505,7451,6857,6731,7381,7138,100998
+2022,Amazonas,Dose única,BCG - Hanseníase (BCG),0,13,14,17,14,14,0,5,3,13,2,22,117
+2022,Amazonas,Dose única,Haemophilus influenzae tipo b (Hib),8,7,9,6,4,2,0,7,8,2,6,4,63
+2022,Amazonas,Dose única,Hepatite A (HA),0,0,0,0,0,0,0,0,0,0,2,0,2
+2022,Amazonas,Dose única,Influenza (INF),152,24,26,296,993,918,523,611,173,103,112,110,4041
+2022,Amazonas,Dose única,Meningocócica Conjugada - C (MncC),138,123,173,218,214,260,390,517,406,129,130,85,2783
+2022,Amazonas,Dose única,Pneumocócica 10valente,71,82,90,67,81,83,73,89,80,52,53,30,851
+2022,Amazonas,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,1,1,0,0,3
+2022,Amazonas,Dose única,Pneumocócica 13 valente,4,19,18,0,0,1,0,0,0,0,0,1,43
+2022,Amazonas,Dose única,Tríplice Viral (SCR),36,45,45,160,704,909,118,77,38,38,38,14,2222
+2022,Amazonas,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",139,150,141,501,942,671,559,374,7027,623,3246,1321,15694
+2022,Amazonas,Dose única,Meningocócica ACWY135,3,5,1,10,3,8,3,586,14,13,46,2,694

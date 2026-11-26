@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Amapá,1ª dose,Total,10571,9095,10800,10044,12035,13557,11180,13671,11192,12235,12665,10476,137521
+2022,Amapá,1ª dose,Febre Amarela (FA),1012,1063,1150,958,1166,1367,1046,1540,1097,1232,1186,1083,13900
+2022,Amapá,1ª dose,Hepatite A (HA),644,712,695,599,661,672,656,960,806,909,906,984,9204
+2022,Amapá,1ª dose,Hepatite B (HB),590,407,698,653,730,641,648,718,617,640,625,723,7690
+2022,Amapá,1ª dose,Hepatite B não soroconversão,0,0,0,1,0,0,0,0,0,0,0,0,1
+2022,Amapá,1ª dose,Influenza (INF),0,0,0,0,3,16,5,0,2,0,0,0,26
+2022,Amapá,1ª dose,Raiva - Cultivo Celular/Vero (RV),9,22,17,11,15,19,9,15,9,10,7,15,158
+2022,Amapá,1ª dose,Varicela,658,568,696,678,701,649,637,944,738,891,844,180,8184
+2022,Amapá,1ª dose,Dupla Adulto (dT),444,369,481,371,560,591,441,553,426,509,589,453,5787
+2022,Amapá,1ª dose,Dupla Infantil (DT),0,0,0,0,0,0,2,0,0,0,0,0,2
+2022,Amapá,1ª dose,Hexavalente (HX),4,11,3,7,6,10,12,39,15,11,19,21,158
+2022,Amapá,1ª dose,Poliomielite inativada (VIP),917,810,900,731,1054,1103,901,998,830,851,819,785,10699
+2022,Amapá,1ª dose,Meningocócica Conjugada - C (MncC),786,728,879,763,818,843,794,969,843,808,764,781,9776
+2022,Amapá,1ª dose,Oral Poliomielite (VOP),18,13,7,13,10,11,19,30,21,11,11,9,173
+2022,Amapá,1ª dose,Oral de Rotavírus Humano (VORH),796,673,792,633,642,828,744,851,695,736,709,670,8769
+2022,Amapá,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),922,802,918,796,1020,1088,910,981,822,843,846,791,10739
+2022,Amapá,1ª dose,Pneumocócica 10valente,794,704,872,797,787,882,804,973,819,802,765,775,9774
+2022,Amapá,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),10,11,30,1,9,55,40,44,38,43,46,39,366
+2022,Amapá,1ª dose,Pneumocócica 13 valente,2,12,2,6,2,7,5,17,8,9,7,14,91
+2022,Amapá,1ª dose,Tríplice Acelular (DTPa),0,1,0,0,0,1,2,1,0,0,0,0,5
+2022,Amapá,1ª dose,Tríplice Bacteriana (DTP),53,55,46,62,35,40,59,95,101,83,96,98,823
+2022,Amapá,1ª dose,Tríplice Viral (SCR),1763,1090,1331,1823,2322,3024,2189,2357,1782,1871,2384,1421,23357
+2022,Amapá,1ª dose,HPV Quadrivalente - Feminino,283,180,252,246,331,346,340,439,397,512,579,459,4364
+2022,Amapá,1ª dose,HPV Quadrivalente - Masculino,161,136,202,146,230,235,191,296,437,664,784,522,4004
+2022,Amapá,1ª dose,dT/dTpa Gestante,364,385,444,377,489,564,368,437,327,412,360,333,4860
+2022,Amapá,1ª dose,Rotavírus pentavalente,2,6,1,5,0,5,6,7,5,9,8,11,65
+2022,Amapá,1ª dose,Meningocócica ACWY135,6,9,8,7,0,12,6,13,10,9,9,12,101
+2022,Amapá,1ª dose,dTpa,327,319,368,353,444,533,341,383,335,361,297,289,4350
+2022,Amapá,1ª dose,Meningocócica  B,6,9,8,7,0,15,5,11,12,9,5,8,95

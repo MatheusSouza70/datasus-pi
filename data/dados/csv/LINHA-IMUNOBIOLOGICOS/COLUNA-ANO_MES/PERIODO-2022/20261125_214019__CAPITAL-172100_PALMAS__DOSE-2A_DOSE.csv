@@ -1,0 +1,25 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,172100 Palmas,2ª dose,Total,2670,2453,2817,2930,3047,2838,2640,3472,2891,2894,3065,2326,34043
+2022,172100 Palmas,2ª dose,Hepatite A (HA),0,0,0,0,0,0,0,1,0,0,0,0,1
+2022,172100 Palmas,2ª dose,Hepatite B (HB),60,85,73,80,177,138,85,99,82,74,93,68,1114
+2022,172100 Palmas,2ª dose,Hepatite B não soroconversão,0,0,1,1,1,0,0,1,0,0,0,0,4
+2022,172100 Palmas,2ª dose,Influenza (INF),0,0,0,0,0,2,0,0,1,5,0,0,8
+2022,172100 Palmas,2ª dose,Raiva - Cultivo Celular/Vero (RV),9,5,10,8,10,3,9,9,1,5,6,7,82
+2022,172100 Palmas,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,172100 Palmas,2ª dose,Varicela,255,207,234,289,144,258,289,461,499,336,391,256,3619
+2022,172100 Palmas,2ª dose,Dupla Adulto (dT),121,113,133,117,164,163,108,159,111,124,151,117,1581
+2022,172100 Palmas,2ª dose,Hexavalente (HX),1,2,3,2,2,2,3,2,1,6,2,6,32
+2022,172100 Palmas,2ª dose,Poliomielite inativada (VIP),355,340,386,339,388,382,320,402,343,349,361,312,4277
+2022,172100 Palmas,2ª dose,Meningocócica Conjugada - C (MncC),322,287,388,340,360,330,322,354,340,298,346,289,3976
+2022,172100 Palmas,2ª dose,Oral Poliomielite (VOP),0,0,0,0,0,0,0,49,3,16,4,1,73
+2022,172100 Palmas,2ª dose,Oral de Rotavírus Humano (VORH),337,324,361,307,341,308,292,375,307,325,330,295,3902
+2022,172100 Palmas,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),352,340,387,341,386,378,327,387,356,363,361,317,4295
+2022,172100 Palmas,2ª dose,Pneumocócica 10valente,340,338,385,345,376,362,313,392,339,342,344,309,4185
+2022,172100 Palmas,2ª dose,Pneumocócica 13 valente,0,0,0,0,0,0,0,1,0,0,0,0,1
+2022,172100 Palmas,2ª dose,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,0,1,0,0,1
+2022,172100 Palmas,2ª dose,Tríplice Bacteriana (DTP),1,0,0,0,0,1,0,1,0,4,1,1,9
+2022,172100 Palmas,2ª dose,Tríplice Viral (SCR),298,256,299,574,435,305,327,463,195,307,365,137,3961
+2022,172100 Palmas,2ª dose,HPV Quadrivalente - Feminino,112,74,69,88,147,104,129,169,146,172,159,117,1486
+2022,172100 Palmas,2ª dose,HPV Quadrivalente - Masculino,82,58,55,68,84,68,84,113,124,126,111,66,1039
+2022,172100 Palmas,2ª dose,dT/dTpa Gestante,19,20,26,26,24,28,23,26,29,30,29,24,304
+2022,172100 Palmas,2ª dose,dTpa,6,4,7,5,8,6,8,8,14,11,11,4,92

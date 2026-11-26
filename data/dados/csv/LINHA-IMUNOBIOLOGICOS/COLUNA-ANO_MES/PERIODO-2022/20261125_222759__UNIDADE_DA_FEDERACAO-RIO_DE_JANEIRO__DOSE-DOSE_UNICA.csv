@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Rio de Janeiro,Dose única,Total,14905,14302,16143,20637,31765,26998,22147,22114,18732,21465,19078,17376,245662
+2022,Rio de Janeiro,Dose única,BCG (BCG),10967,11213,12748,11403,14452,13876,14636,12682,11974,12098,12724,13158,151931
+2022,Rio de Janeiro,Dose única,BCG - Hanseníase (BCG),167,152,248,288,271,251,415,491,391,431,224,279,3608
+2022,Rio de Janeiro,Dose única,Haemophilus influenzae tipo b (Hib),2,15,13,10,13,18,25,25,12,7,7,7,154
+2022,Rio de Janeiro,Dose única,Hepatite A (HA),0,0,0,0,0,0,0,1,0,2,1,1,5
+2022,Rio de Janeiro,Dose única,Influenza (INF),544,36,25,2489,4150,3713,2171,2750,1289,841,538,260,18806
+2022,Rio de Janeiro,Dose única,Meningococo A/C (MnAC),0,0,0,0,0,0,0,0,0,0,0,2,2
+2022,Rio de Janeiro,Dose única,Meningocócica Conjugada - C (MncC),428,432,440,567,634,827,900,1533,1389,4115,2368,781,14414
+2022,Rio de Janeiro,Dose única,Pneumocócica 10valente,32,24,38,38,57,43,28,49,34,41,24,28,436
+2022,Rio de Janeiro,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,0,1,4,0,2,5,0,13
+2022,Rio de Janeiro,Dose única,Pneumocócica 13 valente,31,53,86,4,11,16,50,33,16,19,20,14,353
+2022,Rio de Janeiro,Dose única,Tríplice Viral (SCR),193,155,183,3307,9051,5193,745,587,242,239,222,145,20262
+2022,Rio de Janeiro,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2434,2131,2248,2397,2916,2884,3000,3732,3155,3174,2718,2448,33237
+2022,Rio de Janeiro,Dose única,Meningocócica ACWY135,107,91,114,134,209,177,176,227,230,496,227,253,2441

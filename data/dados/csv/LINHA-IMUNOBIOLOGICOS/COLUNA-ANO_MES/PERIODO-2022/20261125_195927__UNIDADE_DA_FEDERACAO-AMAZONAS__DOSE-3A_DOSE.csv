@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Amazonas,3ª dose,Total,14403,13875,17003,16109,21990,21349,20470,22568,16107,15653,16330,13739,209596
+2022,Amazonas,3ª dose,Haemophilus influenzae tipo b (Hib),0,1,1,3,1,1,2,0,0,0,4,1,14
+2022,Amazonas,3ª dose,Hepatite B (HB),1076,991,1195,1670,2399,2805,2263,1412,1018,1136,1172,1074,18211
+2022,Amazonas,3ª dose,Hepatite B não soroconversão,13,20,10,13,18,7,7,9,20,13,10,11,151
+2022,Amazonas,3ª dose,Raiva - Cultivo Celular/Vero (RV),16,25,26,17,33,29,38,35,38,31,38,36,362
+2022,Amazonas,3ª dose,Dupla Adulto (dT),1654,1552,1974,2114,3036,3087,2679,2506,1734,1937,1856,1615,25744
+2022,Amazonas,3ª dose,Dupla Infantil (DT),0,0,0,0,0,1,0,1,0,0,0,0,2
+2022,Amazonas,3ª dose,Hexavalente (HX),32,37,30,27,34,36,34,45,34,70,28,33,440
+2022,Amazonas,3ª dose,Poliomielite inativada (VIP),5410,5305,6464,4806,7743,7034,7298,8922,6265,5929,6335,5193,76704
+2022,Amazonas,3ª dose,Oral Poliomielite (VOP),9,11,8,2,6,13,4,84,26,21,17,5,206
+2022,Amazonas,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),5641,5431,6698,6908,7971,7664,7563,8913,6401,5948,6295,5225,80658
+2022,Amazonas,3ª dose,Pneumocócica 10valente,13,8,8,10,11,13,11,13,17,7,13,10,134
+2022,Amazonas,3ª dose,Pneumocócica 13 valente,13,27,23,15,20,20,19,32,20,17,24,11,241
+2022,Amazonas,3ª dose,Tríplice Acelular (DTPa),0,0,2,0,0,1,1,1,0,0,5,1,11
+2022,Amazonas,3ª dose,Tríplice Bacteriana (DTP),12,10,5,8,7,11,4,6,5,2,4,3,77
+2022,Amazonas,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,1,1,0,0,1,0,0,0,3
+2022,Amazonas,3ª dose,HPV Quadrivalente - Feminino,17,21,37,13,45,31,29,44,30,28,45,29,369
+2022,Amazonas,3ª dose,HPV Quadrivalente - Masculino,14,10,11,13,19,13,20,20,24,43,36,24,247
+2022,Amazonas,3ª dose,dT/dTpa Gestante,241,260,313,287,408,375,317,314,268,288,278,263,3612
+2022,Amazonas,3ª dose,Rotavírus pentavalente,9,15,13,5,9,9,16,22,13,11,10,10,142
+2022,Amazonas,3ª dose,Meningocócica ACWY135,44,48,56,55,64,89,56,65,80,67,43,51,718
+2022,Amazonas,3ª dose,HPV,0,0,0,0,0,2,0,0,0,0,0,0,2
+2022,Amazonas,3ª dose,dTpa,189,102,129,143,165,107,106,121,111,103,114,144,1534
+2022,Amazonas,3ª dose,Meningocócica  B,0,1,0,0,0,0,3,3,2,2,3,0,14

@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Santa Catarina,1º reforço,Total,25566,27018,26637,23441,25996,25735,29580,37507,34200,28700,28795,21273,334448
+2022,Santa Catarina,1º reforço,Febre Amarela (FA),183,163,153,75,97,88,170,254,253,290,192,107,2025
+2022,Santa Catarina,1º reforço,Haemophilus influenzae tipo b (Hib),1,0,0,1,0,0,0,0,0,1,0,0,3
+2022,Santa Catarina,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,1,0,0,1,0,1,1,0,0,2,0,6
+2022,Santa Catarina,1º reforço,Dupla Adulto (dT),352,335,322,310,347,379,360,357,247,271,273,213,3766
+2022,Santa Catarina,1º reforço,Hexavalente (HX),133,84,114,92,96,117,105,103,118,150,109,119,1340
+2022,Santa Catarina,1º reforço,Poliomielite inativada (VIP),13,16,23,14,11,11,14,20,26,12,11,3,174
+2022,Santa Catarina,1º reforço,Meningocócica Conjugada - C (MncC),6118,7029,6680,6021,6446,6504,7419,9504,8340,6315,6636,4632,81644
+2022,Santa Catarina,1º reforço,Oral Poliomielite (VOP),6515,6596,6420,5823,6381,6496,7750,9875,8752,7496,7771,5108,84983
+2022,Santa Catarina,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),75,65,54,48,59,93,88,138,121,148,204,78,1171
+2022,Santa Catarina,1º reforço,Pneumocócica 10valente,255,247,224,111,144,113,141,155,187,99,98,51,1825
+2022,Santa Catarina,1º reforço,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,0,1,0,0,1,1,0,0,4
+2022,Santa Catarina,1º reforço,Pneumocócica 13 valente,297,223,309,266,312,373,367,390,407,476,359,338,4117
+2022,Santa Catarina,1º reforço,Tríplice Acelular (DTPa),8,10,5,4,12,3,8,7,4,5,2,7,75
+2022,Santa Catarina,1º reforço,Tríplice Bacteriana (DTP),6647,6881,6558,5927,6158,6623,7783,10639,9576,7677,7220,5435,87124
+2022,Santa Catarina,1º reforço,Penta inativada (DTPa/Hib/Vip),0,1,0,1,1,0,0,1,0,2,1,1,8
+2022,Santa Catarina,1º reforço,dT/dTpa Gestante,1548,1719,1876,1468,1964,1563,1664,1909,2079,1831,1945,1626,21192
+2022,Santa Catarina,1º reforço,Meningocócica ACWY135,247,238,305,271,286,298,335,364,342,417,303,314,3720
+2022,Santa Catarina,1º reforço,dTpa,2880,3142,3274,2746,3363,2762,2986,3330,3374,3034,3276,2866,37033
+2022,Santa Catarina,1º reforço,Meningocócica  B,294,268,319,263,318,311,389,460,373,475,393,375,4238

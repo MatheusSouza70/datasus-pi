@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Pernambuco,3ª dose,Total,23377,21273,25012,19474,28977,25146,28478,28726,24097,24413,23611,22740,295324
+2022,Pernambuco,3ª dose,Haemophilus influenzae tipo b (Hib),0,0,1,0,1,0,0,0,0,0,0,0,2
+2022,Pernambuco,3ª dose,Hepatite B (HB),1828,1476,1861,1726,2532,2023,2193,1917,1541,1632,1718,1507,21954
+2022,Pernambuco,3ª dose,Hepatite B não soroconversão,2,6,3,6,8,5,6,6,4,3,4,0,53
+2022,Pernambuco,3ª dose,Raiva - Cultivo Celular/Vero (RV),57,51,85,73,99,95,103,119,113,85,93,103,1076
+2022,Pernambuco,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,0,0,1,0,0,0,0,0,0,0,2
+2022,Pernambuco,3ª dose,Dupla Adulto (dT),2851,2271,2689,2353,3431,2867,3103,3023,2585,2694,2598,2361,32826
+2022,Pernambuco,3ª dose,Dupla Infantil (DT),0,1,0,0,0,0,0,0,0,1,0,0,2
+2022,Pernambuco,3ª dose,Hexavalente (HX),67,43,55,30,29,44,82,78,73,74,45,67,687
+2022,Pernambuco,3ª dose,Poliomielite inativada (VIP),8644,8148,9485,6347,10913,9395,10841,10980,9196,9334,9122,8969,111374
+2022,Pernambuco,3ª dose,Oral Poliomielite (VOP),24,22,26,28,27,14,35,795,467,403,69,29,1939
+2022,Pernambuco,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),8995,8376,9879,8151,11040,9882,11198,10812,9188,9190,9075,8853,114639
+2022,Pernambuco,3ª dose,Pneumocócica 10valente,113,117,95,84,76,73,67,112,67,73,67,49,993
+2022,Pernambuco,3ª dose,Pneumocócica 13 valente,63,37,45,25,18,39,69,77,74,87,63,67,664
+2022,Pernambuco,3ª dose,Tríplice Acelular (DTPa),4,0,1,1,23,5,13,1,1,0,0,1,50
+2022,Pernambuco,3ª dose,Tríplice Bacteriana (DTP),26,35,25,21,29,8,26,31,21,27,27,21,297
+2022,Pernambuco,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,1,0,0,1,1,0,0,0,0,0,3
+2022,Pernambuco,3ª dose,HPV Quadrivalente - Feminino,40,25,33,46,51,22,35,63,37,35,35,25,447
+2022,Pernambuco,3ª dose,HPV Quadrivalente - Masculino,9,9,13,13,16,12,18,34,67,82,73,57,403
+2022,Pernambuco,3ª dose,dT/dTpa Gestante,363,381,426,358,482,498,458,435,421,434,436,447,5139
+2022,Pernambuco,3ª dose,Rotavírus pentavalente,49,32,36,20,19,33,55,68,68,81,57,50,568
+2022,Pernambuco,3ª dose,Meningocócica ACWY135,29,17,16,9,8,16,19,18,14,15,10,3,174
+2022,Pernambuco,3ª dose,dTpa,169,206,212,167,162,103,124,137,138,138,110,127,1793
+2022,Pernambuco,3ª dose,Meningocócica  B,43,20,25,16,12,11,32,20,22,25,9,4,239

@@ -1,0 +1,35 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Santa Catarina,1ª dose,Total,95159,92781,99408,96304,109794,113456,118503,139475,126125,121225,120177,78984,1311391
+2022,Santa Catarina,1ª dose,Febre Amarela (FA),8512,8359,8622,6410,6299,8858,10639,11115,9588,8864,9777,6603,103646
+2022,Santa Catarina,1ª dose,Haemophilus influenzae tipo b (Hib),8,20,24,8,2,19,16,16,12,17,2,9,153
+2022,Santa Catarina,1ª dose,Hepatite A (HA),6985,7204,7071,6426,6884,7086,8536,11388,10498,8563,8854,6008,95503
+2022,Santa Catarina,1ª dose,Hepatite B (HB),5205,5089,5684,7385,9186,7479,6859,7309,6259,6378,6353,4893,78079
+2022,Santa Catarina,1ª dose,Hepatite B não soroconversão,159,215,207,188,256,225,285,292,248,214,225,166,2680
+2022,Santa Catarina,1ª dose,Influenza (INF),9,5,3,134,763,1036,179,92,162,178,152,108,2821
+2022,Santa Catarina,1ª dose,Raiva - Cultivo Celular/Vero (RV),54,56,68,61,66,58,79,90,83,75,72,80,842
+2022,Santa Catarina,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,2,2,0,0,0,4
+2022,Santa Catarina,1ª dose,Varicela,7783,7906,7283,7086,6030,7397,9702,13427,12044,9699,6743,2325,97425
+2022,Santa Catarina,1ª dose,Dupla Adulto (dT),6447,6157,6509,7824,9223,7958,7678,8237,7381,6985,6946,4964,86309
+2022,Santa Catarina,1ª dose,Hexavalente (HX),529,486,574,512,570,602,659,789,694,775,747,724,7661
+2022,Santa Catarina,1ª dose,Poliomielite inativada (VIP),6904,6038,7506,6510,8033,8117,7878,8318,7281,7309,7141,5294,86329
+2022,Santa Catarina,1ª dose,Meningocócica Conjugada - C (MncC),6457,6211,7192,6084,7523,6893,7684,8526,7649,7244,7111,6008,84582
+2022,Santa Catarina,1ª dose,Oral Poliomielite (VOP),2,6,5,6,18,12,9,761,433,10,16,10,1288
+2022,Santa Catarina,1ª dose,Oral de Rotavírus Humano (VORH),6922,5953,7482,6838,7070,7465,7584,8328,7261,7393,7143,5411,84850
+2022,Santa Catarina,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),6998,6061,7558,6914,7948,8150,7919,8249,7331,7333,7127,5280,86868
+2022,Santa Catarina,1ª dose,Pneumocócica 10valente,6977,6129,7602,6955,7468,7734,7639,8357,7292,7392,7169,5424,86138
+2022,Santa Catarina,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),570,1014,2079,376,793,913,952,1165,1005,1062,923,861,11713
+2022,Santa Catarina,1ª dose,Pneumocócica 13 valente,577,507,664,560,802,876,889,877,839,856,839,763,9049
+2022,Santa Catarina,1ª dose,Tetravalente (DTP/Hib) (TETRA),0,0,0,0,0,0,1,0,0,0,1,1,3
+2022,Santa Catarina,1ª dose,Tríplice Acelular (DTPa),1,3,1,1,2,0,3,2,3,0,1,5,22
+2022,Santa Catarina,1ª dose,Tríplice Bacteriana (DTP),251,288,266,192,211,237,325,481,414,296,324,194,3479
+2022,Santa Catarina,1ª dose,Tríplice Viral (SCR),13225,13846,11982,15343,16566,18633,18640,20287,17407,13937,13856,9141,182863
+2022,Santa Catarina,1ª dose,Penta inativada (DTPa/Hib/Vip),1,1,0,1,0,0,1,0,0,0,0,0,4
+2022,Santa Catarina,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,0,0,0,1,0,0,0,0,1,0,3
+2022,Santa Catarina,1ª dose,HPV Quadrivalente - Feminino,2707,2865,2484,2547,3860,4272,4257,7247,5837,6224,6288,2780,51368
+2022,Santa Catarina,1ª dose,HPV Quadrivalente - Masculino,2156,2570,1989,2203,3269,3482,3772,6776,9558,13359,15104,5793,70031
+2022,Santa Catarina,1ª dose,dT/dTpa Gestante,1710,1816,2077,1852,2320,1824,1893,2256,2093,2032,2163,1751,23787
+2022,Santa Catarina,1ª dose,Rotavírus pentavalente,315,280,324,249,331,353,393,414,366,418,431,391,4265
+2022,Santa Catarina,1ª dose,Meningocócica ACWY135,707,666,744,687,813,839,921,1020,1030,1085,1090,933,10535
+2022,Santa Catarina,1ª dose,HPV,0,0,0,0,0,0,0,0,0,0,0,2,2
+2022,Santa Catarina,1ª dose,dTpa,2283,2362,2717,2350,2756,2158,2302,2729,2473,2512,2603,2264,29509
+2022,Santa Catarina,1ª dose,Meningocócica  B,705,667,691,602,732,779,809,925,882,1015,975,798,9580

@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Pará,3ª dose,Total,21820,22371,23865,20204,23235,24587,23033,31158,26445,27853,27400,21066,293037
+2022,Pará,3ª dose,Haemophilus influenzae tipo b (Hib),2,1,1,1,0,2,2,0,1,0,0,1,11
+2022,Pará,3ª dose,Hepatite B (HB),2120,2051,2313,2121,2268,2398,1819,2365,2232,2184,2167,1673,25711
+2022,Pará,3ª dose,Hepatite B não soroconversão,2,0,3,0,0,1,1,2,0,1,0,0,10
+2022,Pará,3ª dose,Raiva - Cultivo Celular/Vero (RV),47,39,66,46,70,67,48,73,91,35,60,50,692
+2022,Pará,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,0,0,1,0,1,0,0,0,0,0,3
+2022,Pará,3ª dose,Dupla Adulto (dT),1951,1811,2221,2154,2559,2629,2097,2593,2513,2383,2439,1831,27181
+2022,Pará,3ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,2,0,2
+2022,Pará,3ª dose,Hexavalente (HX),26,45,27,20,25,89,131,100,14,54,28,41,600
+2022,Pará,3ª dose,Poliomielite inativada (VIP),8148,8288,8680,6532,8487,9035,8872,12571,10041,11224,10678,8323,110879
+2022,Pará,3ª dose,Oral Poliomielite (VOP),25,28,30,29,27,25,32,438,411,367,210,56,1678
+2022,Pará,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),8487,9034,9327,8259,8740,9414,9001,11741,10095,10526,10562,8075,113261
+2022,Pará,3ª dose,Pneumocócica 10valente,80,81,72,60,49,52,74,89,63,62,44,25,751
+2022,Pará,3ª dose,Pneumocócica 13 valente,28,52,25,14,20,8,30,39,13,54,42,38,363
+2022,Pará,3ª dose,Tríplice Acelular (DTPa),2,1,0,3,3,0,1,1,2,1,2,0,16
+2022,Pará,3ª dose,Tríplice Bacteriana (DTP),21,27,18,34,22,20,14,48,45,45,36,19,349
+2022,Pará,3ª dose,Penta inativada (DTPa/Hib/Vip),0,1,0,1,0,0,0,0,0,0,0,0,2
+2022,Pará,3ª dose,HPV Quadrivalente - Feminino,34,20,40,29,27,22,55,49,41,34,41,50,442
+2022,Pará,3ª dose,HPV Quadrivalente - Masculino,16,10,16,20,14,18,31,20,53,56,79,48,381
+2022,Pará,3ª dose,dT/dTpa Gestante,503,508,656,556,603,556,520,631,575,522,654,537,6821
+2022,Pará,3ª dose,Rotavírus pentavalente,15,43,18,14,15,6,22,29,7,40,30,49,288
+2022,Pará,3ª dose,Meningocócica ACWY135,8,8,4,2,3,5,18,23,10,27,27,12,147
+2022,Pará,3ª dose,dTpa,298,307,339,306,298,239,240,305,228,217,275,218,3270
+2022,Pará,3ª dose,Meningocócica  B,6,16,9,3,4,1,24,41,10,21,24,20,179

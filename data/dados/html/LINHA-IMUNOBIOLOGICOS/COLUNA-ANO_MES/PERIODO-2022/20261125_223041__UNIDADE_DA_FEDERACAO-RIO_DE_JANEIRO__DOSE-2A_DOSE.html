@@ -1,0 +1,880 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang='pt-BR'>
+<META HTTP-EQUIV='Content-Type' CONTENT='text/html; charset=iso-8859-1'>
+<title>TabnetBD 1.0 -   Imunizações - Doses Aplicadas - Brasil  </title>
+<body><center>
+
+
+</center>
+
+<link rel="stylesheet" href="CITO/tabnet2.min.css" type="text/css">
+
+        <div name="governo" class="todalargura">
+
+                    <div class="Escondido" style="background-color: #ffcc00;">
+
+                       <div>
+
+                           <a href="http://www.saude.gov.br" target="_blank">
+
+                               <img alt="Ministério da Saúde" src="http://www.datasus.gov.br/gifs/principal_r1_c1_res.gif" height="21" id="img1" />
+
+                           </a>
+
+                       </div>
+
+                   </div>
+
+               <div class="testeira" cellspacing="0" cellpadding="0">
+
+                   <div class="info_saude">
+
+                       <a href="/tabnet/tabnet.htm" alt="Informações de Saúde" title="Informações de Saúde">Informa&ccedil;&otilde;es de Sa&uacute;de</a>
+
+                   </div>
+
+                   <div class="marca_tabnet">
+
+                       <p>DATASUS<span>&nbsp;&nbsp;Tecnologia da Informa&ccedil;&atilde;o a Servi&ccedil;o do SUS<a href="http://www.datasus.gov.br" alt="MS/SE/Datasus" title="MS/SE/Datasus"></a></span></p>
+
+                   </div>
+
+                   <div class="ajuda">
+
+                       <a href="/tabnet/tabdescr.htm">Ajuda</a>
+
+                   </div>
+
+                   <div class="notific">
+
+                       <a href="bd_pni/Imun_doses_aplic_desde_1994.pdf">Notas T&eacute;cnicas</a></p>
+
+                   </div> 
+
+                   <div class="datasus">
+
+                       <p>DATASUS</p>
+
+                   </div>
+
+               </div>
+
+           </div>  
+
+<center>
+
+<H2>  Imunizações - Doses Aplicadas - Brasil  </H2>
+<h3>Doses_aplicadas por Ano/mês segundo Imunobiológicos</h3>
+<b>Unidade da Federação:</b> Rio de Janeiro <p>
+<p>
+<b>Dose:</b> 2ª dose <p>
+<p>
+<b>Ano:</b> 2022
+<p>
+<p>
+<!--
+select
+    case
+    when  FATO.CO_IMUNO = '02' then '#  01BCG (BCG)'
+    when  FATO.CO_IMUNO = '03' then '#  02BCG - Hanseníase (BCG)'
+    when  FATO.CO_IMUNO = '06' then '#  03Febre Amarela (FA)'
+    when  FATO.CO_IMUNO = '07' then '#  04Febre Tifóide (FT)'
+    when  FATO.CO_IMUNO = '09' then '#  05Haemophilus influenzae tipo b (Hib)'
+    when  FATO.CO_IMUNO in('88','45') then '#  06Hepatite A (HA)'
+    when  FATO.CO_IMUNO in('08','82') then '#  07Hepatite B (HB)'
+    when  FATO.CO_IMUNO = '67' then '#  08Hepatite B não soroconversão'
+    when  FATO.CO_IMUNO = '14' then '#  09Influenza (INF)'
+    when  FATO.CO_IMUNO = '22' then '#  10Influenza (Campanha) (INF)'
+    when  FATO.CO_IMUNO = '63' then '#  11Influenza (Gestantes) (INF)'
+    when  FATO.CO_IMUNO = '64' then '#  12Influenza A - H1N1'
+    when  FATO.CO_IMUNO = '86' then '#  13Influenza A - H1N1 (gestantes)'
+    when  FATO.CO_IMUNO = '13' then '#  14Meningococo A/C (MnAC)'
+    when  FATO.CO_IMUNO = '11' then '#  15Meningococo B/C (MnBC)'
+    when  FATO.CO_IMUNO = '01' then '#  16Raiva Humana'
+    when  FATO.CO_IMUNO = '47' then '#  17Raiva - Cultivo Celular/Diplóide (RC)'
+    when  FATO.CO_IMUNO = '58' then '#  18Raiva - Cultivo Celular/Vero (RV)'
+    when  FATO.CO_IMUNO = '62' then '#  19Raiva - Cultivo Celular/Embrionário (RG)'
+    when  FATO.CO_IMUNO = '17' then '#  20Rubéola'
+    when  FATO.CO_IMUNO = '18' then '#  21Sarampo'
+    when  FATO.CO_IMUNO = '46' then '#  22Varicela'
+    when  FATO.CO_IMUNO = '04' then '#  23Dupla Adulto (dT)'
+    when  FATO.CO_IMUNO = '05' then '#  24Dupla Infantil (DT)'
+    when  FATO.CO_IMUNO = '23' then '#  25Dupla Viral (rotina) (SR)'
+    when  FATO.CO_IMUNO = '55' then '#  26Dupla Viral (mulheres idade fértil) (SR)'
+    when  FATO.CO_IMUNO = '68' then '#  27Dupla Viral (mulheres idade fértil campanha) (SR)'
+    when  FATO.CO_IMUNO = '71' then '#  28Dupla Viral (homens) (SR)'
+    when  FATO.CO_IMUNO = '69' then '#  29Dupla Viral (homens campanha) (SR)'
+    when  FATO.CO_IMUNO = '60' then '#  30Hexavalente (HX)'
+    when  FATO.CO_IMUNO = '49' then '#  31Poliomielite inativada (VIP)'
+    when  FATO.CO_IMUNO = '53' then '#  32Meningocócica Conjugada - C (MncC)'
+    when  FATO.CO_IMUNO = '16' then '#  33Oral Poliomielite (VOP)'
+    when  FATO.CO_IMUNO = '50' then '#  34Oral Poliomielite 1ª etapa campanha  (VOP)'
+    when  FATO.CO_IMUNO = '51' then '#  35Oral Poliomielite 2ª etapa campanha  (VOP)'
+    when  FATO.CO_IMUNO = '61' then '#  36Oral de Rotavírus Humano (VORH)'
+    when  FATO.CO_IMUNO = '52' then '#  37Pentavalente (DTP+HB+Hib) (PENTA)'
+    when  FATO.CO_IMUNO = '12' then '#  38Pneumocócica 10valente'
+    when  FATO.CO_IMUNO = '54' then '#  39Pneumocócica Conjugada 7 Valente (Pnc7)'
+    when  FATO.CO_IMUNO = '15' then '#  40Pneumocócica Polissacarídica 23 Valente (Pn23)'
+    when  FATO.CO_IMUNO = '81' then '#  41Pneumocócica 13 valente'
+    when  FATO.CO_IMUNO = '26' then '#  42Tetravalente (DTP/Hib) (TETRA)'
+    when  FATO.CO_IMUNO = '20' then '#  43Toxóide Tetânico'
+    when  FATO.CO_IMUNO = '48' then '#  44Tríplice Acelular (DTPa)'
+    when  FATO.CO_IMUNO = '19' then '#  45Tríplice Bacteriana (DTP)'
+    when  FATO.CO_IMUNO in('21','70','57') then '#  46Tríplice Viral (SCR)'
+    when  FATO.CO_IMUNO = '56' then '#  47Tríplice Viral (campanha) (SCR)'
+    when  FATO.CO_IMUNO = '66' then '#  48Tríplice Viral (homens campanha) (SCR)'
+    when  FATO.CO_IMUNO = '70' then '#  49Tríplice Viral (homens) (SCR)'
+    when  FATO.CO_IMUNO = '24' then '#  50Tríplice Viral (implantação) (SRC)'
+    when  FATO.CO_IMUNO = '65' then '#  51Tríplice Viral (mulheres idade fértil camp) (SCR)'
+    when  FATO.CO_IMUNO = '57' then '#  52Tríplice Viral (mulheres idade fértil) (SCR)'
+    when  FATO.CO_IMUNO = '25' then '#  53Tríplice Viral (seguimento) (SRC)'
+    when  FATO.CO_IMUNO = '27' then '#  54Imunoglobulina humana anti-Hepatite B (IGHAHB)'
+    when  FATO.CO_IMUNO = '29' then '#  55Imunoglobulina humana anti-Rábica (IGHR)'
+    when  FATO.CO_IMUNO = '28' then '#  56Imunoglobulina humana anti-Tetânica (IGHAT)'
+    when  FATO.CO_IMUNO = '30' then '#  57Imunoglobulina humana anti-Varicela Zóster (IGHVZ'
+    when  FATO.CO_IMUNO = '39' then '#  58Soro anti-Aracnídico (AC)'
+    when  FATO.CO_IMUNO = '36' then '#  59Soro anti-Botrópico (BO)'
+    when  FATO.CO_IMUNO = '34' then '#  60Soro anti-Botrópico-Crotálico (BC)'
+    when  FATO.CO_IMUNO = '35' then '#  61Soro anti-Botrópico-Laquético (BL)'
+    when  FATO.CO_IMUNO = '59' then '#  62Soro anti-Botulínico (BTU)'
+    when  FATO.CO_IMUNO = '37' then '#  63Soro anti-Crotálico (CR)'
+    when  FATO.CO_IMUNO = '32' then '#  64Soro anti-Diftérico (SAD)'
+    when  FATO.CO_IMUNO = '38' then '#  65Soro anti-Elapídico (LP)'
+    when  FATO.CO_IMUNO = '40' then '#  66Soro anti-Escorpiônico (ES)'
+    when  FATO.CO_IMUNO = '41' then '#  67Soro anti-Laquético'
+    when  FATO.CO_IMUNO = '42' then '#  68Soro anti-Latrodectus (LT)'
+    when  FATO.CO_IMUNO = '43' then '#  69Soro anti-Lonomia (LN)'
+    when  FATO.CO_IMUNO = '44' then '#  70Soro anti-Loxocélico (LX)'
+    when  FATO.CO_IMUNO = '33' then '#  71Soro anti-Rábico (RB)'
+    when  FATO.CO_IMUNO = '31' then '#  72Soro anti-Tetânico (SAT)'
+    when  FATO.CO_IMUNO = '99' then '#  73Cólera'
+    when  FATO.CO_IMUNO = '10' then '#  74Esq.Seq. VIP/VOP'
+    when  FATO.CO_IMUNO = '90' then '#  75Penta inativada (DTPa/Hib/Vip)'
+    when  FATO.CO_IMUNO = '89' then '#  76Tetraviral (sarampo, rubéola, caxumbae varicela)'
+    when  FATO.CO_IMUNO = '93' then '#  77HPV Quadrivalente - Feminino'
+    when  FATO.CO_IMUNO = '94' then '#  78HPV Quadrivalente - Masculino'
+    when  FATO.CO_IMUNO = '87' then '#  79dT/dTpa Gestante'
+    when  FATO.CO_IMUNO = '91' then '#  80HEPATITE A, B RECOMBINANTE'
+    when  FATO.CO_IMUNO = '92' then '#  81Rotavírus pentavalente'
+    when  FATO.CO_IMUNO = '97' then '#  82Quadrupla viral'
+    when  FATO.CO_IMUNO = '83' then '#  83Meningocócica ACWY135'
+    when  FATO.CO_IMUNO = '84' then '#  84HPV'
+    when  FATO.CO_IMUNO = '96' then '#  85dTpa'
+    when  FATO.CO_IMUNO = '78' then '#  86Meningocócica  B'
+    when  FATO.CO_IMUNO = '98' then '#  87VACINA HERPES-ZOSTER (RECOMBINANTE)'
+else 'Ignorado' end as "Imunobiológicos",
+  case
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199400' then '#   11994'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199500' then '#   21995'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199600' then '#   31996'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199700' then '#   41997'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199800' then '#   51998'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199900' then '#   61999'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200000' then '#   72000'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200100' then '#   82001'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200200' then '#   92002'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200300' then '#  102003'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200401' then '#  112004/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200402' then '#  122004/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200403' then '#  132004/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200404' then '#  142004/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200405' then '#  152004/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200406' then '#  162004/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200407' then '#  172004/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200408' then '#  182004/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200409' then '#  192004/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200410' then '#  202004/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200411' then '#  212004/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200412' then '#  222004/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200501' then '#  232005/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200502' then '#  242005/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200503' then '#  252005/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200504' then '#  262005/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200505' then '#  272005/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200506' then '#  282005/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200507' then '#  292005/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200508' then '#  302005/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200509' then '#  312005/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200510' then '#  322005/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200511' then '#  332005/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200512' then '#  342005/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200601' then '#  352006/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200602' then '#  362006/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200603' then '#  372006/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200604' then '#  382006/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200605' then '#  392006/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200606' then '#  402006/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200607' then '#  412006/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200608' then '#  422006/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200609' then '#  432006/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200610' then '#  442006/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200611' then '#  452006/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200612' then '#  462006/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200701' then '#  472007/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200702' then '#  482007/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200703' then '#  492007/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200704' then '#  502007/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200705' then '#  512007/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200706' then '#  522007/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200707' then '#  532007/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200708' then '#  542007/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200709' then '#  552007/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200710' then '#  562007/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200711' then '#  572007/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200712' then '#  582007/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200801' then '#  592008/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200802' then '#  602008/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200803' then '#  612008/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200804' then '#  622008/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200805' then '#  632008/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200806' then '#  642008/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200807' then '#  652008/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200808' then '#  662008/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200809' then '#  672008/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200810' then '#  682008/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200811' then '#  692008/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200812' then '#  702008/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200901' then '#  712009/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200902' then '#  722009/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200903' then '#  732009/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200904' then '#  742009/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200905' then '#  752009/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200906' then '#  762009/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200907' then '#  772009/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200908' then '#  782009/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200909' then '#  792009/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200910' then '#  802009/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200911' then '#  812009/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200912' then '#  822009/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201001' then '#  832010/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201002' then '#  842010/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201003' then '#  852010/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201004' then '#  862010/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201005' then '#  872010/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201006' then '#  882010/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201007' then '#  892010/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201008' then '#  902010/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201009' then '#  912010/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201010' then '#  922010/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201011' then '#  932010/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201012' then '#  942010/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201101' then '#  952011/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201102' then '#  962011/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201103' then '#  972011/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201104' then '#  982011/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201105' then '#  992011/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201106' then '# 1002011/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201107' then '# 1012011/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201108' then '# 1022011/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201110' then '# 1032011/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201111' then '# 1042011/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201109' then '# 1052011/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201112' then '# 1062011/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201201' then '# 1072012/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201202' then '# 1082012/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201203' then '# 1092012/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201204' then '# 1102012/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201205' then '# 1112012/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201206' then '# 1122012/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201207' then '# 1132012/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201208' then '# 1142012/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201209' then '# 1152012/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201210' then '# 1162012/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201211' then '# 1172012/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201212' then '# 1182012/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201301' then '# 1192013/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201302' then '# 1202013/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201303' then '# 1212013/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201304' then '# 1222013/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201305' then '# 1232013/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201306' then '# 1242013/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201307' then '# 1252013/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201308' then '# 1262013/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201309' then '# 1272013/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201310' then '# 1282013/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201311' then '# 1292013/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201312' then '# 1302013/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201401' then '# 1312014/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201402' then '# 1322014/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201403' then '# 1332014/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201404' then '# 1342014/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201405' then '# 1352014/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201406' then '# 1362014/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201407' then '# 1372014/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201408' then '# 1382014/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201409' then '# 1392014/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201410' then '# 1402014/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201411' then '# 1412014/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201412' then '# 1422014/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201501' then '# 1432015/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201502' then '# 1442015/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201503' then '# 1452015/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201504' then '# 1462015/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201505' then '# 1472015/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201506' then '# 1482015/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201507' then '# 1492015/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201508' then '# 1502015/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201509' then '# 1512015/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201510' then '# 1522015/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201511' then '# 1532015/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201512' then '# 1542015/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201601' then '# 1552016/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201602' then '# 1562016/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201603' then '# 1572016/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201604' then '# 1582016/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201605' then '# 1592016/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201606' then '# 1602016/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201607' then '# 1612016/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201608' then '# 1622016/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201609' then '# 1632016/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201610' then '# 1642016/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201611' then '# 1652016/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201612' then '# 1662016/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201701' then '# 1672017/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201702' then '# 1682017/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201703' then '# 1692017/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201704' then '# 1702017/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201705' then '# 1712017/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201706' then '# 1722017/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201707' then '# 1732017/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201708' then '# 1742017/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201709' then '# 1752017/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201710' then '# 1762017/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201711' then '# 1772017/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201712' then '# 1782017/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201801' then '# 1792018/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201802' then '# 1802018/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201803' then '# 1812018/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201804' then '# 1822018/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201805' then '# 1832018/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201806' then '# 1842018/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201807' then '# 1852018/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201808' then '# 1862018/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201809' then '# 1872018/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201810' then '# 1882018/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201811' then '# 1892018/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201812' then '# 1902018/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201901' then '# 1912019/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201902' then '# 1922019/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201903' then '# 1932019/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201904' then '# 1942019/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201905' then '# 1952019/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201906' then '# 1962019/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201907' then '# 1972019/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201908' then '# 1982019/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201909' then '# 1992019/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201910' then '# 2002019/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201911' then '# 2012019/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201912' then '# 2022019/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202001' then '# 2042020/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202002' then '# 2052020/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202003' then '# 2062020/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202004' then '# 2072020/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202005' then '# 2082020/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202006' then '# 2092020/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202007' then '# 2102020/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202008' then '# 2112020/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202009' then '# 2122020/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202010' then '# 2132020/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202011' then '# 2142020/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202012' then '# 2152020/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202101' then '# 2162021/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202102' then '# 2172021/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202103' then '# 2182021/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202104' then '# 2192021/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202105' then '# 2202021/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202106' then '# 2212021/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202107' then '# 2222021/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202108' then '# 2232021/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202109' then '# 2242021/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202110' then '# 2252021/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202111' then '# 2262021/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202112' then '# 2272021/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202201' then '# 2282022/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202202' then '# 2292022/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202203' then '# 2302022/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202204' then '# 2312022/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202205' then '# 2322022/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202206' then '# 2332022/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202207' then '# 2342022/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202208' then '# 2352022/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202209' then '# 2362022/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202210' then '# 2372022/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202211' then '# 2382022/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202212' then '# 2392022/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202301' then '# 2402023/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202302' then '# 2412023/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202303' then '# 2422023/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202304' then '# 2432023/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202305' then '# 2442023/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202306' then '# 2452023/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202307' then '# 2462023/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202308' then '# 2472023/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202309' then '# 2482023/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202310' then '# 2492023/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202311' then '# 2502023/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202312' then '# 2512023/Dez'
+else 'Ignorado' end as "Ano/mês",
+  sum(QT_DOSE) as "Doses_aplicadas"
+from tb_tbn_pni_dose_aplicada fato
+where (fato.CO_ANO < '2023')
+  and ( FATO.CO_UF = '33')
+  and ( FATO.CO_DOSE in('02','33'))
+  and (CO_ANO = 2022)
+group by cube(  case
+    when  FATO.CO_IMUNO = '02' then '#  01BCG (BCG)'
+    when  FATO.CO_IMUNO = '03' then '#  02BCG - Hanseníase (BCG)'
+    when  FATO.CO_IMUNO = '06' then '#  03Febre Amarela (FA)'
+    when  FATO.CO_IMUNO = '07' then '#  04Febre Tifóide (FT)'
+    when  FATO.CO_IMUNO = '09' then '#  05Haemophilus influenzae tipo b (Hib)'
+    when  FATO.CO_IMUNO in('88','45') then '#  06Hepatite A (HA)'
+    when  FATO.CO_IMUNO in('08','82') then '#  07Hepatite B (HB)'
+    when  FATO.CO_IMUNO = '67' then '#  08Hepatite B não soroconversão'
+    when  FATO.CO_IMUNO = '14' then '#  09Influenza (INF)'
+    when  FATO.CO_IMUNO = '22' then '#  10Influenza (Campanha) (INF)'
+    when  FATO.CO_IMUNO = '63' then '#  11Influenza (Gestantes) (INF)'
+    when  FATO.CO_IMUNO = '64' then '#  12Influenza A - H1N1'
+    when  FATO.CO_IMUNO = '86' then '#  13Influenza A - H1N1 (gestantes)'
+    when  FATO.CO_IMUNO = '13' then '#  14Meningococo A/C (MnAC)'
+    when  FATO.CO_IMUNO = '11' then '#  15Meningococo B/C (MnBC)'
+    when  FATO.CO_IMUNO = '01' then '#  16Raiva Humana'
+    when  FATO.CO_IMUNO = '47' then '#  17Raiva - Cultivo Celular/Diplóide (RC)'
+    when  FATO.CO_IMUNO = '58' then '#  18Raiva - Cultivo Celular/Vero (RV)'
+    when  FATO.CO_IMUNO = '62' then '#  19Raiva - Cultivo Celular/Embrionário (RG)'
+    when  FATO.CO_IMUNO = '17' then '#  20Rubéola'
+    when  FATO.CO_IMUNO = '18' then '#  21Sarampo'
+    when  FATO.CO_IMUNO = '46' then '#  22Varicela'
+    when  FATO.CO_IMUNO = '04' then '#  23Dupla Adulto (dT)'
+    when  FATO.CO_IMUNO = '05' then '#  24Dupla Infantil (DT)'
+    when  FATO.CO_IMUNO = '23' then '#  25Dupla Viral (rotina) (SR)'
+    when  FATO.CO_IMUNO = '55' then '#  26Dupla Viral (mulheres idade fértil) (SR)'
+    when  FATO.CO_IMUNO = '68' then '#  27Dupla Viral (mulheres idade fértil campanha) (SR)'
+    when  FATO.CO_IMUNO = '71' then '#  28Dupla Viral (homens) (SR)'
+    when  FATO.CO_IMUNO = '69' then '#  29Dupla Viral (homens campanha) (SR)'
+    when  FATO.CO_IMUNO = '60' then '#  30Hexavalente (HX)'
+    when  FATO.CO_IMUNO = '49' then '#  31Poliomielite inativada (VIP)'
+    when  FATO.CO_IMUNO = '53' then '#  32Meningocócica Conjugada - C (MncC)'
+    when  FATO.CO_IMUNO = '16' then '#  33Oral Poliomielite (VOP)'
+    when  FATO.CO_IMUNO = '50' then '#  34Oral Poliomielite 1ª etapa campanha  (VOP)'
+    when  FATO.CO_IMUNO = '51' then '#  35Oral Poliomielite 2ª etapa campanha  (VOP)'
+    when  FATO.CO_IMUNO = '61' then '#  36Oral de Rotavírus Humano (VORH)'
+    when  FATO.CO_IMUNO = '52' then '#  37Pentavalente (DTP+HB+Hib) (PENTA)'
+    when  FATO.CO_IMUNO = '12' then '#  38Pneumocócica 10valente'
+    when  FATO.CO_IMUNO = '54' then '#  39Pneumocócica Conjugada 7 Valente (Pnc7)'
+    when  FATO.CO_IMUNO = '15' then '#  40Pneumocócica Polissacarídica 23 Valente (Pn23)'
+    when  FATO.CO_IMUNO = '81' then '#  41Pneumocócica 13 valente'
+    when  FATO.CO_IMUNO = '26' then '#  42Tetravalente (DTP/Hib) (TETRA)'
+    when  FATO.CO_IMUNO = '20' then '#  43Toxóide Tetânico'
+    when  FATO.CO_IMUNO = '48' then '#  44Tríplice Acelular (DTPa)'
+    when  FATO.CO_IMUNO = '19' then '#  45Tríplice Bacteriana (DTP)'
+    when  FATO.CO_IMUNO in('21','70','57') then '#  46Tríplice Viral (SCR)'
+    when  FATO.CO_IMUNO = '56' then '#  47Tríplice Viral (campanha) (SCR)'
+    when  FATO.CO_IMUNO = '66' then '#  48Tríplice Viral (homens campanha) (SCR)'
+    when  FATO.CO_IMUNO = '70' then '#  49Tríplice Viral (homens) (SCR)'
+    when  FATO.CO_IMUNO = '24' then '#  50Tríplice Viral (implantação) (SRC)'
+    when  FATO.CO_IMUNO = '65' then '#  51Tríplice Viral (mulheres idade fértil camp) (SCR)'
+    when  FATO.CO_IMUNO = '57' then '#  52Tríplice Viral (mulheres idade fértil) (SCR)'
+    when  FATO.CO_IMUNO = '25' then '#  53Tríplice Viral (seguimento) (SRC)'
+    when  FATO.CO_IMUNO = '27' then '#  54Imunoglobulina humana anti-Hepatite B (IGHAHB)'
+    when  FATO.CO_IMUNO = '29' then '#  55Imunoglobulina humana anti-Rábica (IGHR)'
+    when  FATO.CO_IMUNO = '28' then '#  56Imunoglobulina humana anti-Tetânica (IGHAT)'
+    when  FATO.CO_IMUNO = '30' then '#  57Imunoglobulina humana anti-Varicela Zóster (IGHVZ'
+    when  FATO.CO_IMUNO = '39' then '#  58Soro anti-Aracnídico (AC)'
+    when  FATO.CO_IMUNO = '36' then '#  59Soro anti-Botrópico (BO)'
+    when  FATO.CO_IMUNO = '34' then '#  60Soro anti-Botrópico-Crotálico (BC)'
+    when  FATO.CO_IMUNO = '35' then '#  61Soro anti-Botrópico-Laquético (BL)'
+    when  FATO.CO_IMUNO = '59' then '#  62Soro anti-Botulínico (BTU)'
+    when  FATO.CO_IMUNO = '37' then '#  63Soro anti-Crotálico (CR)'
+    when  FATO.CO_IMUNO = '32' then '#  64Soro anti-Diftérico (SAD)'
+    when  FATO.CO_IMUNO = '38' then '#  65Soro anti-Elapídico (LP)'
+    when  FATO.CO_IMUNO = '40' then '#  66Soro anti-Escorpiônico (ES)'
+    when  FATO.CO_IMUNO = '41' then '#  67Soro anti-Laquético'
+    when  FATO.CO_IMUNO = '42' then '#  68Soro anti-Latrodectus (LT)'
+    when  FATO.CO_IMUNO = '43' then '#  69Soro anti-Lonomia (LN)'
+    when  FATO.CO_IMUNO = '44' then '#  70Soro anti-Loxocélico (LX)'
+    when  FATO.CO_IMUNO = '33' then '#  71Soro anti-Rábico (RB)'
+    when  FATO.CO_IMUNO = '31' then '#  72Soro anti-Tetânico (SAT)'
+    when  FATO.CO_IMUNO = '99' then '#  73Cólera'
+    when  FATO.CO_IMUNO = '10' then '#  74Esq.Seq. VIP/VOP'
+    when  FATO.CO_IMUNO = '90' then '#  75Penta inativada (DTPa/Hib/Vip)'
+    when  FATO.CO_IMUNO = '89' then '#  76Tetraviral (sarampo, rubéola, caxumbae varicela)'
+    when  FATO.CO_IMUNO = '93' then '#  77HPV Quadrivalente - Feminino'
+    when  FATO.CO_IMUNO = '94' then '#  78HPV Quadrivalente - Masculino'
+    when  FATO.CO_IMUNO = '87' then '#  79dT/dTpa Gestante'
+    when  FATO.CO_IMUNO = '91' then '#  80HEPATITE A, B RECOMBINANTE'
+    when  FATO.CO_IMUNO = '92' then '#  81Rotavírus pentavalente'
+    when  FATO.CO_IMUNO = '97' then '#  82Quadrupla viral'
+    when  FATO.CO_IMUNO = '83' then '#  83Meningocócica ACWY135'
+    when  FATO.CO_IMUNO = '84' then '#  84HPV'
+    when  FATO.CO_IMUNO = '96' then '#  85dTpa'
+    when  FATO.CO_IMUNO = '78' then '#  86Meningocócica  B'
+    when  FATO.CO_IMUNO = '98' then '#  87VACINA HERPES-ZOSTER (RECOMBINANTE)'
+else 'Ignorado' end,
+  case
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199400' then '#   11994'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199500' then '#   21995'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199600' then '#   31996'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199700' then '#   41997'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199800' then '#   51998'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '199900' then '#   61999'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200000' then '#   72000'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200100' then '#   82001'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200200' then '#   92002'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200300' then '#  102003'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200401' then '#  112004/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200402' then '#  122004/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200403' then '#  132004/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200404' then '#  142004/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200405' then '#  152004/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200406' then '#  162004/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200407' then '#  172004/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200408' then '#  182004/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200409' then '#  192004/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200410' then '#  202004/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200411' then '#  212004/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200412' then '#  222004/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200501' then '#  232005/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200502' then '#  242005/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200503' then '#  252005/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200504' then '#  262005/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200505' then '#  272005/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200506' then '#  282005/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200507' then '#  292005/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200508' then '#  302005/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200509' then '#  312005/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200510' then '#  322005/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200511' then '#  332005/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200512' then '#  342005/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200601' then '#  352006/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200602' then '#  362006/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200603' then '#  372006/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200604' then '#  382006/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200605' then '#  392006/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200606' then '#  402006/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200607' then '#  412006/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200608' then '#  422006/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200609' then '#  432006/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200610' then '#  442006/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200611' then '#  452006/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200612' then '#  462006/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200701' then '#  472007/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200702' then '#  482007/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200703' then '#  492007/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200704' then '#  502007/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200705' then '#  512007/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200706' then '#  522007/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200707' then '#  532007/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200708' then '#  542007/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200709' then '#  552007/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200710' then '#  562007/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200711' then '#  572007/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200712' then '#  582007/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200801' then '#  592008/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200802' then '#  602008/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200803' then '#  612008/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200804' then '#  622008/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200805' then '#  632008/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200806' then '#  642008/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200807' then '#  652008/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200808' then '#  662008/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200809' then '#  672008/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200810' then '#  682008/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200811' then '#  692008/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200812' then '#  702008/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200901' then '#  712009/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200902' then '#  722009/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200903' then '#  732009/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200904' then '#  742009/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200905' then '#  752009/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200906' then '#  762009/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200907' then '#  772009/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200908' then '#  782009/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200909' then '#  792009/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200910' then '#  802009/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200911' then '#  812009/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '200912' then '#  822009/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201001' then '#  832010/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201002' then '#  842010/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201003' then '#  852010/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201004' then '#  862010/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201005' then '#  872010/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201006' then '#  882010/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201007' then '#  892010/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201008' then '#  902010/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201009' then '#  912010/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201010' then '#  922010/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201011' then '#  932010/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201012' then '#  942010/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201101' then '#  952011/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201102' then '#  962011/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201103' then '#  972011/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201104' then '#  982011/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201105' then '#  992011/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201106' then '# 1002011/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201107' then '# 1012011/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201108' then '# 1022011/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201110' then '# 1032011/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201111' then '# 1042011/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201109' then '# 1052011/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201112' then '# 1062011/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201201' then '# 1072012/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201202' then '# 1082012/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201203' then '# 1092012/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201204' then '# 1102012/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201205' then '# 1112012/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201206' then '# 1122012/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201207' then '# 1132012/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201208' then '# 1142012/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201209' then '# 1152012/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201210' then '# 1162012/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201211' then '# 1172012/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201212' then '# 1182012/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201301' then '# 1192013/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201302' then '# 1202013/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201303' then '# 1212013/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201304' then '# 1222013/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201305' then '# 1232013/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201306' then '# 1242013/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201307' then '# 1252013/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201308' then '# 1262013/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201309' then '# 1272013/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201310' then '# 1282013/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201311' then '# 1292013/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201312' then '# 1302013/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201401' then '# 1312014/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201402' then '# 1322014/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201403' then '# 1332014/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201404' then '# 1342014/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201405' then '# 1352014/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201406' then '# 1362014/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201407' then '# 1372014/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201408' then '# 1382014/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201409' then '# 1392014/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201410' then '# 1402014/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201411' then '# 1412014/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201412' then '# 1422014/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201501' then '# 1432015/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201502' then '# 1442015/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201503' then '# 1452015/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201504' then '# 1462015/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201505' then '# 1472015/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201506' then '# 1482015/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201507' then '# 1492015/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201508' then '# 1502015/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201509' then '# 1512015/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201510' then '# 1522015/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201511' then '# 1532015/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201512' then '# 1542015/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201601' then '# 1552016/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201602' then '# 1562016/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201603' then '# 1572016/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201604' then '# 1582016/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201605' then '# 1592016/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201606' then '# 1602016/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201607' then '# 1612016/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201608' then '# 1622016/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201609' then '# 1632016/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201610' then '# 1642016/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201611' then '# 1652016/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201612' then '# 1662016/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201701' then '# 1672017/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201702' then '# 1682017/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201703' then '# 1692017/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201704' then '# 1702017/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201705' then '# 1712017/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201706' then '# 1722017/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201707' then '# 1732017/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201708' then '# 1742017/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201709' then '# 1752017/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201710' then '# 1762017/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201711' then '# 1772017/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201712' then '# 1782017/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201801' then '# 1792018/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201802' then '# 1802018/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201803' then '# 1812018/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201804' then '# 1822018/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201805' then '# 1832018/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201806' then '# 1842018/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201807' then '# 1852018/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201808' then '# 1862018/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201809' then '# 1872018/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201810' then '# 1882018/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201811' then '# 1892018/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201812' then '# 1902018/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201901' then '# 1912019/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201902' then '# 1922019/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201903' then '# 1932019/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201904' then '# 1942019/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201905' then '# 1952019/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201906' then '# 1962019/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201907' then '# 1972019/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201908' then '# 1982019/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201909' then '# 1992019/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201910' then '# 2002019/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201911' then '# 2012019/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '201912' then '# 2022019/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202001' then '# 2042020/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202002' then '# 2052020/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202003' then '# 2062020/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202004' then '# 2072020/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202005' then '# 2082020/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202006' then '# 2092020/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202007' then '# 2102020/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202008' then '# 2112020/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202009' then '# 2122020/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202010' then '# 2132020/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202011' then '# 2142020/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202012' then '# 2152020/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202101' then '# 2162021/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202102' then '# 2172021/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202103' then '# 2182021/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202104' then '# 2192021/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202105' then '# 2202021/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202106' then '# 2212021/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202107' then '# 2222021/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202108' then '# 2232021/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202109' then '# 2242021/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202110' then '# 2252021/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202111' then '# 2262021/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202112' then '# 2272021/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202201' then '# 2282022/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202202' then '# 2292022/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202203' then '# 2302022/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202204' then '# 2312022/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202205' then '# 2322022/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202206' then '# 2332022/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202207' then '# 2342022/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202208' then '# 2352022/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202209' then '# 2362022/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202210' then '# 2372022/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202211' then '# 2382022/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202212' then '# 2392022/Dez'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202301' then '# 2402023/Jan'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202302' then '# 2412023/Fev'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202303' then '# 2422023/Mar'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202304' then '# 2432023/Abr'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202305' then '# 2442023/Mai'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202306' then '# 2452023/Jun'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202307' then '# 2462023/Jul'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202308' then '# 2472023/Ago'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202309' then '# 2482023/Set'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202310' then '# 2492023/Out'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202311' then '# 2502023/Nov'
+    when  RPAD(FATO.CO_ANOMES,6,'0') = '202312' then '# 2512023/Dez'
+else 'Ignorado' end)
+having sum(QT_DOSE) > 0 
+order by 1,2 
+
+ -->
+<!-- connect OK -->
+<!-- execute OK -->
+<!-- fetch   OK -->
+
+<!-- Tempo SQL execute() + fetchall() =  1.89800000191  segundos -->
+<!-- Google Chart tables-->
+<script type='text/javascript' src='https://www.google.com/jsapi'></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      function drawTable() {
+        var data = new google.visualization.DataTable();
+        data.addColumn('string','Imunobiológicos');
+        data.addColumn('number','2022/Jan');
+        data.addColumn('number','2022/Fev');
+        data.addColumn('number','2022/Mar');
+        data.addColumn('number','2022/Abr');
+        data.addColumn('number','2022/Mai');
+        data.addColumn('number','2022/Jun');
+        data.addColumn('number','2022/Jul');
+        data.addColumn('number','2022/Ago');
+        data.addColumn('number','2022/Set');
+        data.addColumn('number','2022/Out');
+        data.addColumn('number','2022/Nov');
+        data.addColumn('number','2022/Dez');
+        data.addColumn('number',' Total');
+        data.addRows([
+           [" Total" ,{v: 82436.0 ,f: '82.436'} ,{v: 71022.0 ,f: '71.022'} ,{v: 84039.0 ,f: '84.039'} ,{v: 82649.0 ,f: '82.649'} ,{v: 99057.0 ,f: '99.057'} ,{v: 95915.0 ,f: '95.915'} ,{v: 103779.0 ,f: '103.779'} ,{v: 122270.0 ,f: '122.270'} ,{v: 103471.0 ,f: '103.471'} ,{v: 105378.0 ,f: '105.378'} ,{v: 90633.0 ,f: '90.633'} ,{v: 82055.0 ,f: '82.055'} ,{v: 1122704.0 ,f: '1.122.704'} ]
+         , ["Haemophilus influenzae tipo b (Hib)" ,{v: 5.0 ,f: '5'} ,{v: 16.0 ,f: '16'} ,{v: 23.0 ,f: '23'} ,{v: 42.0 ,f: '42'} ,{v: 26.0 ,f: '26'} ,{v: 69.0 ,f: '69'} ,{v: 61.0 ,f: '61'} ,{v: 66.0 ,f: '66'} ,{v: 81.0 ,f: '81'} ,{v: 11.0 ,f: '11'} ,{v: 41.0 ,f: '41'} ,{v: 36.0 ,f: '36'} ,{v: 477.0 ,f: '477'} ]
+         , ["Hepatite A (HA)" ,{v: 173.0 ,f: '173'} ,{v: 153.0 ,f: '153'} ,{v: 138.0 ,f: '138'} ,{v: 200.0 ,f: '200'} ,{v: 221.0 ,f: '221'} ,{v: 196.0 ,f: '196'} ,{v: 195.0 ,f: '195'} ,{v: 204.0 ,f: '204'} ,{v: 184.0 ,f: '184'} ,{v: 227.0 ,f: '227'} ,{v: 179.0 ,f: '179'} ,{v: 212.0 ,f: '212'} ,{v: 2282.0 ,f: '2.282'} ]
+         , ["Hepatite B (HB)" ,{v: 2698.0 ,f: '2.698'} ,{v: 2321.0 ,f: '2.321'} ,{v: 2979.0 ,f: '2.979'} ,{v: 2776.0 ,f: '2.776'} ,{v: 3823.0 ,f: '3.823'} ,{v: 3795.0 ,f: '3.795'} ,{v: 3844.0 ,f: '3.844'} ,{v: 3972.0 ,f: '3.972'} ,{v: 3654.0 ,f: '3.654'} ,{v: 3561.0 ,f: '3.561'} ,{v: 3274.0 ,f: '3.274'} ,{v: 2791.0 ,f: '2.791'} ,{v: 39488.0 ,f: '39.488'} ]
+         , ["Hepatite B não soroconversão" ,{v: 8.0 ,f: '8'} ,{v: 6.0 ,f: '6'} ,{v: 13.0 ,f: '13'} ,{v: 9.0 ,f: '9'} ,{v: 16.0 ,f: '16'} ,{v: 12.0 ,f: '12'} ,{v: 17.0 ,f: '17'} ,{v: 6.0 ,f: '6'} ,{v: 4.0 ,f: '4'} ,{v: 7.0 ,f: '7'} ,{v: 9.0 ,f: '9'} ,{v: 5.0 ,f: '5'} ,{v: 112.0 ,f: '112'} ]
+         , ["Influenza (INF)" ,{v: 4.0 ,f: '4'} ,{v: 2.0 ,f: '2'} ,{v: 2.0 ,f: '2'} ,{v: 9.0 ,f: '9'} ,{v: 76.0 ,f: '76'} ,{v: 94.0 ,f: '94'} ,{v: 135.0 ,f: '135'} ,{v: 70.0 ,f: '70'} ,{v: 65.0 ,f: '65'} ,{v: 46.0 ,f: '46'} ,{v: 36.0 ,f: '36'} ,{v: 36.0 ,f: '36'} ,{v: 575.0 ,f: '575'} ]
+         , ["Raiva - Cultivo Celular/Vero (RV)" ,{v: 517.0 ,f: '517'} ,{v: 454.0 ,f: '454'} ,{v: 640.0 ,f: '640'} ,{v: 458.0 ,f: '458'} ,{v: 352.0 ,f: '352'} ,{v: 306.0 ,f: '306'} ,{v: 252.0 ,f: '252'} ,{v: 187.0 ,f: '187'} ,{v: 201.0 ,f: '201'} ,{v: 242.0 ,f: '242'} ,{v: 219.0 ,f: '219'} ,{v: 234.0 ,f: '234'} ,{v: 4062.0 ,f: '4.062'} ]
+         , ["Raiva - Cultivo Celular/Embrionário (RG)" ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 2.0 ,f: '2'} ,{v: 0 ,f: '-'} ,{v: 1.0 ,f: '1'} ,{v: 1.0 ,f: '1'} ,{v: 1.0 ,f: '1'} ,{v: 2.0 ,f: '2'} ,{v: 1.0 ,f: '1'} ,{v: 2.0 ,f: '2'} ,{v: 3.0 ,f: '3'} ,{v: 0 ,f: '-'} ,{v: 14.0 ,f: '14'} ]
+         , ["Varicela" ,{v: 9564.0 ,f: '9.564'} ,{v: 7764.0 ,f: '7.764'} ,{v: 8035.0 ,f: '8.035'} ,{v: 8214.0 ,f: '8.214'} ,{v: 8334.0 ,f: '8.334'} ,{v: 8644.0 ,f: '8.644'} ,{v: 10866.0 ,f: '10.866'} ,{v: 16614.0 ,f: '16.614'} ,{v: 12682.0 ,f: '12.682'} ,{v: 11903.0 ,f: '11.903'} ,{v: 9280.0 ,f: '9.280'} ,{v: 7106.0 ,f: '7.106'} ,{v: 119006.0 ,f: '119.006'} ]
+         , ["Dupla Adulto (dT)" ,{v: 4191.0 ,f: '4.191'} ,{v: 3839.0 ,f: '3.839'} ,{v: 4552.0 ,f: '4.552'} ,{v: 4378.0 ,f: '4.378'} ,{v: 5215.0 ,f: '5.215'} ,{v: 5639.0 ,f: '5.639'} ,{v: 5755.0 ,f: '5.755'} ,{v: 5769.0 ,f: '5.769'} ,{v: 4666.0 ,f: '4.666'} ,{v: 4902.0 ,f: '4.902'} ,{v: 4856.0 ,f: '4.856'} ,{v: 4177.0 ,f: '4.177'} ,{v: 57939.0 ,f: '57.939'} ]
+         , ["Dupla Infantil (DT)" ,{v: 13.0 ,f: '13'} ,{v: 8.0 ,f: '8'} ,{v: 12.0 ,f: '12'} ,{v: 6.0 ,f: '6'} ,{v: 9.0 ,f: '9'} ,{v: 9.0 ,f: '9'} ,{v: 6.0 ,f: '6'} ,{v: 17.0 ,f: '17'} ,{v: 9.0 ,f: '9'} ,{v: 8.0 ,f: '8'} ,{v: 8.0 ,f: '8'} ,{v: 4.0 ,f: '4'} ,{v: 109.0 ,f: '109'} ]
+         , ["Dupla Viral (rotina) (SR)" ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 3.0 ,f: '3'} ,{v: 6.0 ,f: '6'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 8.0 ,f: '8'} ,{v: 24.0 ,f: '24'} ,{v: 16.0 ,f: '16'} ,{v: 1.0 ,f: '1'} ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 60.0 ,f: '60'} ]
+         , ["Hexavalente (HX)" ,{v: 102.0 ,f: '102'} ,{v: 92.0 ,f: '92'} ,{v: 125.0 ,f: '125'} ,{v: 117.0 ,f: '117'} ,{v: 130.0 ,f: '130'} ,{v: 113.0 ,f: '113'} ,{v: 134.0 ,f: '134'} ,{v: 182.0 ,f: '182'} ,{v: 166.0 ,f: '166'} ,{v: 352.0 ,f: '352'} ,{v: 116.0 ,f: '116'} ,{v: 188.0 ,f: '188'} ,{v: 1817.0 ,f: '1.817'} ]
+         , ["Poliomielite inativada (VIP)" ,{v: 9963.0 ,f: '9.963'} ,{v: 8623.0 ,f: '8.623'} ,{v: 10698.0 ,f: '10.698'} ,{v: 8960.0 ,f: '8.960'} ,{v: 11387.0 ,f: '11.387'} ,{v: 11190.0 ,f: '11.190'} ,{v: 12253.0 ,f: '12.253'} ,{v: 13620.0 ,f: '13.620'} ,{v: 12243.0 ,f: '12.243'} ,{v: 12347.0 ,f: '12.347'} ,{v: 10807.0 ,f: '10.807'} ,{v: 10192.0 ,f: '10.192'} ,{v: 132283.0 ,f: '132.283'} ]
+         , ["Meningocócica Conjugada - C (MncC)" ,{v: 9420.0 ,f: '9.420'} ,{v: 8431.0 ,f: '8.431'} ,{v: 9977.0 ,f: '9.977'} ,{v: 8430.0 ,f: '8.430'} ,{v: 9844.0 ,f: '9.844'} ,{v: 9491.0 ,f: '9.491'} ,{v: 10770.0 ,f: '10.770'} ,{v: 11197.0 ,f: '11.197'} ,{v: 11089.0 ,f: '11.089'} ,{v: 11885.0 ,f: '11.885'} ,{v: 10122.0 ,f: '10.122'} ,{v: 9309.0 ,f: '9.309'} ,{v: 119965.0 ,f: '119.965'} ]
+         , ["Oral Poliomielite (VOP)" ,{v: 247.0 ,f: '247'} ,{v: 207.0 ,f: '207'} ,{v: 235.0 ,f: '235'} ,{v: 267.0 ,f: '267'} ,{v: 189.0 ,f: '189'} ,{v: 248.0 ,f: '248'} ,{v: 323.0 ,f: '323'} ,{v: 1176.0 ,f: '1.176'} ,{v: 780.0 ,f: '780'} ,{v: 632.0 ,f: '632'} ,{v: 263.0 ,f: '263'} ,{v: 196.0 ,f: '196'} ,{v: 4763.0 ,f: '4.763'} ]
+         , ["Oral de Rotavírus Humano (VORH)" ,{v: 9171.0 ,f: '9.171'} ,{v: 7844.0 ,f: '7.844'} ,{v: 9861.0 ,f: '9.861'} ,{v: 8286.0 ,f: '8.286'} ,{v: 8252.0 ,f: '8.252'} ,{v: 8518.0 ,f: '8.518'} ,{v: 10870.0 ,f: '10.870'} ,{v: 11557.0 ,f: '11.557'} ,{v: 11207.0 ,f: '11.207'} ,{v: 11163.0 ,f: '11.163'} ,{v: 9818.0 ,f: '9.818'} ,{v: 9467.0 ,f: '9.467'} ,{v: 116014.0 ,f: '116.014'} ]
+         , ["Pentavalente (DTP+HB+Hib) (PENTA)" ,{v: 9987.0 ,f: '9.987'} ,{v: 8786.0 ,f: '8.786'} ,{v: 10781.0 ,f: '10.781'} ,{v: 9452.0 ,f: '9.452'} ,{v: 11386.0 ,f: '11.386'} ,{v: 11286.0 ,f: '11.286'} ,{v: 12166.0 ,f: '12.166'} ,{v: 13462.0 ,f: '13.462'} ,{v: 12319.0 ,f: '12.319'} ,{v: 12393.0 ,f: '12.393'} ,{v: 10939.0 ,f: '10.939'} ,{v: 10262.0 ,f: '10.262'} ,{v: 133219.0 ,f: '133.219'} ]
+         , ["Pneumocócica 10valente" ,{v: 9552.0 ,f: '9.552'} ,{v: 8267.0 ,f: '8.267'} ,{v: 10381.0 ,f: '10.381'} ,{v: 8849.0 ,f: '8.849'} ,{v: 10310.0 ,f: '10.310'} ,{v: 10378.0 ,f: '10.378'} ,{v: 10981.0 ,f: '10.981'} ,{v: 12486.0 ,f: '12.486'} ,{v: 11482.0 ,f: '11.482'} ,{v: 11823.0 ,f: '11.823'} ,{v: 10220.0 ,f: '10.220'} ,{v: 9699.0 ,f: '9.699'} ,{v: 124428.0 ,f: '124.428'} ]
+         , ["Pneumocócica 13 valente" ,{v: 157.0 ,f: '157'} ,{v: 140.0 ,f: '140'} ,{v: 156.0 ,f: '156'} ,{v: 177.0 ,f: '177'} ,{v: 171.0 ,f: '171'} ,{v: 194.0 ,f: '194'} ,{v: 160.0 ,f: '160'} ,{v: 230.0 ,f: '230'} ,{v: 234.0 ,f: '234'} ,{v: 226.0 ,f: '226'} ,{v: 196.0 ,f: '196'} ,{v: 264.0 ,f: '264'} ,{v: 2305.0 ,f: '2.305'} ]
+         , ["Tríplice Acelular (DTPa)" ,{v: 9.0 ,f: '9'} ,{v: 8.0 ,f: '8'} ,{v: 11.0 ,f: '11'} ,{v: 42.0 ,f: '42'} ,{v: 26.0 ,f: '26'} ,{v: 15.0 ,f: '15'} ,{v: 7.0 ,f: '7'} ,{v: 17.0 ,f: '17'} ,{v: 6.0 ,f: '6'} ,{v: 4.0 ,f: '4'} ,{v: 9.0 ,f: '9'} ,{v: 4.0 ,f: '4'} ,{v: 158.0 ,f: '158'} ]
+         , ["Tríplice Bacteriana (DTP)" ,{v: 1293.0 ,f: '1.293'} ,{v: 1017.0 ,f: '1.017'} ,{v: 1215.0 ,f: '1.215'} ,{v: 1313.0 ,f: '1.313'} ,{v: 1362.0 ,f: '1.362'} ,{v: 1465.0 ,f: '1.465'} ,{v: 1688.0 ,f: '1.688'} ,{v: 2901.0 ,f: '2.901'} ,{v: 1988.0 ,f: '1.988'} ,{v: 1700.0 ,f: '1.700'} ,{v: 1341.0 ,f: '1.341'} ,{v: 941.0 ,f: '941'} ,{v: 18224.0 ,f: '18.224'} ]
+         , ["Tríplice Viral (SCR)" ,{v: 7348.0 ,f: '7.348'} ,{v: 6736.0 ,f: '6.736'} ,{v: 7791.0 ,f: '7.791'} ,{v: 13372.0 ,f: '13.372'} ,{v: 18361.0 ,f: '18.361'} ,{v: 14746.0 ,f: '14.746'} ,{v: 13169.0 ,f: '13.169'} ,{v: 15156.0 ,f: '15.156'} ,{v: 11803.0 ,f: '11.803'} ,{v: 11876.0 ,f: '11.876'} ,{v: 10019.0 ,f: '10.019'} ,{v: 8652.0 ,f: '8.652'} ,{v: 139029.0 ,f: '139.029'} ]
+         , ["Penta inativada (DTPa/Hib/Vip)" ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 1.0 ,f: '1'} ,{v: 5.0 ,f: '5'} ,{v: 5.0 ,f: '5'} ,{v: 3.0 ,f: '3'} ,{v: 2.0 ,f: '2'} ,{v: 5.0 ,f: '5'} ,{v: 10.0 ,f: '10'} ,{v: 5.0 ,f: '5'} ,{v: 36.0 ,f: '36'} ]
+         , ["Tetraviral (sarampo, rubéola, caxumbae varicela)" ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 1.0 ,f: '1'} ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 1.0 ,f: '1'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 5.0 ,f: '5'} ]
+         , ["HPV Quadrivalente - Feminino" ,{v: 3794.0 ,f: '3.794'} ,{v: 2754.0 ,f: '2.754'} ,{v: 3021.0 ,f: '3.021'} ,{v: 3651.0 ,f: '3.651'} ,{v: 5042.0 ,f: '5.042'} ,{v: 4857.0 ,f: '4.857'} ,{v: 5047.0 ,f: '5.047'} ,{v: 6530.0 ,f: '6.530'} ,{v: 4002.0 ,f: '4.002'} ,{v: 4766.0 ,f: '4.766'} ,{v: 4055.0 ,f: '4.055'} ,{v: 3453.0 ,f: '3.453'} ,{v: 50972.0 ,f: '50.972'} ]
+         , ["HPV Quadrivalente - Masculino" ,{v: 2843.0 ,f: '2.843'} ,{v: 2191.0 ,f: '2.191'} ,{v: 1847.0 ,f: '1.847'} ,{v: 2313.0 ,f: '2.313'} ,{v: 3180.0 ,f: '3.180'} ,{v: 3312.0 ,f: '3.312'} ,{v: 3596.0 ,f: '3.596'} ,{v: 5200.0 ,f: '5.200'} ,{v: 3035.0 ,f: '3.035'} ,{v: 3691.0 ,f: '3.691'} ,{v: 3116.0 ,f: '3.116'} ,{v: 2889.0 ,f: '2.889'} ,{v: 37213.0 ,f: '37.213'} ]
+         , ["dT/dTpa Gestante" ,{v: 518.0 ,f: '518'} ,{v: 484.0 ,f: '484'} ,{v: 541.0 ,f: '541'} ,{v: 392.0 ,f: '392'} ,{v: 438.0 ,f: '438'} ,{v: 449.0 ,f: '449'} ,{v: 436.0 ,f: '436'} ,{v: 452.0 ,f: '452'} ,{v: 389.0 ,f: '389'} ,{v: 410.0 ,f: '410'} ,{v: 489.0 ,f: '489'} ,{v: 432.0 ,f: '432'} ,{v: 5430.0 ,f: '5.430'} ]
+         , ["Rotavírus pentavalente" ,{v: 129.0 ,f: '129'} ,{v: 116.0 ,f: '116'} ,{v: 125.0 ,f: '125'} ,{v: 145.0 ,f: '145'} ,{v: 143.0 ,f: '143'} ,{v: 151.0 ,f: '151'} ,{v: 125.0 ,f: '125'} ,{v: 186.0 ,f: '186'} ,{v: 177.0 ,f: '177'} ,{v: 167.0 ,f: '167'} ,{v: 153.0 ,f: '153'} ,{v: 219.0 ,f: '219'} ,{v: 1836.0 ,f: '1.836'} ]
+         , ["Meningocócica ACWY135" ,{v: 165.0 ,f: '165'} ,{v: 219.0 ,f: '219'} ,{v: 218.0 ,f: '218'} ,{v: 225.0 ,f: '225'} ,{v: 192.0 ,f: '192'} ,{v: 190.0 ,f: '190'} ,{v: 222.0 ,f: '222'} ,{v: 226.0 ,f: '226'} ,{v: 260.0 ,f: '260'} ,{v: 254.0 ,f: '254'} ,{v: 264.0 ,f: '264'} ,{v: 330.0 ,f: '330'} ,{v: 2765.0 ,f: '2.765'} ]
+         , ["HPV" ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 0 ,f: '-'} ,{v: 4.0 ,f: '4'} ,{v: 6.0 ,f: '6'} ,{v: 12.0 ,f: '12'} ,{v: 16.0 ,f: '16'} ,{v: 2.0 ,f: '2'} ,{v: 8.0 ,f: '8'} ,{v: 8.0 ,f: '8'} ,{v: 8.0 ,f: '8'} ,{v: 64.0 ,f: '64'} ]
+         , ["dTpa" ,{v: 271.0 ,f: '271'} ,{v: 274.0 ,f: '274'} ,{v: 329.0 ,f: '329'} ,{v: 264.0 ,f: '264'} ,{v: 293.0 ,f: '293'} ,{v: 281.0 ,f: '281'} ,{v: 348.0 ,f: '348'} ,{v: 376.0 ,f: '376'} ,{v: 356.0 ,f: '356'} ,{v: 343.0 ,f: '343'} ,{v: 368.0 ,f: '368'} ,{v: 369.0 ,f: '369'} ,{v: 3872.0 ,f: '3.872'} ]
+         , ["Meningocócica  B" ,{v: 291.0 ,f: '291'} ,{v: 270.0 ,f: '270'} ,{v: 327.0 ,f: '327'} ,{v: 296.0 ,f: '296'} ,{v: 272.0 ,f: '272'} ,{v: 254.0 ,f: '254'} ,{v: 327.0 ,f: '327'} ,{v: 366.0 ,f: '366'} ,{v: 368.0 ,f: '368'} ,{v: 422.0 ,f: '422'} ,{v: 414.0 ,f: '414'} ,{v: 575.0 ,f: '575'} ,{v: 4182.0 ,f: '4.182'} ]
+        ]);
+
+
+        var table = new google.visualization.Table(document.getElementById('table_div'));
+        var cssClasses = {headerCell: 'google-visualization-table-th cabecColuna'};
+         table.draw(data,{allowHtml: true,showRowNumber: false, frozenColumns: 1, cssClassNames: cssClasses})
+      }
+    </script>
+
+<div id='table_div' style='width: 100%; height: 100%'></div>
+
+<DIV CLASS="nivel2">
+<br/>
+<table class="escondido">
+<tr>
+<td><A HREF=csv/dpnibr17956566415.xlsx>Copia para Excel</A></td>
+<td><A HREF=csv/dpnibr17956566415.csv>Salva como CSV</A></td>
+<td><A HREF=csv/dpnibr17956566415.tab>Copia para TabWin</A></td>
+</tr></table>
+</DIV>
+<p>
+<p>
+</div>
+
+<div class="container">
+
+<link rel="stylesheet" href="CITO/tabnetbds.css" type="text/css">
+
+ <div align="left" style="width: 750px; height: 100%" ><strong>Fonte:</strong> <a href="http://pni.datasus.gov.br/" target="_blank">Sistema de Informação do Programa Nacional de Imunizações (SI-PNI/CGPNI/DEIDT/SVS/MS)</a></div><br><br>
+
+ <div align="left" style="width: 750px; height: 100%" ><strong>Notas:</strong></div>
+
+<div align="left" style="width: 750px; height: 100%" ><ul></div>
+
+<div align="left" style="width: 750px; height: 100%" ><li>As bases de dados disponíveis envolvem as vacinações a partir de 1994 até 2022.</li></div>
+
+<div align="left" style="width: 750px; height: 100%" ><li>Os dados a partir de 2023 encontram-se disponíveis nos painéis de <a href="https://infoms.saude.gov.br/extensions/SEIDIGI_DEMAS_VACINACAO_CALENDARIO_NACIONAL_MENU_DOSES/SEIDIGI_DEMAS_VACINACAO_CALENDARIO_NACIONAL_MENU_DOSES.html" target="_blank">DOSES APLICADAS.</a></li></div>
+
+<div align="left" style="width: 750px; height: 100%" ><li>Última atualização dos dados: maio de 2023.</div>
+
+ </li>
+
+</ul>
+
+ <BR>
+
+ <p>
+
+ <p>
+
+</center>
+</body></html>

@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Ceará,Dose única,Total,9726,10111,12350,30877,42158,32459,23361,17521,13905,12800,13749,13779,232796
+2022,Ceará,Dose única,BCG (BCG),8221,8232,9021,8869,17321,18227,14687,10176,9805,9248,9586,10119,133512
+2022,Ceará,Dose única,BCG - Hanseníase (BCG),495,889,2015,2104,2167,2202,2021,1988,1636,1810,1925,2016,21268
+2022,Ceará,Dose única,Haemophilus influenzae tipo b (Hib),14,26,44,18,6,10,41,35,28,43,9,12,286
+2022,Ceará,Dose única,Hepatite A (HA),0,0,0,0,2,7,1,0,0,0,0,0,10
+2022,Ceará,Dose única,Influenza (INF),32,6,8,5937,6347,4501,3869,2313,362,132,93,97,23697
+2022,Ceará,Dose única,Meningocócica Conjugada - C (MncC),160,161,181,209,290,323,468,940,690,794,1074,806,6096
+2022,Ceará,Dose única,Pneumocócica 10valente,89,102,117,126,137,109,101,122,103,78,87,69,1240
+2022,Ceará,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,0,0,0,0,0,0,0,0,1
+2022,Ceará,Dose única,Pneumocócica 13 valente,7,11,11,2,4,4,4,4,2,4,3,2,58
+2022,Ceará,Dose única,Tríplice Viral (SCR),50,33,118,12804,14088,5587,870,445,328,72,112,70,34577
+2022,Ceará,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",640,624,674,748,1745,1464,1270,1316,868,564,784,536,11233
+2022,Ceará,Dose única,Meningocócica ACWY135,18,27,160,60,51,25,29,182,83,55,76,52,818

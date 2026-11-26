@@ -1,0 +1,13 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,500270 Campo Grande,Dose única,Total,753,802,883,1139,1842,1916,1163,985,880,966,1475,1644,14448
+2022,500270 Campo Grande,Dose única,BCG (BCG),537,540,599,497,742,995,729,621,557,689,740,632,7878
+2022,500270 Campo Grande,Dose única,BCG - Hanseníase (BCG),0,0,2,0,0,2,0,0,0,0,0,1,5
+2022,500270 Campo Grande,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,500270 Campo Grande,Dose única,Influenza (INF),21,2,1,9,39,39,35,23,25,2,4,4,204
+2022,500270 Campo Grande,Dose única,Meningocócica Conjugada - C (MncC),2,1,1,1,2,5,6,7,2,2,1,2,32
+2022,500270 Campo Grande,Dose única,Pneumocócica 10valente,0,0,0,0,0,0,0,1,1,0,2,1,5
+2022,500270 Campo Grande,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,500270 Campo Grande,Dose única,Pneumocócica 13 valente,7,19,3,0,0,1,0,0,0,0,1,0,31
+2022,500270 Campo Grande,Dose única,Tríplice Viral (SCR),109,149,142,480,920,640,201,133,91,106,69,42,3082
+2022,500270 Campo Grande,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",73,82,123,137,127,211,176,177,182,106,622,938,2954
+2022,500270 Campo Grande,Dose única,Meningocócica ACWY135,4,9,12,15,12,23,14,23,22,61,36,24,255

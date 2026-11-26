@@ -1,0 +1,13 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,130260 Manaus,Dose única,Total,3941,3748,4159,7129,11436,9045,7443,5529,8995,4416,7018,5137,77996
+2022,130260 Manaus,Dose única,BCG (BCG),3728,3529,3879,6485,10298,8388,6880,4381,4103,4187,4260,4305,64423
+2022,130260 Manaus,Dose única,BCG - Hanseníase (BCG),0,1,12,17,10,11,0,4,3,6,2,6,72
+2022,130260 Manaus,Dose única,Haemophilus influenzae tipo b (Hib),8,7,9,6,4,2,0,7,8,2,6,4,63
+2022,130260 Manaus,Dose única,Influenza (INF),0,0,0,1,4,11,2,1,0,3,1,0,23
+2022,130260 Manaus,Dose única,Meningocócica Conjugada - C (MncC),67,51,80,99,106,93,127,204,119,42,40,37,1065
+2022,130260 Manaus,Dose única,Pneumocócica 10valente,50,43,51,42,37,33,42,45,30,26,26,15,440
+2022,130260 Manaus,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,1,1,0,0,3
+2022,130260 Manaus,Dose única,Pneumocócica 13 valente,4,19,18,0,0,1,0,0,0,0,0,1,43
+2022,130260 Manaus,Dose única,Tríplice Viral (SCR),27,24,39,53,211,66,81,63,27,36,33,10,670
+2022,130260 Manaus,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",56,72,70,425,764,436,310,249,4696,102,2649,757,10586
+2022,130260 Manaus,Dose única,Meningocócica ACWY135,1,2,1,1,2,4,1,574,8,11,1,2,608
