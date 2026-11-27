@@ -15,9 +15,17 @@ Checagem de integridade: o numero de celulas numericas lidas ({v: ...}) precisa 
 igual ao numero de ocorrencias de '{v:' na funcao. Se nao for, o arquivo NAO vira CSV
 e o motivo e mostrado (evita CSV vazio ou incompleto sem aviso).
 
+Arquivos sem dados: ao final o script LISTA todos (com o motivo provavel e a busca a que
+correspondem) e grava <out>/relatorio_sem_dados.csv. Com --mover-sem-dados eles sao
+movidos para <out>/html_sem_dados/ -- assim o scraper passa a trata-los como faltantes
+e baixa de novo ao rodar o mesmo comando.
+
+"ignorados" = o CSV daquele HTML ja existe (nada a fazer).
+
 Uso:
     python processa_html.py
     python processa_html.py --out data/dados --overwrite
+    python processa_html.py --mover-sem-dados
 """
 from __future__ import annotations
 
@@ -25,6 +33,7 @@ import argparse
 import csv
 import html as html_lib
 import re
+import shutil
 import sys
 import unicodedata
 from dataclasses import dataclass
@@ -183,10 +192,11 @@ class Processor:
     MAX_DIAGNOSTICS = 3
 
     def __init__(self, out_dir: str | Path, overwrite: bool = False):
-        self.html_root = Path(out_dir) / "html"
-        self.csv_root = Path(out_dir) / "csv"
+        self.out_dir = Path(out_dir)
+        self.html_root = self.out_dir / "html"
+        self.csv_root = self.out_dir / "csv"
         self.overwrite = overwrite
-        self._diagnostics_shown = 0
+        self.problems: list[dict] = []     # arquivos sem dados / inconsistentes
 
     def csv_path_for(self, html_path: Path) -> Path:
         return self.csv_root / html_path.relative_to(self.html_root).with_suffix(".csv")
@@ -200,16 +210,34 @@ class Processor:
             for row in data.rows:
                 w.writerow(meta_v + row)
 
-    def _diagnose(self, page: str) -> None:
-        if self._diagnostics_shown >= self.MAX_DIAGNOSTICS:
-            return
-        self._diagnostics_shown += 1
-        m = re.search(r"addRows\(", page)
-        after = re.sub(r"\s+", " ", page[m.end():m.end() + 160]) if m else "(addRows não encontrado)"
-        print(f"      tamanho: {len(page)} | 'drawTable': {'drawTable' in page} | "
-              f"addColumn: {len(re.findall('addColumn', page))} | "
-              f"addRows(: {len(re.findall(r'addRows[(]', page))} | '{{v:': {page.count('{v:')}")
-        print(f"      após addRows(: {after}")
+    @staticmethod
+    def _visible_text(page: str) -> str:
+        no_scripts = re.sub(r"(?is)<(script|style).*?</\1>", " ", page)
+        text = re.sub(r"(?s)<[^>]+>", " ", no_scripts)
+        return re.sub(r"\s+", " ", html_lib.unescape(text)).strip()
+
+    @staticmethod
+    def _reason(page: str, kind: str) -> str:
+        if len(page.strip()) < 500:
+            return "arquivo vazio ou muito pequeno (download interrompido?)"
+        if "</html>" not in page.lower():
+            return "HTML cortado: falta </html> no final (download incompleto)"
+        if "drawTable" not in page:
+            return "sem função drawTable (página de erro ou outro formato)"
+        if kind == "INCONSISTENTE":
+            return "dados presentes, mas nem todos os valores puderam ser lidos"
+        return "drawTable sem addColumn/addRows"
+
+    def _register(self, kind: str, rel: Path, page: str, size: int) -> None:
+        headers, values = MetadataExtractor.extract(page)
+        self.problems.append({
+            "tipo": kind,
+            "arquivo": str(rel),
+            "tamanho_bytes": size,
+            "motivo": self._reason(page, kind),
+            "busca": "; ".join(f"{h}={v}" for h, v in zip(headers, values)),
+            "trecho_texto": self._visible_text(page)[:200],
+        })
 
     def run(self) -> dict[str, int]:
         if not self.html_root.is_dir():
@@ -225,14 +253,11 @@ class Processor:
             page = path.read_text(encoding="utf-8", errors="replace")
             data = DrawTableParser(page).parse()
             if data is None:
-                print(f"[{i}/{len(files)}] SEM DADOS (drawTable/addRows não encontrados): {rel}")
-                self._diagnose(page)
+                self._register("SEM_DADOS", rel, page, path.stat().st_size)
                 stats["sem_dados"] += 1
                 continue
             if data.numeric_cells_read != data.numeric_cells_expected:
-                print(f"[{i}/{len(files)}] INCONSISTENTE: leu {data.numeric_cells_read} de "
-                      f"{data.numeric_cells_expected} valores: {rel}")
-                self._diagnose(page)
+                self._register("INCONSISTENTE", rel, page, path.stat().st_size)
                 stats["inconsistentes"] += 1
                 continue
             meta_h, meta_v = MetadataExtractor.extract(page)
@@ -245,15 +270,57 @@ class Processor:
         return stats
 
 
+    REPORT_FIELDS = ["tipo", "arquivo", "tamanho_bytes", "motivo", "busca", "trecho_texto"]
+
+    def write_report(self) -> Path:
+        path = self.out_dir / "relatorio_sem_dados.csv"
+        with open(path, "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.DictWriter(f, fieldnames=self.REPORT_FIELDS)
+            w.writeheader()
+            w.writerows(self.problems)
+        return path
+
+    def print_problems(self) -> None:
+        print(f"\nARQUIVOS SEM DADOS ({len(self.problems)}):")
+        for p in self.problems:
+            print(f"  - [{p['tipo']}] {p['arquivo']}")
+            print(f"      motivo: {p['motivo']} | tamanho: {p['tamanho_bytes']} bytes")
+            if p["busca"]:
+                print(f"      busca : {p['busca']}")
+
+    def quarantine(self) -> int:
+        """Move os HTMLs sem dados para <out>/html_sem_dados/ (mesma estrutura)."""
+        moved = 0
+        for p in self.problems:
+            src = self.html_root / p["arquivo"]
+            dst = self.out_dir / "html_sem_dados" / p["arquivo"]
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(src), str(dst))
+            moved += 1
+        return moved
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Gera CSVs a partir dos HTMLs já baixados")
     ap.add_argument("--out", default=DEFAULT_OUT, help="pasta de saída do scraper (tem html/ e csv/)")
     ap.add_argument("--overwrite", action="store_true", help="refaz CSVs que já existem")
+    ap.add_argument("--mover-sem-dados", action="store_true",
+                    help="move os HTMLs sem dados para <out>/html_sem_dados/ (o scraper os baixa de novo)")
     args = ap.parse_args()
 
-    stats = Processor(args.out, args.overwrite).run()
+    processor = Processor(args.out, args.overwrite)
+    stats = processor.run()
     print(f"\nConcluído: {stats}")
-    if stats["sem_dados"] or stats["inconsistentes"]:
+
+    if processor.problems:
+        processor.print_problems()
+        print(f"\nRelatório: {processor.write_report()}")
+        if args.mover_sem_dados:
+            n = processor.quarantine()
+            print(f"{n} arquivo(s) movido(s) para {processor.out_dir / 'html_sem_dados'}. "
+                  "Rode o mesmo comando do scraper para baixá-los de novo.")
+        else:
+            print("Use --mover-sem-dados para tirá-los de html/ (assim o scraper os baixa de novo).")
         sys.exit(1)
 
 
