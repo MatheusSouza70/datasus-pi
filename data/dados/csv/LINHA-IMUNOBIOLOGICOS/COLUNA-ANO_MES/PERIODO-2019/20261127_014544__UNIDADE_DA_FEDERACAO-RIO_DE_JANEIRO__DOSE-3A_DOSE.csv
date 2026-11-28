@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Rio de Janeiro,3ª dose,Total,51478,42426,43735,39876,40225,34589,41720,38878,29899,33282,56280,22929,475317
+2019,Rio de Janeiro,3ª dose,Haemophilus influenzae tipo b (Hib),0,32,21,37,30,30,58,49,48,30,38,5,378
+2019,Rio de Janeiro,3ª dose,Hepatite B (HB),5462,5248,5316,5359,5669,4789,5408,5334,5218,4863,5394,2998,61058
+2019,Rio de Janeiro,3ª dose,Hepatite B não soroconversão,53,46,87,126,81,58,43,38,102,77,64,14,789
+2019,Rio de Janeiro,3ª dose,Raiva - Cultivo Celular/Vero (RV),283,188,193,234,271,225,314,301,292,201,243,199,2944
+2019,Rio de Janeiro,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,3,0,5,2,13,3,10,2,3,3,2,46
+2019,Rio de Janeiro,3ª dose,Dupla Adulto (dT),6819,5643,5684,5685,6042,5686,6214,5919,5287,6895,6016,3636,69526
+2019,Rio de Janeiro,3ª dose,Dupla Infantil (DT),0,0,0,0,0,1,0,0,0,0,0,1,2
+2019,Rio de Janeiro,3ª dose,Hexavalente (HX),122,152,123,112,131,113,186,207,250,373,216,282,2267
+2019,Rio de Janeiro,3ª dose,Poliomielite inativada (VIP),16733,13578,14313,12302,12441,10425,14194,14576,12827,14758,23861,10347,170355
+2019,Rio de Janeiro,3ª dose,Oral Poliomielite (VOP),454,331,364,337,353,398,404,422,313,267,104,65,3812
+2019,Rio de Janeiro,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),18191,14394,14880,13089,12615,10436,11815,7701,1080,3373,18288,4173,130035
+2019,Rio de Janeiro,3ª dose,Pneumocócica 10valente,1479,994,1084,882,888,801,1106,1382,1134,1335,744,452,12281
+2019,Rio de Janeiro,3ª dose,Pneumocócica 13 valente,131,181,142,126,137,145,190,222,165,169,125,153,1886
+2019,Rio de Janeiro,3ª dose,Tríplice Acelular (DTPa),35,39,17,44,39,32,43,40,44,1,0,6,340
+2019,Rio de Janeiro,3ª dose,Tríplice Bacteriana (DTP),126,54,54,46,62,70,97,86,26,7,2,1,631
+2019,Rio de Janeiro,3ª dose,Esq.Seq. VIP/VOP,155,159,119,143,107,95,171,158,136,2,0,0,1245
+2019,Rio de Janeiro,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,7,1,0,0,0,0,0,0,8
+2019,Rio de Janeiro,3ª dose,HPV Quadrivalente - Feminino,169,125,162,173,150,136,135,125,156,163,144,86,1724
+2019,Rio de Janeiro,3ª dose,HPV Quadrivalente - Masculino,76,52,69,62,90,61,51,57,44,58,52,51,723
+2019,Rio de Janeiro,3ª dose,Rotavírus pentavalente,93,131,102,94,103,95,136,157,116,126,95,100,1348
+2019,Rio de Janeiro,3ª dose,Meningocócica ACWY135,10,25,29,24,36,18,30,23,5,11,7,18,236
+2019,Rio de Janeiro,3ª dose,dTpa,1087,1051,976,996,971,961,1122,2071,2654,570,884,340,13683

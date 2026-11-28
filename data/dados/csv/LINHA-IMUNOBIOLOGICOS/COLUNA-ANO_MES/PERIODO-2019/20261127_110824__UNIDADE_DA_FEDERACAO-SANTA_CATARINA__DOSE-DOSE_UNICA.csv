@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Santa Catarina,Dose única,Total,19097,21868,23202,29272,26677,21003,21099,21715,21467,30175,24755,13312,273642
+2019,Santa Catarina,Dose única,BCG (BCG),7728,6983,7487,7203,7713,7158,7437,6887,6601,6161,5417,5071,81846
+2019,Santa Catarina,Dose única,BCG - Hanseníase (BCG),4,0,1,1,1,1,4,0,1,0,5,4,22
+2019,Santa Catarina,Dose única,Haemophilus influenzae tipo b (Hib),0,1,3,4,2,0,6,2,1,1,0,0,20
+2019,Santa Catarina,Dose única,Influenza (INF),0,0,0,830,1422,246,28,0,1,0,0,4,2531
+2019,Santa Catarina,Dose única,Meningocócica Conjugada - C (MncC),3613,7921,7880,13314,8755,6558,5709,5502,6465,12607,10295,2783,91402
+2019,Santa Catarina,Dose única,Pneumocócica 10valente,23,31,40,58,68,44,40,49,39,72,43,31,538
+2019,Santa Catarina,Dose única,Tríplice Viral (SCR),0,3,5,23,23,2,7,172,129,201,289,158,1012
+2019,Santa Catarina,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7680,6864,7451,7683,8474,6692,7770,9064,8151,10961,8606,5195,94591
+2019,Santa Catarina,Dose única,Meningocócica ACWY135,49,65,335,156,219,302,98,39,79,172,100,66,1680

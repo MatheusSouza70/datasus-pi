@@ -1,0 +1,13 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Sergipe,Dose única,Total,4204,3555,4135,5633,5723,5165,5587,6263,3834,3839,3428,1931,53297
+2018,Sergipe,Dose única,BCG (BCG),3159,2629,2566,3399,3973,3827,3597,2477,2457,2548,2638,1325,34595
+2018,Sergipe,Dose única,BCG - Hanseníase (BCG),14,1,6,4,12,4,13,2,2,11,10,4,83
+2018,Sergipe,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,9,9,0,0,3,1,2,24
+2018,Sergipe,Dose única,Influenza (INF),24,15,33,449,164,191,370,171,40,19,20,1,1497
+2018,Sergipe,Dose única,Meningococo A/C (MnAC),0,0,2,0,0,0,0,0,0,0,0,0,2
+2018,Sergipe,Dose única,Meningocócica Conjugada - C (MncC),938,836,1471,1686,1487,1010,1428,1399,1226,1196,719,533,13929
+2018,Sergipe,Dose única,Pneumocócica 10valente,57,63,50,85,57,104,116,78,42,45,27,28,752
+2018,Sergipe,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,12,3,11,16,21,6,0,0,69
+2018,Sergipe,Dose única,Tríplice Viral (SCR),1,0,0,1,2,0,2,1888,37,2,1,2,1936
+2018,Sergipe,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,11,4,4,11,13,25,228,3,4,7,34,355
+2018,Sergipe,Dose única,Meningocócica ACWY135,0,0,3,5,5,4,16,4,6,5,5,2,55

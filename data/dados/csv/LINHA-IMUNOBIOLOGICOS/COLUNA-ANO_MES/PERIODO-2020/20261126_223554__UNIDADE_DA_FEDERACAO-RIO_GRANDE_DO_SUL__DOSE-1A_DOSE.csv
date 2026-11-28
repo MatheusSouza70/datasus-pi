@@ -1,0 +1,35 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Rio Grande do Sul,1ª dose,Total,134693,186315,134087,101846,127779,136724,151085,137231,126538,196927,149302,105871,1688398
+2020,Rio Grande do Sul,1ª dose,Febre Amarela (FA),322,22016,14968,6146,10248,12332,13064,12201,11949,26586,19442,10847,160121
+2020,Rio Grande do Sul,1ª dose,Haemophilus influenzae tipo b (Hib),12,23,34,10,48,84,83,101,51,72,65,59,642
+2020,Rio Grande do Sul,1ª dose,Hepatite A (HA),11842,10285,8072,6409,10802,10265,11705,11243,9673,16621,11562,7484,125963
+2020,Rio Grande do Sul,1ª dose,Hepatite B (HB),10316,14253,10784,6619,8098,9267,9852,8829,7825,9102,8631,6752,110328
+2020,Rio Grande do Sul,1ª dose,Hepatite B não soroconversão,74,83,85,40,34,59,97,88,73,67,63,41,804
+2020,Rio Grande do Sul,1ª dose,Influenza (INF),1,0,6,45,243,94,276,89,13,26,15,0,808
+2020,Rio Grande do Sul,1ª dose,Raiva - Cultivo Celular/Vero (RV),212,226,119,85,115,215,274,306,117,248,186,102,2205
+2020,Rio Grande do Sul,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,0,0,0,3,7,3,0,0,0,2,16
+2020,Rio Grande do Sul,1ª dose,Varicela,1617,2500,1167,749,1448,1457,1500,1106,7659,15871,5747,5705,46526
+2020,Rio Grande do Sul,1ª dose,Dupla Adulto (dT),6587,9207,6312,2981,3801,5059,5423,5010,4418,5422,5524,4252,63996
+2020,Rio Grande do Sul,1ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,2,0,0,0,0,2
+2020,Rio Grande do Sul,1ª dose,Hexavalente (HX),885,428,452,298,404,483,442,500,469,454,400,432,5647
+2020,Rio Grande do Sul,1ª dose,Poliomielite inativada (VIP),10354,8612,8805,10640,10630,11581,13063,11979,9375,10513,10002,8103,123657
+2020,Rio Grande do Sul,1ª dose,Meningocócica Conjugada - C (MncC),10126,8480,8214,9374,11551,10806,13389,12196,10121,10633,10070,8623,123583
+2020,Rio Grande do Sul,1ª dose,Oral Poliomielite (VOP),119,88,42,49,77,44,61,75,10,491,133,12,1201
+2020,Rio Grande do Sul,1ª dose,Oral de Rotavírus Humano (VORH),10454,8540,8813,10403,10123,11121,12887,11636,9213,10124,9804,8077,121195
+2020,Rio Grande do Sul,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),15802,8453,8868,11194,10988,12215,13450,12386,9513,10922,10143,8087,132021
+2020,Rio Grande do Sul,1ª dose,Pneumocócica 10valente,10511,8758,8978,10497,10773,11456,12946,12013,9480,10554,10037,8150,124153
+2020,Rio Grande do Sul,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),7,2,4,90,251,365,884,730,1023,978,799,670,5803
+2020,Rio Grande do Sul,1ª dose,Pneumocócica 13 valente,458,387,465,411,443,453,397,461,425,459,383,407,5149
+2020,Rio Grande do Sul,1ª dose,Tetravalente (DTP/Hib) (TETRA),6,1,0,1,1,2,1,0,0,0,0,0,12
+2020,Rio Grande do Sul,1ª dose,Tríplice Acelular (DTPa),48,33,46,30,41,51,41,59,39,49,37,34,508
+2020,Rio Grande do Sul,1ª dose,Tríplice Bacteriana (DTP),382,302,187,156,260,207,215,170,162,394,222,112,2769
+2020,Rio Grande do Sul,1ª dose,Tríplice Viral (SCR),23183,46209,25801,12143,17500,19088,21287,19015,18031,27521,18653,11984,260415
+2020,Rio Grande do Sul,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,1,0,0,0,0,0,0,0,1
+2020,Rio Grande do Sul,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,3,56,62,44,34,107,218,225,256,125,46,1179
+2020,Rio Grande do Sul,1ª dose,HPV Quadrivalente - Feminino,4968,15091,5617,1834,4243,5019,5255,3585,3204,16340,9665,2941,77762
+2020,Rio Grande do Sul,1ª dose,HPV Quadrivalente - Masculino,3591,11148,4970,1429,2935,2819,2638,1795,2223,10976,5830,2129,52483
+2020,Rio Grande do Sul,1ª dose,dT/dTpa Gestante,5141,4153,4585,4305,5181,4639,4402,4238,4599,4847,4509,4413,55012
+2020,Rio Grande do Sul,1ª dose,Rotavírus pentavalente,257,213,247,220,247,288,249,298,281,279,254,251,3084
+2020,Rio Grande do Sul,1ª dose,Meningocócica ACWY135,875,718,624,449,614,605,664,709,713,754,649,647,8021
+2020,Rio Grande do Sul,1ª dose,dTpa,5364,5108,5034,4685,6078,6012,5769,5428,4824,5432,5580,4771,64085
+2020,Rio Grande do Sul,1ª dose,Meningocócica  B,1175,995,732,492,557,601,657,762,830,936,772,738,9247

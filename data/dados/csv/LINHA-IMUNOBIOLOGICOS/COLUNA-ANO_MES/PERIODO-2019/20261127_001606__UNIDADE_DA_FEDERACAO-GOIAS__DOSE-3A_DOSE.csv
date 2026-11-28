@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Goiás,3ª dose,Total,25882,20063,22115,22919,23741,17867,21259,22032,16243,18390,18769,8337,237617
+2019,Goiás,3ª dose,Haemophilus influenzae tipo b (Hib),24,37,24,34,26,26,42,35,29,27,25,3,332
+2019,Goiás,3ª dose,Hepatite B (HB),3016,2796,2825,3866,3993,2448,2593,3259,3358,3135,3457,1788,36534
+2019,Goiás,3ª dose,Hepatite B não soroconversão,13,15,25,9,18,22,16,18,33,24,24,4,221
+2019,Goiás,3ª dose,Raiva - Cultivo Celular/Vero (RV),58,49,51,40,51,38,58,58,49,60,50,46,608
+2019,Goiás,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,1,0,0,1,0,0,0,0,0,0,0,2
+2019,Goiás,3ª dose,Dupla Adulto (dT),3274,2523,2753,3453,3833,2536,2664,3707,3651,2988,2921,1504,35807
+2019,Goiás,3ª dose,Dupla Infantil (DT),0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,Goiás,3ª dose,Hexavalente (HX),80,161,117,89,90,104,166,176,184,250,205,278,1900
+2019,Goiás,3ª dose,Poliomielite inativada (VIP),9115,6571,7575,7038,7369,5859,7625,7935,6638,7494,5822,3684,82725
+2019,Goiás,3ª dose,Oral Poliomielite (VOP),82,84,88,109,81,52,73,76,75,109,59,20,908
+2019,Goiás,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),9120,6736,7548,7133,7336,5931,6716,5479,1079,3076,5144,349,65647
+2019,Goiás,3ª dose,Pneumocócica 10valente,494,406,437,470,365,283,483,474,444,475,339,96,4766
+2019,Goiás,3ª dose,Pneumocócica 13 valente,50,156,140,101,107,119,229,249,173,210,221,214,1969
+2019,Goiás,3ª dose,Tríplice Acelular (DTPa),51,45,20,38,27,27,52,29,21,0,12,7,329
+2019,Goiás,3ª dose,Tríplice Bacteriana (DTP),32,17,6,33,27,2,6,14,0,0,0,0,137
+2019,Goiás,3ª dose,HPV Quadrivalente - Feminino,13,9,46,32,25,13,26,13,29,9,21,16,252
+2019,Goiás,3ª dose,HPV Quadrivalente - Masculino,26,16,18,32,17,13,16,27,19,27,18,18,247
+2019,Goiás,3ª dose,Rotavírus pentavalente,34,109,97,83,78,90,175,189,138,173,166,168,1500
+2019,Goiás,3ª dose,Meningocócica ACWY135,9,23,31,20,28,34,71,56,58,43,43,33,449
+2019,Goiás,3ª dose,dTpa,391,309,314,338,269,270,248,238,265,290,242,109,3283

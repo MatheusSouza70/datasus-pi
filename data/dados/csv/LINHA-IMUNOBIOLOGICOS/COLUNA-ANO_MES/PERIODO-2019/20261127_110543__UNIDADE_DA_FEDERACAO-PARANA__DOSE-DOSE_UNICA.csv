@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Paraná,Dose única,Total,44647,36817,42166,39893,43079,33399,33167,35096,33190,51495,35377,23137,451463
+2019,Paraná,Dose única,BCG (BCG),13437,11875,12867,12740,13582,12377,12539,11144,11867,11228,10245,9806,143707
+2019,Paraná,Dose única,BCG - Hanseníase (BCG),28,11,21,10,12,19,10,13,9,17,5,12,167
+2019,Paraná,Dose única,Haemophilus influenzae tipo b (Hib),0,0,1,0,2,2,1,2,3,2,1,1,15
+2019,Paraná,Dose única,Influenza (INF),0,1,0,1842,1688,722,31,2,0,1,0,0,4287
+2019,Paraná,Dose única,Meningocócica Conjugada - C (MncC),14888,14193,15742,13358,12771,9183,7493,8912,10307,25854,13424,5108,151233
+2019,Paraná,Dose única,Pneumocócica 10valente,51,59,40,55,58,49,44,53,51,52,51,113,676
+2019,Paraná,Dose única,Tríplice Viral (SCR),2,4,1,8,5,1,1,225,353,180,267,181,1228
+2019,Paraná,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",16097,10489,12313,11773,14706,10755,12823,14620,10482,14058,11294,7824,147234
+2019,Paraná,Dose única,Meningocócica ACWY135,144,185,1181,107,255,291,225,125,118,103,90,92,2916

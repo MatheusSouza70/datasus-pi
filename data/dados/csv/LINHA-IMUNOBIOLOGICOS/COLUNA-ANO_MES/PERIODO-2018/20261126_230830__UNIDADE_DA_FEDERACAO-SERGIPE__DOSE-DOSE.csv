@@ -1,0 +1,17 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Sergipe,Dose,Total,3103,3351,2510,3322,3758,3721,3779,11268,2543,2617,2135,930,43037
+2018,Sergipe,Dose,Febre Amarela (FA),0,0,1,0,0,0,0,0,0,0,0,0,1
+2018,Sergipe,Dose,Hepatite B (HB),2754,3138,2158,2964,3705,3559,3267,1960,1933,2197,1886,913,30434
+2018,Sergipe,Dose,Tríplice Viral (SCR),3,3,48,6,6,8,42,8960,294,36,2,4,9412
+2018,Sergipe,Dose,Imunoglobulina humana anti-Rábica (IGHR),8,0,0,0,0,0,20,50,27,0,0,0,105
+2018,Sergipe,Dose,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,1,0,0,50,0,0,0,0,0,51
+2018,Sergipe,Dose,Soro anti-Aracnídico (AC),1,0,0,0,0,0,9,0,2,0,0,0,12
+2018,Sergipe,Dose,Soro anti-Botrópico (BO),13,7,7,38,5,11,26,12,0,24,15,0,158
+2018,Sergipe,Dose,Soro anti-Botrópico-Crotálico (BC),0,0,8,3,0,0,10,4,0,0,5,0,30
+2018,Sergipe,Dose,Soro anti-Botrópico-Laquético (BL),10,0,0,0,0,0,0,0,0,0,0,0,10
+2018,Sergipe,Dose,Soro anti-Crotálico (CR),0,5,5,0,0,0,0,17,0,0,0,0,27
+2018,Sergipe,Dose,Soro anti-Diftérico (SAD),0,0,0,0,0,16,0,0,0,0,0,0,16
+2018,Sergipe,Dose,Soro anti-Elapídico (LP),0,2,0,0,4,0,8,0,0,0,0,0,14
+2018,Sergipe,Dose,Soro anti-Escorpiônico (ES),13,10,12,25,5,0,11,6,0,4,9,5,100
+2018,Sergipe,Dose,Soro anti-Rábico (RB),74,59,81,78,16,1,85,65,18,99,30,5,611
+2018,Sergipe,Dose,Soro anti-Tetânico (SAT),227,127,190,207,17,126,251,194,269,257,188,3,2056

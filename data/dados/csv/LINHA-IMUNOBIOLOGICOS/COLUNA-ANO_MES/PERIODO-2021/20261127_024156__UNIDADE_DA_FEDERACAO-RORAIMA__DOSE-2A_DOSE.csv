@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Roraima,2ª dose,Total,6991,6684,8738,8916,8997,8767,7572,7387,8354,9283,9897,8476,100062
+2021,Roraima,2ª dose,Haemophilus influenzae tipo b (Hib),0,2,2,0,2,3,2,0,2,0,1,1,15
+2021,Roraima,2ª dose,Hepatite A (HA),1,0,1,0,3,0,0,0,0,3,0,5,13
+2021,Roraima,2ª dose,Hepatite B (HB),596,668,910,854,949,857,795,699,755,1218,1381,1086,10768
+2021,Roraima,2ª dose,Hepatite B não soroconversão,1,0,0,2,2,0,0,3,2,2,1,0,13
+2021,Roraima,2ª dose,Influenza (INF),0,1,0,2,5,4,2,0,0,0,1,0,15
+2021,Roraima,2ª dose,Raiva - Cultivo Celular/Vero (RV),22,21,13,26,18,18,16,32,11,12,11,25,225
+2021,Roraima,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,Roraima,2ª dose,Varicela,329,261,471,714,499,383,353,402,438,455,521,473,5299
+2021,Roraima,2ª dose,Dupla Adulto (dT),526,549,828,879,926,815,716,679,679,1059,1285,1081,10022
+2021,Roraima,2ª dose,Dupla Viral (rotina) (SR),0,0,0,2,0,0,0,0,0,0,0,0,2
+2021,Roraima,2ª dose,Hexavalente (HX),0,1,0,0,0,1,6,4,5,5,8,10,40
+2021,Roraima,2ª dose,Poliomielite inativada (VIP),839,774,916,857,882,783,787,797,844,781,816,834,9910
+2021,Roraima,2ª dose,Meningocócica Conjugada - C (MncC),701,680,786,712,740,688,631,627,647,629,708,620,8169
+2021,Roraima,2ª dose,Oral Poliomielite (VOP),0,4,2,9,6,5,8,2,5,2,2,9,54
+2021,Roraima,2ª dose,Oral de Rotavírus Humano (VORH),629,611,714,653,677,423,624,658,664,618,673,597,7541
+2021,Roraima,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),863,788,937,886,919,804,821,831,874,825,936,830,10314
+2021,Roraima,2ª dose,Pneumocócica 10valente,732,694,803,736,788,692,684,697,756,664,734,659,8639
+2021,Roraima,2ª dose,Pneumocócica 13 valente,0,1,0,0,0,0,3,1,4,3,4,5,21
+2021,Roraima,2ª dose,Tríplice Acelular (DTPa),1,2,1,2,2,2,2,0,0,0,0,0,12
+2021,Roraima,2ª dose,Tríplice Bacteriana (DTP),45,33,37,108,50,36,57,57,71,60,67,70,691
+2021,Roraima,2ª dose,Tríplice Viral (SCR),1333,1317,1929,1765,1866,2670,1484,1441,2122,2290,2154,1645,22016
+2021,Roraima,2ª dose,HPV Quadrivalente - Feminino,173,111,185,367,327,274,270,240,229,317,283,245,3021
+2021,Roraima,2ª dose,HPV Quadrivalente - Masculino,106,72,98,239,213,205,204,121,136,225,194,167,1980
+2021,Roraima,2ª dose,dT/dTpa Gestante,36,28,35,33,42,33,27,22,25,34,20,24,359
+2021,Roraima,2ª dose,Rotavírus pentavalente,0,1,0,0,0,1,5,2,2,2,4,5,22
+2021,Roraima,2ª dose,Meningocócica ACWY135,0,1,1,0,0,0,0,3,2,6,4,5,22
+2021,Roraima,2ª dose,dTpa,57,64,67,70,81,70,73,66,77,68,82,73,848
+2021,Roraima,2ª dose,Meningocócica  B,0,0,2,0,0,0,2,3,4,5,7,7,30

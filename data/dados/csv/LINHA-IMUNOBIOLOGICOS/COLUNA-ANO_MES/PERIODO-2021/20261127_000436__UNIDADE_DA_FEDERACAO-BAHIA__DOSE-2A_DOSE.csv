@@ -1,0 +1,32 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Bahia,2ª dose,Total,98866,89796,104758,91072,96001,73218,101441,97796,94275,97584,107976,83635,1136418
+2021,Bahia,2ª dose,Haemophilus influenzae tipo b (Hib),4,7,3,3,3,2,2,1,0,0,0,0,25
+2021,Bahia,2ª dose,Hepatite A (HA),92,74,84,104,90,68,88,86,101,95,78,70,1030
+2021,Bahia,2ª dose,Hepatite B (HB),4339,4024,4984,3579,5547,3809,5915,4500,4140,3384,4334,3841,52396
+2021,Bahia,2ª dose,Hepatite B não soroconversão,8,4,5,1,8,6,9,2,5,4,14,3,69
+2021,Bahia,2ª dose,Influenza (INF),10,6,9,145,135,73,39,27,29,20,11,3,507
+2021,Bahia,2ª dose,Raiva - Cultivo Celular/Vero (RV),452,463,471,292,454,246,389,457,456,268,470,400,4818
+2021,Bahia,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),3,5,4,2,6,6,5,3,7,3,6,2,52
+2021,Bahia,2ª dose,Varicela,6459,7099,8626,10691,10255,6374,8908,8462,7597,9987,9616,7176,101250
+2021,Bahia,2ª dose,Dupla Adulto (dT),6162,5614,6014,4693,6334,4240,7140,5345,4946,4773,5900,5443,66604
+2021,Bahia,2ª dose,Dupla Infantil (DT),2,2,2,4,1,2,1,1,0,3,3,1,22
+2021,Bahia,2ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,0,1,0,0,1
+2021,Bahia,2ª dose,Hexavalente (HX),47,45,26,14,16,26,28,26,36,30,39,32,365
+2021,Bahia,2ª dose,Poliomielite inativada (VIP),12567,10793,13053,10058,10541,9157,10392,12024,12387,10907,13754,10197,135830
+2021,Bahia,2ª dose,Meningocócica Conjugada - C (MncC),11630,10807,12367,9840,10119,7837,10139,10135,10775,10602,12592,9680,126523
+2021,Bahia,2ª dose,Oral Poliomielite (VOP),90,75,112,253,174,81,91,111,92,215,110,73,1477
+2021,Bahia,2ª dose,Oral de Rotavírus Humano (VORH),11810,10031,12017,9089,9475,7668,9392,11013,11530,10184,12600,9505,124314
+2021,Bahia,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),13332,11520,13465,10486,10721,9299,10579,12179,12478,10956,13745,10222,138982
+2021,Bahia,2ª dose,Pneumocócica 10valente,12292,10647,12649,9699,9939,8754,10063,11586,11877,10535,13195,9997,131233
+2021,Bahia,2ª dose,Pneumocócica 13 valente,61,52,58,44,49,37,37,51,71,52,68,58,638
+2021,Bahia,2ª dose,Tríplice Acelular (DTPa),10,17,14,12,6,3,10,13,12,12,3,7,119
+2021,Bahia,2ª dose,Tríplice Bacteriana (DTP),470,540,643,1035,918,609,754,584,550,925,559,435,8022
+2021,Bahia,2ª dose,Tríplice Viral (SCR),11415,10179,11276,9321,8756,7293,10333,10175,9376,9356,10366,7968,115814
+2021,Bahia,2ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",42,23,12,1,1,1,1,2,1,0,0,0,84
+2021,Bahia,2ª dose,HPV Quadrivalente - Feminino,3298,3587,4210,6369,6881,4017,9027,5693,4011,7689,5396,4315,64493
+2021,Bahia,2ª dose,HPV Quadrivalente - Masculino,2143,2247,2555,3569,3886,2567,6546,3990,2511,6215,3472,2759,42460
+2021,Bahia,2ª dose,dT/dTpa Gestante,999,855,1009,981,819,518,749,639,616,781,762,696,9424
+2021,Bahia,2ª dose,Rotavírus pentavalente,45,44,52,30,40,34,34,38,51,43,52,43,506
+2021,Bahia,2ª dose,Meningocócica ACWY135,85,84,87,69,63,45,53,50,59,78,74,66,813
+2021,Bahia,2ª dose,dTpa,868,814,834,586,672,357,627,521,452,381,662,567,7341
+2021,Bahia,2ª dose,Meningocócica  B,131,138,117,102,92,89,90,82,109,85,95,76,1206

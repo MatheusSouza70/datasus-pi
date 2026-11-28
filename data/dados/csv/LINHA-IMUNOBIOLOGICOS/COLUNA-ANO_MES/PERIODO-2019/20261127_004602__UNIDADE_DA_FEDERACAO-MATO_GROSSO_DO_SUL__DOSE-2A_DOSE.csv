@@ -1,0 +1,34 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Mato Grosso do Sul,2ª dose,Total,32340,25435,28116,29639,32018,27249,35090,35360,36868,37867,32434,23875,376291
+2019,Mato Grosso do Sul,2ª dose,Febre Tifóide (FT),0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,Mato Grosso do Sul,2ª dose,Haemophilus influenzae tipo b (Hib),0,28,26,24,53,42,46,44,48,41,29,10,391
+2019,Mato Grosso do Sul,2ª dose,Hepatite A (HA),64,71,81,75,45,63,83,62,89,93,62,56,844
+2019,Mato Grosso do Sul,2ª dose,Hepatite B (HB),2679,2393,2666,3430,4931,3991,4026,3567,3922,3930,3009,2202,40746
+2019,Mato Grosso do Sul,2ª dose,Hepatite B não soroconversão,2,23,7,14,9,2,26,25,87,28,16,28,267
+2019,Mato Grosso do Sul,2ª dose,Influenza (INF),0,0,0,1,2,6,574,98,18,4,3,2,708
+2019,Mato Grosso do Sul,2ª dose,Raiva - Cultivo Celular/Vero (RV),426,359,294,237,296,267,372,350,371,426,295,265,3958
+2019,Mato Grosso do Sul,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,1,1,0,0,0,0,0,1,3
+2019,Mato Grosso do Sul,2ª dose,Varicela,1515,1105,1437,2072,1854,1196,1816,1936,2234,3174,1725,1120,21184
+2019,Mato Grosso do Sul,2ª dose,Dupla Adulto (dT),1909,1726,1664,2155,2909,2239,2586,2443,2629,2497,2377,1755,26889
+2019,Mato Grosso do Sul,2ª dose,Dupla Viral (rotina) (SR),0,0,0,0,1,3,0,0,1,0,1,0,6
+2019,Mato Grosso do Sul,2ª dose,Hexavalente (HX),14,17,30,10,21,15,44,22,49,59,75,106,462
+2019,Mato Grosso do Sul,2ª dose,Poliomielite inativada (VIP),4168,3169,3558,3320,3360,3184,4054,3982,3827,4026,3377,2742,42767
+2019,Mato Grosso do Sul,2ª dose,Meningocócica Conjugada - C (MncC),4593,3558,3650,3391,3519,2767,4071,3719,4053,4256,3476,3051,44104
+2019,Mato Grosso do Sul,2ª dose,Oral Poliomielite (VOP),24,16,21,37,58,19,40,30,31,64,17,11,368
+2019,Mato Grosso do Sul,2ª dose,Oral de Rotavírus Humano (VORH),4199,3027,3420,3145,3204,3116,3998,3803,3782,3983,3157,2855,41689
+2019,Mato Grosso do Sul,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4423,3183,3615,3322,3402,3234,4060,3838,2921,2637,2965,1407,39007
+2019,Mato Grosso do Sul,2ª dose,Pneumocócica 10valente,4323,3143,3554,3366,3390,3139,4166,3890,3920,4070,3354,2949,43264
+2019,Mato Grosso do Sul,2ª dose,Pneumocócica 13 valente,70,51,75,77,90,72,102,82,63,114,98,65,959
+2019,Mato Grosso do Sul,2ª dose,Tetravalente (DTP/Hib) (TETRA),0,0,2,0,0,0,0,0,0,0,0,0,2
+2019,Mato Grosso do Sul,2ª dose,Tríplice Acelular (DTPa),47,36,19,38,32,17,42,31,29,0,20,3,314
+2019,Mato Grosso do Sul,2ª dose,Tríplice Bacteriana (DTP),42,32,33,71,68,41,76,50,43,37,7,9,509
+2019,Mato Grosso do Sul,2ª dose,Tríplice Viral (SCR),1141,1355,1146,1379,1404,1133,2230,5062,6257,5412,5797,3067,35383
+2019,Mato Grosso do Sul,2ª dose,Esq.Seq. VIP/VOP,8,2,3,3,10,5,3,4,4,3,2,3,50
+2019,Mato Grosso do Sul,2ª dose,Penta inativada (DTPa/Hib/Vip),60,48,69,43,80,56,64,109,67,88,126,54,864
+2019,Mato Grosso do Sul,2ª dose,HPV Quadrivalente - Feminino,1294,1035,1324,1746,1639,1311,1347,1054,1160,1496,1250,1074,15730
+2019,Mato Grosso do Sul,2ª dose,HPV Quadrivalente - Masculino,1056,826,1111,1482,1420,1132,1036,838,1005,1168,973,879,12926
+2019,Mato Grosso do Sul,2ª dose,"HEPATITE A, B RECOMBINANTE",2,4,3,0,1,0,5,7,0,1,1,0,24
+2019,Mato Grosso do Sul,2ª dose,Rotavírus pentavalente,55,36,91,50,66,60,65,56,44,78,68,52,721
+2019,Mato Grosso do Sul,2ª dose,Quadrupla viral,33,28,40,14,16,13,18,3,5,0,2,4,176
+2019,Mato Grosso do Sul,2ª dose,Meningocócica ACWY135,13,8,5,0,3,3,9,8,12,4,9,3,77
+2019,Mato Grosso do Sul,2ª dose,dTpa,180,156,172,137,134,122,131,247,196,178,143,102,1898

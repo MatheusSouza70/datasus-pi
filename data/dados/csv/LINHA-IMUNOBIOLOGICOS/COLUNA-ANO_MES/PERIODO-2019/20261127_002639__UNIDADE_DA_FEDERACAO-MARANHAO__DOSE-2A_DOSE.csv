@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Maranhão,2ª dose,Total,84920,67797,72255,82452,80644,60316,74698,76592,83336,91257,74583,47491,896341
+2019,Maranhão,2ª dose,Haemophilus influenzae tipo b (Hib),0,13,4,4,7,0,6,33,45,10,1,0,123
+2019,Maranhão,2ª dose,Hepatite A (HA),11,8,1,4,13,5,47,42,24,40,4,4,203
+2019,Maranhão,2ª dose,Hepatite B (HB),5142,5011,5112,6372,8117,5982,6328,6229,6712,6333,5544,3605,70487
+2019,Maranhão,2ª dose,Hepatite B não soroconversão,20,7,16,7,22,32,18,19,11,10,6,6,174
+2019,Maranhão,2ª dose,Influenza (INF),10,0,0,0,0,0,20,40,32,11,0,2,115
+2019,Maranhão,2ª dose,Raiva - Cultivo Celular/Vero (RV),589,569,466,489,501,482,598,644,600,518,494,325,6275
+2019,Maranhão,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,2,0,0,40,2,0,1,4,3,52
+2019,Maranhão,2ª dose,Varicela,3849,3140,2563,4384,4198,2638,3731,4178,4671,6368,3107,2097,44924
+2019,Maranhão,2ª dose,Dupla Adulto (dT),6099,5641,5749,8001,8812,6655,6943,5947,8209,7333,6356,4132,79877
+2019,Maranhão,2ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,Maranhão,2ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,Maranhão,2ª dose,Hexavalente (HX),0,0,0,2,0,0,0,0,0,0,0,0,2
+2019,Maranhão,2ª dose,Poliomielite inativada (VIP),11012,7967,8667,8622,8352,6886,8728,8165,8045,8398,6403,4943,96188
+2019,Maranhão,2ª dose,Meningocócica Conjugada - C (MncC),9873,7136,7303,7733,7764,6331,8483,7862,7627,7671,6034,4549,88366
+2019,Maranhão,2ª dose,Oral Poliomielite (VOP),12,15,26,30,34,37,43,28,41,57,37,40,400
+2019,Maranhão,2ª dose,Oral de Rotavírus Humano (VORH),10187,7222,8005,7707,7318,6314,8119,7255,7290,7498,5791,4395,87101
+2019,Maranhão,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),11077,8064,8775,8664,8236,6200,7100,4820,1770,2731,4468,2005,73910
+2019,Maranhão,2ª dose,Pneumocócica 10valente,10733,7825,8519,8473,7946,6838,8698,8388,8112,8357,6354,4899,95142
+2019,Maranhão,2ª dose,Pneumocócica 13 valente,0,0,0,3,1,3,40,41,25,0,0,0,113
+2019,Maranhão,2ª dose,Tríplice Acelular (DTPa),10,6,1,8,4,2,12,5,0,45,26,6,125
+2019,Maranhão,2ª dose,Tríplice Bacteriana (DTP),339,289,236,328,306,220,266,252,208,129,76,29,2678
+2019,Maranhão,2ª dose,Tríplice Viral (SCR),10151,8546,8111,10746,8793,5750,9941,15770,21491,27520,24282,12696,163797
+2019,Maranhão,2ª dose,Esq.Seq. VIP/VOP,0,0,6,0,0,0,0,0,31,0,0,0,37
+2019,Maranhão,2ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,3,4,5,5,6,0,0,0,8,31
+2019,Maranhão,2ª dose,HPV Quadrivalente - Feminino,2647,2921,4171,5236,4807,2488,2386,2765,4145,4098,2774,1940,40378
+2019,Maranhão,2ª dose,HPV Quadrivalente - Masculino,2173,2652,3709,4722,4446,2414,2019,2132,3570,3226,2048,1263,34374
+2019,Maranhão,2ª dose,Rotavírus pentavalente,0,1,1,3,3,3,46,28,29,19,0,7,140
+2019,Maranhão,2ª dose,dTpa,986,764,814,909,960,1031,1081,1940,648,884,774,536,11327

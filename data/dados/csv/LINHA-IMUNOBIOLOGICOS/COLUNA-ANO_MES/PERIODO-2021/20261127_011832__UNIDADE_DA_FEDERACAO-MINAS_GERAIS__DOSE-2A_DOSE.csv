@@ -1,0 +1,34 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Minas Gerais,2ª dose,Total,157803,127855,152775,163212,171603,158780,164376,164939,144752,161065,149393,132666,1849219
+2021,Minas Gerais,2ª dose,Haemophilus influenzae tipo b (Hib),55,57,82,54,60,35,17,12,9,1,6,3,391
+2021,Minas Gerais,2ª dose,Hepatite A (HA),384,275,300,341,355,328,379,395,364,378,372,362,4233
+2021,Minas Gerais,2ª dose,Hepatite B (HB),7190,5749,6463,5810,12802,14112,11720,9365,7130,7284,8365,7681,103671
+2021,Minas Gerais,2ª dose,Hepatite B não soroconversão,142,110,161,156,125,148,182,142,146,182,155,161,1810
+2021,Minas Gerais,2ª dose,Influenza (INF),4,0,1,27,84,68,34,18,18,25,25,17,321
+2021,Minas Gerais,2ª dose,Raiva - Cultivo Celular/Vero (RV),825,742,727,760,835,710,822,848,896,865,824,869,9723
+2021,Minas Gerais,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),5,1,5,11,6,5,5,4,1,2,4,6,55
+2021,Minas Gerais,2ª dose,Varicela,12151,11840,13536,22912,20313,14413,15487,15020,13001,18166,14640,12515,183994
+2021,Minas Gerais,2ª dose,Dupla Adulto (dT),9179,6697,7129,7089,10308,9542,7824,8725,6473,7299,7342,7206,94813
+2021,Minas Gerais,2ª dose,Dupla Infantil (DT),0,1,0,0,1,1,0,0,1,2,3,2,11
+2021,Minas Gerais,2ª dose,Dupla Viral (rotina) (SR),6,6,8,6,0,4,13,57,7,4,3,1,115
+2021,Minas Gerais,2ª dose,Hexavalente (HX),369,327,364,191,229,314,335,409,354,353,395,339,3979
+2021,Minas Gerais,2ª dose,Poliomielite inativada (VIP),18168,14100,17869,16325,17418,16566,15298,18094,17188,16210,16185,14472,197893
+2021,Minas Gerais,2ª dose,Meningocócica Conjugada - C (MncC),17512,14660,17305,16277,15705,15219,15928,16564,16676,15625,16607,13754,191832
+2021,Minas Gerais,2ª dose,Oral Poliomielite (VOP),55,35,48,92,85,38,38,63,40,75,58,50,677
+2021,Minas Gerais,2ª dose,Oral de Rotavírus Humano (VORH),18015,13944,17661,16063,17075,15890,15411,17894,16867,16218,16057,14335,195430
+2021,Minas Gerais,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),18824,14695,18200,16681,17636,16626,15421,18199,17155,16341,16216,14473,200467
+2021,Minas Gerais,2ª dose,Pneumocócica 10valente,18010,14027,17796,16268,17174,16488,15526,18018,17045,16059,16126,14259,196796
+2021,Minas Gerais,2ª dose,Pneumocócica 13 valente,428,347,368,252,274,386,414,514,506,439,426,409,4763
+2021,Minas Gerais,2ª dose,Tríplice Acelular (DTPa),48,59,66,72,40,42,43,10,14,9,9,10,422
+2021,Minas Gerais,2ª dose,Tríplice Bacteriana (DTP),316,333,326,623,549,399,462,391,367,568,431,382,5147
+2021,Minas Gerais,2ª dose,Tríplice Viral (SCR),21796,17515,21031,22083,20150,18161,20928,20030,16667,17846,17349,15133,228689
+2021,Minas Gerais,2ª dose,Penta inativada (DTPa/Hib/Vip),0,0,1,0,0,2,3,0,2,1,2,1,12
+2021,Minas Gerais,2ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",32,18,21,15,11,6,6,3,4,5,1,0,122
+2021,Minas Gerais,2ª dose,HPV Quadrivalente - Feminino,6180,5189,5471,10571,10422,8875,13230,9173,6285,12354,7811,6966,102527
+2021,Minas Gerais,2ª dose,HPV Quadrivalente - Masculino,4220,3878,3996,6941,7033,7816,11732,7498,4504,11373,6378,6145,81514
+2021,Minas Gerais,2ª dose,dT/dTpa Gestante,1187,1007,1196,1221,883,671,764,819,661,842,915,853,11019
+2021,Minas Gerais,2ª dose,Rotavírus pentavalente,220,174,224,139,157,179,196,296,251,239,232,217,2524
+2021,Minas Gerais,2ª dose,Meningocócica ACWY135,521,476,572,377,395,425,565,603,599,614,616,477,6240
+2021,Minas Gerais,2ª dose,HPV,0,0,0,0,0,0,0,0,0,2,0,0,2
+2021,Minas Gerais,2ª dose,dTpa,1115,918,1007,1240,864,644,759,812,676,859,965,863,10722
+2021,Minas Gerais,2ª dose,Meningocócica  B,846,675,841,615,614,667,834,963,845,825,875,705,9305

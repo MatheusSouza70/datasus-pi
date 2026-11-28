@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Rio de Janeiro,Dose única,Total,21392,30260,42209,38222,42093,31438,28820,26595,17598,33204,18127,14056,344014
+2020,Rio de Janeiro,Dose única,BCG (BCG),12225,10231,11914,11617,12360,14022,13096,12628,11963,11081,11163,11039,143339
+2020,Rio de Janeiro,Dose única,BCG - Hanseníase (BCG),37,25,46,42,48,63,80,65,70,51,135,149,811
+2020,Rio de Janeiro,Dose única,Haemophilus influenzae tipo b (Hib),1,3,4,2,26,9,12,17,1,5,15,12,107
+2020,Rio de Janeiro,Dose única,Influenza (INF),28,102,13992,23727,23303,12047,11402,9295,1870,14268,3045,389,113468
+2020,Rio de Janeiro,Dose única,Meningococo A/C (MnAC),0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,Rio de Janeiro,Dose única,Meningocócica Conjugada - C (MncC),4994,9041,8927,1108,2033,915,518,362,316,694,257,159,29324
+2020,Rio de Janeiro,Dose única,Pneumocócica 10valente,55,42,22,27,43,46,34,39,30,57,38,32,465
+2020,Rio de Janeiro,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,0,0,1,0,1
+2020,Rio de Janeiro,Dose única,Pneumocócica 13 valente,0,0,1,1,0,0,3,1,1,6,2,1,16
+2020,Rio de Janeiro,Dose única,Tríplice Viral (SCR),690,8447,5215,402,1917,1719,853,866,740,3267,998,403,25517
+2020,Rio de Janeiro,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3239,2264,2043,1278,2287,2519,2643,3166,2493,3543,2371,1797,29643
+2020,Rio de Janeiro,Dose única,Meningocócica ACWY135,123,104,45,18,76,98,179,156,114,232,102,75,1322

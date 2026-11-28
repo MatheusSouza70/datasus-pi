@@ -1,0 +1,17 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Pernambuco,Dose,Total,11158,10078,10362,11337,10680,10257,9369,62208,10168,8936,8717,7066,170336
+2018,Pernambuco,Dose,Febre Amarela (FA),0,13,0,5,230,2,143,77,0,88,0,0,558
+2018,Pernambuco,Dose,Hepatite B (HB),9895,8894,8976,9916,9356,8913,7936,7726,7537,7805,7788,6537,101279
+2018,Pernambuco,Dose,Tríplice Viral (SCR),674,564,659,625,590,614,747,53737,2175,478,433,334,61630
+2018,Pernambuco,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,0,0,1,0,0,7,0,100,0,108
+2018,Pernambuco,Dose,Imunoglobulina humana anti-Rábica (IGHR),138,206,191,160,34,163,86,304,25,21,60,18,1406
+2018,Pernambuco,Dose,Imunoglobulina humana anti-Tetânica (IGHAT),15,15,68,50,40,40,12,43,45,70,100,0,498
+2018,Pernambuco,Dose,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,5,0,0,0,0,1,0,0,0,0,0,0,6
+2018,Pernambuco,Dose,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,0,0,0,3,3
+2018,Pernambuco,Dose,Soro anti-Botrópico (BO),40,39,42,30,74,31,56,48,24,39,18,21,462
+2018,Pernambuco,Dose,Soro anti-Crotálico (CR),5,0,37,20,0,20,20,20,20,10,20,0,172
+2018,Pernambuco,Dose,Soro anti-Diftérico (SAD),0,0,0,0,0,0,10,0,0,0,0,0,10
+2018,Pernambuco,Dose,Soro anti-Elapídico (LP),0,0,0,30,0,0,0,0,0,0,0,0,30
+2018,Pernambuco,Dose,Soro anti-Escorpiônico (ES),4,0,0,0,0,0,0,0,0,0,3,0,7
+2018,Pernambuco,Dose,Soro anti-Rábico (RB),353,293,365,437,326,402,257,203,190,229,155,143,3353
+2018,Pernambuco,Dose,Soro anti-Tetânico (SAT),29,54,24,64,30,70,102,50,145,196,40,10,814

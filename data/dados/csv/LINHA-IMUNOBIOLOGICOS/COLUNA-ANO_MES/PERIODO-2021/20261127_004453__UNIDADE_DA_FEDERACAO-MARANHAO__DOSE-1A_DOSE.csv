@@ -1,0 +1,33 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Maranhão,1ª dose,Total,90799,78065,90387,95065,95828,89127,97056,92054,100572,97012,91295,71383,1088643
+2021,Maranhão,1ª dose,Febre Amarela (FA),7983,7222,8430,9227,8722,7755,8189,7556,7139,8677,7454,6251,94605
+2021,Maranhão,1ª dose,Haemophilus influenzae tipo b (Hib),17,16,9,6,2,1,1,2,0,0,0,1,55
+2021,Maranhão,1ª dose,Hepatite A (HA),6048,5420,5850,6769,6057,5157,5470,5480,5610,5836,5853,4470,68020
+2021,Maranhão,1ª dose,Hepatite B (HB),6771,6130,6332,5716,7044,6232,6570,5391,4929,5918,4999,4111,70143
+2021,Maranhão,1ª dose,Hepatite B não soroconversão,0,3,2,6,6,5,14,5,0,1,2,9,53
+2021,Maranhão,1ª dose,Influenza (INF),25,13,13,378,388,178,297,28,37,20,41,21,1439
+2021,Maranhão,1ª dose,Raiva - Cultivo Celular/Vero (RV),368,306,361,328,423,321,333,382,367,374,427,350,4340
+2021,Maranhão,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,3,0,1,1,2,3,4,6,1,1,1,23
+2021,Maranhão,1ª dose,Varicela,5992,5262,6028,7034,6588,5751,6122,5703,6181,5591,5209,4419,69880
+2021,Maranhão,1ª dose,Dupla Adulto (dT),5998,5684,6311,6017,7135,6278,6703,5904,5988,7058,6375,5048,74499
+2021,Maranhão,1ª dose,Dupla Infantil (DT),0,10,4,64,2,2,6,9,5,7,1,0,110
+2021,Maranhão,1ª dose,Hexavalente (HX),39,32,26,29,50,57,69,80,62,65,69,67,645
+2021,Maranhão,1ª dose,Poliomielite inativada (VIP),7747,6035,7247,7048,7290,7817,7735,8217,7489,7184,8146,5996,87951
+2021,Maranhão,1ª dose,Meningocócica Conjugada - C (MncC),7142,6171,7191,7169,6779,6555,7181,7436,7632,6737,7193,6155,83341
+2021,Maranhão,1ª dose,Oral Poliomielite (VOP),273,219,233,377,325,230,228,185,166,210,141,88,2675
+2021,Maranhão,1ª dose,Oral de Rotavírus Humano (VORH),7066,5416,6609,6179,6377,6871,6834,7434,6801,6330,7390,5507,78814
+2021,Maranhão,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),7943,6291,7579,7218,7530,7942,7933,8366,7567,7268,8320,6119,90076
+2021,Maranhão,1ª dose,Pneumocócica 10valente,7524,6009,7206,7019,6808,7281,7672,7786,7245,6800,7567,6164,85081
+2021,Maranhão,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),514,13,43,64,66,66,118,36,46,41,42,11,1060
+2021,Maranhão,1ª dose,Pneumocócica 13 valente,36,27,26,31,38,41,54,51,54,48,51,46,503
+2021,Maranhão,1ª dose,Tríplice Acelular (DTPa),42,38,26,39,13,12,14,20,13,14,11,4,246
+2021,Maranhão,1ª dose,Tríplice Bacteriana (DTP),904,889,1139,1477,1363,1034,1164,875,1045,1151,1037,664,12742
+2021,Maranhão,1ª dose,Tríplice Viral (SCR),9012,7947,9434,10540,10549,9118,9855,9341,20793,9721,8421,6905,121636
+2021,Maranhão,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4,12,16,17,3,1,6,19,9,10,3,10,110
+2021,Maranhão,1ª dose,HPV Quadrivalente - Feminino,2067,2066,2567,4008,4262,3559,5755,3626,3634,7117,3802,2310,44773
+2021,Maranhão,1ª dose,HPV Quadrivalente - Masculino,1036,1318,1460,1956,2342,2246,3710,2524,2283,5327,2656,1557,28415
+2021,Maranhão,1ª dose,dT/dTpa Gestante,2975,2682,3115,3081,2697,2194,2389,2706,2706,2748,3118,2603,33014
+2021,Maranhão,1ª dose,Rotavírus pentavalente,31,26,19,23,27,31,38,43,46,44,48,45,421
+2021,Maranhão,1ª dose,Meningocócica ACWY135,49,50,46,36,44,44,71,60,66,66,69,60,661
+2021,Maranhão,1ª dose,dTpa,3123,2680,3011,3141,2819,2274,2421,2706,2571,2569,2770,2311,32396
+2021,Maranhão,1ª dose,Meningocócica  B,70,75,54,67,78,72,101,79,82,79,79,80,916

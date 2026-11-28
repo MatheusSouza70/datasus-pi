@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Rio de Janeiro,1º reforço,Total,38343,31984,38565,36250,38333,34366,36314,36773,35471,35632,36204,28019,426254
+2021,Rio de Janeiro,1º reforço,Febre Amarela (FA),131,70,94,72,47,45,52,91,85,88,77,60,912
+2021,Rio de Janeiro,1º reforço,Haemophilus influenzae tipo b (Hib),9,1,4,1,1,0,0,0,0,0,0,3,19
+2021,Rio de Janeiro,1º reforço,Raiva - Cultivo Celular/Vero (RV),4,2,0,0,1,0,1,3,0,2,1,1,15
+2021,Rio de Janeiro,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,1,0,0,0,0,1
+2021,Rio de Janeiro,1º reforço,Dupla Adulto (dT),1909,1569,1524,1303,1441,1739,2002,1675,1380,1696,1698,1724,19660
+2021,Rio de Janeiro,1º reforço,Dupla Infantil (DT),3,4,9,0,2,5,10,13,2,10,5,5,68
+2021,Rio de Janeiro,1º reforço,Hexavalente (HX),71,86,24,9,14,20,26,33,26,27,20,25,381
+2021,Rio de Janeiro,1º reforço,Poliomielite inativada (VIP),8,4,9,10,12,8,6,12,7,10,60,45,191
+2021,Rio de Janeiro,1º reforço,Meningocócica Conjugada - C (MncC),10829,9274,11346,10504,11165,9873,9798,10027,9870,9007,9614,7108,118415
+2021,Rio de Janeiro,1º reforço,Oral Poliomielite (VOP),9192,7424,9513,9287,10159,8966,9699,9971,9494,9757,9529,7177,110168
+2021,Rio de Janeiro,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),2957,1305,500,360,291,218,273,313,246,252,299,199,7213
+2021,Rio de Janeiro,1º reforço,Pneumocócica 10valente,1074,904,1129,1015,1042,814,1034,930,887,837,966,634,11266
+2021,Rio de Janeiro,1º reforço,Pneumocócica 13 valente,143,127,169,127,117,126,148,176,134,118,128,126,1639
+2021,Rio de Janeiro,1º reforço,Tríplice Acelular (DTPa),26,22,17,19,21,13,15,6,3,10,8,25,185
+2021,Rio de Janeiro,1º reforço,Tríplice Bacteriana (DTP),7670,7708,10610,10241,11151,9749,10770,10709,10238,10346,10233,7680,117105
+2021,Rio de Janeiro,1º reforço,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,0,0,0,1,0,1
+2021,Rio de Janeiro,1º reforço,dT/dTpa Gestante,1402,1183,1196,1108,955,915,703,769,923,1075,1045,933,12207
+2021,Rio de Janeiro,1º reforço,Meningocócica ACWY135,276,238,234,224,218,248,309,272,209,208,189,199,2824
+2021,Rio de Janeiro,1º reforço,dTpa,2438,1882,2014,1823,1560,1469,1280,1581,1792,2014,2172,1959,21984
+2021,Rio de Janeiro,1º reforço,Meningocócica  B,201,181,173,147,136,158,188,191,175,175,159,116,2000

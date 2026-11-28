@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Piauí,3ª dose,Total,10376,9647,9714,10191,9296,8983,8843,8865,7648,8340,8336,6821,107060
+2021,Piauí,3ª dose,Haemophilus influenzae tipo b (Hib),1,1,0,2,2,0,1,0,1,2,0,0,10
+2021,Piauí,3ª dose,Hepatite B (HB),817,722,823,807,989,812,823,745,571,660,631,516,8916
+2021,Piauí,3ª dose,Hepatite B não soroconversão,1,1,2,0,0,0,1,0,0,0,0,0,5
+2021,Piauí,3ª dose,Raiva - Cultivo Celular/Vero (RV),43,38,49,26,29,42,38,46,45,47,48,43,494
+2021,Piauí,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,1,0,0,0,1,1,0,0,1,0,4
+2021,Piauí,3ª dose,Dupla Adulto (dT),1020,1163,1035,1148,1204,1145,1153,1059,824,1000,1022,827,12600
+2021,Piauí,3ª dose,Hexavalente (HX),37,27,28,28,49,53,47,53,58,69,80,72,601
+2021,Piauí,3ª dose,Poliomielite inativada (VIP),3599,3216,3218,3432,2993,3014,3061,3162,2761,2996,2997,2429,36878
+2021,Piauí,3ª dose,Oral Poliomielite (VOP),2,15,5,13,19,13,17,9,6,10,25,14,148
+2021,Piauí,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4439,4021,4128,4271,3565,3493,3352,3439,3011,3191,3152,2570,42632
+2021,Piauí,3ª dose,Pneumocócica 10valente,27,18,18,19,24,18,18,20,16,15,16,8,217
+2021,Piauí,3ª dose,Pneumocócica 13 valente,28,22,25,20,47,37,28,26,34,36,41,48,392
+2021,Piauí,3ª dose,Tríplice Acelular (DTPa),6,0,0,3,2,1,3,1,0,3,2,0,21
+2021,Piauí,3ª dose,Tríplice Bacteriana (DTP),2,5,7,12,10,11,17,4,4,9,2,9,92
+2021,Piauí,3ª dose,HPV Quadrivalente - Feminino,13,15,9,21,27,29,20,26,30,22,28,19,259
+2021,Piauí,3ª dose,HPV Quadrivalente - Masculino,7,7,12,14,17,17,12,10,14,26,18,18,172
+2021,Piauí,3ª dose,dT/dTpa Gestante,213,260,246,279,201,201,164,165,165,164,152,155,2365
+2021,Piauí,3ª dose,Rotavírus pentavalente,23,15,20,15,31,29,22,19,20,26,41,40,301
+2021,Piauí,3ª dose,Meningocócica ACWY135,8,7,2,2,4,2,5,9,4,5,8,7,63
+2021,Piauí,3ª dose,dTpa,89,94,86,78,82,65,57,71,83,57,69,46,877
+2021,Piauí,3ª dose,Meningocócica  B,1,0,0,1,1,1,3,0,1,2,3,0,13

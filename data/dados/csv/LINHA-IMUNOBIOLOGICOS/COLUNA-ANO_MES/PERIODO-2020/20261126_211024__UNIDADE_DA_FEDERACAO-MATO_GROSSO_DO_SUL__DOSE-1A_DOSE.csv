@@ -1,0 +1,34 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Mato Grosso do Sul,1ª dose,Total,40678,43734,37008,30926,42737,46900,50046,46623,42941,58680,47159,31405,518837
+2020,Mato Grosso do Sul,1ª dose,Febre Amarela (FA),339,1828,2046,2100,3424,3842,4430,4741,4150,6060,5643,3512,42115
+2020,Mato Grosso do Sul,1ª dose,Haemophilus influenzae tipo b (Hib),11,20,13,14,21,22,15,26,22,14,20,16,214
+2020,Mato Grosso do Sul,1ª dose,Hepatite A (HA),3422,2773,2146,1859,3051,3223,3610,3519,3550,4787,3696,2306,37942
+2020,Mato Grosso do Sul,1ª dose,Hepatite B (HB),3520,4131,3541,2168,2945,3377,3562,2808,2590,3164,2637,1718,36161
+2020,Mato Grosso do Sul,1ª dose,Hepatite B não soroconversão,13,7,2,0,3,2,10,10,12,4,21,1,85
+2020,Mato Grosso do Sul,1ª dose,Influenza (INF),2,1,78,45,75,51,130,75,7,31,2,1,498
+2020,Mato Grosso do Sul,1ª dose,Raiva - Cultivo Celular/Vero (RV),132,195,109,67,84,215,294,130,108,133,150,102,1719
+2020,Mato Grosso do Sul,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),4,4,2,2,0,12,11,11,11,1,2,4,64
+2020,Mato Grosso do Sul,1ª dose,Varicela,604,720,397,300,524,440,507,949,1377,2668,2302,1797,12585
+2020,Mato Grosso do Sul,1ª dose,Dupla Adulto (dT),2384,2799,2103,1229,1960,2496,2688,2270,2222,2755,2143,1133,26182
+2020,Mato Grosso do Sul,1ª dose,Dupla Infantil (DT),1,0,0,0,0,0,0,0,0,0,0,0,1
+2020,Mato Grosso do Sul,1ª dose,Dupla Viral (rotina) (SR),0,0,0,0,386,95,298,131,42,74,21,12,1059
+2020,Mato Grosso do Sul,1ª dose,Hexavalente (HX),51,23,44,25,41,40,48,100,94,39,30,47,582
+2020,Mato Grosso do Sul,1ª dose,Poliomielite inativada (VIP),3384,2502,2711,3003,3275,3929,3902,4045,3306,3389,3264,2379,39089
+2020,Mato Grosso do Sul,1ª dose,Meningocócica Conjugada - C (MncC),3188,2626,2608,2687,3555,3744,4166,3979,3359,3445,3201,2294,38852
+2020,Mato Grosso do Sul,1ª dose,Oral Poliomielite (VOP),37,26,18,12,16,21,34,59,18,237,45,13,536
+2020,Mato Grosso do Sul,1ª dose,Oral de Rotavírus Humano (VORH),3366,2429,2704,2971,3333,3767,3756,3727,3187,3146,3155,2310,37851
+2020,Mato Grosso do Sul,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3900,2560,2675,3282,3747,3973,3868,3803,3270,3442,3314,2391,40225
+2020,Mato Grosso do Sul,1ª dose,Pneumocócica 10valente,3396,2496,2771,2976,3491,3932,3853,3867,3212,3300,3247,2341,38882
+2020,Mato Grosso do Sul,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),1,2,1,3,0,21,107,250,216,311,107,63,1082
+2020,Mato Grosso do Sul,1ª dose,Pneumocócica 13 valente,13,32,59,41,47,42,47,107,101,50,24,50,613
+2020,Mato Grosso do Sul,1ª dose,Tríplice Acelular (DTPa),27,21,11,20,25,24,14,23,17,5,8,6,201
+2020,Mato Grosso do Sul,1ª dose,Tríplice Bacteriana (DTP),226,166,96,84,119,91,108,101,114,187,70,40,1402
+2020,Mato Grosso do Sul,1ª dose,Tríplice Viral (SCR),6484,9945,6979,4137,6341,7883,8465,6410,6165,8962,6218,3694,81683
+2020,Mato Grosso do Sul,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,2,1,0,7,31,59,8,1,5,114
+2020,Mato Grosso do Sul,1ª dose,HPV Quadrivalente - Feminino,1279,3022,1468,513,1425,1458,1740,1211,1098,5133,2370,1185,21902
+2020,Mato Grosso do Sul,1ª dose,HPV Quadrivalente - Masculino,1154,2504,1226,353,898,927,1083,693,825,3444,1594,931,15632
+2020,Mato Grosso do Sul,1ª dose,dT/dTpa Gestante,1824,1406,1554,1495,1861,1526,1591,1503,1749,1819,1747,1360,19435
+2020,Mato Grosso do Sul,1ª dose,Rotavírus pentavalente,44,24,40,22,27,32,25,75,56,30,20,42,437
+2020,Mato Grosso do Sul,1ª dose,Meningocócica ACWY135,24,54,55,50,36,43,69,84,157,83,56,249,960
+2020,Mato Grosso do Sul,1ª dose,dTpa,1818,1416,1538,1460,2017,1653,1566,1819,1739,1910,2017,1377,20330
+2020,Mato Grosso do Sul,1ª dose,Meningocócica  B,30,2,13,6,9,19,42,66,108,49,34,26,404

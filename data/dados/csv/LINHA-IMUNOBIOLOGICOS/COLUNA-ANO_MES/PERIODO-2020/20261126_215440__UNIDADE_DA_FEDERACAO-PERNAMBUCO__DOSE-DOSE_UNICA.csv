@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Pernambuco,Dose única,Total,13373,15746,21162,17874,23835,16230,16520,15510,13156,16247,11962,8887,190502
+2020,Pernambuco,Dose única,BCG (BCG),8836,7723,9381,9953,9357,9166,9700,9391,9676,9165,8639,8026,109013
+2020,Pernambuco,Dose única,BCG - Hanseníase (BCG),5,2,9,7,1,1,5,7,7,8,17,7,76
+2020,Pernambuco,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,0,0,0,0,0,1
+2020,Pernambuco,Dose única,Influenza (INF),15,85,6370,6160,10460,4172,2832,1955,807,2330,1296,86,36568
+2020,Pernambuco,Dose única,Meningocócica Conjugada - C (MncC),3536,6780,4693,1021,1352,819,861,612,563,1510,549,164,22460
+2020,Pernambuco,Dose única,Pneumocócica 10valente,73,52,49,38,52,61,105,63,64,80,28,24,689
+2020,Pernambuco,Dose única,Tríplice Viral (SCR),198,636,306,435,2198,1611,2473,2896,1460,2315,873,148,15549
+2020,Pernambuco,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",677,453,345,260,404,391,511,554,554,750,517,368,5784
+2020,Pernambuco,Dose única,Meningocócica ACWY135,33,15,9,0,11,9,32,32,25,89,43,64,362

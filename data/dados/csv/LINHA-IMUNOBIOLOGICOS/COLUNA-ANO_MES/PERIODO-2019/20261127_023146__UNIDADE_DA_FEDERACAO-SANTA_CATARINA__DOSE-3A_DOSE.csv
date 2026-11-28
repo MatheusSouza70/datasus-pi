@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Santa Catarina,3ª dose,Total,27628,28101,31304,35092,36550,25596,30225,29670,25297,32621,33681,15793,351558
+2019,Santa Catarina,3ª dose,Haemophilus influenzae tipo b (Hib),3,23,15,15,24,25,21,31,14,20,8,14,213
+2019,Santa Catarina,3ª dose,Hepatite B (HB),3073,4744,4604,7738,7532,3460,3627,4544,4446,7715,9255,4212,64950
+2019,Santa Catarina,3ª dose,Hepatite B não soroconversão,161,177,173,216,176,146,157,187,165,237,163,105,2063
+2019,Santa Catarina,3ª dose,Raiva - Cultivo Celular/Vero (RV),47,45,57,52,65,45,55,62,41,44,50,47,610
+2019,Santa Catarina,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,1,0,0,0,0,0,0,2,0,3
+2019,Santa Catarina,3ª dose,Dupla Adulto (dT),4951,7246,7541,10515,11611,7176,8824,10910,11150,11389,10642,5028,106983
+2019,Santa Catarina,3ª dose,Hexavalente (HX),230,210,235,232,254,237,272,320,517,627,518,728,4380
+2019,Santa Catarina,3ª dose,Poliomielite inativada (VIP),8933,7254,8738,7503,7806,6695,8183,7986,7091,8395,6921,4521,90026
+2019,Santa Catarina,3ª dose,Oral Poliomielite (VOP),94,83,96,117,105,92,124,123,92,141,106,27,1200
+2019,Santa Catarina,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),9066,7340,8797,7590,7865,6779,7953,4476,767,2749,5064,361,68807
+2019,Santa Catarina,3ª dose,Pneumocócica 10valente,189,191,200,218,223,146,178,158,184,202,157,50,2096
+2019,Santa Catarina,3ª dose,Pneumocócica 13 valente,163,155,181,183,217,187,212,214,236,248,215,214,2425
+2019,Santa Catarina,3ª dose,Tríplice Acelular (DTPa),26,25,13,22,19,34,22,28,10,2,0,29,230
+2019,Santa Catarina,3ª dose,Tríplice Bacteriana (DTP),26,9,14,29,32,16,26,11,1,4,2,2,172
+2019,Santa Catarina,3ª dose,HPV Quadrivalente - Feminino,17,34,27,31,43,19,13,15,28,26,25,12,290
+2019,Santa Catarina,3ª dose,HPV Quadrivalente - Masculino,12,22,23,41,35,18,53,24,16,33,16,9,302
+2019,Santa Catarina,3ª dose,Rotavírus pentavalente,109,108,102,115,128,105,111,118,133,152,134,132,1447
+2019,Santa Catarina,3ª dose,Meningocócica ACWY135,135,117,169,165,112,85,39,35,63,105,80,66,1171
+2019,Santa Catarina,3ª dose,dTpa,393,318,319,309,303,331,355,428,343,532,323,236,4190

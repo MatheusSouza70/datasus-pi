@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Amazonas,Dose,Total,9508,8644,9607,8623,8755,7909,8824,9906,10873,16822,10603,8494,118568
+2019,Amazonas,Dose,Febre Amarela (FA),6,11,22,13,114,10,19,0,20,19,4,38,276
+2019,Amazonas,Dose,Hepatite B (HB),5559,5052,5097,5180,5128,4951,5251,5535,5885,5954,5556,5298,64446
+2019,Amazonas,Dose,Tríplice Viral (SCR),3898,3561,4458,3363,3435,2852,3544,4292,4888,10825,5043,3158,53317
+2019,Amazonas,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),1,1,0,1,0,0,1,1,0,0,0,0,5
+2019,Amazonas,Dose,Soro anti-Aracnídico (AC),0,0,0,0,0,0,5,0,1,0,0,0,6
+2019,Amazonas,Dose,Soro anti-Botrópico (BO),24,0,12,58,35,35,4,52,58,4,0,0,282
+2019,Amazonas,Dose,Soro anti-Botrópico-Laquético (BL),16,0,8,0,24,46,0,12,20,6,0,0,132
+2019,Amazonas,Dose,Soro anti-Escorpiônico (ES),0,0,0,3,2,0,0,0,0,6,0,0,11
+2019,Amazonas,Dose,Soro anti-Rábico (RB),4,19,10,5,17,15,0,14,1,8,0,0,93

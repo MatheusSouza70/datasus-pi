@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Paraná,Dose única,Total,31671,31988,32894,42128,61746,38624,56340,30772,13009,13182,14366,16087,382807
+2020,Paraná,Dose única,BCG (BCG),12203,10401,10652,12365,12781,12370,14276,12852,10875,10062,10452,10040,139329
+2020,Paraná,Dose única,BCG - Hanseníase (BCG),65,43,63,325,285,463,588,218,288,334,317,321,3310
+2020,Paraná,Dose única,Haemophilus influenzae tipo b (Hib),2,2,1,1,4,1,0,20,0,14,0,2,47
+2020,Paraná,Dose única,Hepatite A (HA),2,1,1,0,2,1,0,0,1,2,1,2,13
+2020,Paraná,Dose única,Influenza (INF),0,8,6754,20673,33072,11877,27213,3077,435,672,347,61,104189
+2020,Paraná,Dose única,Meningocócica Conjugada - C (MncC),7355,8565,5200,1013,1129,709,646,361,318,622,492,304,26714
+2020,Paraná,Dose única,Pneumocócica 10valente,177,271,157,174,318,184,285,356,272,459,329,227,3209
+2020,Paraná,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,0,0,0,0,0,0,0,1
+2020,Paraná,Dose única,Pneumocócica 13 valente,0,1,0,0,0,1,1,0,0,0,1,0,4
+2020,Paraná,Dose única,Tríplice Viral (SCR),59,2872,1796,354,784,1715,1354,1138,417,603,488,149,11729
+2020,Paraná,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11593,9639,8145,7151,13280,11228,11862,12651,300,239,1843,4887,92818
+2020,Paraná,Dose única,Meningocócica ACWY135,215,185,125,72,90,75,115,99,103,175,96,94,1444

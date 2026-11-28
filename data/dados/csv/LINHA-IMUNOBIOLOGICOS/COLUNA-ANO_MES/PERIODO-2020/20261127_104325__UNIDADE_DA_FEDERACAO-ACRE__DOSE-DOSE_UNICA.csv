@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Acre,Dose única,Total,3616,2636,4379,3095,4979,2770,3594,2421,1443,2032,1295,928,33188
+2020,Acre,Dose única,BCG (BCG),1205,1040,1182,1153,1291,840,1154,1024,830,766,705,766,11956
+2020,Acre,Dose única,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,1,0,0,0,1,2
+2020,Acre,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,1,1,0,2,4
+2020,Acre,Dose única,Influenza (INF),28,23,1863,1310,2237,1026,1271,641,406,930,452,75,10262
+2020,Acre,Dose única,Meningocócica Conjugada - C (MncC),903,379,321,142,170,123,132,78,73,205,75,46,2647
+2020,Acre,Dose única,Pneumocócica 10valente,54,30,38,27,30,29,38,20,40,28,20,20,374
+2020,Acre,Dose única,Tríplice Viral (SCR),4,19,10,5,612,160,139,52,28,56,13,3,1101
+2020,Acre,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1421,1144,964,456,637,591,859,580,51,34,29,15,6781
+2020,Acre,Dose única,Meningocócica ACWY135,1,1,1,2,2,1,1,25,14,12,1,0,61

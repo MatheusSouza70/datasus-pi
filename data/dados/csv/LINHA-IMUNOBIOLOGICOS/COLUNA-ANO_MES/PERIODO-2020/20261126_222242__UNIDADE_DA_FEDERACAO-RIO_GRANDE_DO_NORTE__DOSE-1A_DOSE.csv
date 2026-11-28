@@ -1,0 +1,34 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Rio Grande do Norte,1ª dose,Total,43068,51996,36701,24948,38180,34657,47401,64385,49598,71134,45787,32516,540371
+2020,Rio Grande do Norte,1ª dose,Febre Amarela (FA),48,238,170,35,88,395,847,1391,1383,3843,2471,1894,12803
+2020,Rio Grande do Norte,1ª dose,Haemophilus influenzae tipo b (Hib),9,9,5,4,15,15,8,14,16,10,6,8,119
+2020,Rio Grande do Norte,1ª dose,Hepatite A (HA),3202,2462,2417,1444,3161,2560,3635,3452,3373,5076,3307,2456,36545
+2020,Rio Grande do Norte,1ª dose,Hepatite B (HB),2808,3581,2784,1473,2165,2231,2944,3505,2608,3886,3100,1977,33062
+2020,Rio Grande do Norte,1ª dose,Hepatite B não soroconversão,3,3,2,2,1,5,1,4,5,0,3,3,32
+2020,Rio Grande do Norte,1ª dose,Influenza (INF),0,0,147,268,130,26,400,119,84,99,19,7,1299
+2020,Rio Grande do Norte,1ª dose,Raiva - Cultivo Celular/Vero (RV),147,108,88,69,86,91,150,161,111,135,164,109,1419
+2020,Rio Grande do Norte,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),4,1,7,2,1,0,1,1,3,0,3,1,24
+2020,Rio Grande do Norte,1ª dose,Varicela,3254,2690,2326,1398,3227,2365,3386,3250,3172,4685,2759,2296,34808
+2020,Rio Grande do Norte,1ª dose,Dupla Adulto (dT),3190,3170,2616,1478,2337,2217,2582,4283,4237,4974,3211,2183,36478
+2020,Rio Grande do Norte,1ª dose,Dupla Infantil (DT),1,0,0,0,0,0,0,4,0,3,0,0,8
+2020,Rio Grande do Norte,1ª dose,Dupla Viral (rotina) (SR),5,0,0,0,0,0,0,5,2,0,0,0,12
+2020,Rio Grande do Norte,1ª dose,Hexavalente (HX),136,76,64,51,51,75,76,74,47,68,50,51,819
+2020,Rio Grande do Norte,1ª dose,Poliomielite inativada (VIP),3430,2476,2499,2548,3095,3089,3598,3879,3330,3522,3445,2532,37443
+2020,Rio Grande do Norte,1ª dose,Meningocócica Conjugada - C (MncC),3453,2611,2358,2168,3165,3009,4134,3620,3427,3403,3235,2720,37303
+2020,Rio Grande do Norte,1ª dose,Oral Poliomielite (VOP),65,60,43,25,90,45,96,62,71,468,123,71,1219
+2020,Rio Grande do Norte,1ª dose,Oral de Rotavírus Humano (VORH),3365,2273,2395,2437,2918,2808,3853,3456,3086,3170,3266,2413,35440
+2020,Rio Grande do Norte,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3943,3343,2998,2507,3185,3377,4172,3771,3234,3858,3588,2630,40606
+2020,Rio Grande do Norte,1ª dose,Pneumocócica 10valente,3378,2341,2415,2415,3127,3023,3989,3504,3319,3368,3353,2528,36760
+2020,Rio Grande do Norte,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,3,2,32,77,92,130,167,112,130,746
+2020,Rio Grande do Norte,1ª dose,Pneumocócica 13 valente,63,54,52,60,52,70,69,63,39,66,49,44,681
+2020,Rio Grande do Norte,1ª dose,Tríplice Acelular (DTPa),11,13,4,5,21,16,9,14,14,12,2,4,125
+2020,Rio Grande do Norte,1ª dose,Tríplice Bacteriana (DTP),439,383,281,133,384,234,333,286,275,463,226,152,3589
+2020,Rio Grande do Norte,1ª dose,Tríplice Viral (SCR),6010,17192,6930,2566,5040,4000,6229,23005,11379,15407,6317,3329,107404
+2020,Rio Grande do Norte,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,6,2,0,0,4,7,15,7,4,1,47
+2020,Rio Grande do Norte,1ª dose,HPV Quadrivalente - Feminino,1279,3386,1792,537,1447,1174,1777,1866,1524,6411,2062,982,24237
+2020,Rio Grande do Norte,1ª dose,HPV Quadrivalente - Masculino,921,2697,1384,361,888,886,1243,1072,1051,4408,1182,694,16787
+2020,Rio Grande do Norte,1ª dose,dT/dTpa Gestante,1895,1347,1417,1433,1683,1362,1727,1590,1859,1773,1746,1669,19501
+2020,Rio Grande do Norte,1ª dose,Rotavírus pentavalente,45,40,44,46,40,54,53,44,33,43,35,29,506
+2020,Rio Grande do Norte,1ª dose,Meningocócica ACWY135,87,61,64,52,44,63,62,66,63,56,56,65,739
+2020,Rio Grande do Norte,1ª dose,dTpa,1767,1307,1325,1383,1694,1373,1881,1659,1643,1688,1817,1471,19008
+2020,Rio Grande do Norte,1ª dose,Meningocócica  B,110,73,67,43,43,62,65,66,65,65,76,67,802

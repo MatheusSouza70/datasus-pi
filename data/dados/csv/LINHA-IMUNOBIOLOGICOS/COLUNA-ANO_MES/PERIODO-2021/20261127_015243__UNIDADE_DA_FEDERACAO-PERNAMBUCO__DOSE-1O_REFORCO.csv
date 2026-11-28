@@ -1,0 +1,20 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Pernambuco,1º reforço,Total,28346,27591,29444,30800,25233,25180,32024,28014,26900,31210,25726,22470,332938
+2021,Pernambuco,1º reforço,Febre Amarela (FA),31,28,24,29,25,24,40,42,30,28,28,19,348
+2021,Pernambuco,1º reforço,Haemophilus influenzae tipo b (Hib),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,Pernambuco,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,0,2,0,2,0,0,0,1,0,0,0,5
+2021,Pernambuco,1º reforço,Dupla Adulto (dT),1956,1624,1722,1484,2071,1942,2361,2152,2069,2103,1943,1916,23343
+2021,Pernambuco,1º reforço,Dupla Infantil (DT),0,2,1,2,1,0,1,0,0,0,0,0,7
+2021,Pernambuco,1º reforço,Hexavalente (HX),62,53,24,13,7,9,3,4,2,2,5,1,185
+2021,Pernambuco,1º reforço,Poliomielite inativada (VIP),0,1,0,1,0,2,2,3,1,0,0,0,10
+2021,Pernambuco,1º reforço,Meningocócica Conjugada - C (MncC),7307,7340,8366,8634,6999,7323,8898,7742,7183,8205,7090,5932,91019
+2021,Pernambuco,1º reforço,Oral Poliomielite (VOP),6697,6563,6797,7676,5672,5542,7855,6804,6443,8694,5771,5442,79956
+2021,Pernambuco,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),60,63,46,50,26,17,52,53,35,35,26,19,482
+2021,Pernambuco,1º reforço,Pneumocócica 10valente,783,661,686,709,600,584,673,583,546,541,519,423,7308
+2021,Pernambuco,1º reforço,Pneumocócica 13 valente,65,94,79,87,57,67,50,31,30,55,73,52,740
+2021,Pernambuco,1º reforço,Tríplice Acelular (DTPa),5,7,15,16,3,3,5,5,5,5,8,7,84
+2021,Pernambuco,1º reforço,Tríplice Bacteriana (DTP),7193,7231,7709,8464,7235,6632,8611,7963,7531,8549,7011,5972,90101
+2021,Pernambuco,1º reforço,dT/dTpa Gestante,1697,1601,1632,1430,928,1180,1345,1050,1243,1195,1309,1076,15686
+2021,Pernambuco,1º reforço,Meningocócica ACWY135,89,139,87,123,96,111,177,26,35,68,86,70,1107
+2021,Pernambuco,1º reforço,dTpa,2303,2116,2180,2001,1442,1691,1899,1541,1711,1683,1788,1485,21840
+2021,Pernambuco,1º reforço,Meningocócica  B,97,68,74,81,69,53,52,15,35,47,69,56,716

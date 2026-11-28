@@ -1,0 +1,31 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Amazonas,1ª dose,Total,79452,70024,83593,77549,74568,63435,71342,73898,68734,75352,70200,52059,860206
+2019,Amazonas,1ª dose,Febre Amarela (FA),0,0,0,1,0,0,0,1,0,0,13,6,21
+2019,Amazonas,1ª dose,Haemophilus influenzae tipo b (Hib),12,8,0,42,39,15,39,28,34,42,3,2,264
+2019,Amazonas,1ª dose,Hepatite A (HA),7339,6563,7469,6351,6434,5247,6656,6793,6534,7342,5909,4398,77035
+2019,Amazonas,1ª dose,Hepatite B (HB),4959,5208,6295,6174,5371,4652,5409,5339,4641,4468,4405,2934,59855
+2019,Amazonas,1ª dose,Hepatite B não soroconversão,84,53,52,73,82,82,106,108,90,83,80,71,964
+2019,Amazonas,1ª dose,Influenza (INF),31,17,544,655,249,242,285,298,239,375,476,216,3627
+2019,Amazonas,1ª dose,Raiva - Cultivo Celular/Vero (RV),124,109,91,101,76,82,71,50,96,53,62,57,972
+2019,Amazonas,1ª dose,Varicela,2006,1877,2889,2511,2171,1455,2359,3095,2931,2838,1544,721,26397
+2019,Amazonas,1ª dose,Dupla Adulto (dT),5874,6329,7199,7183,6455,5243,6113,6174,5620,5468,5111,3734,70503
+2019,Amazonas,1ª dose,Dupla Infantil (DT),0,0,0,0,1,0,0,0,0,0,1,0,2
+2019,Amazonas,1ª dose,Hexavalente (HX),46,37,30,43,56,53,37,56,72,61,64,80,635
+2019,Amazonas,1ª dose,Poliomielite inativada (VIP),7802,5980,6267,6268,6361,5533,6537,6308,5638,6577,6620,5367,75258
+2019,Amazonas,1ª dose,Meningocócica Conjugada - C (MncC),7740,6346,6533,6234,6468,5517,6667,6169,5835,6236,5775,5216,74736
+2019,Amazonas,1ª dose,Oral Poliomielite (VOP),6,14,31,2,3,30,4,13,16,3,7,15,144
+2019,Amazonas,1ª dose,Oral de Rotavírus Humano (VORH),7166,5367,5790,5798,5630,5111,6092,5640,5178,6170,6093,4723,68758
+2019,Amazonas,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),7857,6041,6264,6294,6304,5494,6363,6264,5393,5561,5528,4408,71771
+2019,Amazonas,1ª dose,Pneumocócica 10valente,7724,5946,6213,6100,6343,5614,6571,6405,5720,6626,6431,5278,74971
+2019,Amazonas,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),87,20,14,6,11,0,2,1,10,33,2,18,204
+2019,Amazonas,1ª dose,Pneumocócica 13 valente,9,4,11,12,17,117,104,28,16,18,69,119,524
+2019,Amazonas,1ª dose,Tríplice Acelular (DTPa),46,24,8,42,43,28,49,44,28,0,5,0,317
+2019,Amazonas,1ª dose,Tríplice Bacteriana (DTP),149,109,112,117,110,57,79,94,72,55,38,20,1012
+2019,Amazonas,1ª dose,Tríplice Viral (SCR),13884,13569,15820,14003,12305,10819,12421,13832,14082,16295,16335,9620,162985
+2019,Amazonas,1ª dose,Esq.Seq. VIP/VOP,39,37,83,19,26,22,17,42,52,54,38,34,463
+2019,Amazonas,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,5,0,0,0,0,0,0,0,0,0,5
+2019,Amazonas,1ª dose,HPV Quadrivalente - Feminino,2603,2779,5471,4468,4665,3477,2429,2728,3163,3136,2310,1709,38938
+2019,Amazonas,1ª dose,HPV Quadrivalente - Masculino,2359,2665,5151,4039,4183,3371,2034,2539,2674,2660,1850,1406,34931
+2019,Amazonas,1ª dose,Rotavírus pentavalente,62,38,37,44,44,55,40,56,55,54,46,65,596
+2019,Amazonas,1ª dose,Meningocócica ACWY135,4,7,6,3,8,3,0,0,2,5,4,13,55
+2019,Amazonas,1ª dose,dTpa,1440,877,1208,966,1113,1116,858,1793,543,1139,1381,1829,14263

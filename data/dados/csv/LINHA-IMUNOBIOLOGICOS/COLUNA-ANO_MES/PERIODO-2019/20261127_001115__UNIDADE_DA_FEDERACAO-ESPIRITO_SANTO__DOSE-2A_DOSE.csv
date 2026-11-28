@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Espírito Santo,2ª dose,Total,47808,38639,43820,45603,54235,41661,52737,71652,51421,56304,51899,33886,589665
+2019,Espírito Santo,2ª dose,Haemophilus influenzae tipo b (Hib),9,21,30,34,27,24,31,25,23,27,34,23,308
+2019,Espírito Santo,2ª dose,Hepatite A (HA),255,153,195,234,112,120,96,74,86,69,71,48,1513
+2019,Espírito Santo,2ª dose,Hepatite B (HB),2262,2105,2522,3341,6638,5159,4760,4975,4561,4877,3607,2492,47299
+2019,Espírito Santo,2ª dose,Hepatite B não soroconversão,98,86,117,120,129,77,145,199,184,185,114,119,1573
+2019,Espírito Santo,2ª dose,Influenza (INF),1,0,0,9,8,11,5,23,6,0,0,0,63
+2019,Espírito Santo,2ª dose,Raiva - Cultivo Celular/Vero (RV),149,112,145,137,122,98,106,106,127,98,101,102,1403
+2019,Espírito Santo,2ª dose,Varicela,3514,3012,3275,4885,5179,2548,3596,4346,3696,4343,4273,2507,45174
+2019,Espírito Santo,2ª dose,Dupla Adulto (dT),3076,2733,2889,4509,5318,4804,6554,6949,4033,6305,5749,3809,56728
+2019,Espírito Santo,2ª dose,Hexavalente (HX),30,23,13,18,15,15,21,29,42,59,49,141,455
+2019,Espírito Santo,2ª dose,Poliomielite inativada (VIP),5046,3650,4233,3723,4349,3758,4464,4402,3953,4459,3593,2976,48606
+2019,Espírito Santo,2ª dose,Meningocócica Conjugada - C (MncC),4975,4262,4122,3956,4236,3432,4577,4171,4313,4887,3864,3289,50084
+2019,Espírito Santo,2ª dose,Oral Poliomielite (VOP),25,31,29,53,59,15,31,62,63,56,77,55,556
+2019,Espírito Santo,2ª dose,Oral de Rotavírus Humano (VORH),4901,3525,4096,3554,4170,3726,4352,4205,3989,4643,3570,3095,47826
+2019,Espírito Santo,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),5088,3773,4301,3784,4370,3765,3776,2032,210,2979,3647,293,38018
+2019,Espírito Santo,2ª dose,Pneumocócica 10valente,5061,3663,4225,3735,4355,3805,4475,4436,4181,4856,3702,3235,49729
+2019,Espírito Santo,2ª dose,Pneumocócica 13 valente,225,205,214,154,168,164,166,180,175,175,143,181,2150
+2019,Espírito Santo,2ª dose,Tríplice Acelular (DTPa),27,33,21,28,26,23,26,21,30,13,17,4,269
+2019,Espírito Santo,2ª dose,Tríplice Bacteriana (DTP),60,45,35,78,67,54,58,26,5,0,0,1,429
+2019,Espírito Santo,2ª dose,Tríplice Viral (SCR),8438,7343,7983,8213,9436,6583,11015,28157,15589,11857,11735,7437,133786
+2019,Espírito Santo,2ª dose,Esq.Seq. VIP/VOP,46,35,42,29,29,25,24,27,30,51,7,6,351
+2019,Espírito Santo,2ª dose,Penta inativada (DTPa/Hib/Vip),78,74,22,29,34,37,9,14,18,0,0,0,315
+2019,Espírito Santo,2ª dose,HPV Quadrivalente - Feminino,1614,1477,2235,2188,2393,1328,1826,3238,2665,2783,3398,1673,26818
+2019,Espírito Santo,2ª dose,HPV Quadrivalente - Masculino,1960,1505,2257,2070,2243,1357,1859,3201,2703,2778,3507,1707,27147
+2019,Espírito Santo,2ª dose,"HEPATITE A, B RECOMBINANTE",16,15,16,15,8,1,0,0,0,0,0,5,76
+2019,Espírito Santo,2ª dose,Rotavírus pentavalente,253,201,199,124,144,142,122,151,156,147,145,146,1930
+2019,Espírito Santo,2ª dose,Quadrupla viral,34,29,13,14,13,0,0,0,0,0,0,0,103
+2019,Espírito Santo,2ª dose,Meningocócica ACWY135,172,162,220,185,167,184,208,207,209,248,185,269,2416
+2019,Espírito Santo,2ª dose,dTpa,395,366,371,384,420,406,435,396,374,409,311,273,4540

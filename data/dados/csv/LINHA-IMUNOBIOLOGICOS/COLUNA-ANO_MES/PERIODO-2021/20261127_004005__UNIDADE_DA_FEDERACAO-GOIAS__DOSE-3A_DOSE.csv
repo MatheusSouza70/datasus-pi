@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Goiás,3ª dose,Total,18154,15670,19339,20693,18472,16084,18525,18343,17080,18626,18488,16157,215631
+2021,Goiás,3ª dose,Haemophilus influenzae tipo b (Hib),35,28,35,18,19,5,2,0,2,3,1,1,149
+2021,Goiás,3ª dose,Hepatite B (HB),1473,1309,1760,2461,2772,2295,2572,1907,1488,1712,1825,1798,23372
+2021,Goiás,3ª dose,Hepatite B não soroconversão,41,16,34,23,21,33,27,22,20,26,35,30,328
+2021,Goiás,3ª dose,Raiva - Cultivo Celular/Vero (RV),50,37,48,23,37,31,42,34,51,55,56,53,517
+2021,Goiás,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,1,0,0,0,0,0,0,0,0,1
+2021,Goiás,3ª dose,Dupla Adulto (dT),1827,1522,1842,2359,2280,2020,2559,2080,1830,1923,2083,1985,24310
+2021,Goiás,3ª dose,Dupla Infantil (DT),0,1,0,0,0,0,0,0,0,0,0,0,1
+2021,Goiás,3ª dose,Hexavalente (HX),236,227,263,192,155,147,165,220,247,231,236,244,2563
+2021,Goiás,3ª dose,Poliomielite inativada (VIP),6049,5282,6758,6791,5869,5168,5966,6419,6071,6595,6383,5435,72786
+2021,Goiás,3ª dose,Oral Poliomielite (VOP),39,26,21,47,25,19,32,32,32,57,47,19,396
+2021,Goiás,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),6987,5997,7352,7538,6361,5459,6198,6605,6216,6866,6619,5468,77666
+2021,Goiás,3ª dose,Pneumocócica 10valente,150,123,116,227,170,111,87,126,95,128,136,86,1555
+2021,Goiás,3ª dose,Pneumocócica 13 valente,264,240,268,177,139,155,185,206,234,222,241,251,2582
+2021,Goiás,3ª dose,Tríplice Acelular (DTPa),27,22,41,16,12,4,4,1,1,3,0,2,133
+2021,Goiás,3ª dose,Tríplice Bacteriana (DTP),26,16,13,42,32,21,19,23,26,48,37,22,325
+2021,Goiás,3ª dose,HPV Quadrivalente - Feminino,61,62,54,59,50,66,69,70,81,85,79,90,826
+2021,Goiás,3ª dose,HPV Quadrivalente - Masculino,47,32,39,33,33,32,36,26,25,40,32,38,413
+2021,Goiás,3ª dose,dT/dTpa Gestante,200,177,190,193,140,139,127,127,131,128,139,135,1826
+2021,Goiás,3ª dose,Rotavírus pentavalente,191,200,187,138,125,112,139,167,185,179,189,197,2009
+2021,Goiás,3ª dose,Meningocócica ACWY135,143,98,89,68,65,84,86,92,108,110,120,98,1161
+2021,Goiás,3ª dose,dTpa,131,121,134,214,102,99,94,86,111,97,94,83,1366
+2021,Goiás,3ª dose,Meningocócica  B,177,134,95,73,65,84,116,100,126,118,136,122,1346

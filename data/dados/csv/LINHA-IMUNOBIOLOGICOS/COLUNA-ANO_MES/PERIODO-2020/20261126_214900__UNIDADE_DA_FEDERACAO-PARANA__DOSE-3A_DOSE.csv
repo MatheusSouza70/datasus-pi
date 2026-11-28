@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Paraná,3ª dose,Total,46003,42722,35205,29453,40290,37965,45559,45302,40041,44265,41147,29433,477385
+2020,Paraná,3ª dose,Haemophilus influenzae tipo b (Hib),32,16,33,25,21,51,28,44,25,35,29,23,362
+2020,Paraná,3ª dose,Hepatite B (HB),7095,10186,8554,4107,6451,5033,5769,6692,4258,5551,4986,2865,71547
+2020,Paraná,3ª dose,Hepatite B não soroconversão,46,41,70,44,79,55,72,126,60,61,55,59,768
+2020,Paraná,3ª dose,Raiva - Cultivo Celular/Vero (RV),135,186,119,65,142,171,175,248,94,119,167,92,1713
+2020,Paraná,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,0,0,1,0,0,0,0,0,3,0,5
+2020,Paraná,3ª dose,Dupla Adulto (dT),10155,12621,9731,4957,7809,7394,8995,7316,6010,7185,5904,3668,91745
+2020,Paraná,3ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,2,0,2
+2020,Paraná,3ª dose,Hexavalente (HX),799,647,655,562,709,624,649,576,601,567,549,522,7460
+2020,Paraná,3ª dose,Poliomielite inativada (VIP),12482,8363,8171,8576,10665,10187,13217,13217,12611,12906,12643,9678,132716
+2020,Paraná,3ª dose,Oral Poliomielite (VOP),49,48,26,32,46,36,42,26,45,227,239,32,848
+2020,Paraná,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),12852,8537,5774,9266,12117,12426,14358,14849,14262,15600,14582,10797,145420
+2020,Paraná,3ª dose,Pneumocócica 10valente,156,149,102,149,217,106,214,181,51,70,86,37,1518
+2020,Paraná,3ª dose,Pneumocócica 13 valente,509,423,420,409,473,425,435,458,462,471,449,433,5367
+2020,Paraná,3ª dose,Tetravalente (DTP/Hib) (TETRA),0,0,0,1,0,1,0,0,0,0,0,0,2
+2020,Paraná,3ª dose,Tríplice Acelular (DTPa),34,23,45,41,38,70,39,26,12,16,15,10,369
+2020,Paraná,3ª dose,Tríplice Bacteriana (DTP),26,56,42,35,38,40,36,34,27,32,28,17,411
+2020,Paraná,3ª dose,HPV Quadrivalente - Feminino,150,198,179,96,126,113,144,148,108,112,94,93,1561
+2020,Paraná,3ª dose,HPV Quadrivalente - Masculino,78,116,95,45,54,59,50,58,53,59,67,45,779
+2020,Paraná,3ª dose,dT/dTpa Gestante,501,351,364,307,342,391,446,411,448,422,409,348,4740
+2020,Paraná,3ª dose,Rotavírus pentavalente,350,305,300,265,330,283,302,296,299,306,299,304,3639
+2020,Paraná,3ª dose,Meningocócica ACWY135,147,97,104,101,139,125,127,123,153,141,125,96,1478
+2020,Paraná,3ª dose,dTpa,278,250,303,275,310,201,290,300,252,225,286,200,3170
+2020,Paraná,3ª dose,Meningocócica  B,128,109,118,95,183,174,171,173,210,160,130,114,1765

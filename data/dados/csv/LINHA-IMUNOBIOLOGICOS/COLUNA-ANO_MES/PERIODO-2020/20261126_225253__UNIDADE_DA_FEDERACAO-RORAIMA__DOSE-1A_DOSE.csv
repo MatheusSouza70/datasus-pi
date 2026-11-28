@@ -1,0 +1,32 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Roraima,1ª dose,Total,21999,21084,19331,6659,7815,9312,16975,10211,11154,14740,10134,10147,159561
+2020,Roraima,1ª dose,Febre Amarela (FA),79,1062,2466,105,131,172,500,558,647,1000,563,551,7834
+2020,Roraima,1ª dose,Haemophilus influenzae tipo b (Hib),8,2,7,1,1,3,2,5,3,2,4,1,39
+2020,Roraima,1ª dose,Hepatite A (HA),1214,789,752,324,473,429,1105,689,767,936,780,651,8909
+2020,Roraima,1ª dose,Hepatite B (HB),3271,2577,2021,688,803,1088,2030,1119,1036,1125,670,782,17210
+2020,Roraima,1ª dose,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,1,3,1,1,6
+2020,Roraima,1ª dose,Influenza (INF),0,2,18,46,24,147,89,3,1,343,3,1,677
+2020,Roraima,1ª dose,Raiva - Cultivo Celular/Vero (RV),30,26,18,14,18,14,76,9,11,17,12,15,260
+2020,Roraima,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,2,0,0,0,2
+2020,Roraima,1ª dose,Varicela,262,177,334,91,130,94,218,135,651,1089,701,669,4551
+2020,Roraima,1ª dose,Dupla Adulto (dT),3528,4652,3641,452,565,890,1390,820,842,1064,676,878,19398
+2020,Roraima,1ª dose,Dupla Viral (rotina) (SR),0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,Roraima,1ª dose,Hexavalente (HX),1,0,0,0,0,0,1,0,1,0,0,1,4
+2020,Roraima,1ª dose,Poliomielite inativada (VIP),1368,927,874,770,839,905,1661,935,911,926,861,835,11812
+2020,Roraima,1ª dose,Meningocócica Conjugada - C (MncC),1200,948,800,593,758,924,1580,939,865,830,761,729,10927
+2020,Roraima,1ª dose,Oral Poliomielite (VOP),79,63,35,2,3,26,66,14,7,464,48,49,856
+2020,Roraima,1ª dose,Oral de Rotavírus Humano (VORH),1109,745,712,714,708,824,1369,789,759,785,739,735,9988
+2020,Roraima,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),1752,1642,1036,805,885,962,1669,939,894,922,922,841,13269
+2020,Roraima,1ª dose,Pneumocócica 10valente,1301,866,801,759,828,923,1614,903,865,893,836,794,11383
+2020,Roraima,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,1,1,1,5,28,12,14,9,14,86
+2020,Roraima,1ª dose,Pneumocócica 13 valente,0,0,1,0,0,0,1,0,0,0,0,1,3
+2020,Roraima,1ª dose,Tríplice Acelular (DTPa),17,3,9,1,7,4,5,4,0,4,3,1,58
+2020,Roraima,1ª dose,Tríplice Bacteriana (DTP),72,56,106,32,37,60,154,92,90,117,73,55,944
+2020,Roraima,1ª dose,Tríplice Viral (SCR),5078,5291,4643,827,1002,1196,2399,1563,2003,2517,1636,1739,29894
+2020,Roraima,1ª dose,HPV Quadrivalente - Feminino,628,531,445,100,194,221,501,222,270,802,323,256,4493
+2020,Roraima,1ª dose,HPV Quadrivalente - Masculino,555,365,324,80,116,121,168,149,192,566,209,181,3026
+2020,Roraima,1ª dose,dT/dTpa Gestante,150,107,94,83,90,72,78,79,81,82,75,105,1096
+2020,Roraima,1ª dose,Rotavírus pentavalente,0,0,0,0,0,0,0,0,0,0,0,1,1
+2020,Roraima,1ª dose,Meningocócica ACWY135,0,0,0,0,0,0,0,1,0,7,1,3,12
+2020,Roraima,1ª dose,dTpa,297,252,193,171,202,236,294,216,242,228,228,257,2816
+2020,Roraima,1ª dose,Meningocócica  B,0,0,0,0,0,0,0,0,1,4,0,1,6

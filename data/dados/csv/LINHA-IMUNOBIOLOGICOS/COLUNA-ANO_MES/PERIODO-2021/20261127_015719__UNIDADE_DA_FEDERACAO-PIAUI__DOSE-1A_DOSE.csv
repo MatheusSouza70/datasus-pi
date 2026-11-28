@@ -1,0 +1,34 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Piauí,1ª dose,Total,43579,38801,40077,41478,40497,39634,38413,42296,37490,48076,40607,31279,482227
+2021,Piauí,1ª dose,Febre Amarela (FA),4588,4211,4281,3986,3821,4049,3242,4656,3770,5483,4194,3116,49397
+2021,Piauí,1ª dose,Febre Tifóide (FT),3,0,0,0,0,0,0,0,0,0,0,0,3
+2021,Piauí,1ª dose,Haemophilus influenzae tipo b (Hib),7,1,0,3,2,0,0,1,2,0,1,0,17
+2021,Piauí,1ª dose,Hepatite A (HA),3277,3098,2978,2855,2428,2751,3051,3113,2878,3022,2755,2082,34288
+2021,Piauí,1ª dose,Hepatite B (HB),1745,1399,1541,1626,2101,1729,1715,1961,1345,1468,1238,1278,19146
+2021,Piauí,1ª dose,Hepatite B não soroconversão,0,0,0,2,0,0,3,2,2,2,0,0,11
+2021,Piauí,1ª dose,Influenza (INF),2,1,6,69,79,29,7,7,3,2,2,3,210
+2021,Piauí,1ª dose,Raiva - Cultivo Celular/Vero (RV),163,133,156,104,119,124,133,149,167,179,190,167,1784
+2021,Piauí,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,1,1,0,0,0,0,2,1,1,0,7
+2021,Piauí,1ª dose,Varicela,3234,2992,2948,3400,2806,2809,2736,3002,2716,3355,2784,2084,34866
+2021,Piauí,1ª dose,Dupla Adulto (dT),1982,2195,2085,2090,2505,2432,2337,2289,1977,2035,2383,1604,25914
+2021,Piauí,1ª dose,Dupla Infantil (DT),0,0,0,1,0,0,0,2,0,0,0,0,3
+2021,Piauí,1ª dose,Hexavalente (HX),41,37,29,21,26,58,72,86,86,88,76,81,701
+2021,Piauí,1ª dose,Poliomielite inativada (VIP),3510,2768,3115,3256,3049,3148,3046,3271,2849,2896,3108,2545,36561
+2021,Piauí,1ª dose,Meningocócica Conjugada - C (MncC),3369,3122,3237,3175,3162,2920,2471,3040,3079,3329,3063,2644,36611
+2021,Piauí,1ª dose,Oral Poliomielite (VOP),64,25,10,24,42,22,24,25,11,25,8,11,291
+2021,Piauí,1ª dose,Oral de Rotavírus Humano (VORH),3399,2584,2944,3061,2899,2460,2698,3241,2716,2817,3166,2429,34414
+2021,Piauí,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3637,3026,3270,3266,3163,3256,3057,3295,2835,2870,3171,2535,37381
+2021,Piauí,1ª dose,Pneumocócica 10valente,3485,2698,3106,3175,3052,3181,3039,3175,2786,2854,3199,2472,36222
+2021,Piauí,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),63,1,4,11,1,14,16,8,22,51,123,44,358
+2021,Piauí,1ª dose,Pneumocócica 13 valente,32,31,26,18,22,30,42,48,37,48,46,38,418
+2021,Piauí,1ª dose,Tríplice Acelular (DTPa),6,1,12,12,8,4,3,0,3,3,0,0,52
+2021,Piauí,1ª dose,Tríplice Bacteriana (DTP),192,203,243,173,208,162,187,130,103,143,74,56,1874
+2021,Piauí,1ª dose,Tríplice Viral (SCR),4271,3838,4170,4481,4259,4106,3966,4228,3696,4553,3862,2863,48293
+2021,Piauí,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,0,0,1,0,0,0,0,0,0,0,2
+2021,Piauí,1ª dose,HPV Quadrivalente - Feminino,1137,1219,1105,1350,1767,1461,1817,1748,1389,4506,1638,992,20129
+2021,Piauí,1ª dose,HPV Quadrivalente - Masculino,779,841,658,835,1095,1116,1412,1386,1042,4371,1364,722,15621
+2021,Piauí,1ª dose,dT/dTpa Gestante,2364,2308,2169,2333,1957,1957,1698,1751,2040,2039,2181,1811,24608
+2021,Piauí,1ª dose,Rotavírus pentavalente,18,26,20,14,16,24,37,40,37,42,37,29,340
+2021,Piauí,1ª dose,Meningocócica ACWY135,44,63,32,27,59,34,78,91,84,88,71,76,747
+2021,Piauí,1ª dose,dTpa,2136,1934,1901,2090,1803,1729,1472,1485,1750,1750,1823,1543,21416
+2021,Piauí,1ª dose,Meningocócica  B,30,45,30,19,47,29,54,66,63,56,49,54,542

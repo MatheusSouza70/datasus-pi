@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Roraima,Dose única,Total,3535,2826,2440,1834,2143,2804,5568,2072,1344,1609,1229,1239,28643
+2020,Roraima,Dose única,BCG (BCG),1070,1014,1041,921,948,1269,770,887,931,974,966,1000,11791
+2020,Roraima,Dose única,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,0,1,0,0,0,1
+2020,Roraima,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,0,0,1,0,1
+2020,Roraima,Dose única,Influenza (INF),0,4,199,287,363,682,2885,152,104,160,12,6,4854
+2020,Roraima,Dose única,Meningocócica Conjugada - C (MncC),1060,732,558,149,160,134,256,127,107,196,109,92,3680
+2020,Roraima,Dose única,Pneumocócica 10valente,155,148,145,44,38,58,84,78,67,73,81,76,1047
+2020,Roraima,Dose única,Tríplice Viral (SCR),6,19,7,71,46,109,298,140,102,191,49,53,1091
+2020,Roraima,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1244,909,490,362,588,552,1274,688,32,15,11,8,6173
+2020,Roraima,Dose única,Meningocócica ACWY135,0,0,0,0,0,0,1,0,0,0,0,4,5

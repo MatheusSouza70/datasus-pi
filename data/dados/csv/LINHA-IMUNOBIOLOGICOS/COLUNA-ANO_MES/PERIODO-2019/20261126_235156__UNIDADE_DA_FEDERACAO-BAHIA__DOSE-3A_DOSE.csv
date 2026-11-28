@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Bahia,3ª dose,Total,53950,41834,41993,45201,46464,32130,47186,49440,42705,46506,41418,26319,515146
+2019,Bahia,3ª dose,Haemophilus influenzae tipo b (Hib),0,0,4,7,5,6,7,16,9,14,4,3,75
+2019,Bahia,3ª dose,Hepatite B (HB),6175,6216,6025,8577,9641,5405,6605,8834,7994,9430,8552,5111,88565
+2019,Bahia,3ª dose,Hepatite B não soroconversão,1,2,9,6,20,1,1,13,11,20,53,1,138
+2019,Bahia,3ª dose,Raiva - Cultivo Celular/Vero (RV),148,144,87,114,125,110,139,134,143,138,162,157,1601
+2019,Bahia,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,1,0,0,2,0,1,1,0,5
+2019,Bahia,3ª dose,Dupla Adulto (dT),7609,6316,5954,8202,9326,6496,8719,11930,11085,11977,9499,5612,102725
+2019,Bahia,3ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,10,0,0,0,0,10
+2019,Bahia,3ª dose,Hexavalente (HX),18,17,24,33,21,14,23,21,19,48,37,30,305
+2019,Bahia,3ª dose,Poliomielite inativada (VIP),18494,13228,13815,13175,12794,9373,15203,13761,13318,15071,12407,8609,159248
+2019,Bahia,3ª dose,Oral Poliomielite (VOP),191,226,128,120,144,97,196,189,145,165,77,35,1713
+2019,Bahia,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),19809,14357,14653,13768,13062,9571,14948,12939,8671,8306,9406,5979,145469
+2019,Bahia,3ª dose,Pneumocócica 10valente,206,170,147,133,190,152,263,222,171,209,177,158,2198
+2019,Bahia,3ª dose,Pneumocócica 13 valente,13,20,27,46,33,29,34,21,26,30,20,28,327
+2019,Bahia,3ª dose,Tríplice Acelular (DTPa),11,17,2,4,4,6,14,15,8,0,0,1,82
+2019,Bahia,3ª dose,Tríplice Bacteriana (DTP),101,70,74,61,92,54,117,97,76,64,19,10,835
+2019,Bahia,3ª dose,Esq.Seq. VIP/VOP,60,118,31,26,29,17,37,28,33,20,0,0,399
+2019,Bahia,3ª dose,HPV Quadrivalente - Feminino,57,38,76,119,81,78,49,73,118,97,73,40,899
+2019,Bahia,3ª dose,HPV Quadrivalente - Masculino,36,38,34,60,66,48,40,40,44,51,25,23,505
+2019,Bahia,3ª dose,Rotavírus pentavalente,9,9,14,36,25,23,22,19,21,25,17,25,245
+2019,Bahia,3ª dose,Meningocócica ACWY135,1,6,5,1,4,1,0,6,5,3,2,5,39
+2019,Bahia,3ª dose,dTpa,1011,842,884,713,801,649,769,1070,808,837,887,492,9763

@@ -1,0 +1,35 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Paraíba,1ª dose,Total,56109,44644,50287,55630,48348,46324,59652,56148,54406,85764,63522,51319,672153
+2021,Paraíba,1ª dose,Febre Amarela (FA),8876,7222,8256,9822,7701,5651,10065,10717,11607,32783,21922,16193,150815
+2021,Paraíba,1ª dose,Febre Tifóide (FT),2,0,0,0,0,0,0,0,0,0,0,0,2
+2021,Paraíba,1ª dose,Haemophilus influenzae tipo b (Hib),8,7,1,4,1,0,3,1,0,1,4,1,31
+2021,Paraíba,1ª dose,Hepatite A (HA),3679,2955,2954,3711,2902,2861,3649,3467,3311,3859,3056,2513,38917
+2021,Paraíba,1ª dose,Hepatite B (HB),2675,2039,1848,2644,2270,2472,2712,2331,2666,2109,1824,1825,27415
+2021,Paraíba,1ª dose,Hepatite B não soroconversão,2,2,3,7,1,4,1,1,4,2,1,1,29
+2021,Paraíba,1ª dose,Influenza (INF),0,4,8,189,261,108,28,3,8,5,0,2,616
+2021,Paraíba,1ª dose,Raiva - Cultivo Celular/Vero (RV),77,76,60,67,83,83,86,102,91,101,76,73,975
+2021,Paraíba,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,1,1,2,2,1,1,0,0,1,0,1,10
+2021,Paraíba,1ª dose,Varicela,3723,2805,2963,3483,2865,2764,3594,3385,3330,4145,3047,2474,38578
+2021,Paraíba,1ª dose,Dupla Adulto (dT),3127,2819,2819,2807,2825,2889,3988,3505,3023,3505,3168,2744,37219
+2021,Paraíba,1ª dose,Dupla Infantil (DT),1,0,1,0,2,4,0,1,0,0,0,0,9
+2021,Paraíba,1ª dose,Hexavalente (HX),67,47,69,11,21,30,40,39,34,21,41,27,447
+2021,Paraíba,1ª dose,Poliomielite inativada (VIP),4312,3099,3856,3984,3650,4024,4268,4041,3753,3680,3654,3138,45459
+2021,Paraíba,1ª dose,Meningocócica Conjugada - C (MncC),4179,3406,3689,3795,3551,3414,4086,4084,3882,3798,3552,3123,44559
+2021,Paraíba,1ª dose,Oral Poliomielite (VOP),146,87,74,187,235,88,81,64,72,90,55,31,1210
+2021,Paraíba,1ª dose,Oral de Rotavírus Humano (VORH),3992,2959,3669,3743,3417,3658,3878,3911,3534,3442,3535,2973,42711
+2021,Paraíba,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4349,3149,3896,4050,3665,3993,4303,4034,3717,3711,3732,3125,45724
+2021,Paraíba,1ª dose,Pneumocócica 10valente,4207,3101,3820,3858,3535,3946,4182,3934,3689,3638,3653,3091,44654
+2021,Paraíba,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),62,0,16,25,25,20,57,125,86,40,57,113,626
+2021,Paraíba,1ª dose,Pneumocócica 13 valente,63,39,77,13,13,16,24,12,21,18,21,17,334
+2021,Paraíba,1ª dose,Tríplice Acelular (DTPa),14,10,3,6,18,14,6,3,3,8,6,5,96
+2021,Paraíba,1ª dose,Tríplice Bacteriana (DTP),357,231,207,350,322,290,326,307,284,364,243,171,3452
+2021,Paraíba,1ª dose,Tríplice Viral (SCR),4919,3925,5002,4971,4122,4152,5043,4766,4532,5328,4270,3694,54724
+2021,Paraíba,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,0,0,0,1,0,1
+2021,Paraíba,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",44,25,31,16,13,6,3,1,1,0,0,0,140
+2021,Paraíba,1ª dose,HPV Quadrivalente - Feminino,1270,1160,1233,2000,1991,1602,3045,1759,1720,5746,1859,1149,24534
+2021,Paraíba,1ª dose,HPV Quadrivalente - Masculino,780,690,812,1112,1178,1134,2190,1394,1295,5140,1445,835,18005
+2021,Paraíba,1ª dose,dT/dTpa Gestante,2577,2430,2463,2439,1845,1544,2083,2204,2006,2270,2284,2111,26256
+2021,Paraíba,1ª dose,Rotavírus pentavalente,16,17,44,4,6,13,11,10,12,9,13,14,169
+2021,Paraíba,1ª dose,Meningocócica ACWY135,74,76,88,18,17,22,33,21,27,25,18,29,448
+2021,Paraíba,1ª dose,dTpa,2440,2186,2260,2287,1790,1500,1844,1908,1675,1902,1968,1814,23574
+2021,Paraíba,1ª dose,Meningocócica  B,71,77,64,25,21,21,22,18,23,23,17,32,414

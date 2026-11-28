@@ -1,0 +1,13 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Pará,Dose única,Total,25741,25928,30906,19262,24068,32394,32290,36010,33799,24969,17570,9305,312242
+2020,Pará,Dose única,BCG (BCG),9348,7564,8484,7467,7764,8863,9991,9056,8533,8788,8430,7458,101746
+2020,Pará,Dose única,BCG - Hanseníase (BCG),9,6,5,6,4,3,8,7,24,15,22,5,114
+2020,Pará,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,1,0,0,2,2,6
+2020,Pará,Dose única,Influenza (INF),50,108,6940,4448,8126,11994,6916,3854,1598,4988,2389,454,51865
+2020,Pará,Dose única,Meningocócica Conjugada - C (MncC),4190,7092,5850,1047,1420,1882,2388,1631,1486,2320,1048,419,30773
+2020,Pará,Dose única,Pneumocócica 10valente,198,127,152,31,36,54,84,99,114,108,106,63,1172
+2020,Pará,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,0,1,0,0,1
+2020,Pará,Dose única,Pneumocócica 13 valente,0,0,0,0,1,0,0,0,0,0,0,0,1
+2020,Pará,Dose única,Tríplice Viral (SCR),2282,3406,1870,2777,1932,2329,3947,13702,15092,2334,1118,357,51146
+2020,Pará,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",9664,7624,7603,3486,4785,7266,8943,7596,6925,6239,4362,499,74992
+2020,Pará,Dose única,Meningocócica ACWY135,0,1,2,0,0,3,12,64,27,176,93,48,426

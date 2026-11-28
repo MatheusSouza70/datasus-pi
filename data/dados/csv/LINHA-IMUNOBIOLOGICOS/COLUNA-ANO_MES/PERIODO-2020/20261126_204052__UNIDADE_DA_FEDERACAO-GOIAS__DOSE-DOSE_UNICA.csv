@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Goiás,Dose única,Total,16948,17517,18150,16200,23505,17850,16121,11983,6700,16338,11472,9660,182444
+2020,Goiás,Dose única,BCG (BCG),6662,5454,5616,6430,6691,6253,6776,6729,5471,6085,5655,4720,72542
+2020,Goiás,Dose única,BCG - Hanseníase (BCG),54,49,1047,347,997,643,102,383,417,398,284,315,5036
+2020,Goiás,Dose única,Haemophilus influenzae tipo b (Hib),1,7,0,0,5,8,6,2,3,0,12,8,52
+2020,Goiás,Dose única,Influenza (INF),0,20,2529,4340,6287,2957,2493,566,201,7882,401,136,27812
+2020,Goiás,Dose única,Meningocócica Conjugada - C (MncC),2439,5822,3362,818,743,278,283,211,147,674,206,94,15077
+2020,Goiás,Dose única,Pneumocócica 10valente,27,28,23,14,28,30,36,27,27,50,28,35,353
+2020,Goiás,Dose única,Tríplice Viral (SCR),11,149,53,25,434,980,563,452,237,993,52,7,3956
+2020,Goiás,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7737,5972,5504,4216,8309,6686,5843,3603,189,232,4825,4321,57437
+2020,Goiás,Dose única,Meningocócica ACWY135,17,16,16,10,11,15,19,10,8,24,9,24,179

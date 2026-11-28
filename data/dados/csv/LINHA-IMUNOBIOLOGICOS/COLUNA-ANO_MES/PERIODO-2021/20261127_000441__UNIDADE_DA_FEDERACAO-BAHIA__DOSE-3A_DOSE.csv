@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Bahia,3ª dose,Total,37335,33864,38838,30101,33492,25548,33307,31624,29566,28077,36162,29352,387266
+2021,Bahia,3ª dose,Haemophilus influenzae tipo b (Hib),5,9,4,2,2,0,1,0,1,0,0,0,24
+2021,Bahia,3ª dose,Hepatite B (HB),3409,3347,3720,3139,5662,3521,5565,3613,2913,2689,3436,3410,44424
+2021,Bahia,3ª dose,Hepatite B não soroconversão,5,3,5,1,2,1,3,3,2,4,2,2,33
+2021,Bahia,3ª dose,Raiva - Cultivo Celular/Vero (RV),130,112,125,85,132,86,113,132,106,84,156,114,1375
+2021,Bahia,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,2,5,1,1,1,2,1,0,1,2,0,16
+2021,Bahia,3ª dose,Dupla Adulto (dT),4828,4740,5038,3875,5312,3736,5956,4428,3726,3503,4422,4260,53824
+2021,Bahia,3ª dose,Dupla Infantil (DT),0,1,0,2,0,0,1,0,0,1,0,0,5
+2021,Bahia,3ª dose,Hexavalente (HX),47,57,76,48,57,50,54,57,65,66,86,67,730
+2021,Bahia,3ª dose,Poliomielite inativada (VIP),13096,11488,13566,10199,10168,8341,9990,10977,10708,10157,13281,10201,132172
+2021,Bahia,3ª dose,Oral Poliomielite (VOP),31,29,67,49,35,32,42,31,56,85,65,36,558
+2021,Bahia,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),14461,12711,14675,11277,10841,8848,10462,11352,11043,10443,13591,10369,140073
+2021,Bahia,3ª dose,Pneumocócica 10valente,200,188,217,287,178,147,150,171,160,172,153,86,2109
+2021,Bahia,3ª dose,Pneumocócica 13 valente,42,50,64,40,49,51,43,37,43,51,53,55,578
+2021,Bahia,3ª dose,Tríplice Acelular (DTPa),10,6,5,7,4,4,4,3,3,3,5,0,54
+2021,Bahia,3ª dose,Tríplice Bacteriana (DTP),27,34,33,55,40,27,44,34,37,36,31,17,415
+2021,Bahia,3ª dose,HPV Quadrivalente - Feminino,71,59,77,111,80,78,119,85,85,68,71,74,978
+2021,Bahia,3ª dose,HPV Quadrivalente - Masculino,27,40,45,45,35,43,65,39,22,49,40,26,476
+2021,Bahia,3ª dose,dT/dTpa Gestante,488,485,576,548,463,329,355,359,307,422,365,292,4989
+2021,Bahia,3ª dose,Rotavírus pentavalente,31,45,45,31,41,41,43,35,37,37,42,47,475
+2021,Bahia,3ª dose,Meningocócica ACWY135,0,1,4,2,3,0,2,0,2,5,2,2,23
+2021,Bahia,3ª dose,dTpa,426,456,490,295,385,211,291,265,248,199,355,291,3912
+2021,Bahia,3ª dose,Meningocócica  B,1,1,1,2,2,1,2,2,2,2,4,3,23

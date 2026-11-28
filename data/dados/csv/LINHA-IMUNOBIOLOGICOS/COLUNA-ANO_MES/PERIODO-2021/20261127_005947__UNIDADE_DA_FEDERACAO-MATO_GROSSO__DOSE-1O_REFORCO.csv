@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Mato Grosso,1º reforço,Total,13520,12177,12713,14825,15275,12323,12999,13689,13010,13448,13631,10665,158275
+2021,Mato Grosso,1º reforço,Febre Amarela (FA),100,59,31,47,50,48,52,48,33,48,66,88,670
+2021,Mato Grosso,1º reforço,Raiva - Cultivo Celular/Vero (RV),4,0,0,0,2,2,1,2,4,1,1,0,17
+2021,Mato Grosso,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,1,0,0,1
+2021,Mato Grosso,1º reforço,Dupla Adulto (dT),224,167,162,187,330,306,416,380,317,405,450,261,3605
+2021,Mato Grosso,1º reforço,Dupla Infantil (DT),1,0,0,0,0,1,0,0,0,0,1,1,4
+2021,Mato Grosso,1º reforço,Hexavalente (HX),9,10,20,10,6,2,5,3,6,5,4,8,88
+2021,Mato Grosso,1º reforço,Poliomielite inativada (VIP),11,2,1,0,0,0,2,2,7,44,30,8,107
+2021,Mato Grosso,1º reforço,Meningocócica Conjugada - C (MncC),4050,3655,3958,4493,4647,3888,3671,3867,3961,3823,3862,2884,46759
+2021,Mato Grosso,1º reforço,Oral Poliomielite (VOP),3704,3259,3419,3929,4046,3325,3419,3871,3551,3899,3967,3138,43527
+2021,Mato Grosso,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),62,23,35,52,16,15,15,15,7,12,5,6,263
+2021,Mato Grosso,1º reforço,Pneumocócica 10valente,156,167,207,218,191,127,167,179,224,165,135,101,2037
+2021,Mato Grosso,1º reforço,Pneumocócica 13 valente,27,27,28,17,12,10,20,22,23,19,43,31,279
+2021,Mato Grosso,1º reforço,Tríplice Acelular (DTPa),6,7,3,3,1,3,0,1,0,10,3,2,39
+2021,Mato Grosso,1º reforço,Tríplice Bacteriana (DTP),3909,3704,3779,4691,4901,3831,4254,4324,4062,4001,4021,3280,48757
+2021,Mato Grosso,1º reforço,Penta inativada (DTPa/Hib/Vip),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,Mato Grosso,1º reforço,dT/dTpa Gestante,477,388,368,418,371,267,307,334,286,355,371,270,4212
+2021,Mato Grosso,1º reforço,Meningocócica ACWY135,32,27,26,19,27,9,17,17,20,16,21,21,252
+2021,Mato Grosso,1º reforço,dTpa,725,671,651,732,662,476,631,607,492,631,629,535,7442
+2021,Mato Grosso,1º reforço,Meningocócica  B,22,11,25,9,13,13,22,17,17,13,22,31,215

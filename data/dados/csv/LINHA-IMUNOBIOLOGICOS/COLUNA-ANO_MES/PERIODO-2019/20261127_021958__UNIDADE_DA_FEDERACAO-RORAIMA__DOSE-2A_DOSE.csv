@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Roraima,2ª dose,Total,13470,11890,11384,10108,11935,8244,9381,9411,9938,12452,10270,8585,127068
+2019,Roraima,2ª dose,Haemophilus influenzae tipo b (Hib),0,2,4,2,2,2,1,4,6,1,4,2,30
+2019,Roraima,2ª dose,Hepatite A (HA),5,0,0,0,0,0,0,0,0,0,0,0,5
+2019,Roraima,2ª dose,Hepatite B (HB),1398,1198,1261,1229,1538,1030,1156,1217,1322,1542,1267,1089,15247
+2019,Roraima,2ª dose,Hepatite B não soroconversão,0,0,2,0,0,0,0,0,0,0,0,0,2
+2019,Roraima,2ª dose,Influenza (INF),71,9,10,46,49,0,0,1,1,1,0,0,188
+2019,Roraima,2ª dose,Raiva - Cultivo Celular/Vero (RV),12,10,12,15,16,15,11,24,13,20,22,19,189
+2019,Roraima,2ª dose,Varicela,541,351,484,405,473,209,296,302,375,584,411,442,4873
+2019,Roraima,2ª dose,Dupla Adulto (dT),1672,1397,1269,1106,1572,1077,1339,1326,1702,1877,1495,1290,17122
+2019,Roraima,2ª dose,Poliomielite inativada (VIP),1166,950,984,922,998,767,921,871,966,1086,895,760,11286
+2019,Roraima,2ª dose,Meningocócica Conjugada - C (MncC),990,890,959,802,922,653,842,815,908,929,838,729,10277
+2019,Roraima,2ª dose,Oral Poliomielite (VOP),48,63,43,40,45,18,28,29,28,33,33,7,415
+2019,Roraima,2ª dose,Oral de Rotavírus Humano (VORH),1026,804,895,761,795,617,757,711,754,804,701,614,9239
+2019,Roraima,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),1314,1016,1105,910,1154,812,905,705,146,539,808,205,9619
+2019,Roraima,2ª dose,Pneumocócica 10valente,1182,943,1036,843,1048,768,862,844,894,973,799,703,10895
+2019,Roraima,2ª dose,Tríplice Acelular (DTPa),4,2,0,2,0,3,0,6,8,0,0,0,25
+2019,Roraima,2ª dose,Tríplice Bacteriana (DTP),54,57,43,52,56,14,24,40,45,42,42,24,493
+2019,Roraima,2ª dose,Tríplice Viral (SCR),3053,3589,2455,2275,2288,1787,1735,2065,2264,3364,2417,2073,29365
+2019,Roraima,2ª dose,Esq.Seq. VIP/VOP,151,52,118,28,214,8,0,0,0,0,0,0,571
+2019,Roraima,2ª dose,HPV Quadrivalente - Feminino,437,274,372,324,374,208,228,201,270,320,263,287,3558
+2019,Roraima,2ª dose,HPV Quadrivalente - Masculino,283,218,285,283,338,204,193,158,179,243,197,278,2859
+2019,Roraima,2ª dose,dTpa,63,65,47,63,53,52,83,92,57,94,78,63,810

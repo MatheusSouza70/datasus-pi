@@ -1,0 +1,33 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Rio de Janeiro,2ª dose,Total,93438,74322,90798,83532,90928,85385,91256,90368,86581,88967,87189,73064,1035828
+2021,Rio de Janeiro,2ª dose,Haemophilus influenzae tipo b (Hib),38,34,31,6,10,2,2,0,0,0,0,4,127
+2021,Rio de Janeiro,2ª dose,Hepatite A (HA),198,174,180,143,132,145,174,151,149,163,129,144,1882
+2021,Rio de Janeiro,2ª dose,Hepatite B (HB),3132,2345,3110,2782,2940,2944,3206,2962,3086,3032,3170,2725,35434
+2021,Rio de Janeiro,2ª dose,Hepatite B não soroconversão,10,5,15,16,18,5,13,8,14,12,12,14,142
+2021,Rio de Janeiro,2ª dose,Influenza (INF),17,7,3,41,131,72,42,25,25,28,32,22,445
+2021,Rio de Janeiro,2ª dose,Raiva - Cultivo Celular/Vero (RV),565,441,427,514,575,493,511,667,587,598,573,534,6485
+2021,Rio de Janeiro,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),8,13,15,11,6,4,11,6,4,7,7,4,96
+2021,Rio de Janeiro,2ª dose,Varicela,7560,6524,7857,8703,11195,8533,10230,8524,7778,9548,8993,6453,101898
+2021,Rio de Janeiro,2ª dose,Dupla Adulto (dT),5332,3971,4903,4068,4593,4349,4111,4437,4391,4398,4739,4472,53764
+2021,Rio de Janeiro,2ª dose,Dupla Infantil (DT),1,1,22,17,1,3,5,10,2,9,5,6,82
+2021,Rio de Janeiro,2ª dose,Dupla Viral (rotina) (SR),88,51,18,32,10,13,5,9,6,10,13,5,260
+2021,Rio de Janeiro,2ª dose,Hexavalente (HX),116,142,89,49,68,112,112,148,122,103,90,109,1260
+2021,Rio de Janeiro,2ª dose,Poliomielite inativada (VIP),11881,9233,11613,10100,10686,10563,9802,11326,11037,10187,10278,8712,125418
+2021,Rio de Janeiro,2ª dose,Meningocócica Conjugada - C (MncC),11242,9440,11001,9572,9757,9399,9191,9901,10659,9574,10371,7718,117825
+2021,Rio de Janeiro,2ª dose,Oral Poliomielite (VOP),287,173,230,264,215,166,149,121,161,254,239,225,2484
+2021,Rio de Janeiro,2ª dose,Oral de Rotavírus Humano (VORH),11148,8594,10727,9282,9946,9725,8917,10551,10363,9386,9606,8144,116389
+2021,Rio de Janeiro,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),12530,9811,12021,10447,10965,10810,10113,11578,11353,10317,10528,8833,129306
+2021,Rio de Janeiro,2ª dose,Pneumocócica 10valente,11566,8959,11238,9606,10468,9667,9531,10879,10952,9825,10052,8456,121199
+2021,Rio de Janeiro,2ª dose,Pneumocócica 13 valente,169,172,176,106,121,179,173,176,151,141,118,125,1807
+2021,Rio de Janeiro,2ª dose,Tríplice Acelular (DTPa),62,27,13,11,23,16,14,15,11,10,6,7,215
+2021,Rio de Janeiro,2ª dose,Tríplice Bacteriana (DTP),595,674,903,857,836,818,767,878,769,1212,1175,951,10435
+2021,Rio de Janeiro,2ª dose,Tríplice Viral (SCR),9143,7089,8424,6938,7119,7054,7643,7720,7426,7650,7939,6341,90486
+2021,Rio de Janeiro,2ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,1,0,0,0,0,0,0,0,0,1
+2021,Rio de Janeiro,2ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",36,28,20,20,9,5,4,3,2,0,0,2,129
+2021,Rio de Janeiro,2ª dose,HPV Quadrivalente - Feminino,3514,2900,3609,5145,6064,5230,8444,5290,4101,6353,4741,4544,59935
+2021,Rio de Janeiro,2ª dose,HPV Quadrivalente - Masculino,2347,1973,2319,3230,3600,3646,6726,3681,2144,4722,3044,3232,40664
+2021,Rio de Janeiro,2ª dose,dT/dTpa Gestante,801,650,803,757,690,608,476,453,472,563,559,507,7339
+2021,Rio de Janeiro,2ª dose,Rotavírus pentavalente,122,134,138,74,101,136,139,152,118,111,89,97,1411
+2021,Rio de Janeiro,2ª dose,Meningocócica ACWY135,233,198,237,194,160,185,213,203,206,208,174,177,2388
+2021,Rio de Janeiro,2ª dose,dTpa,331,270,292,254,220,199,187,190,193,227,258,221,2842
+2021,Rio de Janeiro,2ª dose,Meningocócica  B,366,289,364,292,269,304,345,304,299,319,249,280,3680
