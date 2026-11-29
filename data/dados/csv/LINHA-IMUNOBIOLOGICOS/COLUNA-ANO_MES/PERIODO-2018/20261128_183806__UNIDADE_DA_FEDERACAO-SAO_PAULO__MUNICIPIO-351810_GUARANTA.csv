@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351810 GUARANTA,Total,496,303,6,238,209,254,363,553,340,271,243,195,3471
+2018,São Paulo,351810 GUARANTA,BCG (BCG),11,8,0,5,6,3,9,10,7,3,7,3,72
+2018,São Paulo,351810 GUARANTA,Febre Amarela (FA),122,39,0,9,6,9,24,14,16,23,19,16,297
+2018,São Paulo,351810 GUARANTA,Hepatite A (HA),7,7,0,2,1,4,8,14,6,11,6,7,73
+2018,São Paulo,351810 GUARANTA,Hepatite B (HB),18,17,2,14,13,26,13,29,17,8,10,4,171
+2018,São Paulo,351810 GUARANTA,Raiva - Cultivo Celular/Vero (RV),2,0,0,0,0,0,0,0,0,0,0,0,2
+2018,São Paulo,351810 GUARANTA,Varicela,3,3,0,5,9,8,15,3,14,9,6,3,78
+2018,São Paulo,351810 GUARANTA,Dupla Adulto (dT),98,37,3,31,36,22,25,57,31,32,14,27,413
+2018,São Paulo,351810 GUARANTA,Poliomielite inativada (VIP),24,27,0,22,21,20,29,27,26,21,25,18,260
+2018,São Paulo,351810 GUARANTA,Meningocócica Conjugada - C (MncC),39,26,0,39,26,39,50,56,37,35,36,20,403
+2018,São Paulo,351810 GUARANTA,Oral Poliomielite (VOP),14,13,0,3,1,8,17,34,4,4,2,2,102
+2018,São Paulo,351810 GUARANTA,Oral de Rotavírus Humano (VORH),17,15,0,17,15,13,22,12,15,14,17,11,168
+2018,São Paulo,351810 GUARANTA,Pentavalente (DTP+HB+Hib) (PENTA),24,27,0,21,21,20,29,28,26,21,26,18,261
+2018,São Paulo,351810 GUARANTA,Pneumocócica 10valente,24,20,0,23,18,22,32,21,21,21,23,16,241
+2018,São Paulo,351810 GUARANTA,Pneumocócica Polissacarídica 23 Valente (Pn23),1,1,0,0,1,6,3,4,16,0,0,0,32
+2018,São Paulo,351810 GUARANTA,Tríplice Acelular (DTPa),0,0,0,1,0,0,0,1,1,0,0,0,3
+2018,São Paulo,351810 GUARANTA,Tríplice Bacteriana (DTP),14,13,0,2,1,8,17,13,17,20,11,10,126
+2018,São Paulo,351810 GUARANTA,Tríplice Viral (SCR),42,29,0,14,17,28,43,181,49,25,13,21,462
+2018,São Paulo,351810 GUARANTA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4,4,0,3,0,0,2,12,6,11,6,7,55
+2018,São Paulo,351810 GUARANTA,HPV Quadrivalente - Feminino,13,4,0,8,6,4,7,15,6,3,8,3,77
+2018,São Paulo,351810 GUARANTA,HPV Quadrivalente - Masculino,12,6,1,10,3,11,16,15,19,6,7,5,111
+2018,São Paulo,351810 GUARANTA,dTpa,7,7,0,9,8,3,2,7,6,4,7,4,64

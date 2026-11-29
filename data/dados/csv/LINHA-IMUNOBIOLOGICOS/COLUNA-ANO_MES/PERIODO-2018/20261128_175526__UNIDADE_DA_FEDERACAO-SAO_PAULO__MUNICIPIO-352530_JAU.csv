@@ -1,0 +1,44 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352530 JAU,Total,8587,4882,5043,4635,4830,4632,11229,8342,5192,5394,4831,3637,71234
+2018,São Paulo,352530 JAU,BCG (BCG),142,169,179,159,160,152,155,180,178,152,167,122,1915
+2018,São Paulo,352530 JAU,BCG - Hanseníase (BCG),10,0,0,0,0,0,0,0,0,0,0,0,10
+2018,São Paulo,352530 JAU,Febre Amarela (FA),2638,595,354,232,175,214,246,216,244,213,327,268,5722
+2018,São Paulo,352530 JAU,Haemophilus influenzae tipo b (Hib),0,7,0,1,2,0,0,2,1,0,2,4,19
+2018,São Paulo,352530 JAU,Hepatite A (HA),135,122,109,117,107,105,152,178,138,131,117,96,1507
+2018,São Paulo,352530 JAU,Hepatite B (HB),1138,736,726,658,632,610,826,835,622,624,559,503,8469
+2018,São Paulo,352530 JAU,Hepatite B não soroconversão,9,5,24,3,5,13,14,1,2,0,3,2,81
+2018,São Paulo,352530 JAU,Influenza (INF),3,1,0,0,0,0,5130,1320,187,44,12,0,6697
+2018,São Paulo,352530 JAU,Meningococo A/C (MnAC),1,0,0,0,0,0,0,0,0,0,0,0,1
+2018,São Paulo,352530 JAU,Raiva - Cultivo Celular/Vero (RV),52,29,34,16,33,23,59,38,68,6,52,80,490
+2018,São Paulo,352530 JAU,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,44,0,0,44
+2018,São Paulo,352530 JAU,Varicela,131,149,195,227,250,208,215,348,187,161,90,65,2226
+2018,São Paulo,352530 JAU,Dupla Adulto (dT),998,430,513,429,481,391,620,556,383,378,391,203,5773
+2018,São Paulo,352530 JAU,Hexavalente (HX),0,0,1,1,1,1,1,1,1,2,3,1,13
+2018,São Paulo,352530 JAU,Poliomielite inativada (VIP),420,326,397,369,378,384,431,479,436,477,475,312,4884
+2018,São Paulo,352530 JAU,Meningocócica Conjugada - C (MncC),451,400,423,373,422,443,579,460,200,527,397,408,5083
+2018,São Paulo,352530 JAU,Oral Poliomielite (VOP),281,186,188,217,207,200,303,450,288,246,193,159,2918
+2018,São Paulo,352530 JAU,Oral de Rotavírus Humano (VORH),259,214,268,261,275,284,315,327,285,320,317,216,3341
+2018,São Paulo,352530 JAU,Pentavalente (DTP+HB+Hib) (PENTA),419,313,400,362,377,380,437,484,437,477,473,313,4872
+2018,São Paulo,352530 JAU,Pneumocócica 10valente,397,343,400,366,404,419,441,486,403,412,447,285,4803
+2018,São Paulo,352530 JAU,Pneumocócica Polissacarídica 23 Valente (Pn23),8,36,28,80,181,63,64,42,43,217,44,16,822
+2018,São Paulo,352530 JAU,Pneumocócica 13 valente,0,22,0,1,1,1,0,0,1,1,1,0,28
+2018,São Paulo,352530 JAU,Tríplice Acelular (DTPa),2,2,0,2,3,1,0,1,2,0,3,2,18
+2018,São Paulo,352530 JAU,Tríplice Bacteriana (DTP),279,187,192,218,178,210,318,460,289,248,191,165,2935
+2018,São Paulo,352530 JAU,Tríplice Viral (SCR),466,399,361,320,364,288,443,898,370,313,260,156,4638
+2018,São Paulo,352530 JAU,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,1,0,0,0,0,1,0,0,0,0,0,2
+2018,São Paulo,352530 JAU,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,1,0,0,0,0,0,0,0,0,1
+2018,São Paulo,352530 JAU,Soro anti-Aracnídico (AC),0,0,4,0,0,1,0,1,0,0,0,0,6
+2018,São Paulo,352530 JAU,Soro anti-Botrópico (BO),0,1,1,0,1,0,0,2,0,0,0,1,6
+2018,São Paulo,352530 JAU,Soro anti-Botrópico-Crotálico (BC),0,1,0,0,0,0,0,0,0,0,0,0,1
+2018,São Paulo,352530 JAU,Soro anti-Crotálico (CR),10,1,0,0,0,0,0,0,0,1,0,1,13
+2018,São Paulo,352530 JAU,Soro anti-Escorpiônico (ES),9,4,0,4,7,6,9,6,14,4,4,4,71
+2018,São Paulo,352530 JAU,Soro anti-Rábico (RB),4,3,2,4,0,3,2,0,5,2,4,2,31
+2018,São Paulo,352530 JAU,Soro anti-Tetânico (SAT),0,0,0,0,0,0,0,0,0,0,2,1,3
+2018,São Paulo,352530 JAU,Esq.Seq. VIP/VOP,0,0,0,0,0,3,0,8,0,0,0,0,11
+2018,São Paulo,352530 JAU,Penta inativada (DTPa/Hib/Vip),0,17,0,0,0,0,0,0,0,0,0,0,17
+2018,São Paulo,352530 JAU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,30,140,272,169,140,113,96,960
+2018,São Paulo,352530 JAU,HPV Quadrivalente - Feminino,106,61,89,73,65,64,145,123,77,82,52,56,993
+2018,São Paulo,352530 JAU,HPV Quadrivalente - Masculino,117,34,59,50,63,55,115,101,80,57,29,28,788
+2018,São Paulo,352530 JAU,Rotavírus pentavalente,0,0,0,1,0,1,0,0,0,0,0,0,2
+2018,São Paulo,352530 JAU,Meningocócica ACWY135,0,1,0,0,0,0,0,2,1,2,0,0,6
+2018,São Paulo,352530 JAU,dTpa,102,87,96,90,58,79,68,65,81,113,103,72,1014

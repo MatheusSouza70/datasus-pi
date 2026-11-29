@@ -1,0 +1,29 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353540 PANORAMA,Total,719,534,552,874,964,1019,967,1103,773,739,603,361,9208
+2019,São Paulo,353540 PANORAMA,BCG (BCG),12,18,19,18,23,20,15,21,13,14,16,4,193
+2019,São Paulo,353540 PANORAMA,Febre Amarela (FA),31,26,25,38,37,24,34,32,23,47,42,16,375
+2019,São Paulo,353540 PANORAMA,Haemophilus influenzae tipo b (Hib),0,0,0,0,1,1,0,2,1,2,0,0,7
+2019,São Paulo,353540 PANORAMA,Hepatite A (HA),24,15,14,19,13,14,21,29,10,20,18,9,206
+2019,São Paulo,353540 PANORAMA,Hepatite B (HB),35,41,29,144,178,125,97,96,58,71,58,22,954
+2019,São Paulo,353540 PANORAMA,Influenza (INF),0,0,0,1,2,0,0,0,0,0,0,0,3
+2019,São Paulo,353540 PANORAMA,Raiva - Cultivo Celular/Vero (RV),0,2,6,3,0,0,0,0,0,0,0,0,11
+2019,São Paulo,353540 PANORAMA,Varicela,48,31,36,26,29,17,43,47,28,41,30,11,387
+2019,São Paulo,353540 PANORAMA,Dupla Adulto (dT),23,35,47,108,161,126,86,105,80,38,37,15,861
+2019,São Paulo,353540 PANORAMA,Hexavalente (HX),1,1,0,1,0,0,0,0,0,0,0,0,3
+2019,São Paulo,353540 PANORAMA,Poliomielite inativada (VIP),62,48,43,51,51,45,58,49,59,55,47,48,616
+2019,São Paulo,353540 PANORAMA,Meningocócica Conjugada - C (MncC),89,51,57,80,73,76,74,84,53,77,52,36,802
+2019,São Paulo,353540 PANORAMA,Oral Poliomielite (VOP),38,33,37,38,45,32,45,47,26,40,29,11,421
+2019,São Paulo,353540 PANORAMA,Oral de Rotavírus Humano (VORH),42,26,29,38,35,27,42,30,42,36,24,34,405
+2019,São Paulo,353540 PANORAMA,Pentavalente (DTP+HB+Hib) (PENTA),63,47,43,52,59,45,58,50,62,42,61,47,629
+2019,São Paulo,353540 PANORAMA,Pneumocócica 10valente,73,38,43,61,55,40,60,53,56,57,33,47,616
+2019,São Paulo,353540 PANORAMA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,2,1,0,11,3,6,3,5,0,0,0,31
+2019,São Paulo,353540 PANORAMA,Pneumocócica 13 valente,1,1,0,0,0,0,0,0,0,0,0,0,2
+2019,São Paulo,353540 PANORAMA,Tríplice Acelular (DTPa),2,1,0,0,0,0,1,3,2,1,0,0,10
+2019,São Paulo,353540 PANORAMA,Tríplice Bacteriana (DTP),40,31,35,41,34,31,44,45,27,36,28,3,395
+2019,São Paulo,353540 PANORAMA,Tríplice Viral (SCR),84,58,54,91,106,258,204,317,175,122,90,44,1603
+2019,São Paulo,353540 PANORAMA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,14,13,12,5,2,0,0,0,1,47
+2019,São Paulo,353540 PANORAMA,HPV Quadrivalente - Feminino,13,10,9,25,16,17,16,16,8,15,7,6,158
+2019,São Paulo,353540 PANORAMA,HPV Quadrivalente - Masculino,16,5,8,12,17,30,20,20,10,6,7,3,154
+2019,São Paulo,353540 PANORAMA,Rotavírus pentavalente,1,0,0,1,0,0,0,0,0,0,0,0,2
+2019,São Paulo,353540 PANORAMA,Meningocócica ACWY135,0,1,1,0,0,0,0,0,0,0,0,0,2
+2019,São Paulo,353540 PANORAMA,dTpa,21,13,16,12,5,76,38,52,35,19,24,4,315

@@ -1,0 +1,29 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351770 GUARA,Total,638,546,586,734,793,696,932,623,621,665,574,256,7664
+2021,São Paulo,351770 GUARA,BCG (BCG),10,7,7,18,18,11,17,17,16,8,10,6,145
+2021,São Paulo,351770 GUARA,Febre Amarela (FA),62,42,47,57,53,51,55,33,47,70,51,21,589
+2021,São Paulo,351770 GUARA,Haemophilus influenzae tipo b (Hib),4,1,0,1,0,0,0,0,0,0,0,0,6
+2021,São Paulo,351770 GUARA,Hepatite A (HA),13,17,18,13,23,17,20,18,18,14,18,4,193
+2021,São Paulo,351770 GUARA,Hepatite B (HB),18,9,20,36,61,57,36,29,21,20,32,20,359
+2021,São Paulo,351770 GUARA,Hepatite B não soroconversão,1,0,1,1,0,0,1,0,0,0,0,0,4
+2021,São Paulo,351770 GUARA,Influenza (INF),0,0,0,13,37,20,107,1,2,0,0,0,180
+2021,São Paulo,351770 GUARA,Raiva - Cultivo Celular/Vero (RV),3,3,4,6,3,3,3,2,0,0,1,3,31
+2021,São Paulo,351770 GUARA,Varicela,26,32,33,42,47,30,37,36,35,37,29,9,393
+2021,São Paulo,351770 GUARA,Dupla Adulto (dT),55,42,30,53,59,90,123,60,40,52,39,13,656
+2021,São Paulo,351770 GUARA,Hexavalente (HX),0,0,0,0,0,0,2,0,0,2,0,2,6
+2021,São Paulo,351770 GUARA,Poliomielite inativada (VIP),53,47,45,50,57,51,53,57,60,48,53,24,598
+2021,São Paulo,351770 GUARA,Meningocócica Conjugada - C (MncC),51,40,58,51,55,45,59,45,50,40,47,23,564
+2021,São Paulo,351770 GUARA,Oral Poliomielite (VOP),26,32,34,42,46,44,35,29,34,36,28,8,394
+2021,São Paulo,351770 GUARA,Oral de Rotavírus Humano (VORH),35,27,30,37,40,37,37,35,38,34,34,17,401
+2021,São Paulo,351770 GUARA,Pentavalente (DTP+HB+Hib) (PENTA),52,48,45,51,57,51,53,57,58,46,53,24,595
+2021,São Paulo,351770 GUARA,Pneumocócica 10valente,56,45,49,62,56,54,53,47,56,46,41,17,582
+2021,São Paulo,351770 GUARA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,5,5,0,2,1,1,14
+2021,São Paulo,351770 GUARA,Tríplice Acelular (DTPa),3,0,0,1,0,0,0,4,0,0,0,0,8
+2021,São Paulo,351770 GUARA,Tríplice Bacteriana (DTP),26,31,35,47,44,48,40,25,36,39,32,8,411
+2021,São Paulo,351770 GUARA,Tríplice Viral (SCR),64,60,70,65,66,54,74,50,64,59,61,19,706
+2021,São Paulo,351770 GUARA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,1,3,2,6,1,5,3,2,2,4,0,30
+2021,São Paulo,351770 GUARA,HPV Quadrivalente - Feminino,12,11,17,22,12,7,34,14,14,33,8,10,194
+2021,São Paulo,351770 GUARA,HPV Quadrivalente - Masculino,16,10,5,12,15,5,43,14,6,25,7,4,162
+2021,São Paulo,351770 GUARA,dT/dTpa Gestante,17,15,12,19,11,8,3,13,6,14,9,9,136
+2021,São Paulo,351770 GUARA,Meningocócica ACWY135,15,11,10,12,12,3,33,14,12,25,8,5,160
+2021,São Paulo,351770 GUARA,dTpa,19,15,13,21,15,9,4,15,6,13,8,9,147

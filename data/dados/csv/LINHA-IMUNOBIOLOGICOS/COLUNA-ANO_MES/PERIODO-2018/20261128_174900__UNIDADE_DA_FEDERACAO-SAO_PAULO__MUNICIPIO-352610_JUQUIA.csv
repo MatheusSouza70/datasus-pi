@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352610 JUQUIA,Total,1494,839,12101,888,672,619,830,966,663,715,674,428,20889
+2018,São Paulo,352610 JUQUIA,BCG (BCG),22,29,21,24,19,14,21,25,29,29,10,17,260
+2018,São Paulo,352610 JUQUIA,Febre Amarela (FA),631,192,11761,85,51,18,35,37,28,27,35,31,12931
+2018,São Paulo,352610 JUQUIA,Hepatite A (HA),21,20,6,35,15,19,23,35,13,29,22,10,248
+2018,São Paulo,352610 JUQUIA,Hepatite B (HB),98,31,32,36,42,26,33,43,51,26,27,12,457
+2018,São Paulo,352610 JUQUIA,Hepatite B não soroconversão,10,7,0,0,2,0,0,0,0,0,0,0,19
+2018,São Paulo,352610 JUQUIA,Influenza (INF),0,0,0,0,0,0,0,4,0,0,0,0,4
+2018,São Paulo,352610 JUQUIA,Varicela,22,17,7,50,23,28,49,47,24,27,49,21,364
+2018,São Paulo,352610 JUQUIA,Dupla Adulto (dT),85,79,42,81,91,48,71,75,64,55,49,14,754
+2018,São Paulo,352610 JUQUIA,Poliomielite inativada (VIP),6,10,26,56,45,66,63,70,58,81,68,64,613
+2018,São Paulo,352610 JUQUIA,Meningocócica Conjugada - C (MncC),60,72,33,80,78,58,95,91,78,58,68,30,801
+2018,São Paulo,352610 JUQUIA,Oral Poliomielite (VOP),65,44,8,47,19,33,50,72,28,39,34,17,456
+2018,São Paulo,352610 JUQUIA,Oral de Rotavírus Humano (VORH),53,33,28,44,32,49,52,40,33,56,48,38,506
+2018,São Paulo,352610 JUQUIA,Pentavalente (DTP+HB+Hib) (PENTA),81,58,44,42,59,66,69,71,57,113,90,64,814
+2018,São Paulo,352610 JUQUIA,Pneumocócica 10valente,78,49,37,82,65,68,88,74,57,64,69,49,780
+2018,São Paulo,352610 JUQUIA,Pneumocócica Polissacarídica 23 Valente (Pn23),2,0,0,2,6,1,4,1,7,0,0,0,23
+2018,São Paulo,352610 JUQUIA,Tríplice Bacteriana (DTP),33,38,5,55,13,35,41,59,31,22,16,20,368
+2018,São Paulo,352610 JUQUIA,Tríplice Viral (SCR),60,50,17,87,52,46,95,170,57,49,53,28,764
+2018,São Paulo,352610 JUQUIA,Esq.Seq. VIP/VOP,121,76,16,9,3,0,0,0,0,0,0,0,225
+2018,São Paulo,352610 JUQUIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",10,1,0,1,0,1,0,0,0,0,0,0,13
+2018,São Paulo,352610 JUQUIA,HPV Quadrivalente - Feminino,16,7,7,20,18,9,13,14,13,12,10,4,143
+2018,São Paulo,352610 JUQUIA,HPV Quadrivalente - Masculino,5,13,4,36,18,14,19,21,18,12,9,2,171
+2018,São Paulo,352610 JUQUIA,Rotavírus pentavalente,0,0,0,1,0,0,0,0,0,0,0,0,1
+2018,São Paulo,352610 JUQUIA,dTpa,15,13,7,15,21,20,9,17,17,16,17,7,174

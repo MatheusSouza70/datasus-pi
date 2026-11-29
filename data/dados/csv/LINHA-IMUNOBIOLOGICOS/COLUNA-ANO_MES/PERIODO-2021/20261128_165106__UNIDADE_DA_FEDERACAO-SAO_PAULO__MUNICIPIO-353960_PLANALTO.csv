@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,353960 PLANALTO,Total,227,134,173,224,164,176,167,204,152,188,161,147,2117
+2021,São Paulo,353960 PLANALTO,BCG (BCG),1,0,0,2,1,0,2,0,1,0,1,1,9
+2021,São Paulo,353960 PLANALTO,Febre Amarela (FA),18,9,8,17,12,12,12,16,9,10,12,7,142
+2021,São Paulo,353960 PLANALTO,Hepatite A (HA),7,2,3,4,2,8,5,5,3,6,3,5,53
+2021,São Paulo,353960 PLANALTO,Hepatite B (HB),1,6,1,4,3,0,1,0,3,0,3,0,22
+2021,São Paulo,353960 PLANALTO,Raiva - Cultivo Celular/Vero (RV),0,0,4,0,0,3,0,0,0,0,0,0,7
+2021,São Paulo,353960 PLANALTO,Varicela,13,2,7,13,10,15,10,13,7,10,9,7,116
+2021,São Paulo,353960 PLANALTO,Dupla Adulto (dT),15,14,9,20,16,13,7,18,12,17,12,16,169
+2021,São Paulo,353960 PLANALTO,Poliomielite inativada (VIP),19,11,19,18,14,15,14,20,16,21,13,15,195
+2021,São Paulo,353960 PLANALTO,Meningocócica Conjugada - C (MncC),12,17,18,16,17,13,18,16,17,15,19,12,190
+2021,São Paulo,353960 PLANALTO,Oral Poliomielite (VOP),13,2,7,14,10,15,9,14,7,10,9,7,117
+2021,São Paulo,353960 PLANALTO,Oral de Rotavírus Humano (VORH),13,10,10,13,11,9,9,11,10,14,8,8,126
+2021,São Paulo,353960 PLANALTO,Pentavalente (DTP+HB+Hib) (PENTA),19,11,19,18,14,15,13,20,17,21,13,15,195
+2021,São Paulo,353960 PLANALTO,Pneumocócica 10valente,17,16,16,19,14,13,19,15,17,20,9,9,184
+2021,São Paulo,353960 PLANALTO,Pneumocócica Polissacarídica 23 Valente (Pn23),5,0,0,1,0,0,0,1,0,0,0,2,9
+2021,São Paulo,353960 PLANALTO,Tríplice Bacteriana (DTP),14,2,7,13,10,15,9,13,7,10,9,7,116
+2021,São Paulo,353960 PLANALTO,Tríplice Viral (SCR),19,12,18,16,9,19,16,18,17,19,11,16,190
+2021,São Paulo,353960 PLANALTO,HPV Quadrivalente - Feminino,6,2,3,5,6,5,7,5,3,5,4,9,60
+2021,São Paulo,353960 PLANALTO,HPV Quadrivalente - Masculino,8,6,5,5,2,2,8,7,1,5,7,3,59
+2021,São Paulo,353960 PLANALTO,dT/dTpa Gestante,11,4,8,11,6,0,1,4,3,1,5,0,54
+2021,São Paulo,353960 PLANALTO,Meningocócica ACWY135,7,6,4,4,1,4,6,4,1,4,9,6,56
+2021,São Paulo,353960 PLANALTO,dTpa,9,2,7,11,6,0,1,4,1,0,5,2,48

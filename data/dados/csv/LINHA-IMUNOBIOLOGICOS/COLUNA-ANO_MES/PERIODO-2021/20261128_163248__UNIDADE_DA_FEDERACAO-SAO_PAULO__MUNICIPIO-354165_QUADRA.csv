@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,354165 QUADRA,Total,56,83,43,56,38,99,113,126,140,137,102,120,1113
+2021,São Paulo,354165 QUADRA,Febre Amarela (FA),0,7,4,0,7,8,10,5,9,8,5,8,71
+2021,São Paulo,354165 QUADRA,Hepatite A (HA),3,3,2,2,0,2,7,4,5,7,2,4,41
+2021,São Paulo,354165 QUADRA,Hepatite B (HB),0,1,0,1,0,3,1,1,5,0,2,4,18
+2021,São Paulo,354165 QUADRA,Hepatite B não soroconversão,0,0,0,0,1,1,0,0,0,0,0,0,2
+2021,São Paulo,354165 QUADRA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,1,0,4,5
+2021,São Paulo,354165 QUADRA,Varicela,8,5,5,0,0,4,9,13,9,9,1,5,68
+2021,São Paulo,354165 QUADRA,Dupla Adulto (dT),4,9,0,5,13,15,16,12,13,7,9,7,110
+2021,São Paulo,354165 QUADRA,Poliomielite inativada (VIP),4,8,6,4,5,10,8,12,16,18,12,14,117
+2021,São Paulo,354165 QUADRA,Meningocócica Conjugada - C (MncC),9,0,0,0,0,7,10,10,14,13,10,10,83
+2021,São Paulo,354165 QUADRA,Oral Poliomielite (VOP),5,6,3,6,3,10,6,11,4,0,10,3,67
+2021,São Paulo,354165 QUADRA,Oral de Rotavírus Humano (VORH),2,8,4,3,4,6,8,10,12,8,9,10,84
+2021,São Paulo,354165 QUADRA,Pentavalente (DTP+HB+Hib) (PENTA),0,0,0,0,0,0,0,0,15,18,11,14,58
+2021,São Paulo,354165 QUADRA,Pneumocócica 10valente,1,10,6,6,0,7,8,12,17,14,5,11,97
+2021,São Paulo,354165 QUADRA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,2,1,0,0,0,0,0,3
+2021,São Paulo,354165 QUADRA,Tríplice Bacteriana (DTP),4,7,4,5,0,3,10,13,4,8,7,5,70
+2021,São Paulo,354165 QUADRA,Tríplice Viral (SCR),6,4,5,9,3,3,7,6,3,9,8,10,73
+2021,São Paulo,354165 QUADRA,HPV Quadrivalente - Feminino,0,1,2,0,0,3,2,2,4,5,2,4,25
+2021,São Paulo,354165 QUADRA,HPV Quadrivalente - Masculino,2,2,1,1,0,4,6,3,4,6,1,2,32
+2021,São Paulo,354165 QUADRA,dT/dTpa Gestante,3,5,0,6,1,4,0,4,0,0,3,1,27
+2021,São Paulo,354165 QUADRA,Meningocócica ACWY135,2,1,0,1,1,3,4,4,6,6,1,2,31
+2021,São Paulo,354165 QUADRA,dTpa,3,6,1,7,0,4,0,4,0,0,4,2,31

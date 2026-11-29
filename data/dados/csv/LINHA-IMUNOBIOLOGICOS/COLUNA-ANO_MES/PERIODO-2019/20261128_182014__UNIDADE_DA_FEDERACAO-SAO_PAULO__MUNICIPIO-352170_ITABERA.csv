@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352170 ITABERA,Total,795,1894,1004,976,908,659,894,807,1251,1234,718,419,11559
+2019,São Paulo,352170 ITABERA,BCG (BCG),12,18,15,14,11,13,6,11,9,3,0,0,112
+2019,São Paulo,352170 ITABERA,Febre Amarela (FA),57,781,298,86,65,41,60,22,47,101,53,30,1641
+2019,São Paulo,352170 ITABERA,Haemophilus influenzae tipo b (Hib),0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,São Paulo,352170 ITABERA,Hepatite A (HA),21,16,17,21,23,9,21,11,17,23,15,4,198
+2019,São Paulo,352170 ITABERA,Hepatite B (HB),37,87,48,65,52,47,31,32,47,52,15,11,524
+2019,São Paulo,352170 ITABERA,Hepatite B não soroconversão,0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,São Paulo,352170 ITABERA,Raiva - Cultivo Celular/Vero (RV),0,0,10,2,0,0,0,0,0,8,0,0,20
+2019,São Paulo,352170 ITABERA,Varicela,26,31,20,27,22,13,45,22,44,46,29,9,334
+2019,São Paulo,352170 ITABERA,Dupla Adulto (dT),105,371,159,159,149,98,96,111,184,152,76,44,1704
+2019,São Paulo,352170 ITABERA,Poliomielite inativada (VIP),60,55,50,63,68,67,85,60,67,63,59,39,736
+2019,São Paulo,352170 ITABERA,Meningocócica Conjugada - C (MncC),91,72,58,74,75,64,83,79,87,79,51,48,861
+2019,São Paulo,352170 ITABERA,Oral Poliomielite (VOP),42,40,38,45,52,21,45,21,47,45,28,11,435
+2019,São Paulo,352170 ITABERA,Oral de Rotavírus Humano (VORH),37,37,30,51,49,49,65,36,45,46,35,23,503
+2019,São Paulo,352170 ITABERA,Pentavalente (DTP+HB+Hib) (PENTA),60,55,54,95,88,69,85,30,6,68,113,49,772
+2019,São Paulo,352170 ITABERA,Pneumocócica 10valente,62,57,36,68,63,63,80,56,61,68,42,38,694
+2019,São Paulo,352170 ITABERA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,5,3,3,1,0,0,2,14
+2019,São Paulo,352170 ITABERA,Tríplice Acelular (DTPa),0,2,0,1,0,0,0,0,0,0,0,0,3
+2019,São Paulo,352170 ITABERA,Tríplice Bacteriana (DTP),44,43,34,15,32,20,43,21,46,44,28,11,381
+2019,São Paulo,352170 ITABERA,Tríplice Viral (SCR),68,141,71,108,79,35,101,256,472,390,136,80,1937
+2019,São Paulo,352170 ITABERA,Soro anti-Rábico (RB),0,0,8,0,0,0,0,0,0,0,0,4,12
+2019,São Paulo,352170 ITABERA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",20,13,17,21,22,8,1,0,0,0,0,0,102
+2019,São Paulo,352170 ITABERA,HPV Quadrivalente - Feminino,7,22,14,19,16,6,14,10,22,18,16,3,167
+2019,São Paulo,352170 ITABERA,HPV Quadrivalente - Masculino,16,29,13,15,21,11,16,13,37,14,10,2,197
+2019,São Paulo,352170 ITABERA,dTpa,30,24,14,26,21,20,14,12,12,14,12,11,210

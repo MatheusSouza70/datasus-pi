@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,352150 IRAPUA,Total,297,247,287,269,342,299,279,249,242,356,280,276,3423
+2020,São Paulo,352150 IRAPUA,BCG (BCG),0,0,0,0,0,0,0,0,0,1,0,0,1
+2020,São Paulo,352150 IRAPUA,Febre Amarela (FA),9,11,27,17,20,14,14,11,20,103,45,23,314
+2020,São Paulo,352150 IRAPUA,Hepatite A (HA),12,5,5,7,6,9,8,7,2,8,10,13,92
+2020,São Paulo,352150 IRAPUA,Hepatite B (HB),7,7,7,5,12,4,7,7,6,3,9,2,76
+2020,São Paulo,352150 IRAPUA,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,0,1,1
+2020,São Paulo,352150 IRAPUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,10,0,2,0,4,0,0,17
+2020,São Paulo,352150 IRAPUA,Varicela,19,7,14,16,20,19,14,9,6,21,12,15,172
+2020,São Paulo,352150 IRAPUA,Dupla Adulto (dT),19,31,25,17,25,33,15,25,18,21,17,15,261
+2020,São Paulo,352150 IRAPUA,Poliomielite inativada (VIP),23,18,29,28,25,27,34,21,32,15,26,24,302
+2020,São Paulo,352150 IRAPUA,Meningocócica Conjugada - C (MncC),30,36,28,20,36,27,22,38,17,31,17,28,330
+2020,São Paulo,352150 IRAPUA,Oral Poliomielite (VOP),19,5,12,16,20,19,13,3,7,21,12,15,162
+2020,São Paulo,352150 IRAPUA,Oral de Rotavírus Humano (VORH),22,15,15,21,18,23,25,13,21,9,14,19,215
+2020,São Paulo,352150 IRAPUA,Pentavalente (DTP+HB+Hib) (PENTA),35,28,33,29,26,26,36,22,32,15,26,24,332
+2020,São Paulo,352150 IRAPUA,Pneumocócica 10valente,30,20,25,25,30,26,31,19,31,17,21,29,304
+2020,São Paulo,352150 IRAPUA,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,16,14,1,1,0,0,0,1,0,34
+2020,São Paulo,352150 IRAPUA,Tríplice Bacteriana (DTP),23,7,12,16,20,19,13,6,6,20,11,15,168
+2020,São Paulo,352150 IRAPUA,Tríplice Viral (SCR),26,32,31,20,28,25,21,35,27,23,29,31,328
+2020,São Paulo,352150 IRAPUA,HPV Quadrivalente - Feminino,4,16,4,4,5,6,6,11,3,13,9,6,87
+2020,São Paulo,352150 IRAPUA,HPV Quadrivalente - Masculino,6,5,2,3,13,2,7,5,2,13,8,3,69
+2020,São Paulo,352150 IRAPUA,dT/dTpa Gestante,1,2,6,0,0,0,0,0,0,0,0,0,9
+2020,São Paulo,352150 IRAPUA,Meningocócica ACWY135,0,0,2,1,11,3,9,6,2,13,9,6,62
+2020,São Paulo,352150 IRAPUA,dTpa,11,2,10,8,12,6,3,9,10,5,4,7,87

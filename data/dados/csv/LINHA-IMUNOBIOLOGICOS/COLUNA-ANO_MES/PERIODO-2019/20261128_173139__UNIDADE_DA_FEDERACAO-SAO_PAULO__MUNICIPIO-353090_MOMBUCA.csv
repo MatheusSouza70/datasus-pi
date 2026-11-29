@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353090 MOMBUCA,Total,209,227,212,226,268,315,235,226,250,300,214,254,2936
+2019,São Paulo,353090 MOMBUCA,BCG (BCG),1,1,0,0,1,0,0,0,1,2,0,0,6
+2019,São Paulo,353090 MOMBUCA,Febre Amarela (FA),21,59,50,49,32,92,20,13,19,57,36,49,497
+2019,São Paulo,353090 MOMBUCA,Hepatite A (HA),6,5,3,4,7,4,6,8,0,12,6,7,68
+2019,São Paulo,353090 MOMBUCA,Hepatite B (HB),8,11,7,8,20,21,11,14,8,5,10,10,133
+2019,São Paulo,353090 MOMBUCA,Hepatite B não soroconversão,0,0,0,1,0,0,1,0,0,0,0,0,2
+2019,São Paulo,353090 MOMBUCA,Varicela,9,3,9,4,4,10,10,13,13,22,7,14,118
+2019,São Paulo,353090 MOMBUCA,Dupla Adulto (dT),27,20,28,34,47,45,31,27,33,27,32,18,369
+2019,São Paulo,353090 MOMBUCA,Poliomielite inativada (VIP),20,15,14,16,11,14,14,12,14,11,14,13,168
+2019,São Paulo,353090 MOMBUCA,Meningocócica Conjugada - C (MncC),22,15,16,16,27,16,27,24,22,25,17,26,253
+2019,São Paulo,353090 MOMBUCA,Oral Poliomielite (VOP),10,8,11,9,12,15,10,13,14,21,7,13,143
+2019,São Paulo,353090 MOMBUCA,Oral de Rotavírus Humano (VORH),8,10,9,11,8,8,9,6,11,6,11,10,107
+2019,São Paulo,353090 MOMBUCA,Pentavalente (DTP+HB+Hib) (PENTA),20,15,19,17,19,14,14,12,14,12,19,23,198
+2019,São Paulo,353090 MOMBUCA,Pneumocócica 10valente,14,14,13,15,15,11,20,14,18,13,14,12,173
+2019,São Paulo,353090 MOMBUCA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,6,1,1,1,0,0,0,1,10
+2019,São Paulo,353090 MOMBUCA,Tríplice Acelular (DTPa),0,0,0,0,0,0,1,0,0,0,0,0,1
+2019,São Paulo,353090 MOMBUCA,Tríplice Bacteriana (DTP),10,8,6,8,4,15,9,13,14,17,1,0,105
+2019,São Paulo,353090 MOMBUCA,Tríplice Viral (SCR),15,14,10,16,28,23,33,38,48,50,28,28,331
+2019,São Paulo,353090 MOMBUCA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,5,3,4,6,4,0,0,0,0,0,0,25
+2019,São Paulo,353090 MOMBUCA,HPV Quadrivalente - Feminino,7,10,6,5,7,6,7,6,6,7,6,7,80
+2019,São Paulo,353090 MOMBUCA,HPV Quadrivalente - Masculino,3,9,5,4,8,5,5,7,4,7,4,14,75
+2019,São Paulo,353090 MOMBUCA,dTpa,5,5,3,5,6,11,6,5,11,6,2,9,74

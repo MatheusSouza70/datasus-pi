@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352290 ITAPUI,Total,527,537,346,1032,736,466,537,483,526,639,537,462,6828
+2021,São Paulo,352290 ITAPUI,BCG (BCG),12,14,13,27,23,19,12,15,25,9,15,9,193
+2021,São Paulo,352290 ITAPUI,Febre Amarela (FA),83,47,20,86,39,15,27,28,25,50,34,35,489
+2021,São Paulo,352290 ITAPUI,Hepatite A (HA),12,10,7,39,30,7,13,11,19,21,10,12,191
+2021,São Paulo,352290 ITAPUI,Hepatite B (HB),2,2,5,7,5,4,2,0,2,1,2,4,36
+2021,São Paulo,352290 ITAPUI,Influenza (INF),1,0,0,0,106,143,8,2,0,0,0,0,260
+2021,São Paulo,352290 ITAPUI,Raiva - Cultivo Celular/Vero (RV),0,0,0,7,5,1,0,0,0,0,0,1,14
+2021,São Paulo,352290 ITAPUI,Varicela,22,22,15,65,8,21,22,24,33,43,24,20,319
+2021,São Paulo,352290 ITAPUI,Dupla Adulto (dT),23,33,16,69,52,20,30,29,22,31,26,17,368
+2021,São Paulo,352290 ITAPUI,Poliomielite inativada (VIP),51,46,36,81,56,30,52,51,51,51,65,60,630
+2021,São Paulo,352290 ITAPUI,Meningocócica Conjugada - C (MncC),49,59,34,76,42,34,52,47,50,59,60,42,604
+2021,São Paulo,352290 ITAPUI,Oral Poliomielite (VOP),21,22,15,67,45,13,21,21,26,39,24,19,333
+2021,São Paulo,352290 ITAPUI,Oral de Rotavírus Humano (VORH),28,25,21,50,40,27,41,41,32,42,43,34,424
+2021,São Paulo,352290 ITAPUI,Pentavalente (DTP+HB+Hib) (PENTA),51,46,36,83,56,30,52,50,54,56,64,59,637
+2021,São Paulo,352290 ITAPUI,Pneumocócica 10valente,48,52,35,80,55,37,63,52,46,56,56,36,616
+2021,São Paulo,352290 ITAPUI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,1,0,1,0,3
+2021,São Paulo,352290 ITAPUI,Tríplice Bacteriana (DTP),22,22,15,67,45,13,20,22,33,41,24,20,344
+2021,São Paulo,352290 ITAPUI,Tríplice Viral (SCR),53,59,38,101,67,15,45,31,53,55,41,50,608
+2021,São Paulo,352290 ITAPUI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,3,0,0,0,0,0,0,3
+2021,São Paulo,352290 ITAPUI,HPV Quadrivalente - Feminino,7,14,6,23,14,6,12,8,9,30,10,12,151
+2021,São Paulo,352290 ITAPUI,HPV Quadrivalente - Masculino,2,11,3,18,16,5,8,15,8,8,5,3,102
+2021,São Paulo,352290 ITAPUI,dT/dTpa Gestante,20,20,13,37,11,8,18,13,14,15,11,13,193
+2021,São Paulo,352290 ITAPUI,Meningocócica ACWY135,2,16,4,15,11,7,23,11,10,16,11,5,131
+2021,São Paulo,352290 ITAPUI,dTpa,18,17,14,34,10,8,16,11,13,16,11,11,179

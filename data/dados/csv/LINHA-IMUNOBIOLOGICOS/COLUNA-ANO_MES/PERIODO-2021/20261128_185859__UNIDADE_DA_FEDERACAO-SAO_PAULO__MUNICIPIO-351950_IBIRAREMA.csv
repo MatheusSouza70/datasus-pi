@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351950 IBIRAREMA,Total,188,194,204,188,224,231,207,73,181,182,162,155,2189
+2021,São Paulo,351950 IBIRAREMA,BCG (BCG),2,0,1,0,1,1,2,0,3,1,2,1,14
+2021,São Paulo,351950 IBIRAREMA,Febre Amarela (FA),16,18,14,13,19,11,18,2,5,8,8,9,141
+2021,São Paulo,351950 IBIRAREMA,Hepatite A (HA),3,8,2,4,7,7,4,1,5,4,3,1,49
+2021,São Paulo,351950 IBIRAREMA,Hepatite B (HB),3,1,2,3,3,3,3,0,1,1,1,0,21
+2021,São Paulo,351950 IBIRAREMA,Hepatite B não soroconversão,0,0,0,0,0,2,1,1,0,0,0,2,6
+2021,São Paulo,351950 IBIRAREMA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,0,0,2,2
+2021,São Paulo,351950 IBIRAREMA,Varicela,7,9,7,9,13,17,8,3,11,11,10,8,113
+2021,São Paulo,351950 IBIRAREMA,Dupla Adulto (dT),16,22,16,21,31,21,24,2,7,12,10,11,193
+2021,São Paulo,351950 IBIRAREMA,Hexavalente (HX),0,0,0,0,0,0,0,1,0,0,0,0,1
+2021,São Paulo,351950 IBIRAREMA,Poliomielite inativada (VIP),20,14,25,17,18,18,18,9,19,18,16,20,212
+2021,São Paulo,351950 IBIRAREMA,Meningocócica Conjugada - C (MncC),21,13,23,21,11,19,17,6,23,16,13,17,200
+2021,São Paulo,351950 IBIRAREMA,Oral Poliomielite (VOP),6,15,5,6,12,9,2,1,15,13,9,7,100
+2021,São Paulo,351950 IBIRAREMA,Oral de Rotavírus Humano (VORH),12,9,19,11,13,10,12,5,14,10,11,12,138
+2021,São Paulo,351950 IBIRAREMA,Pentavalente (DTP+HB+Hib) (PENTA),20,15,23,18,16,19,18,9,19,18,17,18,210
+2021,São Paulo,351950 IBIRAREMA,Pneumocócica 10valente,18,15,28,15,17,21,20,8,17,14,17,19,209
+2021,São Paulo,351950 IBIRAREMA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,1,0,0,0,0,0,1
+2021,São Paulo,351950 IBIRAREMA,Tríplice Bacteriana (DTP),9,12,5,11,19,13,12,2,11,11,10,6,121
+2021,São Paulo,351950 IBIRAREMA,Tríplice Viral (SCR),15,22,21,18,16,21,17,8,11,19,15,13,196
+2021,São Paulo,351950 IBIRAREMA,HPV Quadrivalente - Feminino,7,9,6,8,8,13,8,3,8,11,6,2,89
+2021,São Paulo,351950 IBIRAREMA,HPV Quadrivalente - Masculino,2,2,1,6,5,7,9,4,3,4,3,2,48
+2021,São Paulo,351950 IBIRAREMA,dT/dTpa Gestante,4,3,2,1,3,2,2,3,2,1,4,2,29
+2021,São Paulo,351950 IBIRAREMA,Meningocócica ACWY135,2,4,2,5,7,15,8,2,5,8,3,1,62
+2021,São Paulo,351950 IBIRAREMA,dTpa,5,3,2,1,5,2,3,3,2,2,4,2,34

@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355580 URANIA,Total,368,422,330,272,397,298,447,349,331,423,315,149,4101
+2020,São Paulo,355580 URANIA,BCG (BCG),7,8,9,4,13,6,5,2,10,1,7,10,82
+2020,São Paulo,355580 URANIA,Febre Amarela (FA),44,153,55,23,53,26,21,13,19,79,39,21,546
+2020,São Paulo,355580 URANIA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,1,0,1,0,0,2
+2020,São Paulo,355580 URANIA,Hepatite A (HA),5,4,8,6,2,5,11,11,12,13,17,2,96
+2020,São Paulo,355580 URANIA,Hepatite B (HB),8,4,2,4,0,1,2,5,2,10,4,2,44
+2020,São Paulo,355580 URANIA,Hepatite B não soroconversão,4,1,2,2,0,0,0,0,3,1,0,0,13
+2020,São Paulo,355580 URANIA,Influenza (INF),0,0,0,0,44,6,28,10,2,4,1,0,95
+2020,São Paulo,355580 URANIA,Raiva - Cultivo Celular/Vero (RV),2,0,5,9,0,0,3,0,0,0,0,0,19
+2020,São Paulo,355580 URANIA,Varicela,10,16,17,10,19,7,17,19,16,23,22,4,180
+2020,São Paulo,355580 URANIA,Dupla Adulto (dT),34,31,50,35,37,28,61,31,22,41,17,11,398
+2020,São Paulo,355580 URANIA,Poliomielite inativada (VIP),25,17,19,18,27,23,35,23,34,21,24,12,278
+2020,São Paulo,355580 URANIA,Meningocócica Conjugada - C (MncC),32,31,17,19,24,35,35,42,19,17,16,16,303
+2020,São Paulo,355580 URANIA,Oral Poliomielite (VOP),10,17,11,11,0,19,25,17,13,23,20,4,170
+2020,São Paulo,355580 URANIA,Oral de Rotavírus Humano (VORH),13,9,14,15,18,16,25,14,17,13,8,8,170
+2020,São Paulo,355580 URANIA,Pentavalente (DTP+HB+Hib) (PENTA),41,20,19,18,28,22,34,26,32,21,24,12,297
+2020,São Paulo,355580 URANIA,Pneumocócica 10valente,20,14,21,23,28,30,36,33,23,14,17,11,270
+2020,São Paulo,355580 URANIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,3,19,13,3,9,0,1,0,0,0,48
+2020,São Paulo,355580 URANIA,Tríplice Acelular (DTPa),0,0,0,0,0,1,0,1,0,0,0,0,2
+2020,São Paulo,355580 URANIA,Tríplice Bacteriana (DTP),35,21,20,9,16,9,19,15,14,20,21,4,203
+2020,São Paulo,355580 URANIA,Tríplice Viral (SCR),33,31,30,15,30,31,44,51,27,28,19,8,347
+2020,São Paulo,355580 URANIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,0,0,0,0,0,0,4,13,13,17,2,51
+2020,São Paulo,355580 URANIA,HPV Quadrivalente - Feminino,18,16,15,7,8,7,8,1,14,25,17,2,138
+2020,São Paulo,355580 URANIA,HPV Quadrivalente - Masculino,11,15,5,6,5,3,6,5,9,18,9,4,96
+2020,São Paulo,355580 URANIA,dT/dTpa Gestante,7,7,4,2,10,6,7,7,6,3,0,4,63
+2020,São Paulo,355580 URANIA,Meningocócica ACWY135,0,0,0,15,10,5,7,11,16,30,16,8,118
+2020,São Paulo,355580 URANIA,dTpa,7,7,4,2,12,9,9,7,7,4,0,4,72

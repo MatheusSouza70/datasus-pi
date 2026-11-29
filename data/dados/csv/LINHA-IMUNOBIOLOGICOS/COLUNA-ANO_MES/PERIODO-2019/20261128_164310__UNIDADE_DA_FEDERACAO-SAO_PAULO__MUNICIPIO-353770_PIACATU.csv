@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353770 PIACATU,Total,180,134,196,259,189,187,198,411,234,253,212,120,2573
+2019,São Paulo,353770 PIACATU,BCG (BCG),7,4,12,3,3,5,2,5,4,4,4,0,53
+2019,São Paulo,353770 PIACATU,Febre Amarela (FA),12,4,11,6,9,7,14,14,3,15,15,8,118
+2019,São Paulo,353770 PIACATU,Hepatite A (HA),2,2,2,8,3,4,3,11,4,9,4,2,54
+2019,São Paulo,353770 PIACATU,Hepatite B (HB),10,11,14,10,9,7,5,17,7,11,15,2,118
+2019,São Paulo,353770 PIACATU,Varicela,5,3,4,7,0,0,7,3,15,17,10,3,74
+2019,São Paulo,353770 PIACATU,Dupla Adulto (dT),8,18,18,42,37,47,15,52,32,20,20,9,318
+2019,São Paulo,353770 PIACATU,Hexavalente (HX),0,0,0,0,0,0,0,0,1,3,0,0,4
+2019,São Paulo,353770 PIACATU,Poliomielite inativada (VIP),15,15,12,21,17,12,16,15,10,12,9,12,166
+2019,São Paulo,353770 PIACATU,Meningocócica Conjugada - C (MncC),22,12,36,21,22,25,15,45,21,19,16,5,259
+2019,São Paulo,353770 PIACATU,Oral Poliomielite (VOP),9,5,6,15,5,4,7,14,9,12,9,1,96
+2019,São Paulo,353770 PIACATU,Oral de Rotavírus Humano (VORH),8,10,9,14,11,9,11,9,5,10,4,8,108
+2019,São Paulo,353770 PIACATU,Pentavalente (DTP+HB+Hib) (PENTA),16,15,12,23,21,12,12,9,0,10,27,13,170
+2019,São Paulo,353770 PIACATU,Pneumocócica 10valente,10,12,13,24,19,15,15,16,10,21,8,9,172
+2019,São Paulo,353770 PIACATU,Pneumocócica 13 valente,0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,São Paulo,353770 PIACATU,Tríplice Bacteriana (DTP),8,5,6,13,1,4,7,13,9,12,9,3,90
+2019,São Paulo,353770 PIACATU,Tríplice Viral (SCR),14,6,13,27,19,21,62,167,92,70,55,18,564
+2019,São Paulo,353770 PIACATU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4,2,2,8,3,4,0,0,0,0,0,0,23
+2019,São Paulo,353770 PIACATU,HPV Quadrivalente - Feminino,4,0,5,5,4,4,0,6,6,6,2,25,67
+2019,São Paulo,353770 PIACATU,HPV Quadrivalente - Masculino,21,5,17,3,3,3,2,14,3,2,2,1,76
+2019,São Paulo,353770 PIACATU,Rotavírus pentavalente,0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,São Paulo,353770 PIACATU,Meningocócica ACWY135,1,0,2,1,0,0,0,0,0,0,0,0,4
+2019,São Paulo,353770 PIACATU,dTpa,4,5,2,6,3,4,5,1,3,0,3,1,37

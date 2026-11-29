@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352330 ITARIRI,Total,440,181,601,694,540,612,330,412,292,480,389,377,5348
+2018,São Paulo,352330 ITARIRI,BCG (BCG),3,1,2,8,1,0,1,2,1,5,2,4,30
+2018,São Paulo,352330 ITARIRI,Febre Amarela (FA),49,51,390,140,59,32,23,12,16,12,31,52,867
+2018,São Paulo,352330 ITARIRI,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,1,0,0,0,0,0,0,1
+2018,São Paulo,352330 ITARIRI,Hepatite A (HA),13,0,1,9,12,12,3,5,1,16,11,13,96
+2018,São Paulo,352330 ITARIRI,Hepatite B (HB),29,8,16,38,51,68,48,40,30,24,24,9,385
+2018,São Paulo,352330 ITARIRI,Hepatite B não soroconversão,0,0,2,0,0,0,0,0,0,0,0,0,2
+2018,São Paulo,352330 ITARIRI,Influenza (INF),1,0,3,0,0,0,0,0,0,0,0,0,4
+2018,São Paulo,352330 ITARIRI,Varicela,11,1,0,5,13,16,3,13,7,23,11,21,124
+2018,São Paulo,352330 ITARIRI,Dupla Adulto (dT),38,12,35,63,72,132,70,74,47,44,25,23,635
+2018,São Paulo,352330 ITARIRI,Poliomielite inativada (VIP),35,23,18,32,24,33,33,32,30,46,55,37,398
+2018,São Paulo,352330 ITARIRI,Meningocócica Conjugada - C (MncC),49,15,21,107,60,55,27,36,33,60,42,41,546
+2018,São Paulo,352330 ITARIRI,Oral Poliomielite (VOP),20,2,3,17,23,19,2,18,11,22,12,21,170
+2018,São Paulo,352330 ITARIRI,Oral de Rotavírus Humano (VORH),26,17,20,36,32,38,26,23,17,31,30,20,316
+2018,São Paulo,352330 ITARIRI,Pentavalente (DTP+HB+Hib) (PENTA),43,25,29,49,43,51,34,32,33,50,61,41,491
+2018,São Paulo,352330 ITARIRI,Pneumocócica 10valente,40,19,24,38,39,49,28,25,21,45,35,26,389
+2018,São Paulo,352330 ITARIRI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,2,0,0,16,0,0,19
+2018,São Paulo,352330 ITARIRI,Tríplice Acelular (DTPa),0,0,2,0,0,1,0,0,0,0,0,0,3
+2018,São Paulo,352330 ITARIRI,Tríplice Bacteriana (DTP),18,2,1,23,20,19,2,14,11,17,6,20,153
+2018,São Paulo,352330 ITARIRI,Tríplice Viral (SCR),26,4,6,30,24,23,4,76,19,46,24,26,308
+2018,São Paulo,352330 ITARIRI,Esq.Seq. VIP/VOP,11,0,18,20,20,23,0,0,0,0,0,0,92
+2018,São Paulo,352330 ITARIRI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,0,0,0,2,3,0,0,0,0,0,0,8
+2018,São Paulo,352330 ITARIRI,HPV Quadrivalente - Feminino,8,0,1,49,22,19,6,2,4,10,2,10,133
+2018,São Paulo,352330 ITARIRI,HPV Quadrivalente - Masculino,5,0,2,18,11,11,9,4,6,9,5,7,87
+2018,São Paulo,352330 ITARIRI,dTpa,12,1,7,12,12,6,9,4,5,4,13,6,91

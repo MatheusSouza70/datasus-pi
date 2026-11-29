@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352330 ITARIRI,Total,438,380,460,445,580,618,436,466,316,135,109,76,4459
+2021,São Paulo,352330 ITARIRI,BCG (BCG),0,0,5,3,1,1,6,7,0,2,3,3,31
+2021,São Paulo,352330 ITARIRI,Febre Amarela (FA),45,19,26,33,54,24,33,28,12,7,6,2,289
+2021,São Paulo,352330 ITARIRI,Hepatite A (HA),12,6,15,11,17,21,10,13,12,6,2,2,127
+2021,São Paulo,352330 ITARIRI,Hepatite B (HB),14,19,14,9,8,31,15,22,1,4,4,2,143
+2021,São Paulo,352330 ITARIRI,Influenza (INF),3,2,2,50,56,105,0,0,0,0,0,0,218
+2021,São Paulo,352330 ITARIRI,Varicela,23,11,25,24,41,33,21,26,17,8,6,3,238
+2021,São Paulo,352330 ITARIRI,Dupla Adulto (dT),20,34,29,20,22,39,39,30,9,1,0,0,243
+2021,São Paulo,352330 ITARIRI,Poliomielite inativada (VIP),27,42,39,31,42,35,40,46,41,15,14,12,384
+2021,São Paulo,352330 ITARIRI,Meningocócica Conjugada - C (MncC),43,32,43,40,43,52,32,44,31,9,16,3,388
+2021,São Paulo,352330 ITARIRI,Oral Poliomielite (VOP),23,10,23,28,41,31,22,25,15,8,6,3,235
+2021,São Paulo,352330 ITARIRI,Oral de Rotavírus Humano (VORH),20,28,26,20,30,26,24,33,29,12,7,10,265
+2021,São Paulo,352330 ITARIRI,Pentavalente (DTP+HB+Hib) (PENTA),27,42,39,30,41,35,40,46,41,16,13,12,382
+2021,São Paulo,352330 ITARIRI,Pneumocócica 10valente,39,40,45,39,45,45,31,47,36,14,12,12,405
+2021,São Paulo,352330 ITARIRI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,1,0,1,0,0,0,3
+2021,São Paulo,352330 ITARIRI,Tríplice Bacteriana (DTP),23,11,24,29,45,32,23,26,18,9,6,3,249
+2021,São Paulo,352330 ITARIRI,Tríplice Viral (SCR),43,34,53,34,43,54,33,32,24,6,10,6,372
+2021,São Paulo,352330 ITARIRI,Imunoglobulina humana anti-Rábica (IGHR),0,0,1,1,1,0,0,0,0,0,0,0,3
+2021,São Paulo,352330 ITARIRI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,1,3,6,3,2,2,4,1,2,24
+2021,São Paulo,352330 ITARIRI,HPV Quadrivalente - Feminino,21,13,14,19,19,22,19,17,9,3,2,1,159
+2021,São Paulo,352330 ITARIRI,HPV Quadrivalente - Masculino,8,9,4,5,2,9,13,6,1,3,1,0,61
+2021,São Paulo,352330 ITARIRI,dT/dTpa Gestante,10,5,8,5,8,3,6,4,5,1,0,0,55
+2021,São Paulo,352330 ITARIRI,Meningocócica ACWY135,18,10,5,3,6,10,17,5,4,3,0,0,81
+2021,São Paulo,352330 ITARIRI,dTpa,19,13,20,10,12,3,8,7,8,4,0,0,104

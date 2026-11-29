@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351850 GUAREI,Total,1550,591,2019,469,566,497,482,975,653,480,425,412,9119
+2018,São Paulo,351850 GUAREI,BCG (BCG),0,0,1,1,0,0,1,0,1,0,0,1,5
+2018,São Paulo,351850 GUAREI,Febre Amarela (FA),623,113,1550,34,17,11,29,21,17,13,17,29,2474
+2018,São Paulo,351850 GUAREI,Hepatite A (HA),12,12,13,10,22,16,13,30,20,14,10,17,189
+2018,São Paulo,351850 GUAREI,Hepatite B (HB),215,55,58,46,61,41,53,109,70,60,29,19,816
+2018,São Paulo,351850 GUAREI,Hepatite B não soroconversão,1,0,2,0,0,0,0,0,0,0,0,0,3
+2018,São Paulo,351850 GUAREI,Raiva - Cultivo Celular/Vero (RV),0,16,0,0,0,0,0,8,2,0,5,15,46
+2018,São Paulo,351850 GUAREI,Varicela,12,28,60,31,27,51,58,43,14,15,10,12,361
+2018,São Paulo,351850 GUAREI,Dupla Adulto (dT),290,73,56,66,83,52,63,101,79,35,48,46,992
+2018,São Paulo,351850 GUAREI,Dupla Viral (rotina) (SR),0,0,0,0,0,0,3,0,0,0,0,0,3
+2018,São Paulo,351850 GUAREI,Poliomielite inativada (VIP),43,41,36,42,37,41,36,55,63,53,48,42,537
+2018,São Paulo,351850 GUAREI,Meningocócica Conjugada - C (MncC),69,48,20,47,53,55,27,33,53,46,48,27,526
+2018,São Paulo,351850 GUAREI,Oral Poliomielite (VOP),29,23,32,23,44,30,26,60,34,29,20,29,379
+2018,São Paulo,351850 GUAREI,Oral de Rotavírus Humano (VORH),34,21,22,23,28,30,24,39,41,33,34,23,352
+2018,São Paulo,351850 GUAREI,Pentavalente (DTP+HB+Hib) (PENTA),43,41,36,42,37,41,38,55,63,53,48,42,539
+2018,São Paulo,351850 GUAREI,Pneumocócica 10valente,50,38,36,38,38,44,34,67,64,45,46,28,528
+2018,São Paulo,351850 GUAREI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,3,0,0,0,0,0,3
+2018,São Paulo,351850 GUAREI,Tríplice Bacteriana (DTP),29,23,37,23,44,30,26,60,34,29,20,29,384
+2018,São Paulo,351850 GUAREI,Tríplice Viral (SCR),29,27,29,26,27,30,21,179,48,20,14,7,457
+2018,São Paulo,351850 GUAREI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,54,22,14,10,17,117
+2018,São Paulo,351850 GUAREI,HPV Quadrivalente - Feminino,25,7,10,4,13,6,10,15,10,13,2,14,129
+2018,São Paulo,351850 GUAREI,HPV Quadrivalente - Masculino,25,10,9,4,20,8,9,31,10,2,5,5,138
+2018,São Paulo,351850 GUAREI,dTpa,21,15,12,9,15,11,8,15,8,6,11,10,141

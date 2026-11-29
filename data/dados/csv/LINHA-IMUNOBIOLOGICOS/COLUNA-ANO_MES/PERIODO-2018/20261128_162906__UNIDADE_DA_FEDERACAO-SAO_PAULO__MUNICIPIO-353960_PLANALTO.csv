@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,353960 PLANALTO,Total,336,255,345,287,305,222,268,359,204,306,214,128,3229
+2018,São Paulo,353960 PLANALTO,BCG (BCG),2,1,1,0,0,0,0,2,0,0,2,0,8
+2018,São Paulo,353960 PLANALTO,Febre Amarela (FA),37,23,17,19,22,10,12,14,15,19,7,2,197
+2018,São Paulo,353960 PLANALTO,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,0,0,0,0,0,1
+2018,São Paulo,353960 PLANALTO,Hepatite A (HA),6,4,7,6,4,8,7,12,7,6,10,3,80
+2018,São Paulo,353960 PLANALTO,Hepatite B (HB),22,14,19,19,10,12,10,10,1,6,8,2,133
+2018,São Paulo,353960 PLANALTO,Influenza (INF),0,0,0,0,0,1,0,0,0,0,0,0,1
+2018,São Paulo,353960 PLANALTO,Raiva - Cultivo Celular/Vero (RV),1,0,2,0,0,0,0,0,0,0,0,0,3
+2018,São Paulo,353960 PLANALTO,Varicela,6,9,23,15,33,16,16,23,1,6,4,1,153
+2018,São Paulo,353960 PLANALTO,Dupla Adulto (dT),71,34,55,47,48,27,31,32,19,30,8,8,410
+2018,São Paulo,353960 PLANALTO,Poliomielite inativada (VIP),23,26,20,19,15,13,17,17,15,18,19,18,220
+2018,São Paulo,353960 PLANALTO,Meningocócica Conjugada - C (MncC),34,24,43,30,40,23,32,33,18,48,33,18,376
+2018,São Paulo,353960 PLANALTO,Oral Poliomielite (VOP),12,10,17,12,15,16,15,29,8,12,15,4,165
+2018,São Paulo,353960 PLANALTO,Oral de Rotavírus Humano (VORH),10,16,16,12,8,9,9,8,15,16,15,12,146
+2018,São Paulo,353960 PLANALTO,Pentavalente (DTP+HB+Hib) (PENTA),23,21,0,29,25,14,18,17,15,18,19,18,217
+2018,São Paulo,353960 PLANALTO,Pneumocócica 10valente,19,22,23,15,19,15,20,19,27,29,20,16,244
+2018,São Paulo,353960 PLANALTO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,7,0,1,0,0,2,0,0,10
+2018,São Paulo,353960 PLANALTO,Tríplice Acelular (DTPa),1,0,0,0,0,0,1,0,0,0,0,0,2
+2018,São Paulo,353960 PLANALTO,Tríplice Bacteriana (DTP),11,10,17,12,15,16,14,29,8,12,15,4,163
+2018,São Paulo,353960 PLANALTO,Tríplice Viral (SCR),22,23,54,25,24,25,45,70,33,41,13,13,388
+2018,São Paulo,353960 PLANALTO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,11,7,6,10,3,37
+2018,São Paulo,353960 PLANALTO,HPV Quadrivalente - Feminino,9,2,5,2,6,5,4,12,5,12,5,4,71
+2018,São Paulo,353960 PLANALTO,HPV Quadrivalente - Masculino,21,12,16,16,7,6,5,17,7,19,10,0,136
+2018,São Paulo,353960 PLANALTO,dTpa,6,4,10,9,7,6,10,4,3,6,1,2,68

@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,350340 AREALVA,Total,235,206,283,256,322,200,296,234,221,262,270,201,2986
+2021,São Paulo,350340 AREALVA,BCG (BCG),2,0,1,0,0,1,1,0,1,2,1,0,9
+2021,São Paulo,350340 AREALVA,Febre Amarela (FA),13,14,21,20,18,11,20,15,8,21,17,14,192
+2021,São Paulo,350340 AREALVA,Hepatite A (HA),5,7,8,8,9,6,8,12,7,11,11,9,101
+2021,São Paulo,350340 AREALVA,Hepatite B (HB),4,6,4,1,5,1,3,1,4,2,1,1,33
+2021,São Paulo,350340 AREALVA,Influenza (INF),1,0,0,6,5,2,1,1,0,0,0,0,16
+2021,São Paulo,350340 AREALVA,Raiva - Cultivo Celular/Vero (RV),1,5,8,3,2,3,2,3,0,0,1,1,29
+2021,São Paulo,350340 AREALVA,Varicela,9,11,16,20,18,7,16,13,13,22,18,11,174
+2021,São Paulo,350340 AREALVA,Dupla Adulto (dT),25,16,21,17,36,23,32,17,12,13,11,20,243
+2021,São Paulo,350340 AREALVA,Hexavalente (HX),0,0,0,0,0,0,1,0,0,0,0,7,8
+2021,São Paulo,350340 AREALVA,Poliomielite inativada (VIP),27,17,24,17,34,17,28,23,21,20,27,13,268
+2021,São Paulo,350340 AREALVA,Meningocócica Conjugada - C (MncC),19,16,29,22,23,24,30,18,29,17,19,23,269
+2021,São Paulo,350340 AREALVA,Oral Poliomielite (VOP),9,11,16,18,19,8,16,13,13,22,19,7,171
+2021,São Paulo,350340 AREALVA,Oral de Rotavírus Humano (VORH),15,12,17,14,25,14,18,16,12,13,20,13,189
+2021,São Paulo,350340 AREALVA,Pentavalente (DTP+HB+Hib) (PENTA),27,18,24,17,34,17,28,23,21,20,27,13,269
+2021,São Paulo,350340 AREALVA,Pneumocócica 10valente,23,17,26,24,34,19,25,19,20,19,31,13,270
+2021,São Paulo,350340 AREALVA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,0,2,1,0,0,1,5
+2021,São Paulo,350340 AREALVA,Tríplice Bacteriana (DTP),9,11,16,18,19,8,17,14,13,21,21,9,176
+2021,São Paulo,350340 AREALVA,Tríplice Viral (SCR),25,23,29,26,28,17,35,23,29,25,26,22,308
+2021,São Paulo,350340 AREALVA,HPV Quadrivalente - Feminino,4,0,6,4,5,6,6,4,2,13,10,3,63
+2021,São Paulo,350340 AREALVA,HPV Quadrivalente - Masculino,3,1,4,4,3,7,4,3,4,8,2,5,48
+2021,São Paulo,350340 AREALVA,dT/dTpa Gestante,6,9,5,6,2,1,1,4,4,1,2,7,48
+2021,São Paulo,350340 AREALVA,Meningocócica ACWY135,1,1,3,3,0,5,2,5,3,11,3,3,40
+2021,São Paulo,350340 AREALVA,dTpa,7,11,5,8,3,2,2,5,4,1,3,6,57

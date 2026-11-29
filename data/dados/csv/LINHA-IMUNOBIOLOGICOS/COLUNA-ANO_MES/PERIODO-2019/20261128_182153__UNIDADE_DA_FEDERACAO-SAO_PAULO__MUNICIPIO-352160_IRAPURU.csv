@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352160 IRAPURU,Total,248,219,257,272,290,201,278,419,323,219,230,173,3129
+2019,São Paulo,352160 IRAPURU,BCG (BCG),9,8,7,6,4,3,5,4,3,3,3,2,57
+2019,São Paulo,352160 IRAPURU,Febre Amarela (FA),19,6,8,8,13,2,8,9,2,10,11,4,100
+2019,São Paulo,352160 IRAPURU,Hepatite A (HA),9,3,9,8,5,6,10,6,3,4,8,2,73
+2019,São Paulo,352160 IRAPURU,Hepatite B (HB),35,54,38,31,30,14,20,31,32,23,27,23,358
+2019,São Paulo,352160 IRAPURU,Raiva - Cultivo Celular/Vero (RV),0,2,0,0,0,0,0,6,0,0,0,0,8
+2019,São Paulo,352160 IRAPURU,Varicela,14,7,12,11,9,2,14,18,7,11,11,3,119
+2019,São Paulo,352160 IRAPURU,Dupla Adulto (dT),22,18,20,37,45,28,30,41,37,14,22,24,338
+2019,São Paulo,352160 IRAPURU,Poliomielite inativada (VIP),11,18,15,20,18,17,18,22,12,18,10,11,190
+2019,São Paulo,352160 IRAPURU,Meningocócica Conjugada - C (MncC),25,17,25,22,27,11,32,13,21,17,13,12,235
+2019,São Paulo,352160 IRAPURU,Oral Poliomielite (VOP),16,7,15,16,14,8,14,19,8,11,11,3,142
+2019,São Paulo,352160 IRAPURU,Oral de Rotavírus Humano (VORH),8,11,10,16,14,14,12,11,8,9,9,9,131
+2019,São Paulo,352160 IRAPURU,Pentavalente (DTP+HB+Hib) (PENTA),13,18,15,20,18,17,18,22,12,18,11,11,193
+2019,São Paulo,352160 IRAPURU,Pneumocócica 10valente,19,17,18,22,23,17,21,16,12,15,13,12,205
+2019,São Paulo,352160 IRAPURU,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,3,7,3,2,4,2,2,0,1,25
+2019,São Paulo,352160 IRAPURU,Tríplice Acelular (DTPa),1,0,0,0,0,0,0,0,1,0,0,0,2
+2019,São Paulo,352160 IRAPURU,Tríplice Bacteriana (DTP),13,6,15,15,14,8,14,19,8,9,11,2,134
+2019,São Paulo,352160 IRAPURU,Tríplice Viral (SCR),21,23,37,25,28,16,40,162,142,40,56,46,636
+2019,São Paulo,352160 IRAPURU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,6,6,6,0,0,0,0,0,0,18
+2019,São Paulo,352160 IRAPURU,HPV Quadrivalente - Feminino,4,0,6,0,4,5,7,6,3,4,3,3,45
+2019,São Paulo,352160 IRAPURU,HPV Quadrivalente - Masculino,4,3,3,3,5,4,10,5,7,4,5,4,57
+2019,São Paulo,352160 IRAPURU,dTpa,5,1,3,3,6,20,3,5,3,7,6,1,63

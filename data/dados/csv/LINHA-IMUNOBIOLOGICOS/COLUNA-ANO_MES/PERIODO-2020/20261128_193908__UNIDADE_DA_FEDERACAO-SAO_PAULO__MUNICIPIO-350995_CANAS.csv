@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,350995 CANAS,Total,203,375,167,214,285,286,387,150,179,121,183,77,2627
+2020,São Paulo,350995 CANAS,BCG (BCG),2,1,1,1,0,1,4,0,0,1,0,0,11
+2020,São Paulo,350995 CANAS,Febre Amarela (FA),11,25,0,2,12,4,16,8,12,12,23,19,144
+2020,São Paulo,350995 CANAS,Hepatite A (HA),8,11,7,1,12,8,6,4,4,5,8,1,75
+2020,São Paulo,350995 CANAS,Hepatite B (HB),7,8,8,14,3,20,7,3,5,0,2,0,77
+2020,São Paulo,350995 CANAS,Influenza (INF),0,0,0,0,1,1,7,0,0,0,3,0,12
+2020,São Paulo,350995 CANAS,Varicela,5,9,2,5,12,18,9,3,5,9,5,1,83
+2020,São Paulo,350995 CANAS,Dupla Adulto (dT),24,32,25,22,29,18,45,13,6,10,7,8,239
+2020,São Paulo,350995 CANAS,Poliomielite inativada (VIP),23,28,19,16,25,35,35,20,22,6,20,3,252
+2020,São Paulo,350995 CANAS,Meningocócica Conjugada - C (MncC),22,52,14,35,26,8,68,21,15,9,1,9,280
+2020,São Paulo,350995 CANAS,Oral Poliomielite (VOP),7,31,5,5,22,21,14,3,10,17,13,3,151
+2020,São Paulo,350995 CANAS,Oral de Rotavírus Humano (VORH),19,13,11,14,20,16,25,15,15,3,15,4,170
+2020,São Paulo,350995 CANAS,Pentavalente (DTP+HB+Hib) (PENTA),20,36,20,21,29,33,31,17,25,5,18,7,262
+2020,São Paulo,350995 CANAS,Pneumocócica 10valente,18,23,19,23,28,32,27,21,25,3,17,2,238
+2020,São Paulo,350995 CANAS,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,0,0,0,0,1
+2020,São Paulo,350995 CANAS,Tríplice Bacteriana (DTP),3,32,1,14,32,30,17,3,10,11,15,3,171
+2020,São Paulo,350995 CANAS,Tríplice Viral (SCR),16,37,26,23,27,27,64,12,19,19,24,12,306
+2020,São Paulo,350995 CANAS,HPV Quadrivalente - Feminino,5,17,4,4,5,6,11,4,1,4,1,1,63
+2020,São Paulo,350995 CANAS,HPV Quadrivalente - Masculino,5,10,2,0,0,0,1,2,1,4,3,2,30
+2020,São Paulo,350995 CANAS,dT/dTpa Gestante,3,2,1,3,0,0,0,0,0,0,1,0,10
+2020,São Paulo,350995 CANAS,Meningocócica ACWY135,0,1,0,0,0,0,0,0,0,3,3,0,7
+2020,São Paulo,350995 CANAS,dTpa,5,7,2,11,2,8,0,0,4,0,4,2,45

@@ -1,0 +1,37 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352530 JAU,Total,2610,2305,2748,3104,5027,3332,4165,3723,3077,3119,3066,2674,38950
+2021,São Paulo,352530 JAU,BCG (BCG),54,54,42,39,41,39,38,51,40,47,47,36,528
+2021,São Paulo,352530 JAU,BCG - Hanseníase (BCG),0,0,0,2,1,0,0,0,0,0,0,0,3
+2021,São Paulo,352530 JAU,Febre Amarela (FA),208,205,243,298,486,325,469,372,270,328,250,203,3657
+2021,São Paulo,352530 JAU,Hepatite A (HA),71,58,63,80,137,95,120,103,92,88,92,60,1059
+2021,São Paulo,352530 JAU,Hepatite B (HB),306,280,279,284,352,289,280,248,254,222,231,255,3280
+2021,São Paulo,352530 JAU,Hepatite B não soroconversão,0,0,0,0,1,0,0,0,0,0,0,0,1
+2021,São Paulo,352530 JAU,Influenza (INF),0,0,0,58,445,1,22,3,0,1,0,0,530
+2021,São Paulo,352530 JAU,Raiva - Cultivo Celular/Vero (RV),13,12,0,6,36,6,2,8,5,1,2,7,98
+2021,São Paulo,352530 JAU,Varicela,130,102,113,167,285,169,236,188,168,175,167,120,2020
+2021,São Paulo,352530 JAU,Dupla Adulto (dT),166,149,182,229,393,333,435,315,209,194,187,177,2969
+2021,São Paulo,352530 JAU,Dupla Infantil (DT),0,0,1,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,352530 JAU,Hexavalente (HX),3,3,5,5,7,5,11,12,13,8,4,9,85
+2021,São Paulo,352530 JAU,Poliomielite inativada (VIP),212,171,228,187,315,234,247,265,274,250,259,215,2857
+2021,São Paulo,352530 JAU,Meningocócica Conjugada - C (MncC),215,209,235,235,289,227,253,277,264,223,238,221,2886
+2021,São Paulo,352530 JAU,Oral Poliomielite (VOP),115,93,98,144,232,127,203,149,146,141,133,95,1676
+2021,São Paulo,352530 JAU,Oral de Rotavírus Humano (VORH),134,98,144,119,219,162,147,193,181,159,161,151,1868
+2021,São Paulo,352530 JAU,Pentavalente (DTP+HB+Hib) (PENTA),221,184,236,207,322,235,262,306,283,255,272,222,3005
+2021,São Paulo,352530 JAU,Pneumocócica 10valente,196,167,234,203,286,213,210,271,232,203,206,178,2599
+2021,São Paulo,352530 JAU,Pneumocócica Polissacarídica 23 Valente (Pn23),16,1,0,0,0,0,8,22,17,13,7,19,103
+2021,São Paulo,352530 JAU,Pneumocócica 13 valente,6,7,8,5,8,13,13,14,17,10,14,17,132
+2021,São Paulo,352530 JAU,Tríplice Acelular (DTPa),0,1,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,352530 JAU,Tríplice Bacteriana (DTP),110,92,109,157,263,151,214,154,151,153,139,104,1797
+2021,São Paulo,352530 JAU,Tríplice Viral (SCR),243,257,315,348,454,298,367,384,246,273,320,268,3773
+2021,São Paulo,352530 JAU,Imunoglobulina humana anti-Rábica (IGHR),8,0,0,0,0,0,0,0,0,0,0,0,8
+2021,São Paulo,352530 JAU,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,2,0,0,0,0,0,0,0,0,0,0,0,2
+2021,São Paulo,352530 JAU,Soro anti-Crotálico (CR),0,1,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,352530 JAU,Soro anti-Rábico (RB),0,0,0,0,0,0,0,1,0,0,0,0,1
+2021,São Paulo,352530 JAU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,2,0,1,0,0,1,0,1,0,0,6
+2021,São Paulo,352530 JAU,HPV Quadrivalente - Feminino,68,61,42,78,139,85,175,75,7,101,82,69,982
+2021,São Paulo,352530 JAU,HPV Quadrivalente - Masculino,17,9,22,47,53,89,159,61,1,68,59,44,629
+2021,São Paulo,352530 JAU,dT/dTpa Gestante,10,8,41,59,77,46,22,62,57,43,52,50,527
+2021,São Paulo,352530 JAU,Rotavírus pentavalente,0,1,1,1,4,1,4,5,6,6,3,9,41
+2021,São Paulo,352530 JAU,Meningocócica ACWY135,17,15,35,68,59,124,208,82,49,82,56,54,849
+2021,São Paulo,352530 JAU,dTpa,61,55,53,66,111,52,42,86,70,49,71,74,790
+2021,São Paulo,352530 JAU,Meningocócica  B,8,11,17,12,11,13,18,15,25,25,14,17,186

@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,355560 UCHOA,Total,535,317,351,289,528,362,506,872,231,353,332,297,4973
+2018,São Paulo,355560 UCHOA,BCG (BCG),1,1,5,1,0,3,1,1,0,0,1,2,16
+2018,São Paulo,355560 UCHOA,Febre Amarela (FA),107,21,15,11,40,26,22,17,8,12,8,9,296
+2018,São Paulo,355560 UCHOA,Hepatite A (HA),16,9,12,5,10,6,12,8,6,12,9,9,114
+2018,São Paulo,355560 UCHOA,Hepatite B (HB),38,20,19,14,22,36,43,30,12,13,9,13,269
+2018,São Paulo,355560 UCHOA,Influenza (INF),0,0,0,0,87,50,39,23,0,0,0,0,199
+2018,São Paulo,355560 UCHOA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,1,0,0,1,2
+2018,São Paulo,355560 UCHOA,Varicela,15,16,47,19,36,13,25,22,3,23,22,14,255
+2018,São Paulo,355560 UCHOA,Dupla Adulto (dT),95,51,42,60,97,68,83,76,30,45,42,30,719
+2018,São Paulo,355560 UCHOA,Poliomielite inativada (VIP),28,25,20,21,19,13,21,16,26,25,32,29,275
+2018,São Paulo,355560 UCHOA,Meningocócica Conjugada - C (MncC),33,23,35,29,45,36,43,50,14,37,37,23,405
+2018,São Paulo,355560 UCHOA,Oral Poliomielite (VOP),27,21,22,7,23,10,23,278,6,4,5,9,435
+2018,São Paulo,355560 UCHOA,Oral de Rotavírus Humano (VORH),9,16,12,13,13,6,16,10,21,22,22,19,179
+2018,São Paulo,355560 UCHOA,Pentavalente (DTP+HB+Hib) (PENTA),28,25,7,24,23,13,22,17,26,26,32,28,271
+2018,São Paulo,355560 UCHOA,Pneumocócica 10valente,22,23,22,25,19,13,25,21,29,33,35,28,295
+2018,São Paulo,355560 UCHOA,Pneumocócica Polissacarídica 23 Valente (Pn23),4,0,0,1,9,2,1,1,0,1,1,1,21
+2018,São Paulo,355560 UCHOA,Tríplice Bacteriana (DTP),27,20,21,13,21,12,24,21,8,26,24,20,237
+2018,São Paulo,355560 UCHOA,Tríplice Viral (SCR),38,33,41,25,29,32,58,212,28,28,28,16,568
+2018,São Paulo,355560 UCHOA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,1,0,0,0,35,1,3,2,6,48
+2018,São Paulo,355560 UCHOA,HPV Quadrivalente - Feminino,20,4,5,5,11,8,22,8,3,10,6,10,112
+2018,São Paulo,355560 UCHOA,HPV Quadrivalente - Masculino,23,4,17,10,11,9,21,19,5,21,8,18,166
+2018,São Paulo,355560 UCHOA,dTpa,4,5,9,5,13,6,5,7,4,12,9,12,91

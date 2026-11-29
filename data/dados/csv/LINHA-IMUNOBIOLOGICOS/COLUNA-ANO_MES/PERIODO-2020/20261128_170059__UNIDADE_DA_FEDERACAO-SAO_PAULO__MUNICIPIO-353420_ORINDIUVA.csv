@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,353420 ORINDIUVA,Total,405,321,335,247,375,315,271,349,286,357,270,127,3658
+2020,São Paulo,353420 ORINDIUVA,BCG (BCG),0,0,0,0,0,0,1,0,1,0,0,0,2
+2020,São Paulo,353420 ORINDIUVA,Febre Amarela (FA),55,37,58,21,86,28,20,13,24,29,15,15,401
+2020,São Paulo,353420 ORINDIUVA,Hepatite A (HA),13,5,2,4,11,8,11,7,10,6,5,5,87
+2020,São Paulo,353420 ORINDIUVA,Hepatite B (HB),9,14,18,9,12,7,9,6,7,9,7,1,108
+2020,São Paulo,353420 ORINDIUVA,Hepatite B não soroconversão,2,0,0,1,0,0,1,5,1,2,1,0,13
+2020,São Paulo,353420 ORINDIUVA,Influenza (INF),0,0,0,0,9,5,2,15,1,5,2,0,39
+2020,São Paulo,353420 ORINDIUVA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,0,0,0,0,0,0,0,1
+2020,São Paulo,353420 ORINDIUVA,Varicela,17,7,8,9,14,18,16,16,20,13,14,11,163
+2020,São Paulo,353420 ORINDIUVA,Dupla Adulto (dT),41,50,49,21,20,25,22,24,26,21,29,5,333
+2020,São Paulo,353420 ORINDIUVA,Hexavalente (HX),0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,353420 ORINDIUVA,Poliomielite inativada (VIP),19,14,17,21,16,22,20,29,16,28,26,8,236
+2020,São Paulo,353420 ORINDIUVA,Meningocócica Conjugada - C (MncC),31,23,26,20,20,25,19,21,22,27,24,9,267
+2020,São Paulo,353420 ORINDIUVA,Oral Poliomielite (VOP),20,7,8,9,14,19,15,14,20,14,13,10,163
+2020,São Paulo,353420 ORINDIUVA,Oral de Rotavírus Humano (VORH),15,15,9,10,13,21,13,23,10,20,15,3,167
+2020,São Paulo,353420 ORINDIUVA,Pentavalente (DTP+HB+Hib) (PENTA),33,15,17,21,17,24,21,29,16,27,24,7,251
+2020,São Paulo,353420 ORINDIUVA,Pneumocócica 10valente,23,23,17,23,29,33,13,30,15,33,23,5,267
+2020,São Paulo,353420 ORINDIUVA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,1,0,2,0,0,5,0,3,12
+2020,São Paulo,353420 ORINDIUVA,Tríplice Bacteriana (DTP),26,10,17,11,18,18,15,16,20,17,15,10,193
+2020,São Paulo,353420 ORINDIUVA,Tríplice Viral (SCR),53,60,57,40,46,41,38,57,47,55,35,15,544
+2020,São Paulo,353420 ORINDIUVA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,1,0,0,0,0,0,1
+2020,São Paulo,353420 ORINDIUVA,HPV Quadrivalente - Feminino,10,15,7,3,12,2,6,7,7,15,4,5,93
+2020,São Paulo,353420 ORINDIUVA,HPV Quadrivalente - Masculino,10,15,6,2,7,2,8,4,7,8,5,1,75
+2020,São Paulo,353420 ORINDIUVA,dT/dTpa Gestante,14,5,10,6,8,4,4,9,2,3,3,5,73
+2020,São Paulo,353420 ORINDIUVA,Meningocócica ACWY135,0,0,0,10,13,9,12,13,11,14,8,4,94
+2020,São Paulo,353420 ORINDIUVA,dTpa,14,5,9,5,8,4,2,11,3,6,2,5,74

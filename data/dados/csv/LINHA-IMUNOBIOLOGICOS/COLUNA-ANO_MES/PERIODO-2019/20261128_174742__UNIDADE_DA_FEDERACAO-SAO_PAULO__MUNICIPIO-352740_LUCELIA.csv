@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352740 LUCELIA,Total,712,514,623,1212,1689,762,192,922,631,259,679,399,8594
+2019,São Paulo,352740 LUCELIA,BCG (BCG),4,5,4,3,5,4,0,7,3,0,2,5,42
+2019,São Paulo,352740 LUCELIA,Febre Amarela (FA),26,21,22,21,19,20,7,17,11,6,0,0,170
+2019,São Paulo,352740 LUCELIA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,São Paulo,352740 LUCELIA,Hepatite A (HA),19,8,13,10,21,15,8,19,16,6,14,9,158
+2019,São Paulo,352740 LUCELIA,Hepatite B (HB),103,78,80,568,764,231,17,87,68,23,117,71,2207
+2019,São Paulo,352740 LUCELIA,Hepatite B não soroconversão,10,1,7,7,10,3,2,4,5,0,0,1,50
+2019,São Paulo,352740 LUCELIA,Raiva - Cultivo Celular/Vero (RV),3,0,0,0,1,2,0,1,0,0,0,0,7
+2019,São Paulo,352740 LUCELIA,Varicela,25,19,21,18,24,16,6,32,31,13,30,17,252
+2019,São Paulo,352740 LUCELIA,Dupla Adulto (dT),84,74,56,205,250,117,11,135,102,33,18,18,1103
+2019,São Paulo,352740 LUCELIA,Poliomielite inativada (VIP),47,41,54,36,59,34,17,47,43,14,47,39,478
+2019,São Paulo,352740 LUCELIA,Meningocócica Conjugada - C (MncC),81,40,78,62,90,50,22,85,4,31,70,48,661
+2019,São Paulo,352740 LUCELIA,Oral Poliomielite (VOP),25,19,24,26,36,16,5,36,33,24,31,16,291
+2019,São Paulo,352740 LUCELIA,Oral de Rotavírus Humano (VORH),32,27,33,25,45,23,12,33,30,5,32,26,323
+2019,São Paulo,352740 LUCELIA,Pentavalente (DTP+HB+Hib) (PENTA),48,39,54,35,59,34,17,30,0,9,81,2,408
+2019,São Paulo,352740 LUCELIA,Pneumocócica 10valente,48,40,54,40,71,35,17,48,45,13,32,27,470
+2019,São Paulo,352740 LUCELIA,Pneumocócica Polissacarídica 23 Valente (Pn23),4,2,4,0,4,1,0,18,11,2,4,12,62
+2019,São Paulo,352740 LUCELIA,Tríplice Acelular (DTPa),0,0,0,0,2,0,0,0,0,0,0,0,2
+2019,São Paulo,352740 LUCELIA,Tríplice Bacteriana (DTP),26,19,25,27,42,29,13,42,28,15,0,0,266
+2019,São Paulo,352740 LUCELIA,Tríplice Viral (SCR),69,49,52,69,99,71,18,217,167,33,144,74,1062
+2019,São Paulo,352740 LUCELIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,0,9,10,20,15,8,0,0,0,0,0,65
+2019,São Paulo,352740 LUCELIA,HPV Quadrivalente - Feminino,20,8,7,15,22,17,6,16,10,12,19,9,161
+2019,São Paulo,352740 LUCELIA,HPV Quadrivalente - Masculino,20,11,11,17,24,15,0,33,15,16,24,11,197
+2019,São Paulo,352740 LUCELIA,dTpa,15,13,15,18,22,14,6,15,8,4,14,14,158

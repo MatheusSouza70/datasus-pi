@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,354075 POTIM,Total,500,830,480,345,782,787,631,498,442,577,682,450,7004
+2021,São Paulo,354075 POTIM,BCG (BCG),5,6,4,8,5,6,2,15,11,11,9,9,91
+2021,São Paulo,354075 POTIM,Febre Amarela (FA),46,62,32,11,49,60,34,19,35,77,78,40,543
+2021,São Paulo,354075 POTIM,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,1,0,0,0,1
+2021,São Paulo,354075 POTIM,Hepatite A (HA),16,23,17,4,9,22,9,11,11,18,15,7,162
+2021,São Paulo,354075 POTIM,Hepatite B (HB),7,23,8,9,13,21,25,26,21,19,38,26,236
+2021,São Paulo,354075 POTIM,Influenza (INF),0,1,0,43,5,12,8,3,0,10,6,5,93
+2021,São Paulo,354075 POTIM,Raiva - Cultivo Celular/Vero (RV),5,0,0,3,1,0,3,1,0,0,0,0,13
+2021,São Paulo,354075 POTIM,Varicela,30,30,9,11,45,41,37,21,20,18,42,14,318
+2021,São Paulo,354075 POTIM,Dupla Adulto (dT),39,54,29,32,43,39,40,42,22,34,46,40,460
+2021,São Paulo,354075 POTIM,Poliomielite inativada (VIP),49,102,69,41,83,90,52,59,46,56,52,48,747
+2021,São Paulo,354075 POTIM,Meningocócica Conjugada - C (MncC),51,96,60,22,85,81,72,43,45,42,61,44,702
+2021,São Paulo,354075 POTIM,Oral Poliomielite (VOP),20,20,12,7,51,44,14,10,27,28,41,18,292
+2021,São Paulo,354075 POTIM,Oral de Rotavírus Humano (VORH),28,67,31,20,60,46,39,34,26,37,30,31,449
+2021,São Paulo,354075 POTIM,Pentavalente (DTP+HB+Hib) (PENTA),49,104,73,43,90,79,57,62,47,62,51,49,766
+2021,São Paulo,354075 POTIM,Pneumocócica 10valente,49,90,60,35,80,50,68,40,47,36,62,40,657
+2021,São Paulo,354075 POTIM,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,0,0,0,2,3
+2021,São Paulo,354075 POTIM,Tríplice Bacteriana (DTP),28,36,29,10,43,39,23,29,29,33,47,19,365
+2021,São Paulo,354075 POTIM,Tríplice Viral (SCR),36,50,23,31,53,75,51,49,31,24,57,35,515
+2021,São Paulo,354075 POTIM,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,11,0,1,1,3,2,2,1,1,4,0,37
+2021,São Paulo,354075 POTIM,HPV Quadrivalente - Feminino,9,15,11,6,26,28,47,13,7,30,10,7,209
+2021,São Paulo,354075 POTIM,HPV Quadrivalente - Masculino,4,12,2,5,9,14,12,7,3,11,3,4,86
+2021,São Paulo,354075 POTIM,dT/dTpa Gestante,3,0,3,0,3,10,9,3,4,10,6,4,55
+2021,São Paulo,354075 POTIM,Meningocócica ACWY135,2,12,3,2,13,17,17,6,5,9,13,2,101
+2021,São Paulo,354075 POTIM,dTpa,13,16,5,1,15,10,10,2,3,11,11,6,103

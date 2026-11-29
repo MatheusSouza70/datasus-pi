@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,351925 IARAS,Total,270,294,181,257,203,407,530,274,252,353,187,210,3418
+2020,São Paulo,351925 IARAS,BCG (BCG),0,0,0,0,1,2,0,0,1,0,1,0,5
+2020,São Paulo,351925 IARAS,Febre Amarela (FA),26,42,15,28,24,63,23,11,15,30,14,12,303
+2020,São Paulo,351925 IARAS,Hepatite A (HA),9,3,2,2,3,7,19,10,9,5,4,6,79
+2020,São Paulo,351925 IARAS,Hepatite B (HB),12,29,14,8,16,10,80,5,8,9,0,6,197
+2020,São Paulo,351925 IARAS,Influenza (INF),0,0,0,0,0,0,0,0,0,2,0,0,2
+2020,São Paulo,351925 IARAS,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,0,4,0,4
+2020,São Paulo,351925 IARAS,Varicela,19,9,5,8,6,22,25,13,16,22,10,7,162
+2020,São Paulo,351925 IARAS,Dupla Adulto (dT),20,41,23,49,21,27,55,18,17,29,18,38,356
+2020,São Paulo,351925 IARAS,Poliomielite inativada (VIP),18,13,11,18,13,29,20,23,21,20,19,18,223
+2020,São Paulo,351925 IARAS,Meningocócica Conjugada - C (MncC),24,28,14,14,22,38,31,25,13,18,17,13,257
+2020,São Paulo,351925 IARAS,Oral Poliomielite (VOP),18,9,5,8,2,23,24,6,18,48,6,9,176
+2020,São Paulo,351925 IARAS,Oral de Rotavírus Humano (VORH),9,7,6,15,11,21,15,12,14,8,12,11,141
+2020,São Paulo,351925 IARAS,Pentavalente (DTP+HB+Hib) (PENTA),29,13,11,20,13,29,20,23,22,20,19,18,237
+2020,São Paulo,351925 IARAS,Pneumocócica 10valente,15,12,9,21,18,41,24,23,16,15,16,13,223
+2020,São Paulo,351925 IARAS,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,1,0,0,0,14,2,4,1,0,0,23
+2020,São Paulo,351925 IARAS,Tríplice Bacteriana (DTP),8,9,6,8,6,21,29,11,15,20,9,7,149
+2020,São Paulo,351925 IARAS,Tríplice Viral (SCR),29,41,23,43,27,35,115,72,29,27,16,33,490
+2020,São Paulo,351925 IARAS,HPV Quadrivalente - Feminino,14,13,6,3,4,13,12,9,5,16,3,2,100
+2020,São Paulo,351925 IARAS,HPV Quadrivalente - Masculino,9,11,8,5,2,1,4,2,5,24,2,3,76
+2020,São Paulo,351925 IARAS,dT/dTpa Gestante,6,7,12,4,8,8,3,3,10,6,7,6,80
+2020,São Paulo,351925 IARAS,Meningocócica ACWY135,0,0,0,0,0,5,14,3,6,28,6,2,64
+2020,São Paulo,351925 IARAS,dTpa,5,6,10,3,6,12,3,3,8,5,4,6,71

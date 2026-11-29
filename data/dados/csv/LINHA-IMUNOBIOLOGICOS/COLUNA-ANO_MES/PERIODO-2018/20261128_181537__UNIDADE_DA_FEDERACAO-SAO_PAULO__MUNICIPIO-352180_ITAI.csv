@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352180 ITAI,Total,1759,1136,964,1073,1719,1041,1557,1443,1036,1233,1088,768,14817
+2018,São Paulo,352180 ITAI,BCG (BCG),31,21,27,16,25,20,22,21,28,29,13,29,282
+2018,São Paulo,352180 ITAI,Febre Amarela (FA),309,139,82,71,86,55,85,79,44,80,72,58,1160
+2018,São Paulo,352180 ITAI,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,2,1,1,1,5
+2018,São Paulo,352180 ITAI,Hepatite A (HA),37,16,1,11,38,27,30,40,37,34,20,21,312
+2018,São Paulo,352180 ITAI,Hepatite B (HB),115,113,98,186,247,112,173,102,73,107,102,70,1498
+2018,São Paulo,352180 ITAI,Influenza (INF),0,0,0,0,0,0,0,1,1,0,0,0,2
+2018,São Paulo,352180 ITAI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,3,0,0,0,0,0,3,6
+2018,São Paulo,352180 ITAI,Varicela,38,20,47,79,76,49,53,59,39,36,24,12,532
+2018,São Paulo,352180 ITAI,Dupla Adulto (dT),283,167,123,89,251,142,218,186,98,155,137,67,1916
+2018,São Paulo,352180 ITAI,Poliomielite inativada (VIP),99,72,84,70,112,57,109,89,79,92,94,72,1029
+2018,São Paulo,352180 ITAI,Meningocócica Conjugada - C (MncC),201,133,137,152,147,130,135,142,110,116,110,97,1610
+2018,São Paulo,352180 ITAI,Oral Poliomielite (VOP),69,27,15,15,75,45,67,71,62,66,47,34,593
+2018,São Paulo,352180 ITAI,Oral de Rotavírus Humano (VORH),58,56,56,36,81,41,69,64,47,63,68,40,679
+2018,São Paulo,352180 ITAI,Pentavalente (DTP+HB+Hib) (PENTA),100,74,83,71,112,57,108,88,80,89,93,71,1026
+2018,São Paulo,352180 ITAI,Pneumocócica 10valente,89,94,1,18,114,70,95,99,75,95,99,56,905
+2018,São Paulo,352180 ITAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,16,6,55,2,1,1,2,1,85
+2018,São Paulo,352180 ITAI,Tríplice Acelular (DTPa),0,0,0,0,0,0,1,0,2,1,2,1,7
+2018,São Paulo,352180 ITAI,Tríplice Bacteriana (DTP),70,28,18,14,76,44,64,70,64,67,47,35,597
+2018,São Paulo,352180 ITAI,Tríplice Viral (SCR),134,104,96,133,120,109,149,213,85,81,63,34,1321
+2018,São Paulo,352180 ITAI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,12,0,0,19,37,34,20,20,142
+2018,São Paulo,352180 ITAI,HPV Quadrivalente - Feminino,32,17,22,32,33,20,48,24,24,24,26,11,313
+2018,São Paulo,352180 ITAI,HPV Quadrivalente - Masculino,63,39,48,48,58,30,54,46,23,30,28,14,481
+2018,São Paulo,352180 ITAI,dTpa,31,16,26,31,40,24,22,28,25,32,20,21,316

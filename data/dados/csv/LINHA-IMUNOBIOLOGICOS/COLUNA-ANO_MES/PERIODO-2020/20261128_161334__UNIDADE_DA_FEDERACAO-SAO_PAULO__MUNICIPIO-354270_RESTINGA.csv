@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,354270 RESTINGA,Total,340,463,354,240,376,334,278,496,444,438,396,219,4378
+2020,São Paulo,354270 RESTINGA,BCG (BCG),5,11,6,10,14,7,11,10,21,8,15,8,126
+2020,São Paulo,354270 RESTINGA,Febre Amarela (FA),20,195,67,17,40,26,18,35,40,33,32,12,535
+2020,São Paulo,354270 RESTINGA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,0,2,0,0,2
+2020,São Paulo,354270 RESTINGA,Hepatite A (HA),12,3,13,7,6,4,3,5,6,7,7,5,78
+2020,São Paulo,354270 RESTINGA,Hepatite B (HB),7,17,17,10,13,4,7,26,18,19,12,3,153
+2020,São Paulo,354270 RESTINGA,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,0,1,1
+2020,São Paulo,354270 RESTINGA,Influenza (INF),0,0,0,0,0,0,0,0,0,1,2,0,3
+2020,São Paulo,354270 RESTINGA,Raiva - Cultivo Celular/Vero (RV),2,2,0,0,1,2,1,2,2,1,0,5,18
+2020,São Paulo,354270 RESTINGA,Varicela,24,10,15,12,17,15,9,16,19,29,17,6,189
+2020,São Paulo,354270 RESTINGA,Dupla Adulto (dT),32,43,21,16,23,15,23,41,27,44,20,10,315
+2020,São Paulo,354270 RESTINGA,Poliomielite inativada (VIP),27,12,17,24,30,36,32,24,44,26,44,17,333
+2020,São Paulo,354270 RESTINGA,Meningocócica Conjugada - C (MncC),24,18,28,15,32,36,19,39,29,32,26,34,332
+2020,São Paulo,354270 RESTINGA,Oral Poliomielite (VOP),25,9,16,10,15,7,12,19,19,28,16,7,183
+2020,São Paulo,354270 RESTINGA,Oral de Rotavírus Humano (VORH),17,9,13,19,24,22,22,19,29,17,29,14,234
+2020,São Paulo,354270 RESTINGA,Pentavalente (DTP+HB+Hib) (PENTA),29,12,18,24,30,39,31,25,42,26,43,18,337
+2020,São Paulo,354270 RESTINGA,Pneumocócica 10valente,24,11,21,22,32,34,29,25,39,23,37,23,320
+2020,São Paulo,354270 RESTINGA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,1,0,0,0,0,0,0,0,3
+2020,São Paulo,354270 RESTINGA,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,0,2,0,0,2
+2020,São Paulo,354270 RESTINGA,Tríplice Bacteriana (DTP),25,11,16,12,17,15,9,17,19,30,13,7,191
+2020,São Paulo,354270 RESTINGA,Tríplice Viral (SCR),27,69,44,21,38,27,32,152,58,44,36,24,572
+2020,São Paulo,354270 RESTINGA,HPV Quadrivalente - Feminino,11,13,12,5,7,4,2,14,6,10,14,3,101
+2020,São Paulo,354270 RESTINGA,HPV Quadrivalente - Masculino,11,7,8,3,7,6,5,7,6,20,8,3,91
+2020,São Paulo,354270 RESTINGA,dT/dTpa Gestante,10,6,11,4,10,13,5,7,6,8,9,9,98
+2020,São Paulo,354270 RESTINGA,Meningocócica ACWY135,0,0,0,3,8,9,2,5,7,19,6,2,61
+2020,São Paulo,354270 RESTINGA,dTpa,8,5,11,4,11,13,6,8,7,9,10,8,100

@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351770 GUARA,Total,1666,1103,1516,1289,1348,873,798,1068,656,746,643,453,12159
+2018,São Paulo,351770 GUARA,BCG (BCG),7,6,5,7,9,4,17,12,13,24,13,11,128
+2018,São Paulo,351770 GUARA,BCG - Hanseníase (BCG),0,2,0,0,0,0,0,0,0,0,0,0,2
+2018,São Paulo,351770 GUARA,Febre Amarela (FA),58,71,39,30,27,18,25,36,29,41,28,28,430
+2018,São Paulo,351770 GUARA,Hepatite A (HA),2,0,4,11,22,19,19,37,21,15,11,12,173
+2018,São Paulo,351770 GUARA,Hepatite B (HB),555,388,334,325,302,158,65,74,48,73,61,29,2412
+2018,São Paulo,351770 GUARA,Hepatite B não soroconversão,5,2,3,0,3,21,0,0,0,0,0,0,34
+2018,São Paulo,351770 GUARA,Raiva - Cultivo Celular/Vero (RV),24,17,12,16,16,14,0,4,5,3,6,4,121
+2018,São Paulo,351770 GUARA,Raiva - Cultivo Celular/Embrionário (RG),24,0,0,0,0,0,0,0,0,0,0,0,24
+2018,São Paulo,351770 GUARA,Varicela,29,28,124,102,155,54,46,62,18,20,10,13,661
+2018,São Paulo,351770 GUARA,Dupla Adulto (dT),321,181,171,178,77,85,64,128,64,90,69,32,1460
+2018,São Paulo,351770 GUARA,Hexavalente (HX),0,0,0,0,0,0,0,0,0,0,1,0,1
+2018,São Paulo,351770 GUARA,Poliomielite inativada (VIP),27,13,29,27,33,31,70,58,67,55,68,40,518
+2018,São Paulo,351770 GUARA,Meningocócica Conjugada - C (MncC),75,67,86,116,96,63,89,92,52,109,76,63,984
+2018,São Paulo,351770 GUARA,Oral Poliomielite (VOP),36,15,103,35,65,37,39,77,28,28,16,23,502
+2018,São Paulo,351770 GUARA,Oral de Rotavírus Humano (VORH),29,26,40,46,53,30,46,38,44,31,38,29,450
+2018,São Paulo,351770 GUARA,Pentavalente (DTP+HB+Hib) (PENTA),78,48,72,65,86,52,71,57,67,56,67,41,760
+2018,São Paulo,351770 GUARA,Pneumocócica 10valente,54,46,54,61,89,49,69,58,57,48,53,37,675
+2018,São Paulo,351770 GUARA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,3,6,3,1,4,1,2,1,4,0,0,25
+2018,São Paulo,351770 GUARA,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,0,1,0,0,1
+2018,São Paulo,351770 GUARA,Tríplice Bacteriana (DTP),18,13,99,35,69,58,34,65,29,28,15,22,485
+2018,São Paulo,351770 GUARA,Tríplice Viral (SCR),103,69,92,92,88,63,76,198,70,61,48,25,985
+2018,São Paulo,351770 GUARA,Esq.Seq. VIP/VOP,85,50,143,62,85,48,0,0,0,0,0,0,473
+2018,São Paulo,351770 GUARA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,4,5,10,19
+2018,São Paulo,351770 GUARA,HPV Quadrivalente - Feminino,40,21,41,23,28,24,21,30,13,26,16,7,290
+2018,São Paulo,351770 GUARA,HPV Quadrivalente - Masculino,66,24,36,43,30,20,34,30,18,15,29,14,359
+2018,São Paulo,351770 GUARA,dTpa,30,13,23,12,14,21,12,10,12,14,13,13,187

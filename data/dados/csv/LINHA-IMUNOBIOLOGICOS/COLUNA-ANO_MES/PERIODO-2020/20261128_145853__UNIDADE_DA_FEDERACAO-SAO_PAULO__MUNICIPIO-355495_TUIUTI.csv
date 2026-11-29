@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355495 TUIUTI,Total,259,259,98,137,202,291,289,238,283,270,218,161,2705
+2020,São Paulo,355495 TUIUTI,BCG (BCG),2,2,0,0,3,2,3,0,1,1,1,0,15
+2020,São Paulo,355495 TUIUTI,Febre Amarela (FA),5,9,9,5,1,26,14,7,14,13,13,12,128
+2020,São Paulo,355495 TUIUTI,Hepatite A (HA),8,13,3,2,4,6,6,7,10,6,3,4,72
+2020,São Paulo,355495 TUIUTI,Hepatite B (HB),12,12,3,4,3,5,12,9,5,8,2,3,78
+2020,São Paulo,355495 TUIUTI,Influenza (INF),0,0,0,1,27,0,0,0,0,0,0,0,28
+2020,São Paulo,355495 TUIUTI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,0,3,1,4
+2020,São Paulo,355495 TUIUTI,Varicela,22,16,5,7,12,19,10,12,12,20,22,6,163
+2020,São Paulo,355495 TUIUTI,Dupla Adulto (dT),24,31,11,13,22,27,35,29,19,48,27,19,305
+2020,São Paulo,355495 TUIUTI,Poliomielite inativada (VIP),24,8,6,13,16,15,19,10,22,12,16,13,174
+2020,São Paulo,355495 TUIUTI,Meningocócica Conjugada - C (MncC),10,29,6,15,15,25,19,20,12,18,15,21,205
+2020,São Paulo,355495 TUIUTI,Oral Poliomielite (VOP),23,5,6,7,16,25,6,13,11,18,17,6,153
+2020,São Paulo,355495 TUIUTI,Oral de Rotavírus Humano (VORH),10,9,5,11,12,8,15,6,14,10,11,9,120
+2020,São Paulo,355495 TUIUTI,Pentavalente (DTP+HB+Hib) (PENTA),25,7,7,13,16,13,19,10,22,12,16,13,173
+2020,São Paulo,355495 TUIUTI,Pneumocócica 10valente,15,19,7,14,17,21,13,15,16,20,20,14,191
+2020,São Paulo,355495 TUIUTI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,3,4,2,5,0,1,2,1,0,19
+2020,São Paulo,355495 TUIUTI,Tríplice Acelular (DTPa),0,1,0,0,0,2,0,0,0,0,0,0,3
+2020,São Paulo,355495 TUIUTI,Tríplice Bacteriana (DTP),38,28,2,6,12,26,13,14,18,16,14,5,192
+2020,São Paulo,355495 TUIUTI,Tríplice Viral (SCR),27,40,12,5,8,31,66,58,85,22,20,12,386
+2020,São Paulo,355495 TUIUTI,HPV Quadrivalente - Feminino,6,15,4,2,2,11,12,8,7,12,11,7,97
+2020,São Paulo,355495 TUIUTI,HPV Quadrivalente - Masculino,5,4,4,3,3,4,7,3,1,13,4,3,54
+2020,São Paulo,355495 TUIUTI,dT/dTpa Gestante,0,4,3,7,3,7,7,7,5,6,0,5,54
+2020,São Paulo,355495 TUIUTI,Meningocócica ACWY135,0,0,0,0,3,7,2,3,4,8,2,4,33
+2020,São Paulo,355495 TUIUTI,dTpa,3,7,4,6,3,9,6,7,4,5,0,4,58

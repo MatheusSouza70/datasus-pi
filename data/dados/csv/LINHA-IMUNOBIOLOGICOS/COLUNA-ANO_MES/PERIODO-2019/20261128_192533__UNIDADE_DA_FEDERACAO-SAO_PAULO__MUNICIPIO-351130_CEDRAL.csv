@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,351130 CEDRAL,Total,370,251,327,372,335,262,351,637,579,420,318,277,4499
+2019,São Paulo,351130 CEDRAL,BCG (BCG),1,1,2,0,0,0,0,7,0,1,0,2,14
+2019,São Paulo,351130 CEDRAL,Febre Amarela (FA),24,21,13,17,21,16,16,21,16,31,18,16,230
+2019,São Paulo,351130 CEDRAL,Hepatite A (HA),10,3,8,11,3,1,8,16,8,9,9,8,94
+2019,São Paulo,351130 CEDRAL,Hepatite B (HB),18,17,20,28,25,26,35,46,43,38,19,25,340
+2019,São Paulo,351130 CEDRAL,Influenza (INF),0,0,0,0,9,0,0,0,0,0,0,0,9
+2019,São Paulo,351130 CEDRAL,Varicela,13,6,16,10,4,3,9,6,13,9,9,9,107
+2019,São Paulo,351130 CEDRAL,Dupla Adulto (dT),35,27,27,39,43,44,48,90,71,44,48,38,554
+2019,São Paulo,351130 CEDRAL,Poliomielite inativada (VIP),38,32,32,33,34,26,21,22,27,21,18,20,324
+2019,São Paulo,351130 CEDRAL,Meningocócica Conjugada - C (MncC),35,21,34,37,31,21,27,38,30,42,26,21,363
+2019,São Paulo,351130 CEDRAL,Oral Poliomielite (VOP),17,8,17,24,12,5,23,25,16,9,10,10,176
+2019,São Paulo,351130 CEDRAL,Oral de Rotavírus Humano (VORH),27,21,21,19,19,16,17,20,24,14,14,14,226
+2019,São Paulo,351130 CEDRAL,Pentavalente (DTP+HB+Hib) (PENTA),36,33,33,36,42,17,10,0,0,17,28,13,265
+2019,São Paulo,351130 CEDRAL,Pneumocócica 10valente,35,25,26,28,32,20,27,35,39,26,28,18,339
+2019,São Paulo,351130 CEDRAL,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,0,0,4,1,3,0,2,1,0,1,13
+2019,São Paulo,351130 CEDRAL,Tríplice Acelular (DTPa),0,0,0,0,0,2,0,1,0,1,0,0,4
+2019,São Paulo,351130 CEDRAL,Tríplice Bacteriana (DTP),15,8,17,18,2,5,22,25,14,0,0,0,126
+2019,São Paulo,351130 CEDRAL,Tríplice Viral (SCR),41,15,43,38,39,35,51,241,246,123,69,63,1004
+2019,São Paulo,351130 CEDRAL,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,7,3,2,7,15,0,0,0,0,34
+2019,São Paulo,351130 CEDRAL,HPV Quadrivalente - Feminino,13,5,7,7,2,15,11,9,8,8,2,6,93
+2019,São Paulo,351130 CEDRAL,HPV Quadrivalente - Masculino,5,5,4,8,3,5,10,6,8,4,4,3,65
+2019,São Paulo,351130 CEDRAL,dTpa,7,2,7,12,7,2,6,14,14,22,16,10,119

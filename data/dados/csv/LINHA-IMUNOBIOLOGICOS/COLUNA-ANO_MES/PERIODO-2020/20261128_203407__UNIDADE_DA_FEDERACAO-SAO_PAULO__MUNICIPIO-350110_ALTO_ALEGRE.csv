@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,350110 ALTO ALEGRE,Total,76,163,52,8,20,18,4,23,5,8,25,12,414
+2020,São Paulo,350110 ALTO ALEGRE,BCG (BCG),1,3,0,0,0,0,0,0,0,0,0,0,4
+2020,São Paulo,350110 ALTO ALEGRE,Febre Amarela (FA),5,92,0,1,0,0,0,0,0,0,0,0,98
+2020,São Paulo,350110 ALTO ALEGRE,Hepatite A (HA),0,0,0,1,3,1,0,0,0,0,1,0,6
+2020,São Paulo,350110 ALTO ALEGRE,Hepatite B (HB),4,0,1,0,0,0,0,0,0,0,0,0,5
+2020,São Paulo,350110 ALTO ALEGRE,Influenza (INF),0,0,1,1,2,7,0,1,2,1,2,3,20
+2020,São Paulo,350110 ALTO ALEGRE,Raiva - Cultivo Celular/Vero (RV),0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,350110 ALTO ALEGRE,Varicela,0,2,1,0,0,0,0,0,0,0,1,1,5
+2020,São Paulo,350110 ALTO ALEGRE,Dupla Adulto (dT),3,12,11,0,0,2,2,0,0,0,1,1,32
+2020,São Paulo,350110 ALTO ALEGRE,Poliomielite inativada (VIP),6,6,5,0,3,2,1,0,0,0,2,1,26
+2020,São Paulo,350110 ALTO ALEGRE,Meningocócica Conjugada - C (MncC),4,2,3,1,3,1,0,0,1,0,3,2,20
+2020,São Paulo,350110 ALTO ALEGRE,Oral Poliomielite (VOP),0,2,1,0,0,0,0,0,0,0,1,0,4
+2020,São Paulo,350110 ALTO ALEGRE,Oral de Rotavírus Humano (VORH),3,5,3,0,3,1,0,0,0,0,2,1,18
+2020,São Paulo,350110 ALTO ALEGRE,Pentavalente (DTP+HB+Hib) (PENTA),9,6,5,0,3,2,1,0,0,0,2,1,29
+2020,São Paulo,350110 ALTO ALEGRE,Pneumocócica 10valente,4,5,3,1,3,1,0,0,0,0,4,1,22
+2020,São Paulo,350110 ALTO ALEGRE,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,0,0,1,0,1
+2020,São Paulo,350110 ALTO ALEGRE,Tríplice Bacteriana (DTP),3,3,1,0,0,0,0,0,0,0,1,0,8
+2020,São Paulo,350110 ALTO ALEGRE,Tríplice Viral (SCR),28,23,8,3,0,1,0,22,2,0,3,0,90
+2020,São Paulo,350110 ALTO ALEGRE,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,1,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,350110 ALTO ALEGRE,HPV Quadrivalente - Feminino,2,1,0,0,0,0,0,0,0,2,0,0,5
+2020,São Paulo,350110 ALTO ALEGRE,HPV Quadrivalente - Masculino,2,0,5,0,0,0,0,0,0,2,1,1,11
+2020,São Paulo,350110 ALTO ALEGRE,dT/dTpa Gestante,1,0,2,0,0,0,0,0,0,0,0,0,3
+2020,São Paulo,350110 ALTO ALEGRE,Meningocócica ACWY135,0,0,0,0,0,0,0,0,0,3,0,0,3
+2020,São Paulo,350110 ALTO ALEGRE,dTpa,1,0,1,0,0,0,0,0,0,0,0,0,2

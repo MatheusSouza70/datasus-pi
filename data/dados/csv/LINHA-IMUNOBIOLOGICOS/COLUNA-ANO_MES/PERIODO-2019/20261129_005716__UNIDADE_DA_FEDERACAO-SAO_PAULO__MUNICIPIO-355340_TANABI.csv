@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,355340 TANABI,Total,830,717,810,1000,1197,911,965,1423,1272,1040,708,527,11400
+2019,São Paulo,355340 TANABI,BCG (BCG),7,1,7,9,2,2,3,6,2,1,2,1,43
+2019,São Paulo,355340 TANABI,Febre Amarela (FA),50,59,50,52,76,43,42,51,63,63,43,44,636
+2019,São Paulo,355340 TANABI,Hepatite A (HA),19,14,17,23,24,20,30,32,28,30,20,14,271
+2019,São Paulo,355340 TANABI,Hepatite B (HB),50,52,43,93,154,81,48,59,76,55,45,21,777
+2019,São Paulo,355340 TANABI,Hepatite B não soroconversão,0,0,0,0,3,4,0,1,1,2,0,0,11
+2019,São Paulo,355340 TANABI,Influenza (INF),0,0,0,3,1,1,0,0,0,0,0,0,5
+2019,São Paulo,355340 TANABI,Raiva - Cultivo Celular/Vero (RV),5,0,2,0,2,0,0,0,5,1,0,2,17
+2019,São Paulo,355340 TANABI,Varicela,38,36,45,63,38,21,55,68,54,53,32,32,535
+2019,São Paulo,355340 TANABI,Dupla Adulto (dT),67,64,63,111,161,109,79,146,127,92,48,41,1108
+2019,São Paulo,355340 TANABI,Hexavalente (HX),0,0,0,0,0,0,0,0,2,0,0,0,2
+2019,São Paulo,355340 TANABI,Poliomielite inativada (VIP),75,63,72,75,86,78,81,96,62,57,53,50,848
+2019,São Paulo,355340 TANABI,Meningocócica Conjugada - C (MncC),96,76,88,86,120,102,124,171,119,101,75,54,1212
+2019,São Paulo,355340 TANABI,Oral Poliomielite (VOP),35,37,45,58,55,34,56,66,56,40,12,32,526
+2019,São Paulo,355340 TANABI,Oral de Rotavírus Humano (VORH),48,48,50,55,59,63,56,62,41,47,35,36,600
+2019,São Paulo,355340 TANABI,Pentavalente (DTP+HB+Hib) (PENTA),77,63,85,122,112,84,33,14,2,56,108,6,762
+2019,São Paulo,355340 TANABI,Pneumocócica 10valente,76,63,80,76,78,86,93,96,64,81,58,54,905
+2019,São Paulo,355340 TANABI,Pneumocócica Polissacarídica 23 Valente (Pn23),1,1,1,0,16,18,8,5,4,1,1,1,57
+2019,São Paulo,355340 TANABI,Tríplice Bacteriana (DTP),33,35,32,15,32,27,56,66,50,41,6,8,401
+2019,São Paulo,355340 TANABI,Tríplice Viral (SCR),73,59,74,96,80,69,134,359,425,253,134,95,1851
+2019,São Paulo,355340 TANABI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,0,1,0,16,11,1,1,1,0,0,0,32
+2019,São Paulo,355340 TANABI,HPV Quadrivalente - Feminino,24,16,15,27,27,16,24,53,39,24,11,8,284
+2019,São Paulo,355340 TANABI,HPV Quadrivalente - Masculino,13,18,16,21,35,25,25,51,32,15,4,8,263
+2019,São Paulo,355340 TANABI,dTpa,42,12,24,15,20,17,17,20,19,27,21,20,254

@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,355470 TORRINHA,Total,329,262,298,276,320,324,305,319,350,460,344,226,3813
+2019,São Paulo,355470 TORRINHA,BCG (BCG),6,6,8,6,9,8,5,6,8,7,10,12,91
+2019,São Paulo,355470 TORRINHA,Febre Amarela (FA),18,21,6,17,15,24,12,7,3,14,11,10,158
+2019,São Paulo,355470 TORRINHA,Hepatite A (HA),9,10,8,5,2,12,12,11,7,22,5,6,109
+2019,São Paulo,355470 TORRINHA,Hepatite B (HB),6,9,17,15,23,11,16,17,3,11,15,6,149
+2019,São Paulo,355470 TORRINHA,Raiva - Cultivo Celular/Vero (RV),0,0,1,0,1,0,0,0,0,0,0,0,2
+2019,São Paulo,355470 TORRINHA,Varicela,12,5,8,12,11,15,17,18,17,36,7,6,164
+2019,São Paulo,355470 TORRINHA,Dupla Adulto (dT),14,31,40,35,65,47,37,37,48,39,57,29,479
+2019,São Paulo,355470 TORRINHA,Hexavalente (HX),0,0,0,0,0,0,0,0,0,1,0,2,3
+2019,São Paulo,355470 TORRINHA,Poliomielite inativada (VIP),42,23,22,17,24,14,24,21,25,23,22,24,281
+2019,São Paulo,355470 TORRINHA,Meningocócica Conjugada - C (MncC),49,29,34,32,34,31,29,26,34,55,23,33,409
+2019,São Paulo,355470 TORRINHA,Oral Poliomielite (VOP),18,17,20,18,12,26,19,20,18,30,6,6,210
+2019,São Paulo,355470 TORRINHA,Oral de Rotavírus Humano (VORH),26,9,12,9,16,11,17,15,17,20,14,18,184
+2019,São Paulo,355470 TORRINHA,Pentavalente (DTP+HB+Hib) (PENTA),44,33,25,27,24,15,26,9,0,22,41,3,269
+2019,São Paulo,355470 TORRINHA,Pneumocócica 10valente,33,21,26,23,19,21,20,24,36,36,21,22,302
+2019,São Paulo,355470 TORRINHA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,4,0,0,6,2,0,0,0,0,0,0,12
+2019,São Paulo,355470 TORRINHA,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,São Paulo,355470 TORRINHA,Tríplice Bacteriana (DTP),16,5,15,9,12,26,17,20,19,16,0,0,155
+2019,São Paulo,355470 TORRINHA,Tríplice Viral (SCR),18,17,27,23,20,26,31,82,87,96,89,33,549
+2019,São Paulo,355470 TORRINHA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,9,10,6,2,12,0,0,0,0,0,0,41
+2019,São Paulo,355470 TORRINHA,HPV Quadrivalente - Feminino,5,4,7,6,10,11,6,0,5,8,4,5,71
+2019,São Paulo,355470 TORRINHA,HPV Quadrivalente - Masculino,3,5,5,6,10,8,8,2,5,11,10,4,77
+2019,São Paulo,355470 TORRINHA,dTpa,8,4,7,10,5,4,9,4,18,13,9,6,97

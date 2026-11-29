@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351940 IBIRA,Total,294,305,329,521,643,420,377,405,346,293,322,290,4545
+2021,São Paulo,351940 IBIRA,BCG (BCG),0,0,1,1,1,2,1,0,2,1,1,2,12
+2021,São Paulo,351940 IBIRA,Febre Amarela (FA),30,32,21,49,35,24,21,30,31,34,19,22,348
+2021,São Paulo,351940 IBIRA,Hepatite A (HA),12,12,12,5,13,21,13,20,13,6,13,10,150
+2021,São Paulo,351940 IBIRA,Hepatite B (HB),17,8,15,9,22,9,8,8,11,5,10,6,128
+2021,São Paulo,351940 IBIRA,Influenza (INF),0,0,0,39,112,39,0,0,0,0,0,0,190
+2021,São Paulo,351940 IBIRA,Raiva - Cultivo Celular/Vero (RV),0,2,4,1,4,0,0,0,1,0,0,0,12
+2021,São Paulo,351940 IBIRA,Varicela,12,18,18,37,27,21,20,26,28,15,16,16,254
+2021,São Paulo,351940 IBIRA,Dupla Adulto (dT),32,25,19,35,44,36,38,40,23,33,32,15,372
+2021,São Paulo,351940 IBIRA,Poliomielite inativada (VIP),21,27,34,35,40,27,33,40,21,24,28,30,360
+2021,São Paulo,351940 IBIRA,Meningocócica Conjugada - C (MncC),27,20,33,49,37,31,36,26,27,17,30,23,356
+2021,São Paulo,351940 IBIRA,Oral Poliomielite (VOP),11,18,18,37,37,25,19,21,22,14,15,16,253
+2021,São Paulo,351940 IBIRA,Oral de Rotavírus Humano (VORH),10,20,28,24,28,21,16,27,12,15,19,19,239
+2021,São Paulo,351940 IBIRA,Pentavalente (DTP+HB+Hib) (PENTA),21,26,31,38,42,26,33,40,21,24,28,30,360
+2021,São Paulo,351940 IBIRA,Pneumocócica 10valente,18,29,35,48,44,30,27,32,22,24,32,22,363
+2021,São Paulo,351940 IBIRA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,2,1,2,6,0,4,0,1,16
+2021,São Paulo,351940 IBIRA,Tríplice Bacteriana (DTP),13,21,21,40,40,26,0,20,40,16,16,16,269
+2021,São Paulo,351940 IBIRA,Tríplice Viral (SCR),27,22,20,28,42,27,25,38,31,18,27,18,323
+2021,São Paulo,351940 IBIRA,HPV Quadrivalente - Feminino,8,7,5,10,14,13,20,6,12,12,10,4,121
+2021,São Paulo,351940 IBIRA,HPV Quadrivalente - Masculino,6,6,1,6,15,17,24,7,8,11,5,9,115
+2021,São Paulo,351940 IBIRA,dT/dTpa Gestante,9,4,3,12,11,4,11,8,6,5,9,13,95
+2021,São Paulo,351940 IBIRA,Meningocócica ACWY135,12,4,6,6,21,16,20,2,9,10,3,5,114
+2021,São Paulo,351940 IBIRA,dTpa,8,4,4,12,12,4,10,8,6,5,9,13,95

@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,354075 POTIM,Total,59,46,171,131,26,49,162,518,752,1429,447,632,4422
+2020,São Paulo,354075 POTIM,BCG (BCG),3,5,10,7,2,4,0,1,2,1,0,8,43
+2020,São Paulo,354075 POTIM,Febre Amarela (FA),7,8,13,19,1,5,12,47,43,119,37,65,376
+2020,São Paulo,354075 POTIM,Hepatite A (HA),3,3,3,2,1,1,4,10,17,37,10,25,116
+2020,São Paulo,354075 POTIM,Hepatite B (HB),13,8,7,9,3,7,2,12,11,28,6,16,122
+2020,São Paulo,354075 POTIM,Influenza (INF),0,0,0,0,0,0,1,6,0,0,0,0,7
+2020,São Paulo,354075 POTIM,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,0,5,0,5
+2020,São Paulo,354075 POTIM,Varicela,1,2,7,2,2,2,9,5,27,68,15,14,154
+2020,São Paulo,354075 POTIM,Dupla Adulto (dT),3,0,8,29,2,4,7,33,48,119,37,64,354
+2020,São Paulo,354075 POTIM,Poliomielite inativada (VIP),4,2,16,5,2,5,19,55,71,62,44,58,343
+2020,São Paulo,354075 POTIM,Meningocócica Conjugada - C (MncC),4,3,6,1,0,3,9,63,57,88,36,51,321
+2020,São Paulo,354075 POTIM,Oral Poliomielite (VOP),4,2,7,5,1,2,2,3,35,116,35,27,239
+2020,São Paulo,354075 POTIM,Oral de Rotavírus Humano (VORH),2,1,11,1,1,1,16,33,42,37,27,29,201
+2020,São Paulo,354075 POTIM,Pentavalente (DTP+HB+Hib) (PENTA),6,4,19,6,2,5,19,72,77,71,45,58,384
+2020,São Paulo,354075 POTIM,Pneumocócica 10valente,2,1,10,2,2,4,13,45,59,65,27,54,284
+2020,São Paulo,354075 POTIM,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,0,0,0,3,0,1,0,0,6
+2020,São Paulo,354075 POTIM,Tríplice Bacteriana (DTP),3,1,11,3,2,2,5,9,37,106,25,39,243
+2020,São Paulo,354075 POTIM,Tríplice Viral (SCR),2,3,19,16,2,2,24,58,134,302,48,62,672
+2020,São Paulo,354075 POTIM,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,2,1,0,1,2,2,2,8,1,1,1,23
+2020,São Paulo,354075 POTIM,HPV Quadrivalente - Feminino,0,0,5,7,0,0,3,10,12,39,19,13,108
+2020,São Paulo,354075 POTIM,HPV Quadrivalente - Masculino,0,0,2,5,2,0,1,12,6,61,13,11,113
+2020,São Paulo,354075 POTIM,dT/dTpa Gestante,0,0,2,0,0,0,5,14,23,19,0,10,73
+2020,São Paulo,354075 POTIM,Meningocócica ACWY135,0,1,7,3,0,0,3,11,12,63,10,11,121
+2020,São Paulo,354075 POTIM,dTpa,0,0,7,7,0,0,6,14,31,26,7,16,114

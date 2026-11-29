@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352450 JACI,Total,453,349,359,425,639,390,511,681,307,307,258,195,4874
+2018,São Paulo,352450 JACI,BCG (BCG),4,5,5,10,8,5,5,6,3,4,7,5,67
+2018,São Paulo,352450 JACI,Febre Amarela (FA),87,51,44,57,117,45,57,62,26,26,26,14,612
+2018,São Paulo,352450 JACI,Hepatite A (HA),4,4,7,6,2,10,11,13,2,10,8,4,81
+2018,São Paulo,352450 JACI,Hepatite B (HB),42,29,26,44,91,49,26,26,21,16,10,6,386
+2018,São Paulo,352450 JACI,Influenza (INF),0,0,0,0,9,10,11,3,0,0,0,0,33
+2018,São Paulo,352450 JACI,Raiva - Cultivo Celular/Vero (RV),1,0,1,0,0,0,0,0,0,0,0,2,4
+2018,São Paulo,352450 JACI,Varicela,7,5,16,22,26,17,26,29,7,2,7,7,171
+2018,São Paulo,352450 JACI,Dupla Adulto (dT),67,66,43,33,88,45,43,59,29,22,18,8,521
+2018,São Paulo,352450 JACI,Poliomielite inativada (VIP),32,23,27,27,37,27,30,28,24,33,28,15,331
+2018,São Paulo,352450 JACI,Meningocócica Conjugada - C (MncC),48,35,34,46,53,39,53,42,38,34,23,24,469
+2018,São Paulo,352450 JACI,Oral Poliomielite (VOP),16,9,15,20,18,10,24,25,11,10,16,8,182
+2018,São Paulo,352450 JACI,Oral de Rotavírus Humano (VORH),20,18,19,19,22,19,18,22,15,19,16,14,221
+2018,São Paulo,352450 JACI,Pentavalente (DTP+HB+Hib) (PENTA),32,23,27,27,37,27,30,28,24,33,28,15,331
+2018,São Paulo,352450 JACI,Pneumocócica 10valente,29,25,27,26,35,28,24,32,23,30,22,20,321
+2018,São Paulo,352450 JACI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,3,3,2,0,0,0,1,1,1,11
+2018,São Paulo,352450 JACI,Tríplice Bacteriana (DTP),16,9,15,19,17,10,24,25,10,10,15,8,178
+2018,São Paulo,352450 JACI,Tríplice Viral (SCR),16,27,33,40,39,32,87,256,56,34,14,22,656
+2018,São Paulo,352450 JACI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,4,2,9,8,1,24
+2018,São Paulo,352450 JACI,HPV Quadrivalente - Feminino,10,3,6,8,7,3,12,6,8,7,3,6,79
+2018,São Paulo,352450 JACI,HPV Quadrivalente - Masculino,13,9,8,12,18,7,21,11,4,1,5,5,114
+2018,São Paulo,352450 JACI,dTpa,9,8,6,6,12,5,9,4,4,6,3,10,82

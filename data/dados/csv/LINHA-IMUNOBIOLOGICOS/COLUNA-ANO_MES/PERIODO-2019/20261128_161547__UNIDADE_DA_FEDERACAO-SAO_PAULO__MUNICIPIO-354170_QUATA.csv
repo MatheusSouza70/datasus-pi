@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,354170 QUATA,Total,522,343,440,462,419,372,461,516,499,524,384,263,5205
+2019,São Paulo,354170 QUATA,BCG (BCG),19,15,20,15,9,12,13,10,10,15,6,5,149
+2019,São Paulo,354170 QUATA,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,São Paulo,354170 QUATA,Febre Amarela (FA),21,12,28,13,25,29,21,18,4,26,33,14,244
+2019,São Paulo,354170 QUATA,Hepatite A (HA),17,13,13,17,13,11,11,11,23,20,17,5,171
+2019,São Paulo,354170 QUATA,Hepatite B (HB),26,28,18,9,15,12,11,26,18,13,8,3,187
+2019,São Paulo,354170 QUATA,Varicela,26,9,12,21,14,10,10,10,40,43,26,10,231
+2019,São Paulo,354170 QUATA,Dupla Adulto (dT),36,16,24,14,14,10,36,8,25,28,12,32,255
+2019,São Paulo,354170 QUATA,Poliomielite inativada (VIP),44,38,45,42,45,35,45,43,40,39,28,28,472
+2019,São Paulo,354170 QUATA,Meningocócica Conjugada - C (MncC),64,37,47,59,48,43,65,52,46,36,31,29,557
+2019,São Paulo,354170 QUATA,Oral Poliomielite (VOP),38,22,26,40,29,23,22,21,40,42,27,10,340
+2019,São Paulo,354170 QUATA,Oral de Rotavírus Humano (VORH),28,17,32,34,34,25,31,20,22,27,19,18,307
+2019,São Paulo,354170 QUATA,Pentavalente (DTP+HB+Hib) (PENTA),44,38,45,42,44,35,45,43,7,42,48,14,447
+2019,São Paulo,354170 QUATA,Pneumocócica 10valente,47,31,48,48,43,41,51,43,34,40,26,23,475
+2019,São Paulo,354170 QUATA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,1,0,0,1,2
+2019,São Paulo,354170 QUATA,Tríplice Acelular (DTPa),0,0,0,0,1,1,0,0,0,0,0,0,2
+2019,São Paulo,354170 QUATA,Tríplice Bacteriana (DTP),38,21,27,40,28,21,22,21,41,27,0,0,286
+2019,São Paulo,354170 QUATA,Tríplice Viral (SCR),45,25,25,25,26,29,48,110,124,100,80,60,697
+2019,São Paulo,354170 QUATA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",13,13,13,18,13,12,11,11,0,0,0,0,104
+2019,São Paulo,354170 QUATA,HPV Quadrivalente - Feminino,5,4,4,7,5,3,5,6,7,5,7,3,61
+2019,São Paulo,354170 QUATA,HPV Quadrivalente - Masculino,7,1,9,13,3,5,8,6,10,9,3,1,75
+2019,São Paulo,354170 QUATA,dTpa,4,3,4,5,10,15,6,56,7,12,13,7,142

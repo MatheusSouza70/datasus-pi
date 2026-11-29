@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,355340 TANABI,Total,766,713,796,1017,1098,920,838,779,673,688,601,642,9531
+2021,São Paulo,355340 TANABI,BCG (BCG),3,4,8,8,7,4,1,4,1,2,2,6,50
+2021,São Paulo,355340 TANABI,Febre Amarela (FA),59,71,58,86,66,49,51,53,43,55,48,47,686
+2021,São Paulo,355340 TANABI,Hepatite A (HA),21,18,18,26,32,28,23,30,23,23,17,19,278
+2021,São Paulo,355340 TANABI,Hepatite B (HB),54,25,23,15,66,31,23,13,8,14,11,20,303
+2021,São Paulo,355340 TANABI,Hepatite B não soroconversão,0,0,0,1,0,1,0,0,0,0,0,0,2
+2021,São Paulo,355340 TANABI,Influenza (INF),0,0,0,41,141,71,4,1,1,0,0,0,259
+2021,São Paulo,355340 TANABI,Raiva - Cultivo Celular/Vero (RV),1,3,0,4,3,3,1,2,0,3,6,3,29
+2021,São Paulo,355340 TANABI,Varicela,34,38,38,64,51,41,45,49,41,43,31,34,509
+2021,São Paulo,355340 TANABI,Dupla Adulto (dT),42,38,33,52,98,87,72,34,34,30,28,33,581
+2021,São Paulo,355340 TANABI,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,1,0,0,0,1
+2021,São Paulo,355340 TANABI,Poliomielite inativada (VIP),65,59,73,85,75,71,78,72,65,59,56,55,813
+2021,São Paulo,355340 TANABI,Meningocócica Conjugada - C (MncC),54,65,93,78,87,75,71,79,60,61,50,43,816
+2021,São Paulo,355340 TANABI,Oral Poliomielite (VOP),35,28,34,45,41,35,39,50,38,36,23,31,435
+2021,São Paulo,355340 TANABI,Oral de Rotavírus Humano (VORH),43,42,51,60,52,48,54,45,47,32,27,37,538
+2021,São Paulo,355340 TANABI,Pentavalente (DTP+HB+Hib) (PENTA),67,60,73,85,75,71,78,73,68,57,58,55,820
+2021,São Paulo,355340 TANABI,Pneumocócica 10valente,61,75,83,93,73,80,71,73,67,49,49,51,825
+2021,São Paulo,355340 TANABI,Pneumocócica Polissacarídica 23 Valente (Pn23),5,0,0,0,2,0,2,3,4,4,2,5,27
+2021,São Paulo,355340 TANABI,Tríplice Bacteriana (DTP),33,38,40,69,53,44,42,52,40,43,30,32,516
+2021,São Paulo,355340 TANABI,Tríplice Viral (SCR),92,86,96,102,83,96,70,82,69,72,77,69,994
+2021,São Paulo,355340 TANABI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,1,0,0,0,0,0,0,0,1
+2021,São Paulo,355340 TANABI,HPV Quadrivalente - Feminino,11,14,16,28,25,26,26,17,13,20,17,12,225
+2021,São Paulo,355340 TANABI,HPV Quadrivalente - Masculino,10,12,7,18,22,20,23,7,9,20,20,21,189
+2021,São Paulo,355340 TANABI,dT/dTpa Gestante,33,12,20,11,9,7,14,14,17,21,15,24,197
+2021,São Paulo,355340 TANABI,Meningocócica ACWY135,8,12,10,32,24,23,34,11,9,19,18,17,217
+2021,São Paulo,355340 TANABI,dTpa,35,13,22,14,12,9,16,15,15,25,16,28,220

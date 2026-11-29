@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Mai,2020/Jun,2020/Jul,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,353360 NUPORANGA,Total,1,9,1,6,1,6,166,176,283,237,886
+2020,São Paulo,353360 NUPORANGA,BCG (BCG),0,0,0,0,0,1,5,3,1,6,16
+2020,São Paulo,353360 NUPORANGA,Febre Amarela (FA),1,1,0,0,0,0,18,20,47,31,118
+2020,São Paulo,353360 NUPORANGA,Hepatite A (HA),0,0,0,1,0,0,7,3,3,6,20
+2020,São Paulo,353360 NUPORANGA,Hepatite B (HB),0,0,0,0,0,1,2,1,3,3,10
+2020,São Paulo,353360 NUPORANGA,Influenza (INF),0,0,0,1,1,0,0,0,1,0,3
+2020,São Paulo,353360 NUPORANGA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,2,2
+2020,São Paulo,353360 NUPORANGA,Varicela,0,0,0,1,0,0,10,5,9,9,34
+2020,São Paulo,353360 NUPORANGA,Dupla Adulto (dT),0,1,0,0,0,0,4,11,18,14,48
+2020,São Paulo,353360 NUPORANGA,Poliomielite inativada (VIP),0,0,0,0,0,1,17,13,26,20,77
+2020,São Paulo,353360 NUPORANGA,Meningocócica Conjugada - C (MncC),0,2,0,0,0,1,11,22,18,22,76
+2020,São Paulo,353360 NUPORANGA,Oral Poliomielite (VOP),0,0,0,1,0,0,10,6,9,9,35
+2020,São Paulo,353360 NUPORANGA,Oral de Rotavírus Humano (VORH),0,0,0,0,0,0,9,7,13,13,42
+2020,São Paulo,353360 NUPORANGA,Pentavalente (DTP+HB+Hib) (PENTA),0,0,0,0,0,1,17,13,26,20,77
+2020,São Paulo,353360 NUPORANGA,Pneumocócica 10valente,0,1,0,0,0,1,11,17,24,20,74
+2020,São Paulo,353360 NUPORANGA,Tríplice Bacteriana (DTP),0,0,0,1,0,0,10,5,8,9,33
+2020,São Paulo,353360 NUPORANGA,Tríplice Viral (SCR),0,3,0,1,0,0,32,31,40,34,141
+2020,São Paulo,353360 NUPORANGA,HPV Quadrivalente - Feminino,0,1,0,0,0,0,1,5,14,4,25
+2020,São Paulo,353360 NUPORANGA,HPV Quadrivalente - Masculino,0,0,0,0,0,0,0,3,9,7,19
+2020,São Paulo,353360 NUPORANGA,dT/dTpa Gestante,0,0,0,0,0,0,1,0,1,2,4
+2020,São Paulo,353360 NUPORANGA,Meningocócica ACWY135,0,0,0,0,0,0,0,3,12,4,19
+2020,São Paulo,353360 NUPORANGA,dTpa,0,0,1,0,0,0,1,8,1,2,13

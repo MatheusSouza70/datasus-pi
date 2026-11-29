@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,352115 IPIGUA,Total,368,379,263,222,266,295,338,292,243,460,366,150,3642
+2020,São Paulo,352115 IPIGUA,BCG (BCG),0,1,0,0,0,0,1,0,0,2,0,0,4
+2020,São Paulo,352115 IPIGUA,Febre Amarela (FA),43,102,35,16,38,27,24,18,15,24,77,14,433
+2020,São Paulo,352115 IPIGUA,Hepatite A (HA),12,3,6,4,3,12,9,9,11,11,10,4,94
+2020,São Paulo,352115 IPIGUA,Hepatite B (HB),7,12,14,14,6,2,7,5,5,8,2,2,84
+2020,São Paulo,352115 IPIGUA,Hepatite B não soroconversão,0,0,1,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,352115 IPIGUA,Influenza (INF),0,0,0,0,0,3,0,2,0,4,2,0,11
+2020,São Paulo,352115 IPIGUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,1,0,0,0,3,4
+2020,São Paulo,352115 IPIGUA,Varicela,23,11,11,10,16,20,16,9,13,28,21,7,185
+2020,São Paulo,352115 IPIGUA,Dupla Adulto (dT),21,43,43,34,30,20,28,30,23,41,16,7,336
+2020,São Paulo,352115 IPIGUA,Poliomielite inativada (VIP),21,16,14,15,15,25,23,30,15,32,21,10,237
+2020,São Paulo,352115 IPIGUA,Meningocócica Conjugada - C (MncC),31,32,24,14,15,23,31,27,20,22,13,11,263
+2020,São Paulo,352115 IPIGUA,Oral Poliomielite (VOP),23,11,10,10,11,10,16,11,15,15,15,8,155
+2020,São Paulo,352115 IPIGUA,Oral de Rotavírus Humano (VORH),12,10,9,8,14,18,21,23,8,14,9,9,155
+2020,São Paulo,352115 IPIGUA,Pentavalente (DTP+HB+Hib) (PENTA),37,27,22,21,16,26,25,30,15,32,23,10,284
+2020,São Paulo,352115 IPIGUA,Pneumocócica 10valente,21,14,14,16,23,28,32,33,14,26,16,15,252
+2020,São Paulo,352115 IPIGUA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,2,3,0,1,0,1,0,0,0,0,8
+2020,São Paulo,352115 IPIGUA,Tríplice Bacteriana (DTP),24,19,12,10,15,23,17,12,14,24,24,7,201
+2020,São Paulo,352115 IPIGUA,Tríplice Viral (SCR),45,43,29,28,33,37,42,31,45,62,40,13,448
+2020,São Paulo,352115 IPIGUA,HPV Quadrivalente - Feminino,12,13,6,2,2,3,5,0,7,22,29,6,107
+2020,São Paulo,352115 IPIGUA,HPV Quadrivalente - Masculino,10,11,7,0,7,2,3,5,2,34,11,6,98
+2020,São Paulo,352115 IPIGUA,dT/dTpa Gestante,15,6,3,9,5,7,12,9,10,4,9,5,94
+2020,São Paulo,352115 IPIGUA,Meningocócica ACWY135,0,0,0,4,12,3,17,0,4,53,18,8,119
+2020,São Paulo,352115 IPIGUA,dTpa,11,4,1,4,5,5,9,6,7,2,10,5,69

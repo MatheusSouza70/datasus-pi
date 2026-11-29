@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,354170 QUATA,Total,618,635,787,597,671,614,822,768,481,789,588,452,7822
+2020,São Paulo,354170 QUATA,BCG (BCG),5,7,7,3,5,5,2,0,3,1,0,1,39
+2020,São Paulo,354170 QUATA,Febre Amarela (FA),72,175,202,96,161,105,217,164,55,216,110,50,1623
+2020,São Paulo,354170 QUATA,Hepatite A (HA),6,8,10,15,20,20,11,8,8,13,14,18,151
+2020,São Paulo,354170 QUATA,Hepatite B (HB),6,2,7,6,5,2,7,21,13,23,17,15,124
+2020,São Paulo,354170 QUATA,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,1,0,0,0,1
+2020,São Paulo,354170 QUATA,Influenza (INF),0,0,8,0,14,4,1,0,0,0,0,0,27
+2020,São Paulo,354170 QUATA,Raiva - Cultivo Celular/Vero (RV),0,0,0,2,0,0,0,0,3,0,0,3,8
+2020,São Paulo,354170 QUATA,Varicela,12,15,24,25,40,28,31,24,15,42,19,18,293
+2020,São Paulo,354170 QUATA,Dupla Adulto (dT),66,52,93,53,49,38,120,109,54,54,63,33,784
+2020,São Paulo,354170 QUATA,Poliomielite inativada (VIP),43,37,40,50,42,51,34,42,45,31,30,40,485
+2020,São Paulo,354170 QUATA,Meningocócica Conjugada - C (MncC),60,65,68,44,36,45,46,55,37,41,47,28,572
+2020,São Paulo,354170 QUATA,Oral Poliomielite (VOP),14,20,23,24,41,31,32,25,15,44,20,25,314
+2020,São Paulo,354170 QUATA,Oral de Rotavírus Humano (VORH),32,27,24,30,25,30,26,28,24,16,16,27,305
+2020,São Paulo,354170 QUATA,Pentavalente (DTP+HB+Hib) (PENTA),68,39,42,51,42,51,34,44,47,31,30,39,518
+2020,São Paulo,354170 QUATA,Pneumocócica 10valente,50,45,39,46,33,42,44,46,42,35,39,40,501
+2020,São Paulo,354170 QUATA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,3,6,6,3,3,0,0,21
+2020,São Paulo,354170 QUATA,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,1,0,0,0,1
+2020,São Paulo,354170 QUATA,Tríplice Bacteriana (DTP),46,30,29,35,43,29,31,25,14,46,20,24,372
+2020,São Paulo,354170 QUATA,Tríplice Viral (SCR),75,71,92,71,57,49,88,100,53,50,60,52,818
+2020,São Paulo,354170 QUATA,HPV Quadrivalente - Feminino,18,19,36,11,17,13,23,17,9,37,21,4,225
+2020,São Paulo,354170 QUATA,HPV Quadrivalente - Masculino,13,15,26,12,5,9,8,10,4,37,22,9,170
+2020,São Paulo,354170 QUATA,dT/dTpa Gestante,16,4,8,6,5,11,11,8,15,6,15,6,111
+2020,São Paulo,354170 QUATA,Meningocócica ACWY135,0,0,0,12,22,34,36,27,5,55,28,14,233
+2020,São Paulo,354170 QUATA,dTpa,16,4,9,5,9,14,14,9,15,8,17,6,126

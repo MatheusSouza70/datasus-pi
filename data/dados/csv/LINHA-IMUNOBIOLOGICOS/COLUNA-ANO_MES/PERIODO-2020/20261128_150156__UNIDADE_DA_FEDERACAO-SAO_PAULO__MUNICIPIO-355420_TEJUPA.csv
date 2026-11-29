@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355420 TEJUPA,Total,246,260,173,181,175,140,158,346,60,244,85,130,2198
+2020,São Paulo,355420 TEJUPA,BCG (BCG),3,0,0,0,1,0,0,0,0,0,0,2,6
+2020,São Paulo,355420 TEJUPA,Febre Amarela (FA),25,83,22,10,24,8,11,15,9,23,7,7,244
+2020,São Paulo,355420 TEJUPA,Hepatite A (HA),12,1,5,6,3,7,5,11,1,3,1,3,58
+2020,São Paulo,355420 TEJUPA,Hepatite B (HB),7,13,13,5,13,4,5,5,3,5,3,3,79
+2020,São Paulo,355420 TEJUPA,Influenza (INF),0,0,0,0,0,1,3,4,0,0,0,0,8
+2020,São Paulo,355420 TEJUPA,Varicela,17,3,6,8,12,8,7,18,2,8,4,6,99
+2020,São Paulo,355420 TEJUPA,Dupla Adulto (dT),20,36,14,21,17,6,21,22,11,15,11,12,206
+2020,São Paulo,355420 TEJUPA,Poliomielite inativada (VIP),17,13,14,16,9,10,11,17,5,18,6,15,151
+2020,São Paulo,355420 TEJUPA,Meningocócica Conjugada - C (MncC),29,14,18,16,13,17,11,22,3,15,12,9,179
+2020,São Paulo,355420 TEJUPA,Oral Poliomielite (VOP),17,6,6,2,10,10,3,19,2,12,3,6,96
+2020,São Paulo,355420 TEJUPA,Oral de Rotavírus Humano (VORH),12,7,7,9,6,4,8,8,2,17,4,12,96
+2020,São Paulo,355420 TEJUPA,Pentavalente (DTP+HB+Hib) (PENTA),11,14,11,17,10,10,10,16,5,18,6,15,143
+2020,São Paulo,355420 TEJUPA,Pneumocócica 10valente,20,13,13,16,9,11,14,17,2,20,8,15,158
+2020,São Paulo,355420 TEJUPA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,6,0,0,0,0,0,0,0,0,6
+2020,São Paulo,355420 TEJUPA,Tríplice Bacteriana (DTP),13,5,8,8,11,10,9,18,0,11,4,6,103
+2020,São Paulo,355420 TEJUPA,Tríplice Viral (SCR),28,28,26,27,22,19,26,128,5,46,6,11,372
+2020,São Paulo,355420 TEJUPA,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,1,0,0,0,1
+2020,São Paulo,355420 TEJUPA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,1,0,0,0,0,0,0,0,0,1
+2020,São Paulo,355420 TEJUPA,HPV Quadrivalente - Feminino,5,8,5,4,2,2,3,6,3,11,4,2,55
+2020,São Paulo,355420 TEJUPA,HPV Quadrivalente - Masculino,6,6,1,2,2,4,4,7,2,6,2,0,42
+2020,São Paulo,355420 TEJUPA,dT/dTpa Gestante,2,5,2,3,2,1,2,0,1,1,0,2,21
+2020,São Paulo,355420 TEJUPA,Meningocócica ACWY135,0,0,0,0,4,6,2,11,2,11,4,2,42
+2020,São Paulo,355420 TEJUPA,dTpa,2,5,2,4,5,2,3,2,1,4,0,2,32

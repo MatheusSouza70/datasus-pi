@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Dez,Total
+2020,São Paulo,354480 SALES,Total,178,151,214,180,193,217,494,474,209,286,150,2746
+2020,São Paulo,354480 SALES,BCG (BCG),0,0,0,0,0,0,0,0,0,0,1,1
+2020,São Paulo,354480 SALES,Febre Amarela (FA),1,0,20,25,21,27,31,54,16,41,13,249
+2020,São Paulo,354480 SALES,Hepatite A (HA),6,4,4,6,8,5,6,12,10,6,5,72
+2020,São Paulo,354480 SALES,Hepatite B (HB),8,4,10,6,2,3,5,25,2,1,2,68
+2020,São Paulo,354480 SALES,Influenza (INF),0,0,0,0,0,0,0,0,0,1,0,1
+2020,São Paulo,354480 SALES,Raiva - Cultivo Celular/Vero (RV),0,0,6,0,0,0,6,2,0,0,0,14
+2020,São Paulo,354480 SALES,Varicela,6,4,7,9,12,11,17,23,14,25,9,137
+2020,São Paulo,354480 SALES,Dupla Adulto (dT),9,28,23,11,15,15,22,47,13,20,6,209
+2020,São Paulo,354480 SALES,Poliomielite inativada (VIP),12,11,17,16,17,22,28,35,18,17,14,207
+2020,São Paulo,354480 SALES,Meningocócica Conjugada - C (MncC),17,13,24,16,16,17,24,52,19,22,10,230
+2020,São Paulo,354480 SALES,Oral Poliomielite (VOP),6,4,8,9,11,10,16,22,15,24,7,132
+2020,São Paulo,354480 SALES,Oral de Rotavírus Humano (VORH),11,9,9,10,9,19,23,25,11,7,9,142
+2020,São Paulo,354480 SALES,Pentavalente (DTP+HB+Hib) (PENTA),42,16,18,19,17,24,28,35,19,16,13,247
+2020,São Paulo,354480 SALES,Pneumocócica 10valente,16,13,15,16,14,23,29,37,17,15,15,210
+2020,São Paulo,354480 SALES,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,0,1,1,2
+2020,São Paulo,354480 SALES,Tríplice Bacteriana (DTP),14,12,9,10,16,10,18,22,14,24,8,157
+2020,São Paulo,354480 SALES,Tríplice Viral (SCR),18,22,27,21,14,19,219,79,23,30,21,493
+2020,São Paulo,354480 SALES,HPV Quadrivalente - Feminino,1,8,2,1,4,6,6,0,3,12,5,48
+2020,São Paulo,354480 SALES,HPV Quadrivalente - Masculino,2,3,10,1,4,2,5,1,7,9,2,46
+2020,São Paulo,354480 SALES,dT/dTpa Gestante,0,0,0,0,0,0,0,0,0,1,1,2
+2020,São Paulo,354480 SALES,Meningocócica ACWY135,0,0,0,1,8,2,4,1,1,8,4,29
+2020,São Paulo,354480 SALES,dTpa,9,0,5,3,5,2,7,2,7,6,4,50

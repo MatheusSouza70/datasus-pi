@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352370 ITIRAPUA,Total,235,202,199,318,222,198,258,234,149,284,191,199,2689
+2021,São Paulo,352370 ITIRAPUA,BCG (BCG),5,6,6,13,7,6,8,8,3,7,4,8,81
+2021,São Paulo,352370 ITIRAPUA,Febre Amarela (FA),21,11,9,22,8,10,14,19,7,17,11,9,158
+2021,São Paulo,352370 ITIRAPUA,Hepatite A (HA),7,5,4,8,9,5,11,7,2,9,1,8,76
+2021,São Paulo,352370 ITIRAPUA,Hepatite B (HB),4,4,3,8,10,2,5,3,2,3,2,6,52
+2021,São Paulo,352370 ITIRAPUA,Influenza (INF),0,0,0,1,1,0,0,0,0,0,0,0,2
+2021,São Paulo,352370 ITIRAPUA,Raiva - Cultivo Celular/Vero (RV),0,0,1,0,0,0,0,0,0,0,2,0,3
+2021,São Paulo,352370 ITIRAPUA,Varicela,12,10,6,16,12,7,16,12,5,16,5,12,129
+2021,São Paulo,352370 ITIRAPUA,Dupla Adulto (dT),14,19,10,27,20,13,22,5,7,14,11,13,175
+2021,São Paulo,352370 ITIRAPUA,Poliomielite inativada (VIP),23,19,30,22,22,25,16,29,21,21,25,19,272
+2021,São Paulo,352370 ITIRAPUA,Meningocócica Conjugada - C (MncC),21,25,17,33,20,19,26,17,17,34,18,18,265
+2021,São Paulo,352370 ITIRAPUA,Oral Poliomielite (VOP),12,10,6,18,12,5,17,13,5,16,5,12,131
+2021,São Paulo,352370 ITIRAPUA,Oral de Rotavírus Humano (VORH),20,11,18,14,9,19,11,19,15,13,19,13,181
+2021,São Paulo,352370 ITIRAPUA,Pentavalente (DTP+HB+Hib) (PENTA),24,19,30,22,22,25,16,28,20,21,25,19,271
+2021,São Paulo,352370 ITIRAPUA,Pneumocócica 10valente,28,18,27,30,18,27,18,24,19,22,25,15,271
+2021,São Paulo,352370 ITIRAPUA,Tríplice Bacteriana (DTP),12,10,6,18,13,6,17,15,5,18,4,10,134
+2021,São Paulo,352370 ITIRAPUA,Tríplice Viral (SCR),18,18,13,35,24,14,23,13,8,29,15,16,226
+2021,São Paulo,352370 ITIRAPUA,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,0,0,0,0,0,0,1,0,0,1
+2021,São Paulo,352370 ITIRAPUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",5,6,4,4,5,3,9,5,2,8,1,7,59
+2021,São Paulo,352370 ITIRAPUA,HPV Quadrivalente - Feminino,3,1,0,8,4,2,8,6,0,12,2,8,54
+2021,São Paulo,352370 ITIRAPUA,HPV Quadrivalente - Masculino,1,2,0,2,2,2,8,5,5,8,3,1,39
+2021,São Paulo,352370 ITIRAPUA,dT/dTpa Gestante,4,3,4,8,2,1,2,1,1,3,5,3,37
+2021,São Paulo,352370 ITIRAPUA,Meningocócica ACWY135,1,3,0,3,2,6,9,4,5,10,3,2,48
+2021,São Paulo,352370 ITIRAPUA,dTpa,0,2,5,6,0,1,2,1,0,2,5,0,24

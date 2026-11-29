@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352490 JAMBEIRO,Total,165,156,167,178,269,117,248,201,239,215,182,114,2251
+2019,São Paulo,352490 JAMBEIRO,BCG (BCG),0,0,0,0,0,0,0,0,0,1,0,1,2
+2019,São Paulo,352490 JAMBEIRO,Febre Amarela (FA),13,12,21,4,14,3,4,9,8,22,22,5,137
+2019,São Paulo,352490 JAMBEIRO,Hepatite A (HA),12,5,5,7,14,6,7,13,9,4,5,0,87
+2019,São Paulo,352490 JAMBEIRO,Hepatite B (HB),0,0,1,2,2,0,6,7,13,5,11,4,51
+2019,São Paulo,352490 JAMBEIRO,Hepatite B não soroconversão,0,0,0,2,0,0,0,0,0,0,0,0,2
+2019,São Paulo,352490 JAMBEIRO,Varicela,1,7,6,4,3,0,9,2,16,15,7,5,75
+2019,São Paulo,352490 JAMBEIRO,Dupla Adulto (dT),0,1,3,4,3,0,5,7,32,13,12,10,90
+2019,São Paulo,352490 JAMBEIRO,Poliomielite inativada (VIP),24,19,21,19,33,15,37,20,24,17,17,15,261
+2019,São Paulo,352490 JAMBEIRO,Meningocócica Conjugada - C (MncC),18,23,16,34,33,24,26,29,15,19,19,12,268
+2019,São Paulo,352490 JAMBEIRO,Oral Poliomielite (VOP),13,8,8,10,18,6,16,17,17,16,7,4,140
+2019,São Paulo,352490 JAMBEIRO,Oral de Rotavírus Humano (VORH),12,12,20,12,24,10,25,11,13,11,10,10,170
+2019,São Paulo,352490 JAMBEIRO,Pentavalente (DTP+HB+Hib) (PENTA),24,18,21,21,32,15,39,13,16,32,18,15,264
+2019,São Paulo,352490 JAMBEIRO,Pneumocócica 10valente,18,25,25,23,38,15,33,17,14,16,18,13,255
+2019,São Paulo,352490 JAMBEIRO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,0,1,0,0,0,0,0,2
+2019,São Paulo,352490 JAMBEIRO,Tríplice Bacteriana (DTP),13,5,7,9,19,6,16,4,0,0,0,0,79
+2019,São Paulo,352490 JAMBEIRO,Tríplice Viral (SCR),5,20,12,14,15,5,14,37,49,34,30,15,250
+2019,São Paulo,352490 JAMBEIRO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,0,0,6,13,6,7,13,0,0,0,0,56
+2019,São Paulo,352490 JAMBEIRO,HPV Quadrivalente - Feminino,0,1,1,3,2,3,1,1,7,3,1,0,23
+2019,São Paulo,352490 JAMBEIRO,HPV Quadrivalente - Masculino,1,0,0,3,5,3,2,0,5,7,5,4,35
+2019,São Paulo,352490 JAMBEIRO,dTpa,0,0,0,1,0,0,0,1,1,0,0,1,4

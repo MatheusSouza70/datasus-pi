@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352860 MANDURI,Total,355,269,369,336,338,332,341,387,440,443,463,300,4373
+2019,São Paulo,352860 MANDURI,BCG (BCG),0,0,3,6,2,2,3,0,1,5,0,2,24
+2019,São Paulo,352860 MANDURI,Febre Amarela (FA),17,20,19,14,23,34,26,22,13,19,25,19,251
+2019,São Paulo,352860 MANDURI,Hepatite A (HA),11,8,11,9,11,9,8,13,16,13,6,9,124
+2019,São Paulo,352860 MANDURI,Hepatite B (HB),2,4,9,8,10,8,5,10,6,8,8,13,91
+2019,São Paulo,352860 MANDURI,Varicela,4,5,18,17,8,7,19,25,17,26,22,10,178
+2019,São Paulo,352860 MANDURI,Dupla Adulto (dT),47,38,28,39,49,49,36,48,48,51,51,39,523
+2019,São Paulo,352860 MANDURI,Poliomielite inativada (VIP),42,21,41,29,28,31,25,37,38,37,26,18,373
+2019,São Paulo,352860 MANDURI,Meningocócica Conjugada - C (MncC),32,32,47,41,40,27,46,23,53,42,36,31,450
+2019,São Paulo,352860 MANDURI,Oral Poliomielite (VOP),20,17,25,23,18,16,19,27,21,27,22,12,247
+2019,São Paulo,352860 MANDURI,Oral de Rotavírus Humano (VORH),28,15,20,16,15,21,17,29,28,20,14,13,236
+2019,São Paulo,352860 MANDURI,Pentavalente (DTP+HB+Hib) (PENTA),42,21,41,33,38,29,27,37,42,60,46,29,445
+2019,São Paulo,352860 MANDURI,Pneumocócica 10valente,39,28,40,36,42,44,41,39,46,45,31,27,458
+2019,São Paulo,352860 MANDURI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,1,0,0,0,0,0,0,2
+2019,São Paulo,352860 MANDURI,Tríplice Bacteriana (DTP),21,16,26,23,10,16,19,27,16,2,1,1,178
+2019,São Paulo,352860 MANDURI,Tríplice Viral (SCR),17,17,24,16,16,14,28,31,72,75,144,65,519
+2019,São Paulo,352860 MANDURI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",13,0,0,6,10,9,0,0,0,1,0,1,40
+2019,São Paulo,352860 MANDURI,HPV Quadrivalente - Feminino,6,2,4,2,8,9,8,9,5,3,9,4,69
+2019,São Paulo,352860 MANDURI,HPV Quadrivalente - Masculino,5,3,5,10,4,3,5,3,7,4,9,4,62
+2019,São Paulo,352860 MANDURI,dTpa,9,22,8,8,5,3,9,7,11,5,13,3,103

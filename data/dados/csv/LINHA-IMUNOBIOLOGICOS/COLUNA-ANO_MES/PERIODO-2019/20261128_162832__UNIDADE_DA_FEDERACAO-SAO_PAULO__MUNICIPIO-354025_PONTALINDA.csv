@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,354025 PONTALINDA,Total,230,240,163,215,205,237,230,248,169,203,207,196,2543
+2019,São Paulo,354025 PONTALINDA,BCG (BCG),8,4,9,5,2,0,6,0,0,5,6,2,47
+2019,São Paulo,354025 PONTALINDA,Febre Amarela (FA),22,10,8,5,4,5,5,10,3,11,6,7,96
+2019,São Paulo,354025 PONTALINDA,Hepatite A (HA),5,5,3,4,5,4,12,5,4,4,4,6,61
+2019,São Paulo,354025 PONTALINDA,Hepatite B (HB),15,11,1,16,27,4,7,6,7,11,10,14,129
+2019,São Paulo,354025 PONTALINDA,Hepatite B não soroconversão,0,0,0,0,2,1,1,1,0,0,0,1,6
+2019,São Paulo,354025 PONTALINDA,Influenza (INF),0,0,0,1,0,1,0,0,0,0,0,0,2
+2019,São Paulo,354025 PONTALINDA,Varicela,5,17,11,10,7,3,16,5,14,11,9,11,119
+2019,São Paulo,354025 PONTALINDA,Dupla Adulto (dT),30,40,16,42,27,47,11,34,14,28,30,25,344
+2019,São Paulo,354025 PONTALINDA,Poliomielite inativada (VIP),11,15,17,14,18,14,10,20,14,11,9,11,164
+2019,São Paulo,354025 PONTALINDA,Meningocócica Conjugada - C (MncC),26,14,12,9,27,34,29,20,17,26,13,20,247
+2019,São Paulo,354025 PONTALINDA,Oral Poliomielite (VOP),9,18,10,12,7,7,22,10,14,8,9,11,137
+2019,São Paulo,354025 PONTALINDA,Oral de Rotavírus Humano (VORH),9,11,11,8,11,10,8,15,6,6,7,8,110
+2019,São Paulo,354025 PONTALINDA,Pentavalente (DTP+HB+Hib) (PENTA),11,15,18,14,18,14,2,20,0,12,16,8,148
+2019,São Paulo,354025 PONTALINDA,Pneumocócica 10valente,19,21,12,21,16,13,18,21,15,13,10,16,195
+2019,São Paulo,354025 PONTALINDA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,1,0,1,0,2
+2019,São Paulo,354025 PONTALINDA,Tríplice Bacteriana (DTP),9,18,10,11,8,7,22,10,14,8,9,5,131
+2019,São Paulo,354025 PONTALINDA,Tríplice Viral (SCR),19,18,9,31,18,41,42,50,36,28,57,41,390
+2019,São Paulo,354025 PONTALINDA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4,0,0,0,1,4,6,0,0,0,0,0,15
+2019,São Paulo,354025 PONTALINDA,HPV Quadrivalente - Feminino,10,6,3,3,1,8,6,3,4,2,5,5,56
+2019,São Paulo,354025 PONTALINDA,HPV Quadrivalente - Masculino,9,14,5,4,1,15,4,8,4,5,5,1,75
+2019,São Paulo,354025 PONTALINDA,dTpa,9,3,8,5,5,5,3,10,2,14,1,4,69

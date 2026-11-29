@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,351770 GUARA,Total,799,624,765,823,1107,635,922,952,879,1063,618,450,9637
+2019,São Paulo,351770 GUARA,BCG (BCG),26,13,23,20,23,10,17,17,29,12,14,14,218
+2019,São Paulo,351770 GUARA,Febre Amarela (FA),30,38,28,27,40,36,41,24,17,49,29,20,379
+2019,São Paulo,351770 GUARA,Hepatite A (HA),17,15,22,21,24,11,28,25,20,29,10,10,232
+2019,São Paulo,351770 GUARA,Hepatite B (HB),45,54,57,153,208,88,71,84,72,74,64,30,1000
+2019,São Paulo,351770 GUARA,Hepatite B não soroconversão,0,0,1,3,3,1,0,0,1,0,0,0,9
+2019,São Paulo,351770 GUARA,Raiva - Cultivo Celular/Vero (RV),6,3,2,0,9,6,0,3,1,4,1,1,36
+2019,São Paulo,351770 GUARA,Varicela,35,16,23,18,27,9,43,37,44,55,21,25,353
+2019,São Paulo,351770 GUARA,Dupla Adulto (dT),61,61,72,93,151,99,110,136,105,118,66,35,1107
+2019,São Paulo,351770 GUARA,Hexavalente (HX),0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,São Paulo,351770 GUARA,Poliomielite inativada (VIP),63,48,60,46,58,43,66,49,47,68,44,44,636
+2019,São Paulo,351770 GUARA,Meningocócica Conjugada - C (MncC),108,84,101,96,92,69,87,88,83,96,79,56,1039
+2019,São Paulo,351770 GUARA,Oral Poliomielite (VOP),36,25,41,38,57,17,51,41,44,56,21,21,448
+2019,São Paulo,351770 GUARA,Oral de Rotavírus Humano (VORH),45,30,39,28,36,29,46,33,27,47,27,26,413
+2019,São Paulo,351770 GUARA,Pentavalente (DTP+HB+Hib) (PENTA),61,48,61,45,60,43,67,49,49,72,23,10,588
+2019,São Paulo,351770 GUARA,Pneumocócica 10valente,78,51,58,51,64,40,66,49,47,69,46,42,661
+2019,São Paulo,351770 GUARA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,8,3,1,1,4,3,1,1,23
+2019,São Paulo,351770 GUARA,Pneumocócica 13 valente,1,0,0,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,351770 GUARA,Tríplice Acelular (DTPa),0,0,0,0,0,1,0,0,2,0,0,0,3
+2019,São Paulo,351770 GUARA,Tríplice Bacteriana (DTP),35,26,41,43,54,16,50,41,41,55,22,21,445
+2019,São Paulo,351770 GUARA,Tríplice Viral (SCR),77,52,59,60,89,51,104,207,181,180,106,53,1219
+2019,São Paulo,351770 GUARA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,9,18,18,23,11,10,2,0,0,0,0,91
+2019,São Paulo,351770 GUARA,HPV Quadrivalente - Feminino,36,18,24,12,26,13,23,21,23,23,10,11,240
+2019,São Paulo,351770 GUARA,HPV Quadrivalente - Masculino,29,21,29,30,31,28,27,24,28,37,17,17,318
+2019,São Paulo,351770 GUARA,dTpa,10,12,6,20,24,11,14,21,14,16,17,12,177

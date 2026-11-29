@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,350990 CANANEIA,Total,127,93,42,31,75,59,74,96,184,284,385,240,1690
+2020,São Paulo,350990 CANANEIA,BCG (BCG),1,0,1,3,0,0,0,1,8,3,8,2,27
+2020,São Paulo,350990 CANANEIA,Febre Amarela (FA),10,7,4,3,9,2,10,9,22,37,18,24,155
+2020,São Paulo,350990 CANANEIA,Hepatite A (HA),2,3,2,1,0,3,3,3,2,9,13,10,51
+2020,São Paulo,350990 CANANEIA,Hepatite B (HB),3,3,3,0,0,0,0,0,0,2,4,3,18
+2020,São Paulo,350990 CANANEIA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,0,2,11,0,13
+2020,São Paulo,350990 CANANEIA,Varicela,15,6,6,3,1,4,12,9,8,19,22,17,122
+2020,São Paulo,350990 CANANEIA,Dupla Adulto (dT),4,3,0,0,0,0,0,2,1,2,20,10,42
+2020,São Paulo,350990 CANANEIA,Poliomielite inativada (VIP),12,10,2,2,11,7,8,7,27,28,36,21,171
+2020,São Paulo,350990 CANANEIA,Meningocócica Conjugada - C (MncC),21,6,4,4,14,13,3,14,16,23,32,32,182
+2020,São Paulo,350990 CANANEIA,Oral Poliomielite (VOP),9,6,3,3,2,4,6,8,10,23,24,15,113
+2020,São Paulo,350990 CANANEIA,Oral de Rotavírus Humano (VORH),6,7,1,2,8,4,3,1,11,18,28,8,97
+2020,São Paulo,350990 CANANEIA,Pentavalente (DTP+HB+Hib) (PENTA),11,10,2,3,10,6,8,7,28,28,36,21,170
+2020,São Paulo,350990 CANANEIA,Pneumocócica 10valente,13,9,3,3,11,5,3,7,17,26,45,18,160
+2020,São Paulo,350990 CANANEIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,2,0,0,0,0,2
+2020,São Paulo,350990 CANANEIA,Tríplice Bacteriana (DTP),10,7,6,2,2,4,12,8,8,24,24,16,123
+2020,São Paulo,350990 CANANEIA,Tríplice Viral (SCR),8,11,3,1,3,4,0,12,15,22,40,29,148
+2020,São Paulo,350990 CANANEIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,2,2,1,0,3,5,6,10,18,9,7,64
+2020,São Paulo,350990 CANANEIA,HPV Quadrivalente - Feminino,0,3,0,0,2,0,1,0,0,0,13,2,21
+2020,São Paulo,350990 CANANEIA,HPV Quadrivalente - Masculino,1,0,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,350990 CANANEIA,dT/dTpa Gestante,0,0,0,0,0,0,0,0,0,0,0,2,2
+2020,São Paulo,350990 CANANEIA,dTpa,0,0,0,0,2,0,0,0,1,0,2,3,8

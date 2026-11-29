@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352070 INDIAPORA,Total,110,96,142,115,110,114,147,117,62,81,88,69,1251
+2021,São Paulo,352070 INDIAPORA,BCG (BCG),1,0,0,3,0,0,0,0,1,0,0,1,6
+2021,São Paulo,352070 INDIAPORA,Febre Amarela (FA),10,8,5,1,8,6,9,10,6,9,2,6,80
+2021,São Paulo,352070 INDIAPORA,Hepatite A (HA),2,3,4,1,2,6,3,2,2,0,1,4,30
+2021,São Paulo,352070 INDIAPORA,Hepatite B (HB),4,8,2,5,7,4,3,0,4,2,3,1,43
+2021,São Paulo,352070 INDIAPORA,Hepatite B não soroconversão,0,1,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,352070 INDIAPORA,Influenza (INF),0,0,0,1,2,11,1,0,0,0,0,0,15
+2021,São Paulo,352070 INDIAPORA,Raiva - Cultivo Celular/Vero (RV),3,1,0,0,0,0,0,0,0,0,0,0,4
+2021,São Paulo,352070 INDIAPORA,Varicela,3,5,7,2,8,9,6,8,4,1,2,5,60
+2021,São Paulo,352070 INDIAPORA,Dupla Adulto (dT),14,9,15,11,21,9,41,20,8,19,10,6,183
+2021,São Paulo,352070 INDIAPORA,Poliomielite inativada (VIP),7,4,16,10,12,10,9,12,0,6,10,5,101
+2021,São Paulo,352070 INDIAPORA,Meningocócica Conjugada - C (MncC),4,9,11,17,8,6,10,4,6,9,4,4,92
+2021,São Paulo,352070 INDIAPORA,Oral Poliomielite (VOP),3,5,7,10,4,5,4,5,3,1,4,4,55
+2021,São Paulo,352070 INDIAPORA,Oral de Rotavírus Humano (VORH),5,4,11,8,2,10,3,7,2,0,6,2,60
+2021,São Paulo,352070 INDIAPORA,Pentavalente (DTP+HB+Hib) (PENTA),7,4,16,10,13,11,9,11,4,2,6,5,98
+2021,São Paulo,352070 INDIAPORA,Pneumocócica 10valente,7,6,14,10,11,7,6,9,5,3,6,4,88
+2021,São Paulo,352070 INDIAPORA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,1,1,0,0,1,0,3
+2021,São Paulo,352070 INDIAPORA,Tríplice Bacteriana (DTP),4,4,7,10,3,5,5,5,3,2,4,4,56
+2021,São Paulo,352070 INDIAPORA,Tríplice Viral (SCR),14,10,16,3,5,3,8,6,8,10,4,4,91
+2021,São Paulo,352070 INDIAPORA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,1,0,1,3,1,3,1,0,1,2,13
+2021,São Paulo,352070 INDIAPORA,HPV Quadrivalente - Feminino,3,2,3,2,1,3,9,3,1,4,4,3,38
+2021,São Paulo,352070 INDIAPORA,HPV Quadrivalente - Masculino,4,4,1,4,0,3,9,6,1,2,9,1,44
+2021,São Paulo,352070 INDIAPORA,dT/dTpa Gestante,6,3,3,2,0,1,2,1,1,4,2,3,28
+2021,São Paulo,352070 INDIAPORA,Meningocócica ACWY135,4,3,1,3,2,1,5,3,1,3,7,2,35
+2021,São Paulo,352070 INDIAPORA,dTpa,5,3,2,2,0,1,3,1,1,4,2,3,27

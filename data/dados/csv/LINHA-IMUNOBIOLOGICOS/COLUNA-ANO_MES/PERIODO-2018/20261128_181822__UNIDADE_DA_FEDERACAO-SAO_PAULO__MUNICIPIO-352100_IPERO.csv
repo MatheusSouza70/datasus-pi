@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352100 IPERO,Total,2546,1041,601,618,891,881,1043,2663,935,1022,987,713,13941
+2018,São Paulo,352100 IPERO,BCG (BCG),5,6,12,12,5,7,3,2,3,3,2,3,63
+2018,São Paulo,352100 IPERO,Febre Amarela (FA),1847,572,49,28,24,33,134,100,115,123,114,78,3217
+2018,São Paulo,352100 IPERO,Hepatite A (HA),24,6,19,17,30,19,23,61,32,31,31,22,315
+2018,São Paulo,352100 IPERO,Hepatite B (HB),32,17,25,31,30,27,34,36,24,32,34,34,356
+2018,São Paulo,352100 IPERO,Influenza (INF),0,2,0,0,87,41,2,0,0,0,0,0,132
+2018,São Paulo,352100 IPERO,Raiva - Cultivo Celular/Vero (RV),0,0,3,0,1,1,0,0,3,1,0,4,13
+2018,São Paulo,352100 IPERO,Varicela,17,6,5,23,30,18,40,21,2,1,2,0,165
+2018,São Paulo,352100 IPERO,Dupla Adulto (dT),65,35,50,51,76,71,82,93,79,89,91,57,839
+2018,São Paulo,352100 IPERO,Poliomielite inativada (VIP),67,69,68,51,91,108,97,112,83,109,108,79,1042
+2018,São Paulo,352100 IPERO,Meningocócica Conjugada - C (MncC),94,81,76,83,90,109,91,95,118,113,100,79,1129
+2018,São Paulo,352100 IPERO,Oral Poliomielite (VOP),31,10,14,18,30,26,62,357,50,45,44,37,724
+2018,São Paulo,352100 IPERO,Oral de Rotavírus Humano (VORH),43,39,42,59,57,78,63,63,57,68,74,43,686
+2018,São Paulo,352100 IPERO,Pentavalente (DTP+HB+Hib) (PENTA),112,79,59,59,103,115,101,110,81,147,130,82,1178
+2018,São Paulo,352100 IPERO,Pneumocócica 10valente,85,57,78,83,97,91,99,127,70,119,103,65,1074
+2018,São Paulo,352100 IPERO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,3,3,5,0,3,0,1,15
+2018,São Paulo,352100 IPERO,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,0,0,1,0,1
+2018,São Paulo,352100 IPERO,Tríplice Bacteriana (DTP),21,9,18,17,19,33,62,116,67,9,23,38,432
+2018,São Paulo,352100 IPERO,Tríplice Viral (SCR),67,26,46,51,64,49,95,1211,94,53,48,33,1837
+2018,São Paulo,352100 IPERO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,1,0,97,12,31,33,18,192
+2018,São Paulo,352100 IPERO,HPV Quadrivalente - Feminino,9,10,12,19,16,17,20,27,15,20,14,7,186
+2018,São Paulo,352100 IPERO,HPV Quadrivalente - Masculino,17,6,15,2,16,20,17,18,17,12,11,15,166
+2018,São Paulo,352100 IPERO,dTpa,10,11,10,14,25,14,15,12,13,13,24,18,179

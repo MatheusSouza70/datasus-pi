@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Dez,Total
+2020,São Paulo,350640 BILAC,Total,1,275,342,246,240,237,230,272,274,304,6,2427
+2020,São Paulo,350640 BILAC,BCG (BCG),0,4,12,14,9,1,1,0,5,1,3,50
+2020,São Paulo,350640 BILAC,Febre Amarela (FA),1,69,66,27,21,23,9,23,16,42,0,297
+2020,São Paulo,350640 BILAC,Hepatite A (HA),0,7,8,4,4,5,5,8,10,9,0,60
+2020,São Paulo,350640 BILAC,Hepatite B (HB),0,18,29,32,25,10,7,7,20,15,3,166
+2020,São Paulo,350640 BILAC,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,1,1,0,2
+2020,São Paulo,350640 BILAC,Influenza (INF),0,0,1,1,0,0,0,0,0,0,0,2
+2020,São Paulo,350640 BILAC,Varicela,0,14,11,9,6,10,8,13,13,14,0,98
+2020,São Paulo,350640 BILAC,Dupla Adulto (dT),0,17,25,21,12,23,27,42,31,43,0,241
+2020,São Paulo,350640 BILAC,Poliomielite inativada (VIP),0,10,18,14,16,16,23,14,21,16,0,148
+2020,São Paulo,350640 BILAC,Meningocócica Conjugada - C (MncC),0,14,24,23,16,20,20,22,17,14,0,170
+2020,São Paulo,350640 BILAC,Oral Poliomielite (VOP),0,12,3,6,10,11,8,13,13,16,0,92
+2020,São Paulo,350640 BILAC,Oral de Rotavírus Humano (VORH),0,7,14,10,14,11,16,8,11,8,0,99
+2020,São Paulo,350640 BILAC,Pentavalente (DTP+HB+Hib) (PENTA),0,13,26,16,18,16,24,13,21,15,0,162
+2020,São Paulo,350640 BILAC,Pneumocócica 10valente,0,10,21,18,21,16,24,13,18,13,0,154
+2020,São Paulo,350640 BILAC,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,12,1,2,2,1,0,0,18
+2020,São Paulo,350640 BILAC,Tríplice Bacteriana (DTP),0,21,12,9,9,13,8,13,10,17,0,112
+2020,São Paulo,350640 BILAC,Tríplice Viral (SCR),0,42,51,32,26,30,34,51,40,36,0,342
+2020,São Paulo,350640 BILAC,HPV Quadrivalente - Feminino,0,7,11,4,6,5,6,3,5,11,0,58
+2020,São Paulo,350640 BILAC,HPV Quadrivalente - Masculino,0,5,6,2,2,5,1,5,4,11,0,41
+2020,São Paulo,350640 BILAC,dT/dTpa Gestante,0,0,1,0,0,6,1,3,2,3,0,16
+2020,São Paulo,350640 BILAC,Meningocócica ACWY135,0,0,0,0,11,8,5,13,12,14,0,63
+2020,São Paulo,350640 BILAC,dTpa,0,5,3,4,2,7,1,6,3,5,0,36

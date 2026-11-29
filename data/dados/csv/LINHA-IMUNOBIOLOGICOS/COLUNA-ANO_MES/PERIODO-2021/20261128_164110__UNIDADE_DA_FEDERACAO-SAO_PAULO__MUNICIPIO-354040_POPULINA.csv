@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,354040 POPULINA,Total,92,86,94,55,102,108,90,81,63,54,77,51,953
+2021,São Paulo,354040 POPULINA,BCG (BCG),2,0,0,0,0,3,1,0,0,1,1,1,9
+2021,São Paulo,354040 POPULINA,Febre Amarela (FA),10,10,4,3,13,8,9,3,4,2,6,1,73
+2021,São Paulo,354040 POPULINA,Hepatite A (HA),3,2,1,0,3,2,4,3,1,1,1,1,22
+2021,São Paulo,354040 POPULINA,Hepatite B (HB),4,1,4,4,7,5,2,0,2,2,7,6,44
+2021,São Paulo,354040 POPULINA,Varicela,9,4,3,4,8,6,5,5,4,1,1,1,51
+2021,São Paulo,354040 POPULINA,Dupla Adulto (dT),12,11,16,6,11,20,17,9,8,10,5,3,128
+2021,São Paulo,354040 POPULINA,Poliomielite inativada (VIP),3,5,8,4,6,6,5,9,4,4,7,6,67
+2021,São Paulo,354040 POPULINA,Meningocócica Conjugada - C (MncC),6,10,5,5,10,5,3,3,5,4,9,2,67
+2021,São Paulo,354040 POPULINA,Oral Poliomielite (VOP),6,4,2,6,6,4,4,4,3,1,1,1,42
+2021,São Paulo,354040 POPULINA,Oral de Rotavírus Humano (VORH),2,3,7,3,3,6,2,5,3,1,4,5,44
+2021,São Paulo,354040 POPULINA,Pentavalente (DTP+HB+Hib) (PENTA),3,5,8,3,6,6,4,9,4,4,7,6,65
+2021,São Paulo,354040 POPULINA,Pneumocócica 10valente,7,9,11,6,6,9,3,5,5,3,9,4,77
+2021,São Paulo,354040 POPULINA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,2,0,0,1,3
+2021,São Paulo,354040 POPULINA,Tríplice Bacteriana (DTP),6,5,2,7,7,4,6,5,3,2,1,1,49
+2021,São Paulo,354040 POPULINA,Tríplice Viral (SCR),9,12,12,1,3,17,12,13,9,9,8,6,111
+2021,São Paulo,354040 POPULINA,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,5,0,0,0,0,0,0,5
+2021,São Paulo,354040 POPULINA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,1,0,0,0,0,0,2,0,3
+2021,São Paulo,354040 POPULINA,HPV Quadrivalente - Feminino,3,1,1,1,2,1,1,3,1,2,2,0,18
+2021,São Paulo,354040 POPULINA,HPV Quadrivalente - Masculino,0,2,1,1,2,0,4,2,2,0,0,1,15
+2021,São Paulo,354040 POPULINA,dT/dTpa Gestante,2,1,4,0,3,0,1,0,1,5,2,2,21
+2021,São Paulo,354040 POPULINA,Meningocócica ACWY135,3,0,1,1,2,1,6,3,1,0,1,1,20
+2021,São Paulo,354040 POPULINA,dTpa,2,1,4,0,3,0,1,0,1,2,3,2,19

@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351015 CANITAR,Total,339,243,201,207,342,328,51,671,221,216,201,103,3123
+2018,São Paulo,351015 CANITAR,BCG (BCG),0,0,1,1,1,4,0,2,2,0,1,0,12
+2018,São Paulo,351015 CANITAR,Febre Amarela (FA),79,31,19,15,10,17,1,19,9,4,13,8,225
+2018,São Paulo,351015 CANITAR,Hepatite A (HA),5,5,4,0,9,8,0,9,7,8,5,3,63
+2018,São Paulo,351015 CANITAR,Hepatite B (HB),21,15,15,12,44,25,9,24,15,16,7,7,210
+2018,São Paulo,351015 CANITAR,Influenza (INF),0,0,0,0,2,2,0,1,0,0,0,0,5
+2018,São Paulo,351015 CANITAR,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,3,0,0,0,3
+2018,São Paulo,351015 CANITAR,Varicela,5,6,7,10,13,7,2,26,10,7,4,1,98
+2018,São Paulo,351015 CANITAR,Dupla Adulto (dT),61,37,27,50,65,60,8,58,27,22,27,15,457
+2018,São Paulo,351015 CANITAR,Poliomielite inativada (VIP),26,13,16,16,13,20,5,34,11,26,22,10,212
+2018,São Paulo,351015 CANITAR,Meningocócica Conjugada - C (MncC),10,30,26,23,41,29,6,36,28,25,28,11,293
+2018,São Paulo,351015 CANITAR,Oral Poliomielite (VOP),16,10,6,3,12,15,0,212,19,8,2,1,304
+2018,São Paulo,351015 CANITAR,Oral de Rotavírus Humano (VORH),16,10,7,9,12,13,3,24,9,15,13,6,137
+2018,São Paulo,351015 CANITAR,Pentavalente (DTP+HB+Hib) (PENTA),27,13,16,16,13,20,5,34,11,26,20,10,211
+2018,São Paulo,351015 CANITAR,Pneumocócica 10valente,19,17,12,13,21,22,4,30,18,20,18,9,203
+2018,São Paulo,351015 CANITAR,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,0,1,0,1,0,0,0,0,3
+2018,São Paulo,351015 CANITAR,Tríplice Bacteriana (DTP),14,10,7,5,16,15,0,32,11,13,8,4,135
+2018,São Paulo,351015 CANITAR,Tríplice Viral (SCR),22,26,20,15,27,52,5,91,25,13,9,6,311
+2018,São Paulo,351015 CANITAR,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,9,8,0,11,2,4,4,3,41
+2018,São Paulo,351015 CANITAR,HPV Quadrivalente - Feminino,5,4,6,6,9,7,2,12,6,2,10,3,72
+2018,São Paulo,351015 CANITAR,HPV Quadrivalente - Masculino,8,8,7,8,17,2,0,9,5,3,4,1,72
+2018,São Paulo,351015 CANITAR,dTpa,5,8,4,5,8,1,1,6,3,4,6,5,56

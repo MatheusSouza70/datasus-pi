@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352190 ITAJOBI,Total,573,389,522,678,598,586,605,927,865,694,744,380,7561
+2019,São Paulo,352190 ITAJOBI,BCG (BCG),0,0,1,0,0,0,0,8,1,0,2,0,12
+2019,São Paulo,352190 ITAJOBI,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,São Paulo,352190 ITAJOBI,Febre Amarela (FA),36,15,21,41,22,28,24,19,17,39,43,18,323
+2019,São Paulo,352190 ITAJOBI,Haemophilus influenzae tipo b (Hib),0,1,0,1,0,0,0,0,0,0,0,0,2
+2019,São Paulo,352190 ITAJOBI,Hepatite A (HA),15,9,18,21,18,7,17,21,17,20,20,7,190
+2019,São Paulo,352190 ITAJOBI,Hepatite B (HB),18,20,17,21,31,23,26,29,30,35,37,14,301
+2019,São Paulo,352190 ITAJOBI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,3,1,0,6,0,0,3,3,16
+2019,São Paulo,352190 ITAJOBI,Varicela,16,21,26,33,13,8,14,33,39,35,35,15,288
+2019,São Paulo,352190 ITAJOBI,Dupla Adulto (dT),58,52,54,126,120,114,86,118,115,86,89,59,1077
+2019,São Paulo,352190 ITAJOBI,Poliomielite inativada (VIP),54,31,46,42,43,39,45,55,43,48,56,34,536
+2019,São Paulo,352190 ITAJOBI,Meningocócica Conjugada - C (MncC),64,55,33,64,58,53,69,71,90,71,69,51,748
+2019,São Paulo,352190 ITAJOBI,Oral Poliomielite (VOP),29,20,34,43,31,14,28,36,38,35,32,14,354
+2019,São Paulo,352190 ITAJOBI,Oral de Rotavírus Humano (VORH),40,17,36,30,28,33,38,33,44,35,46,32,412
+2019,São Paulo,352190 ITAJOBI,Pentavalente (DTP+HB+Hib) (PENTA),54,30,73,60,67,43,26,8,0,50,89,0,500
+2019,São Paulo,352190 ITAJOBI,Pneumocócica 10valente,62,31,48,49,40,49,56,48,49,48,62,40,582
+2019,São Paulo,352190 ITAJOBI,Pneumocócica Polissacarídica 23 Valente (Pn23),2,0,0,4,14,2,3,7,6,0,0,0,38
+2019,São Paulo,352190 ITAJOBI,Tríplice Acelular (DTPa),0,1,0,0,0,0,0,0,1,0,0,0,2
+2019,São Paulo,352190 ITAJOBI,Tríplice Bacteriana (DTP),30,20,8,25,10,12,25,36,33,1,0,0,200
+2019,São Paulo,352190 ITAJOBI,Tríplice Viral (SCR),38,33,46,61,46,113,84,343,259,144,122,72,1361
+2019,São Paulo,352190 ITAJOBI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",15,2,10,13,17,8,17,9,0,0,0,0,91
+2019,São Paulo,352190 ITAJOBI,HPV Quadrivalente - Feminino,9,8,8,11,10,9,16,14,32,9,10,8,144
+2019,São Paulo,352190 ITAJOBI,HPV Quadrivalente - Masculino,13,5,11,13,12,12,14,12,36,23,8,9,168
+2019,São Paulo,352190 ITAJOBI,dTpa,20,18,32,20,15,18,17,20,15,15,21,4,215

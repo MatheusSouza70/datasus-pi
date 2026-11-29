@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,355450 TIETE,Total,1037,849,1119,1240,1414,1193,1309,1271,1271,1592,1220,1072,14587
+2021,São Paulo,355450 TIETE,BCG (BCG),18,24,35,36,21,29,44,32,40,36,38,36,389
+2021,São Paulo,355450 TIETE,Febre Amarela (FA),102,86,102,161,143,100,167,128,136,231,125,97,1578
+2021,São Paulo,355450 TIETE,Hepatite A (HA),32,26,32,29,40,27,20,27,45,36,29,26,369
+2021,São Paulo,355450 TIETE,Hepatite B (HB),51,40,57,48,99,95,93,83,102,84,92,55,899
+2021,São Paulo,355450 TIETE,Hepatite B não soroconversão,1,0,1,0,0,0,0,0,1,0,1,1,5
+2021,São Paulo,355450 TIETE,Influenza (INF),0,1,0,8,11,4,5,5,3,4,1,1,43
+2021,São Paulo,355450 TIETE,Raiva - Cultivo Celular/Vero (RV),3,2,4,3,1,1,0,0,3,1,0,6,24
+2021,São Paulo,355450 TIETE,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,1,0,0,0,0,0,0,0,0,1
+2021,São Paulo,355450 TIETE,Varicela,49,46,45,64,91,44,59,65,64,84,57,44,712
+2021,São Paulo,355450 TIETE,Dupla Adulto (dT),78,68,87,95,134,130,119,99,90,109,106,100,1215
+2021,São Paulo,355450 TIETE,Hexavalente (HX),0,0,0,0,0,0,0,0,0,0,1,1,2
+2021,São Paulo,355450 TIETE,Poliomielite inativada (VIP),93,62,101,93,83,81,88,91,92,102,97,88,1071
+2021,São Paulo,355450 TIETE,Meningocócica Conjugada - C (MncC),77,62,93,82,83,100,96,86,82,105,86,78,1030
+2021,São Paulo,355450 TIETE,Oral Poliomielite (VOP),47,48,33,49,77,57,62,52,66,91,44,38,664
+2021,São Paulo,355450 TIETE,Oral de Rotavírus Humano (VORH),58,43,53,57,61,55,59,59,55,62,72,58,692
+2021,São Paulo,355450 TIETE,Pentavalente (DTP+HB+Hib) (PENTA),91,63,100,95,81,81,90,87,93,104,98,88,1071
+2021,São Paulo,355450 TIETE,Pneumocócica 10valente,90,66,88,84,89,95,88,84,92,83,89,72,1020
+2021,São Paulo,355450 TIETE,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,2,1,7,2,4,2,3,5,4,4,34
+2021,São Paulo,355450 TIETE,Tríplice Bacteriana (DTP),53,49,45,76,87,47,59,70,69,86,60,45,746
+2021,São Paulo,355450 TIETE,Tríplice Viral (SCR),116,79,124,92,175,113,105,104,98,123,104,90,1323
+2021,São Paulo,355450 TIETE,"Tetraviral (sarampo, rubéola, caxumbae varicela)",8,6,6,5,3,5,0,0,17,5,4,4,63
+2021,São Paulo,355450 TIETE,HPV Quadrivalente - Feminino,17,14,25,31,34,35,44,38,35,55,20,18,366
+2021,São Paulo,355450 TIETE,HPV Quadrivalente - Masculino,13,16,16,20,20,36,36,32,8,41,13,24,275
+2021,São Paulo,355450 TIETE,dT/dTpa Gestante,13,17,24,30,25,7,9,41,29,43,31,40,309
+2021,São Paulo,355450 TIETE,Meningocócica ACWY135,7,8,16,35,17,42,48,42,17,57,15,23,327
+2021,São Paulo,355450 TIETE,dTpa,20,23,30,45,32,7,14,44,31,45,33,35,359

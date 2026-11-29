@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,355535 UBARANA,Total,373,337,321,325,333,189,488,584,248,296,314,243,4051
+2019,São Paulo,355535 UBARANA,BCG (BCG),0,0,1,0,0,0,0,5,1,0,0,0,7
+2019,São Paulo,355535 UBARANA,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,0,0,1,0,0,1
+2019,São Paulo,355535 UBARANA,Febre Amarela (FA),17,19,25,12,12,4,22,23,19,18,14,14,199
+2019,São Paulo,355535 UBARANA,Hepatite A (HA),14,8,5,5,9,4,11,9,6,4,3,3,81
+2019,São Paulo,355535 UBARANA,Hepatite B (HB),8,24,29,18,23,8,26,34,21,25,17,16,249
+2019,São Paulo,355535 UBARANA,Varicela,13,15,6,6,7,2,10,12,6,13,9,7,106
+2019,São Paulo,355535 UBARANA,Dupla Adulto (dT),29,39,60,45,50,18,41,84,32,14,39,41,492
+2019,São Paulo,355535 UBARANA,Poliomielite inativada (VIP),21,16,17,26,26,21,33,28,22,24,18,24,276
+2019,São Paulo,355535 UBARANA,Meningocócica Conjugada - C (MncC),62,36,22,36,28,25,43,34,19,25,35,21,386
+2019,São Paulo,355535 UBARANA,Oral Poliomielite (VOP),24,17,10,12,16,7,21,20,6,13,9,4,159
+2019,São Paulo,355535 UBARANA,Oral de Rotavírus Humano (VORH),16,12,12,18,18,17,22,20,13,15,9,17,189
+2019,São Paulo,355535 UBARANA,Pentavalente (DTP+HB+Hib) (PENTA),21,16,18,30,26,21,32,0,0,27,40,0,231
+2019,São Paulo,355535 UBARANA,Pneumocócica 10valente,23,23,18,30,25,22,29,24,16,23,17,25,275
+2019,São Paulo,355535 UBARANA,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,0,6,1,1,0,0,0,1,0,10
+2019,São Paulo,355535 UBARANA,Tríplice Bacteriana (DTP),24,17,9,10,16,7,21,20,6,13,9,4,156
+2019,São Paulo,355535 UBARANA,Tríplice Viral (SCR),36,60,61,57,44,16,123,208,61,63,61,53,843
+2019,São Paulo,355535 UBARANA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,3,5,5,8,4,11,9,0,0,0,0,56
+2019,São Paulo,355535 UBARANA,HPV Quadrivalente - Feminino,12,10,8,5,4,2,12,13,5,4,8,4,87
+2019,São Paulo,355535 UBARANA,HPV Quadrivalente - Masculino,31,14,6,4,4,6,14,17,9,3,12,4,124
+2019,São Paulo,355535 UBARANA,dTpa,10,8,9,6,11,4,16,24,6,11,13,6,124

@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,351070 CARDOSO,Total,399,321,420,540,730,586,785,848,583,466,404,298,6380
+2019,São Paulo,351070 CARDOSO,BCG (BCG),3,5,1,1,5,0,0,0,1,5,0,0,21
+2019,São Paulo,351070 CARDOSO,Febre Amarela (FA),29,17,19,17,18,15,14,21,6,27,16,24,223
+2019,São Paulo,351070 CARDOSO,Hepatite A (HA),15,9,14,9,11,8,19,10,10,15,9,2,131
+2019,São Paulo,351070 CARDOSO,Hepatite B (HB),21,21,24,166,171,111,136,105,67,25,44,55,946
+2019,São Paulo,351070 CARDOSO,Hepatite B não soroconversão,0,0,0,0,0,0,3,2,2,0,1,1,9
+2019,São Paulo,351070 CARDOSO,Influenza (INF),0,0,0,0,1,7,2,0,0,0,0,0,10
+2019,São Paulo,351070 CARDOSO,Raiva - Cultivo Celular/Vero (RV),1,0,6,0,0,0,0,0,0,2,4,0,13
+2019,São Paulo,351070 CARDOSO,Raiva - Cultivo Celular/Embrionário (RG),0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,351070 CARDOSO,Varicela,24,16,22,17,19,18,16,15,26,24,18,5,220
+2019,São Paulo,351070 CARDOSO,Dupla Adulto (dT),49,31,48,100,120,100,120,148,96,56,52,41,961
+2019,São Paulo,351070 CARDOSO,Poliomielite inativada (VIP),33,24,26,21,36,22,38,20,23,27,17,16,303
+2019,São Paulo,351070 CARDOSO,Meningocócica Conjugada - C (MncC),42,34,45,38,61,64,60,52,40,31,33,21,521
+2019,São Paulo,351070 CARDOSO,Oral Poliomielite (VOP),23,14,25,20,24,28,30,23,26,22,19,3,257
+2019,São Paulo,351070 CARDOSO,Oral de Rotavírus Humano (VORH),15,16,18,14,25,19,24,12,11,17,12,11,194
+2019,São Paulo,351070 CARDOSO,Pentavalente (DTP+HB+Hib) (PENTA),33,29,29,26,44,27,39,18,8,21,29,20,323
+2019,São Paulo,351070 CARDOSO,Pneumocócica 10valente,26,27,32,23,38,24,38,23,19,24,23,18,315
+2019,São Paulo,351070 CARDOSO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,4,5,3,2,2,1,0,0,18
+2019,São Paulo,351070 CARDOSO,Pneumocócica 13 valente,0,0,0,1,0,1,0,0,0,0,0,0,2
+2019,São Paulo,351070 CARDOSO,Tríplice Bacteriana (DTP),22,10,21,16,22,22,27,20,25,18,2,0,205
+2019,São Paulo,351070 CARDOSO,Tríplice Viral (SCR),47,44,61,37,66,67,142,325,192,114,98,57,1250
+2019,São Paulo,351070 CARDOSO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,5,12,8,15,8,0,0,0,0,48
+2019,São Paulo,351070 CARDOSO,HPV Quadrivalente - Feminino,7,7,14,14,22,19,25,14,9,14,9,9,163
+2019,São Paulo,351070 CARDOSO,HPV Quadrivalente - Masculino,3,9,9,9,27,12,22,21,13,11,10,9,155
+2019,São Paulo,351070 CARDOSO,dTpa,6,7,6,5,4,9,12,9,7,12,8,6,91

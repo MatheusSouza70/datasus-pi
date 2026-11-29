@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352830 MAGDA,Total,123,115,111,194,270,179,214,521,236,109,126,89,2287
+2019,São Paulo,352830 MAGDA,BCG (BCG),2,1,4,1,4,0,0,0,1,0,0,0,13
+2019,São Paulo,352830 MAGDA,Febre Amarela (FA),3,7,1,2,16,13,7,8,3,7,3,6,76
+2019,São Paulo,352830 MAGDA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,0,1,0,0,0,2
+2019,São Paulo,352830 MAGDA,Hepatite A (HA),0,1,2,6,4,4,4,3,1,0,0,1,26
+2019,São Paulo,352830 MAGDA,Hepatite B (HB),6,6,3,13,14,6,13,18,9,4,6,6,104
+2019,São Paulo,352830 MAGDA,Hepatite B não soroconversão,0,0,0,0,0,1,0,0,1,0,0,0,2
+2019,São Paulo,352830 MAGDA,Raiva - Cultivo Celular/Vero (RV),0,0,3,0,0,0,0,0,0,0,4,4,11
+2019,São Paulo,352830 MAGDA,Varicela,4,9,9,7,2,4,12,12,2,2,6,2,71
+2019,São Paulo,352830 MAGDA,Dupla Adulto (dT),19,21,13,47,88,57,42,111,27,24,18,10,477
+2019,São Paulo,352830 MAGDA,Poliomielite inativada (VIP),5,4,5,7,11,2,19,4,11,7,8,10,93
+2019,São Paulo,352830 MAGDA,Meningocócica Conjugada - C (MncC),21,10,10,26,13,11,8,36,11,7,9,6,168
+2019,São Paulo,352830 MAGDA,Oral Poliomielite (VOP),4,8,11,8,6,8,12,12,2,3,6,2,82
+2019,São Paulo,352830 MAGDA,Oral de Rotavírus Humano (VORH),4,3,4,2,10,2,14,3,8,5,5,7,67
+2019,São Paulo,352830 MAGDA,Pentavalente (DTP+HB+Hib) (PENTA),5,4,5,2,11,2,17,4,10,7,8,10,85
+2019,São Paulo,352830 MAGDA,Pneumocócica 10valente,13,3,10,6,20,2,16,6,10,8,7,5,106
+2019,São Paulo,352830 MAGDA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,1,0,3,0,0,0,0,5
+2019,São Paulo,352830 MAGDA,Tríplice Acelular (DTPa),0,0,0,0,0,0,1,0,1,0,0,0,2
+2019,São Paulo,352830 MAGDA,Tríplice Bacteriana (DTP),4,8,11,13,6,8,12,12,2,3,6,2,87
+2019,São Paulo,352830 MAGDA,Tríplice Viral (SCR),19,12,10,32,54,52,27,254,126,27,27,13,653
+2019,São Paulo,352830 MAGDA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,2,6,4,4,0,0,0,0,0,0,16
+2019,São Paulo,352830 MAGDA,HPV Quadrivalente - Feminino,4,9,1,4,3,0,3,7,1,4,2,0,38
+2019,São Paulo,352830 MAGDA,HPV Quadrivalente - Masculino,8,6,4,9,2,0,5,24,5,1,6,4,74
+2019,São Paulo,352830 MAGDA,dTpa,2,3,3,3,1,2,1,4,4,0,5,1,29

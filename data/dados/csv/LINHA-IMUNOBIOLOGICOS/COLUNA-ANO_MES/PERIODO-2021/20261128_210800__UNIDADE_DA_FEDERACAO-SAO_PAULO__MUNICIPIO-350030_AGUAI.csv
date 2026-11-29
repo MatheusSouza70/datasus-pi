@@ -1,0 +1,29 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,350030 AGUAI,Total,1119,1007,1400,1103,1512,1213,1055,1566,1236,1173,1069,1009,14462
+2021,São Paulo,350030 AGUAI,BCG (BCG),34,31,36,36,48,32,25,27,26,20,33,21,369
+2021,São Paulo,350030 AGUAI,Febre Amarela (FA),100,100,109,110,121,90,78,126,100,110,82,72,1198
+2021,São Paulo,350030 AGUAI,Haemophilus influenzae tipo b (Hib),0,0,0,1,2,0,0,0,0,0,0,0,3
+2021,São Paulo,350030 AGUAI,Hepatite A (HA),38,27,34,24,49,42,24,43,45,24,29,29,408
+2021,São Paulo,350030 AGUAI,Hepatite B (HB),14,12,19,12,32,26,10,23,14,17,13,13,205
+2021,São Paulo,350030 AGUAI,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,1,0,0,0,1
+2021,São Paulo,350030 AGUAI,Influenza (INF),0,3,0,0,0,0,0,0,0,0,0,0,3
+2021,São Paulo,350030 AGUAI,Raiva - Cultivo Celular/Vero (RV),0,4,10,2,6,1,2,0,0,0,3,4,32
+2021,São Paulo,350030 AGUAI,Varicela,60,56,79,71,112,70,46,92,86,47,53,56,828
+2021,São Paulo,350030 AGUAI,Dupla Adulto (dT),95,74,90,62,133,118,106,139,54,103,72,89,1135
+2021,São Paulo,350030 AGUAI,Hexavalente (HX),0,0,0,0,0,0,0,1,0,0,3,1,5
+2021,São Paulo,350030 AGUAI,Poliomielite inativada (VIP),98,72,107,83,103,98,84,113,101,93,94,86,1132
+2021,São Paulo,350030 AGUAI,Meningocócica Conjugada - C (MncC),72,95,119,82,104,101,87,121,98,90,88,73,1130
+2021,São Paulo,350030 AGUAI,Oral Poliomielite (VOP),60,60,80,72,111,69,49,89,88,56,51,53,838
+2021,São Paulo,350030 AGUAI,Oral de Rotavírus Humano (VORH),57,50,71,57,64,71,57,78,69,47,54,57,732
+2021,São Paulo,350030 AGUAI,Pentavalente (DTP+HB+Hib) (PENTA),92,75,107,82,105,97,86,113,100,92,94,85,1128
+2021,São Paulo,350030 AGUAI,Pneumocócica 10valente,83,83,126,87,105,114,81,115,102,75,90,75,1136
+2021,São Paulo,350030 AGUAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,3,5,8,7,1,2,4,2,32
+2021,São Paulo,350030 AGUAI,Tríplice Acelular (DTPa),0,1,0,1,1,0,2,0,0,0,0,3,8
+2021,São Paulo,350030 AGUAI,Tríplice Bacteriana (DTP),69,59,82,73,117,71,53,96,93,56,56,56,881
+2021,São Paulo,350030 AGUAI,Tríplice Viral (SCR),109,110,143,104,129,114,117,128,99,87,105,101,1346
+2021,São Paulo,350030 AGUAI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,1,0,0,0,1,0,0,2
+2021,São Paulo,350030 AGUAI,HPV Quadrivalente - Feminino,22,25,35,35,43,25,35,72,47,60,22,29,450
+2021,São Paulo,350030 AGUAI,HPV Quadrivalente - Masculino,23,17,64,25,43,34,34,55,22,76,28,35,456
+2021,São Paulo,350030 AGUAI,dT/dTpa Gestante,33,17,19,24,18,1,13,33,27,22,30,21,258
+2021,São Paulo,350030 AGUAI,Meningocócica ACWY135,26,16,49,31,37,30,40,59,19,71,34,28,440
+2021,São Paulo,350030 AGUAI,dTpa,34,20,21,29,26,3,18,36,44,24,31,20,306

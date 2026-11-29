@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351990 IEPE,Total,255,225,268,356,528,421,312,338,308,293,378,248,3930
+2021,São Paulo,351990 IEPE,BCG (BCG),12,6,3,4,15,6,6,4,9,7,9,6,87
+2021,São Paulo,351990 IEPE,Febre Amarela (FA),28,13,15,37,30,22,14,21,15,38,23,14,270
+2021,São Paulo,351990 IEPE,Haemophilus influenzae tipo b (Hib),1,1,2,0,0,0,0,0,0,0,0,1,5
+2021,São Paulo,351990 IEPE,Hepatite A (HA),5,5,5,4,8,5,7,11,4,5,9,4,72
+2021,São Paulo,351990 IEPE,Hepatite B (HB),23,9,12,5,90,88,44,56,29,10,35,26,427
+2021,São Paulo,351990 IEPE,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,0,2,2
+2021,São Paulo,351990 IEPE,Influenza (INF),0,0,0,23,85,49,1,2,0,0,0,0,160
+2021,São Paulo,351990 IEPE,Raiva - Cultivo Celular/Vero (RV),0,0,0,5,0,0,0,0,0,2,0,0,7
+2021,São Paulo,351990 IEPE,Varicela,12,8,11,17,14,16,11,23,11,18,18,9,168
+2021,São Paulo,351990 IEPE,Dupla Adulto (dT),23,13,12,24,73,65,39,26,24,34,35,28,396
+2021,São Paulo,351990 IEPE,Hexavalente (HX),0,0,0,0,1,0,0,0,0,0,0,0,1
+2021,São Paulo,351990 IEPE,Poliomielite inativada (VIP),16,23,23,22,26,18,28,19,31,11,27,20,264
+2021,São Paulo,351990 IEPE,Meningocócica Conjugada - C (MncC),18,12,22,29,17,29,13,29,24,21,12,24,250
+2021,São Paulo,351990 IEPE,Oral Poliomielite (VOP),11,7,10,17,10,17,11,23,11,19,18,8,162
+2021,São Paulo,351990 IEPE,Oral de Rotavírus Humano (VORH),10,15,16,14,21,10,22,11,20,10,16,13,178
+2021,São Paulo,351990 IEPE,Pentavalente (DTP+HB+Hib) (PENTA),16,22,21,22,26,18,28,19,31,11,27,19,260
+2021,São Paulo,351990 IEPE,Pneumocócica 10valente,14,18,25,25,30,15,28,19,31,16,17,13,251
+2021,São Paulo,351990 IEPE,Pneumocócica Polissacarídica 23 Valente (Pn23),2,0,0,0,0,0,0,1,0,0,0,0,3
+2021,São Paulo,351990 IEPE,Tríplice Acelular (DTPa),2,1,3,0,0,0,1,0,0,0,1,1,9
+2021,São Paulo,351990 IEPE,Tríplice Bacteriana (DTP),11,6,11,17,13,16,10,23,12,18,18,9,164
+2021,São Paulo,351990 IEPE,Tríplice Viral (SCR),23,19,25,27,29,26,23,31,26,17,27,27,300
+2021,São Paulo,351990 IEPE,Soro anti-Botrópico (BO),2,0,0,0,0,0,0,0,0,0,0,0,2
+2021,São Paulo,351990 IEPE,Soro anti-Rábico (RB),0,0,0,4,0,0,0,0,0,0,0,0,4
+2021,São Paulo,351990 IEPE,HPV Quadrivalente - Feminino,2,2,8,8,5,8,2,4,8,20,19,3,89
+2021,São Paulo,351990 IEPE,HPV Quadrivalente - Masculino,3,14,9,21,5,2,3,2,6,17,31,6,119
+2021,São Paulo,351990 IEPE,dT/dTpa Gestante,8,10,10,1,10,2,10,6,5,2,8,4,76
+2021,São Paulo,351990 IEPE,Meningocócica ACWY135,3,11,11,27,6,7,1,2,6,14,19,5,112
+2021,São Paulo,351990 IEPE,dTpa,10,10,14,3,14,2,10,6,5,3,9,6,92

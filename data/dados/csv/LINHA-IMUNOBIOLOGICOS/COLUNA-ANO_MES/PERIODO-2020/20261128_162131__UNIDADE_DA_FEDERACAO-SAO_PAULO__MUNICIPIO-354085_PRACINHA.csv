@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,354085 PRACINHA,Total,38,72,76,28,50,137,141,101,45,45,27,43,803
+2020,São Paulo,354085 PRACINHA,BCG (BCG),0,0,0,0,0,0,2,0,0,0,0,0,2
+2020,São Paulo,354085 PRACINHA,Febre Amarela (FA),1,46,12,2,3,61,7,4,2,4,3,2,147
+2020,São Paulo,354085 PRACINHA,Hepatite A (HA),2,0,0,1,0,3,1,2,0,0,1,3,13
+2020,São Paulo,354085 PRACINHA,Hepatite B (HB),3,0,2,1,1,6,5,0,3,2,3,0,26
+2020,São Paulo,354085 PRACINHA,Hepatite B não soroconversão,0,0,0,0,0,0,1,0,1,0,0,0,2
+2020,São Paulo,354085 PRACINHA,Varicela,2,3,3,1,2,5,1,4,1,1,2,5,30
+2020,São Paulo,354085 PRACINHA,Dupla Adulto (dT),4,8,18,4,6,12,14,12,4,5,5,1,93
+2020,São Paulo,354085 PRACINHA,Poliomielite inativada (VIP),3,1,5,3,4,0,6,3,2,3,1,4,35
+2020,São Paulo,354085 PRACINHA,Meningocócica Conjugada - C (MncC),3,5,6,3,3,4,0,1,6,4,1,6,42
+2020,São Paulo,354085 PRACINHA,Oral Poliomielite (VOP),2,0,3,1,2,5,1,4,1,1,3,4,27
+2020,São Paulo,354085 PRACINHA,Oral de Rotavírus Humano (VORH),3,1,3,0,4,0,1,2,1,3,1,1,20
+2020,São Paulo,354085 PRACINHA,Pentavalente (DTP+HB+Hib) (PENTA),3,1,5,3,4,0,6,3,2,3,1,4,35
+2020,São Paulo,354085 PRACINHA,Pneumocócica 10valente,4,2,5,0,7,0,1,2,5,5,1,1,33
+2020,São Paulo,354085 PRACINHA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,2,7,1,0,0,0,0,10
+2020,São Paulo,354085 PRACINHA,Tríplice Bacteriana (DTP),3,0,3,1,2,5,1,4,1,1,3,4,28
+2020,São Paulo,354085 PRACINHA,Tríplice Viral (SCR),3,2,7,3,7,8,72,45,7,3,0,6,163
+2020,São Paulo,354085 PRACINHA,HPV Quadrivalente - Feminino,1,0,0,2,3,6,4,0,2,3,1,1,23
+2020,São Paulo,354085 PRACINHA,HPV Quadrivalente - Masculino,1,1,2,3,0,3,2,0,1,2,0,1,16
+2020,São Paulo,354085 PRACINHA,dT/dTpa Gestante,0,1,1,0,1,1,1,0,1,1,0,0,7
+2020,São Paulo,354085 PRACINHA,Meningocócica ACWY135,0,0,0,0,0,13,5,12,4,2,0,0,36
+2020,São Paulo,354085 PRACINHA,dTpa,0,1,1,0,1,3,3,2,1,2,1,0,15

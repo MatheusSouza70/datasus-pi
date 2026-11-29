@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352020 IGARATA,Total,473,260,425,370,331,400,654,827,456,506,441,178,5321
+2019,São Paulo,352020 IGARATA,BCG (BCG),13,8,13,7,9,15,8,11,11,1,0,1,97
+2019,São Paulo,352020 IGARATA,Febre Amarela (FA),34,16,31,12,15,15,18,14,9,24,28,11,227
+2019,São Paulo,352020 IGARATA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,2,0,0,0,2
+2019,São Paulo,352020 IGARATA,Hepatite A (HA),11,6,8,4,4,14,12,17,14,17,10,6,123
+2019,São Paulo,352020 IGARATA,Hepatite B (HB),28,22,39,33,30,32,29,55,37,16,18,6,345
+2019,São Paulo,352020 IGARATA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,3,11,4,1,3,0,0,22
+2019,São Paulo,352020 IGARATA,Varicela,1,0,1,0,0,0,0,0,26,24,11,3,66
+2019,São Paulo,352020 IGARATA,Dupla Adulto (dT),45,30,45,34,40,39,80,103,40,43,52,14,565
+2019,São Paulo,352020 IGARATA,Hexavalente (HX),0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,São Paulo,352020 IGARATA,Poliomielite inativada (VIP),56,28,41,22,43,33,42,30,24,30,36,18,403
+2019,São Paulo,352020 IGARATA,Meningocócica Conjugada - C (MncC),52,34,44,59,34,37,60,47,22,46,46,19,500
+2019,São Paulo,352020 IGARATA,Oral Poliomielite (VOP),25,14,18,8,5,17,25,36,30,28,12,10,228
+2019,São Paulo,352020 IGARATA,Oral de Rotavírus Humano (VORH),38,12,32,17,27,19,27,19,20,21,25,10,267
+2019,São Paulo,352020 IGARATA,Pentavalente (DTP+HB+Hib) (PENTA),73,28,41,24,41,33,42,2,1,46,45,33,409
+2019,São Paulo,352020 IGARATA,Pneumocócica 10valente,37,27,37,29,29,33,42,44,27,42,34,20,401
+2019,São Paulo,352020 IGARATA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,2,0,0,0,0,0,0,0,3
+2019,São Paulo,352020 IGARATA,Tríplice Acelular (DTPa),0,0,0,0,0,0,1,0,5,0,0,0,6
+2019,São Paulo,352020 IGARATA,Tríplice Bacteriana (DTP),9,14,19,9,7,16,23,36,31,24,1,0,189
+2019,São Paulo,352020 IGARATA,Tríplice Viral (SCR),18,12,28,13,14,21,181,364,137,107,94,21,1010
+2019,São Paulo,352020 IGARATA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",8,0,11,7,7,8,14,12,0,0,0,0,67
+2019,São Paulo,352020 IGARATA,HPV Quadrivalente - Feminino,7,8,6,35,10,33,18,9,7,10,13,2,158
+2019,São Paulo,352020 IGARATA,HPV Quadrivalente - Masculino,7,1,6,49,8,27,10,14,4,18,10,0,154
+2019,São Paulo,352020 IGARATA,dTpa,11,0,5,7,6,5,11,10,7,6,6,4,78

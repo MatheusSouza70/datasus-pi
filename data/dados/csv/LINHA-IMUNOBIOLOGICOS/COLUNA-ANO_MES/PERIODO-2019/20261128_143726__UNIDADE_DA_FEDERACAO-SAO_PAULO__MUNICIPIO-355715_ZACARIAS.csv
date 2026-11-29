@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,355715 ZACARIAS,Total,71,67,80,81,89,73,99,177,107,84,71,52,1051
+2019,São Paulo,355715 ZACARIAS,BCG (BCG),0,0,0,0,0,2,0,0,1,0,0,0,3
+2019,São Paulo,355715 ZACARIAS,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,São Paulo,355715 ZACARIAS,Febre Amarela (FA),2,3,3,2,2,3,7,0,1,0,4,7,34
+2019,São Paulo,355715 ZACARIAS,Hepatite A (HA),3,2,4,2,1,1,2,5,2,1,2,1,26
+2019,São Paulo,355715 ZACARIAS,Hepatite B (HB),0,0,3,6,6,1,2,5,4,1,2,0,30
+2019,São Paulo,355715 ZACARIAS,Varicela,7,6,6,2,3,2,4,5,5,5,2,3,50
+2019,São Paulo,355715 ZACARIAS,Dupla Adulto (dT),1,13,8,18,13,8,9,17,13,6,5,7,118
+2019,São Paulo,355715 ZACARIAS,Hexavalente (HX),0,0,0,0,0,0,0,0,0,2,0,0,2
+2019,São Paulo,355715 ZACARIAS,Poliomielite inativada (VIP),5,4,8,7,7,5,9,10,2,5,7,1,70
+2019,São Paulo,355715 ZACARIAS,Meningocócica Conjugada - C (MncC),9,6,5,6,10,14,10,15,5,10,6,8,104
+2019,São Paulo,355715 ZACARIAS,Oral Poliomielite (VOP),10,6,6,4,3,3,6,5,5,5,2,3,58
+2019,São Paulo,355715 ZACARIAS,Oral de Rotavírus Humano (VORH),3,3,4,4,7,3,7,5,4,4,6,1,51
+2019,São Paulo,355715 ZACARIAS,Pentavalente (DTP+HB+Hib) (PENTA),5,4,8,7,7,5,10,5,0,5,10,0,66
+2019,São Paulo,355715 ZACARIAS,Pneumocócica 10valente,6,5,5,5,8,10,9,10,8,6,6,1,79
+2019,São Paulo,355715 ZACARIAS,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,3,0,1,2,1,0,0,1,8
+2019,São Paulo,355715 ZACARIAS,Tríplice Bacteriana (DTP),10,6,6,4,3,3,6,5,5,5,3,3,59
+2019,São Paulo,355715 ZACARIAS,Tríplice Viral (SCR),3,4,5,2,2,6,13,76,46,21,8,6,192
+2019,São Paulo,355715 ZACARIAS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,0,0,2,1,1,2,0,0,0,0,0,9
+2019,São Paulo,355715 ZACARIAS,HPV Quadrivalente - Feminino,0,3,4,4,5,1,1,4,3,4,1,1,31
+2019,São Paulo,355715 ZACARIAS,HPV Quadrivalente - Masculino,3,0,4,4,4,4,1,7,2,2,3,2,36
+2019,São Paulo,355715 ZACARIAS,dTpa,1,2,1,2,4,1,0,1,0,2,4,6,24

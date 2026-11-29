@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351850 GUAREI,Total,397,379,337,322,462,359,323,401,366,365,428,370,4509
+2021,São Paulo,351850 GUAREI,BCG (BCG),0,0,0,0,0,0,0,2,0,0,0,0,2
+2021,São Paulo,351850 GUAREI,Febre Amarela (FA),24,31,21,25,50,24,16,23,31,19,27,22,313
+2021,São Paulo,351850 GUAREI,Hepatite A (HA),12,10,12,11,14,13,19,12,13,12,10,13,151
+2021,São Paulo,351850 GUAREI,Hepatite B (HB),14,11,5,2,4,4,3,6,0,6,8,5,68
+2021,São Paulo,351850 GUAREI,Hepatite B não soroconversão,1,1,0,0,0,0,1,1,2,1,1,0,8
+2021,São Paulo,351850 GUAREI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,0,0,0,0,0,0,0,1
+2021,São Paulo,351850 GUAREI,Varicela,17,20,16,26,27,29,15,29,34,22,22,21,278
+2021,São Paulo,351850 GUAREI,Dupla Adulto (dT),49,22,20,30,27,22,13,32,33,24,34,33,339
+2021,São Paulo,351850 GUAREI,Poliomielite inativada (VIP),32,34,33,22,41,25,28,39,23,40,35,34,386
+2021,São Paulo,351850 GUAREI,Meningocócica Conjugada - C (MncC),35,39,29,35,31,33,36,28,35,26,42,30,399
+2021,São Paulo,351850 GUAREI,Oral Poliomielite (VOP),18,20,17,25,27,28,25,20,33,21,21,21,276
+2021,São Paulo,351850 GUAREI,Oral de Rotavírus Humano (VORH),21,20,24,14,24,19,16,28,16,27,27,21,257
+2021,São Paulo,351850 GUAREI,Pentavalente (DTP+HB+Hib) (PENTA),31,34,33,22,41,25,27,39,23,40,35,33,383
+2021,São Paulo,351850 GUAREI,Pneumocócica 10valente,37,33,37,22,37,31,29,39,26,37,36,24,388
+2021,São Paulo,351850 GUAREI,Tríplice Acelular (DTPa),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,351850 GUAREI,Tríplice Bacteriana (DTP),19,20,17,26,27,27,25,19,34,22,22,19,277
+2021,São Paulo,351850 GUAREI,Tríplice Viral (SCR),56,41,32,25,50,39,45,44,34,43,51,46,506
+2021,São Paulo,351850 GUAREI,HPV Quadrivalente - Feminino,7,7,5,9,15,11,7,12,11,11,9,11,115
+2021,São Paulo,351850 GUAREI,HPV Quadrivalente - Masculino,4,4,3,5,8,11,3,4,2,3,9,10,66
+2021,São Paulo,351850 GUAREI,dT/dTpa Gestante,6,14,14,9,13,5,5,10,8,3,15,11,113
+2021,São Paulo,351850 GUAREI,Meningocócica ACWY135,8,6,5,4,11,8,5,5,2,5,11,6,76
+2021,São Paulo,351850 GUAREI,dTpa,5,12,14,10,14,5,5,9,6,3,13,10,106

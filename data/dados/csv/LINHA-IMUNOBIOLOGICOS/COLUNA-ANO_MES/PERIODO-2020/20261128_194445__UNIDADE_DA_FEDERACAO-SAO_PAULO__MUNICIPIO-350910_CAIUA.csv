@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,350910 CAIUA,Total,57,129,121,369,281,192,172,432,187,189,150,84,2363
+2020,São Paulo,350910 CAIUA,BCG (BCG),0,5,1,0,5,5,0,8,4,3,3,1,35
+2020,São Paulo,350910 CAIUA,Febre Amarela (FA),6,43,19,11,5,17,16,15,14,28,8,4,186
+2020,São Paulo,350910 CAIUA,Hepatite A (HA),1,3,3,2,7,3,0,7,1,5,5,4,41
+2020,São Paulo,350910 CAIUA,Hepatite B (HB),0,3,1,12,16,12,12,5,1,2,1,0,65
+2020,São Paulo,350910 CAIUA,Influenza (INF),0,0,0,242,130,33,38,4,0,0,0,0,447
+2020,São Paulo,350910 CAIUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,1,1,2,2,0,0,6
+2020,São Paulo,350910 CAIUA,Varicela,1,2,4,4,11,4,2,7,2,9,8,7,61
+2020,São Paulo,350910 CAIUA,Dupla Adulto (dT),1,9,10,20,12,25,9,21,20,20,14,1,162
+2020,São Paulo,350910 CAIUA,Poliomielite inativada (VIP),6,4,10,12,7,2,19,22,7,12,17,10,128
+2020,São Paulo,350910 CAIUA,Meningocócica Conjugada - C (MncC),4,14,10,6,10,5,20,17,5,10,11,9,121
+2020,São Paulo,350910 CAIUA,Oral Poliomielite (VOP),7,3,6,5,13,13,5,11,2,9,5,5,84
+2020,São Paulo,350910 CAIUA,Oral de Rotavírus Humano (VORH),6,3,7,10,5,7,5,11,5,9,10,5,83
+2020,São Paulo,350910 CAIUA,Pentavalente (DTP+HB+Hib) (PENTA),9,4,10,12,9,14,8,22,6,12,18,10,134
+2020,São Paulo,350910 CAIUA,Pneumocócica 10valente,7,8,10,11,9,10,15,13,6,11,12,8,120
+2020,São Paulo,350910 CAIUA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,3,1,2,0,0,0,0,0,0,6
+2020,São Paulo,350910 CAIUA,Tríplice Bacteriana (DTP),6,3,6,5,15,11,6,11,3,10,8,6,90
+2020,São Paulo,350910 CAIUA,Tríplice Viral (SCR),3,14,12,9,13,19,14,233,94,33,13,10,467
+2020,São Paulo,350910 CAIUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,0,1,0,0,0,0,0,0,0,0,2
+2020,São Paulo,350910 CAIUA,HPV Quadrivalente - Feminino,0,4,3,3,10,4,1,15,3,1,4,2,50
+2020,São Paulo,350910 CAIUA,HPV Quadrivalente - Masculino,0,6,5,0,2,0,1,6,4,5,3,0,32
+2020,São Paulo,350910 CAIUA,dT/dTpa Gestante,0,0,2,0,0,1,0,1,2,1,3,1,11
+2020,São Paulo,350910 CAIUA,Meningocócica ACWY135,0,0,0,0,0,0,0,1,2,6,4,0,13
+2020,São Paulo,350910 CAIUA,dTpa,0,0,2,1,1,5,0,1,4,1,3,1,19

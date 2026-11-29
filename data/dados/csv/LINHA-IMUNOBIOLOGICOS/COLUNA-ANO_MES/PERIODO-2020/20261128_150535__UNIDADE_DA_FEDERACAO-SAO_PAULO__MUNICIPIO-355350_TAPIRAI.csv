@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355350 TAPIRAI,Total,341,313,237,286,416,151,283,276,302,377,351,219,3552
+2020,São Paulo,355350 TAPIRAI,BCG (BCG),1,3,5,2,1,0,3,0,0,1,0,1,17
+2020,São Paulo,355350 TAPIRAI,Febre Amarela (FA),12,11,6,0,0,0,17,19,23,31,47,16,182
+2020,São Paulo,355350 TAPIRAI,Hepatite A (HA),14,11,6,9,8,3,5,14,13,15,8,6,112
+2020,São Paulo,355350 TAPIRAI,Hepatite B (HB),5,10,7,8,6,1,8,3,10,5,2,7,72
+2020,São Paulo,355350 TAPIRAI,Influenza (INF),0,0,0,0,222,18,0,0,0,0,0,0,240
+2020,São Paulo,355350 TAPIRAI,Raiva - Cultivo Celular/Vero (RV),0,1,2,2,0,0,0,0,0,0,0,0,5
+2020,São Paulo,355350 TAPIRAI,Varicela,21,10,3,15,5,5,8,20,21,23,22,9,162
+2020,São Paulo,355350 TAPIRAI,Dupla Adulto (dT),29,54,33,29,22,9,27,22,23,35,26,23,332
+2020,São Paulo,355350 TAPIRAI,Poliomielite inativada (VIP),28,13,21,29,12,17,25,23,28,18,21,20,255
+2020,São Paulo,355350 TAPIRAI,Meningocócica Conjugada - C (MncC),28,29,25,30,22,12,26,24,18,17,22,20,273
+2020,São Paulo,355350 TAPIRAI,Oral Poliomielite (VOP),24,10,2,6,21,2,16,10,18,23,27,7,166
+2020,São Paulo,355350 TAPIRAI,Oral de Rotavírus Humano (VORH),16,7,15,25,7,15,12,13,14,13,11,17,165
+2020,São Paulo,355350 TAPIRAI,Pentavalente (DTP+HB+Hib) (PENTA),40,18,24,35,11,17,25,25,28,17,23,21,284
+2020,São Paulo,355350 TAPIRAI,Pneumocócica 10valente,26,16,24,32,14,19,23,18,20,17,15,25,249
+2020,São Paulo,355350 TAPIRAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,2,5,3,2,1,3,2,0,0,0,18
+2020,São Paulo,355350 TAPIRAI,Tríplice Bacteriana (DTP),35,18,10,7,29,4,18,11,17,28,27,8,212
+2020,São Paulo,355350 TAPIRAI,Tríplice Viral (SCR),43,57,30,34,17,20,26,47,45,50,31,20,420
+2020,São Paulo,355350 TAPIRAI,HPV Quadrivalente - Feminino,12,17,6,6,7,2,6,8,9,17,21,2,113
+2020,São Paulo,355350 TAPIRAI,HPV Quadrivalente - Masculino,2,23,10,2,2,1,4,2,5,27,24,5,107
+2020,São Paulo,355350 TAPIRAI,dT/dTpa Gestante,2,0,0,1,2,1,5,2,1,0,0,0,14
+2020,São Paulo,355350 TAPIRAI,Meningocócica ACWY135,0,0,0,0,0,0,6,4,4,31,18,6,69
+2020,São Paulo,355350 TAPIRAI,dTpa,3,5,6,9,5,3,22,8,3,9,6,6,85
