@@ -29,7 +29,7 @@ Exemplos:
     python scraper_data_sus.py ... --filtro "Unidade da Federação=cod:35"   # por codigo
     python scraper_data_sus.py ... --dry-run          # nao faz requisicoes
 
-Pre-requisitos: tabnet_scraper.py e create_tables_selecao.py ja executados
+Pre-requisitos: scraper_pg_inicial.py e create_table_selecao.py ja executados
 (gera data/pg_inicial/html/pagina_principal.html e data/pg_inicial/csv/depara/).
 Dependencias: requests, beautifulsoup4
 """
@@ -52,7 +52,10 @@ from urllib.parse import urlencode, urljoin
 import requests
 from bs4 import BeautifulSoup
 
-from create_table_selecao import FileNamer
+try:                                    # aceita o nome com ou sem o 's' (create_table_selecao.py)
+    from create_table_selecao import FileNamer
+except ModuleNotFoundError:
+    from create_table_selecao import FileNamer
 from scraper_pg_inicial import ALL_CATEGORIES, DEFAULT_URL, TabnetFetcher
 
 DEFAULT_HTML = "data/pg_inicial/html/pagina_principal.html"
@@ -82,13 +85,8 @@ def safe_token(text: str, max_len: int = 40) -> str:
 
 
 def read_saved_html(path: Path) -> str:
-    """O HTML salvo por tabnet_scraper.py esta em UTF-8 (apesar do <meta charset>
-    original ser iso-8859-1). Se nao for UTF-8 valido, usa o charset declarado."""
-    raw = path.read_bytes()
-    try:
-        return raw.decode("utf-8")
-    except UnicodeDecodeError:
-        return TabnetFetcher._decode(raw)
+    """HTML local: UTF-8 salvo pelo projeto, original iso-8859-1 ou ja corrompido (reparado)."""
+    return TabnetFetcher.decode_saved(Path(path).read_bytes())
 
 
 # --------------------------------------------------------------------------- #
@@ -123,7 +121,7 @@ class DeParaCatalog:
         self.directory = Path(directory)
         if not self.directory.is_dir():
             raise SystemExit(f"Pasta de DEPARA não encontrada: {self.directory}\n"
-                             "Rode antes tabnet_scraper.py e create_tables_selecao.py.")
+                             "Rode antes scraper_pg_inicial.py e create_table_selecao.py.")
         self._files: dict[str, Path] = {}
         for path in sorted(self.directory.iterdir()):
             m = self.FILE_RE.match(path.name)
@@ -131,17 +129,42 @@ class DeParaCatalog:
                 self._files[m.group(2).upper()] = path
         self._cache: dict[str, list[Option]] = {}
 
+    @staticmethod
+    def _load(path: Path) -> list[Option]:
+        """Le um DEPARA tolerando linhas incompletas (campos finais ausentes):
+        recupera o 'code' a partir do value_raw ('texto|codigo|ref') e ignora, com
+        aviso, as linhas que nao tem nem value_raw."""
+        options: list[Option] = []
+        problems: list[int] = []
+        recovered: list[int] = []
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            reader = csv.DictReader(f)
+            for r in reader:
+                value_raw = r.get("value_raw")
+                text = r.get("text")
+                if value_raw is None or text is None:
+                    problems.append(reader.line_num)
+                    continue
+                code = r.get("code")
+                if code is None:                       # linha cortada: deriva do value_raw
+                    parts = value_raw.split("|")
+                    code = parts[1] if len(parts) > 1 else ""
+                    recovered.append(reader.line_num)
+                options.append(Option(r.get("filter_id") or "", r.get("filter_label") or "",
+                                      r.get("param_name") or "", text, value_raw, code))
+        for lines, what in ((recovered, "recuperada(s) pelo value_raw"), (problems, "ignorada(s)")):
+            if lines:
+                shown = ", ".join(map(str, lines[:10])) + ("..." if len(lines) > 10 else "")
+                print(f"AVISO: {path.name}: {len(lines)} linha(s) incompleta(s) {what} "
+                      f"(linhas {shown}). Regere o arquivo com create_table_selecao.py.")
+        return options
+
     def options(self, slug: str, include_all: bool = True) -> list[Option]:
         slug = slug.upper()
         if slug not in self._files:
             raise SystemExit(f"Arquivo DEPARA_*_{slug}.csv não encontrado em {self.directory}")
         if slug not in self._cache:
-            with open(self._files[slug], newline="", encoding="utf-8-sig") as f:
-                self._cache[slug] = [
-                    Option(r["filter_id"], r["filter_label"], r["param_name"],
-                           r["text"], r["value_raw"], r["code"])
-                    for r in csv.DictReader(f)
-                ]
+            self._cache[slug] = self._load(self._files[slug])
         opts = self._cache[slug]
         return opts if include_all else [o for o in opts if not o.is_all]
 
@@ -392,17 +415,119 @@ class _TableExtractor(HTMLParser):
             self._cell["text"] += data
 
 
+class GoogleChartParser:
+    """Le os dados do bloco Google Charts da pagina de resultado do TabNet:
+
+        data.addColumn('string','Imunobiológicos');  data.addColumn('number','2010/Jan'); ...
+        data.addRows([ [" Total" ,{v: 35054.0 ,f: '35.054'} , ...] , [...] ]);
+
+    Usa o valor numerico 'v' (sem separador de milhar), nao o texto formatado 'f'.
+    """
+
+    COLUMN_RE = re.compile(r"addColumn\(\s*(['\"])(.*?)\1\s*,\s*(['\"])(.*?)\3\s*\)", re.S)
+
+    @classmethod
+    def parse(cls, html: str) -> "ResultTable | None":
+        columns = [m.group(4).strip() for m in cls.COLUMN_RE.finditer(html)]
+        start = html.find("addRows(")
+        if not columns or start < 0:
+            return None
+        rows = cls._rows(html, start + len("addRows("))
+        width = len(columns)
+        return ResultTable(columns, [(r + [""] * width)[:max(width, len(r))] for r in rows])
+
+    @staticmethod
+    def _number(text: str) -> str:
+        try:
+            value = float(text)
+        except ValueError:
+            return text.strip()
+        return str(int(value)) if value.is_integer() else str(value)
+
+    @classmethod
+    def _cell(cls, raw: str) -> str:
+        raw = raw.strip()
+        if not raw or raw == "null":
+            return ""
+        if raw[0] in "\"'":
+            inner = raw[1:-1] if len(raw) >= 2 else raw
+            return inner.replace("\\'", "'").replace('\\"', '"').replace("\\\\", "\\").strip()
+        if raw[0] == "{":
+            v = re.search(r"\bv:\s*(-?[0-9.eE+]+|null)", raw)
+            if v and v.group(1) != "null":
+                return cls._number(v.group(1))
+            f = re.search(r"\bf:\s*(['\"])(.*?)\1", raw, re.S)
+            return f.group(2).strip() if f else ""
+        return cls._number(raw)
+
+    @classmethod
+    def _rows(cls, text: str, pos: int) -> list[list[str]]:
+        """Percorre o literal JS [[...],[...]] respeitando strings, chaves e colchetes."""
+        rows: list[list[str]] = []
+        cells: list[str] | None = None
+        cell: list[str] = []
+        depth = brace = 0
+        quote = None
+        escaped = False
+        for ch in text[pos:]:
+            if quote:
+                cell.append(ch)
+                if escaped:
+                    escaped = False
+                elif ch == "\\":
+                    escaped = True
+                elif ch == quote:
+                    quote = None
+                continue
+            if ch in "\"'":
+                quote = ch
+                cell.append(ch)
+            elif ch == "{":
+                brace += 1
+                cell.append(ch)
+            elif ch == "}":
+                brace -= 1
+                cell.append(ch)
+            elif ch == "[":
+                depth += 1
+                if depth == 2:
+                    cells, cell = [], []
+                elif depth > 2:
+                    cell.append(ch)
+            elif ch == "]":
+                if depth == 2 and cells is not None:
+                    if "".join(cell).strip() or cells:
+                        cells.append(cls._cell("".join(cell)))
+                    rows.append(cells)
+                    cells, cell = None, []
+                elif depth > 2:
+                    cell.append(ch)
+                depth -= 1
+                if depth <= 0:
+                    break
+            elif ch == "," and depth == 2 and brace == 0 and cells is not None:
+                cells.append(cls._cell("".join(cell)))
+                cell = []
+            elif depth >= 2:
+                cell.append(ch)
+        return rows
+
+
 class ResultTableParser:
+    """1o tenta o bloco Google Charts (formato real do TabNet BD); depois <table class=tabdados>."""
+
     @staticmethod
     def parse(html: str) -> ResultTable | None:
+        chart_table = GoogleChartParser.parse(html)
+        if chart_table is not None:
+            return chart_table
         extractor = _TableExtractor()
         extractor.feed(html)
         extractor.close()
-        tables = [t for t in extractor.tables if t["rows"]]
-        if not tables:
+        # so a tabela de dados; a <table> de links "Copia para Excel/CSV" nao conta
+        chosen = next((t for t in extractor.tables if t["rows"] and "tabdados" in t["class"]), None)
+        if chosen is None:
             return None
-        chosen = next((t for t in tables if "tabdados" in t["class"]),
-                      max(tables, key=lambda t: len(t["rows"])))
 
         header_rows, data_rows = [], []
         for row in chosen["rows"]:
@@ -426,6 +551,27 @@ class ResultTableParser:
                     parts.append(r[col])
             header.append(" | ".join(parts) or f"col_{col + 1}")
         return ResultTable(header, [pad(r) for r in data_rows])
+
+
+class ResponseDiagnostics:
+    """Resume uma resposta sem tabela, para entender o que o servidor devolveu."""
+
+    @staticmethod
+    def summary(html: str, snippet_len: int = 300) -> str:
+        title = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
+        title_text = re.sub(r"\s+", " ", title.group(1)).strip() if title else "(sem <title>)"
+        no_scripts = re.sub(r"(?is)<(script|style).*?</\1>", " ", html)
+        text = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", no_scripts)).strip()
+        counts = {tag: len(re.findall(rf"<{tag}\b", html, re.I))
+                  for tag in ("table", "tr", "td", "pre", "form", "a")}
+        lines = [
+            f"tamanho: {len(html)} caracteres",
+            f"título: {title_text}",
+            "tags: " + ", ".join(f"{k}={v}" for k, v in counts.items()),
+            f"contém 'tabdados': {'tabdados' in html.lower()}",
+            f"texto visível: {text[:snippet_len] or '(vazio)'}",
+        ]
+        return "\n".join("      " + line for line in lines)
 
 
 # --------------------------------------------------------------------------- #
@@ -494,15 +640,20 @@ class ResultStore:
         return f"{stamp}__{part}" if part else stamp
 
     # -- consulta ------------------------------------------------------------
-    def already_done(self, linha: Option, coluna: Option, job: Job) -> bool:
-        """Ja existe CSV desta combinacao (em qualquer data/hora)?"""
-        folder = self.csv_root / self._subpath(linha, coluna, job)
+    def find(self, root: Path, linha: Option, coluna: Option, job: Job, ext: str) -> list[Path]:
+        """Arquivos desta combinacao em root (qualquer data/hora), do mais novo ao mais antigo."""
+        folder = root / self._subpath(linha, coluna, job)
         if not folder.is_dir():
-            return False
+            return []
         part = self._filters_part(job)
         suffix = re.escape(f"__{part}") if part else ""
-        pattern = re.compile(rf"^\d{{8}}_\d{{6}}{suffix}\.csv$")
-        return any(pattern.match(f.name) for f in folder.iterdir())
+        pattern = re.compile(rf"^\d{{8}}_\d{{6}}{suffix}\.{ext}$")
+        return sorted((f for f in folder.iterdir() if pattern.match(f.name)), reverse=True)
+
+    def already_done(self, linha: Option, coluna: Option, job: Job) -> bool:
+        """Busca ja feita = existem o CSV e o HTML desta combinacao (qualquer data/hora)."""
+        return (bool(self.find(self.csv_root, linha, coluna, job, "csv"))
+                and bool(self.find(self.html_root, linha, coluna, job, "html")))
 
     # -- gravacao ------------------------------------------------------------
     def save_html(self, linha: Option, coluna: Option, job: Job, stem: str, html: str) -> Path:
@@ -551,7 +702,7 @@ class ScraperRunner:
         return self.form.build_payload(overrides)
 
     def run(self, jobs: list[Job]) -> dict[str, int]:
-        stats = {"ok": 0, "ignorados": 0, "sem_tabela": 0, "erros": 0}
+        stats = {"ok": 0, "vazios": 0, "ignorados": 0, "sem_tabela": 0, "erros": 0}
         consecutive_errors = 0
         for i, job in enumerate(jobs, 1):
             tag = f"[{i}/{len(jobs)}] {job.periodo.text} " + " ".join(f.text for f in job.filtros)
@@ -579,13 +730,18 @@ class ScraperRunner:
             consecutive_errors = 0
             self.store.save_html(self.linha, self.coluna, job, stem, html)
             table = ResultTableParser.parse(html)
-            if table is None or not table.rows:
+            if table is None:
                 print(f"{tag} -> sem tabela de dados (HTML salvo para análise)")
+                print(ResponseDiagnostics.summary(html))
                 stats["sem_tabela"] += 1
             else:
                 self.store.save_csv(self.linha, self.coluna, job, stem, table)
-                print(f"{tag} -> {len(table.rows)} linhas")
-                stats["ok"] += 1
+                if table.rows:
+                    print(f"{tag} -> {len(table.rows)} linhas")
+                    stats["ok"] += 1
+                else:
+                    print(f"{tag} -> consulta válida, sem registros (CSV só com cabeçalho)")
+                    stats["vazios"] += 1
             if i < len(jobs):
                 time.sleep(self.delay)
         return stats
@@ -704,7 +860,7 @@ def main() -> None:
     args = parse_args()
     html_path = Path(args.html)
     if not html_path.is_file():
-        raise SystemExit(f"HTML não encontrado: {html_path}. Rode antes tabnet_scraper.py.")
+        raise SystemExit(f"HTML não encontrado: {html_path}. Rode antes scraper_pg_inicial.py.")
 
     catalog = DeParaCatalog(args.depara_dir)
     form = TabnetForm(read_saved_html(html_path))

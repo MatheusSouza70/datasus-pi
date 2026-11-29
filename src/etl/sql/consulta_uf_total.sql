@@ -67,8 +67,9 @@ select
             then 'Sul'
         else 'Não identificado'
     end as regiao
-    , TB.* 
     , if(TB.estado = 'São Paulo', 1, 0) as fl_sp
+    , TB.* 
+    , if(TB.fl_gripe = 1, TB.QTD_DOSE, 0) QTD_GRIPE
     , if(ANUAL.QTD_DOSE is null, 0, ANUAL.QTD_DOSE) AS QTD_PRAZO_GRIPE
     , if(ANUAL.QTD_DOSE is not null and TB.fl_gripe = 1
             , TB.qtd_dose - ANUAL.QTD_DOSE

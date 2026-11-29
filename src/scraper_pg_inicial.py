@@ -93,8 +93,32 @@ class TabnetFetcher:
         resp.raise_for_status()
         return self._decode(resp.content)
 
+    MOJIBAKE_RE = re.compile("[\u00c3\u00c2][\u0080-\u00bf]")   # 'Ã£', 'Ã§', 'Â ' ... = UTF-8 lido como latin-1
+
+    @classmethod
+    def repair_mojibake(cls, text: str) -> str:
+        """Desfaz UTF-8 lido como latin-1 ('RegiÃ£o' -> 'Região'). Sem marcas de erro, devolve igual."""
+        if not cls.MOJIBAKE_RE.search(text):
+            return text
+        try:
+            return text.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            return text
+
+    @classmethod
+    def decode_saved(cls, raw: bytes) -> str:
+        """Le HTML local de qualquer origem:
+          - salvo por este projeto (UTF-8, mas com <meta charset=iso-8859-1> dentro);
+          - original do site (iso-8859-1);
+          - arquivo ja corrompido por dupla codificacao (reparado automaticamente)."""
+        try:
+            text = raw.decode("utf-8")
+        except UnicodeDecodeError:
+            text = cls._decode(raw)
+        return cls.repair_mojibake(text)
+
     def from_file(self, path: str | Path) -> str:
-        return self._decode(Path(path).read_bytes())
+        return self.decode_saved(Path(path).read_bytes())
 
     @staticmethod
     def save_html(html: str, path: str | Path) -> Path:
