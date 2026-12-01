@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351070 CARDOSO,Total,269,244,311,268,668,479,421,451,319,288,309,200,4227
+2022,São Paulo,351070 CARDOSO,BCG (BCG),5,4,9,2,5,15,15,4,4,2,1,5,71
+2022,São Paulo,351070 CARDOSO,Febre Amarela (FA),18,17,26,19,71,49,48,32,11,25,26,11,353
+2022,São Paulo,351070 CARDOSO,Hepatite A (HA),7,10,2,5,6,4,8,16,10,8,11,3,90
+2022,São Paulo,351070 CARDOSO,Hepatite B (HB),29,10,16,13,125,62,40,16,18,7,9,8,353
+2022,São Paulo,351070 CARDOSO,Influenza (INF),0,0,0,1,2,2,2,6,5,2,4,0,24
+2022,São Paulo,351070 CARDOSO,Raiva - Cultivo Celular/Vero (RV),0,1,1,0,0,0,2,0,0,0,4,2,10
+2022,São Paulo,351070 CARDOSO,Varicela,18,21,13,14,21,11,13,37,17,15,16,8,204
+2022,São Paulo,351070 CARDOSO,Dupla Adulto (dT),39,17,25,20,88,91,36,26,21,24,32,19,438
+2022,São Paulo,351070 CARDOSO,Poliomielite inativada (VIP),15,13,25,21,38,25,34,32,33,23,21,20,300
+2022,São Paulo,351070 CARDOSO,Meningocócica Conjugada - C (MncC),18,19,22,16,31,48,32,32,20,22,19,15,294
+2022,São Paulo,351070 CARDOSO,Oral Poliomielite (VOP),20,24,14,15,20,12,13,38,13,15,16,6,206
+2022,São Paulo,351070 CARDOSO,Oral de Rotavírus Humano (VORH),7,6,20,12,31,12,21,17,20,17,14,11,188
+2022,São Paulo,351070 CARDOSO,Pentavalente (DTP+HB+Hib) (PENTA),15,15,24,22,38,28,34,32,34,23,21,22,308
+2022,São Paulo,351070 CARDOSO,Pneumocócica 10valente,11,15,30,15,38,30,24,33,25,24,19,14,278
+2022,São Paulo,351070 CARDOSO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,12,0,6,4,1,2,0,6,2,0,34
+2022,São Paulo,351070 CARDOSO,Tríplice Acelular (DTPa),0,0,0,2,0,0,0,0,0,0,0,0,2
+2022,São Paulo,351070 CARDOSO,Tríplice Bacteriana (DTP),21,21,13,11,21,16,8,31,18,16,21,9,206
+2022,São Paulo,351070 CARDOSO,Tríplice Viral (SCR),15,35,31,40,80,49,48,41,32,24,22,21,438
+2022,São Paulo,351070 CARDOSO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,2,0,1,0,0,0,3,1,7
+2022,São Paulo,351070 CARDOSO,HPV Quadrivalente - Feminino,6,3,3,8,9,8,9,12,11,6,7,11,93
+2022,São Paulo,351070 CARDOSO,HPV Quadrivalente - Masculino,5,3,9,5,15,5,7,15,5,9,11,5,94
+2022,São Paulo,351070 CARDOSO,dT/dTpa Gestante,7,4,5,8,4,1,5,5,8,5,12,3,67
+2022,São Paulo,351070 CARDOSO,Meningocócica ACWY135,6,1,6,9,13,5,14,19,6,9,5,3,96
+2022,São Paulo,351070 CARDOSO,dTpa,7,4,5,10,4,2,6,5,8,6,13,3,73

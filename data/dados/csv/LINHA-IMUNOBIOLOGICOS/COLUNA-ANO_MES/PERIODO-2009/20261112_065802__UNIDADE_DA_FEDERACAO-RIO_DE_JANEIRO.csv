@@ -1,0 +1,51 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2009/Jan,2009/Fev,2009/Mar,2009/Abr,2009/Mai,2009/Jun,2009/Jul,2009/Ago,2009/Set,2009/Out,2009/Nov,2009/Dez,Total
+2009,Rio de Janeiro,Total,486029,455434,499626,2087558,548560,1739459,518918,526157,1701191,429541,491719,441285,9925477
+2009,Rio de Janeiro,BCG (BCG),20254,20167,21162,20927,21246,21776,19713,20695,21336,15971,19289,17646,240182
+2009,Rio de Janeiro,Febre Amarela (FA),7971,7012,6848,8020,7145,7128,6927,6223,5489,5195,5910,8727,82595
+2009,Rio de Janeiro,Febre Tifóide (FT),0,0,0,0,0,0,0,0,0,24,886,75,985
+2009,Rio de Janeiro,Haemophilus influenzae tipo b (Hib),296,155,42,16,11,34,219,379,213,314,276,269,2224
+2009,Rio de Janeiro,Hepatite A (HA),670,252,266,234,68,263,324,280,228,261,964,346,4156
+2009,Rio de Janeiro,Hepatite B (HB),78160,79568,86518,80115,91762,92413,85401,89076,89034,72793,83170,76312,1004322
+2009,Rio de Janeiro,Hepatite B não soroconversão,24,23,18,10,8,46,18,5,2,14,25,21,214
+2009,Rio de Janeiro,Influenza (INF),559,97,43,7670,7008,24748,17992,12152,17832,5127,5477,6825,105530
+2009,Rio de Janeiro,Influenza (Campanha) (INF),0,0,0,1609612,0,0,0,0,0,0,0,0,1609612
+2009,Rio de Janeiro,Influenza (Gestantes) (INF),0,0,0,0,0,0,6,0,0,0,1,0,7
+2009,Rio de Janeiro,Meningococo A/C (MnAC),1,2,0,0,0,1,11,0,3,0,0,0,18
+2009,Rio de Janeiro,Raiva - Cultivo Celular/Vero (RV),9706,8956,8730,7814,8823,7739,9549,9760,9080,8319,9700,9189,107365
+2009,Rio de Janeiro,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,1,9,0,0,25,18,10,63
+2009,Rio de Janeiro,Varicela,180,99,218,157,242,162,179,229,126,146,156,121,2015
+2009,Rio de Janeiro,Dupla Adulto (dT),99665,94355,101102,110598,132538,107313,106530,105497,103410,85818,98078,89273,1234177
+2009,Rio de Janeiro,Dupla Infantil (DT),3,0,1,0,2,2,0,0,1,29,2,1,41
+2009,Rio de Janeiro,Dupla Viral (rotina) (SR),128,86,164,177,253,164,184,152,210,159,128,135,1940
+2009,Rio de Janeiro,Dupla Viral (mulheres idade fértil) (SR),2393,3113,3228,2737,2330,2640,1590,1525,1628,1410,541,1069,24204
+2009,Rio de Janeiro,Dupla Viral (homens) (SR),541,712,1161,963,1166,1121,1502,1036,978,1199,1234,672,12285
+2009,Rio de Janeiro,Poliomielite inativada (VIP),92,8,106,92,8,97,99,99,116,109,123,110,1059
+2009,Rio de Janeiro,Meningocócica Conjugada - C (MncC),187,94,146,200,125,172,182,220,222,206,214,169,2137
+2009,Rio de Janeiro,Oral Poliomielite (VOP),72706,65444,73660,62415,72525,99600,71282,76009,118956,63923,72161,63908,912589
+2009,Rio de Janeiro,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,1125464,0,0,0,0,0,0,1125464
+2009,Rio de Janeiro,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,0,1102151,0,0,0,1102151
+2009,Rio de Janeiro,Oral de Rotavírus Humano (VORH),32500,28360,33143,29545,33901,34967,32568,34637,33256,28196,32877,29433,383383
+2009,Rio de Janeiro,Pentavalente (DTP+HB+Hib) (PENTA),0,1,0,0,0,0,6,10,17,19,7,7,67
+2009,Rio de Janeiro,Pneumocócica Conjugada 7 Valente (Pnc7),1947,459,1342,1257,718,1656,1132,52,4668,1344,7389,1105,23069
+2009,Rio de Janeiro,Pneumocócica Polissacarídica 23 Valente (Pn23),533,210,583,1344,795,1888,1756,2257,2108,2247,780,471,14972
+2009,Rio de Janeiro,Tetravalente (DTP/Hib) (TETRA),55967,48781,55354,47617,55792,57463,50553,57911,58159,46305,54519,48475,636896
+2009,Rio de Janeiro,Tríplice Acelular (DTPa),93,37,114,110,37,115,136,166,84,122,158,73,1245
+2009,Rio de Janeiro,Tríplice Bacteriana (DTP),28261,29937,30744,28271,34913,52465,36446,32175,44938,28294,28834,24886,400164
+2009,Rio de Janeiro,Tríplice Viral (SCR),35204,34129,36688,34411,39977,60839,40505,37128,48170,30187,30974,28273,456485
+2009,Rio de Janeiro,Imunoglobulina humana anti-Hepatite B (IGHAHB),291,37,371,311,23,378,294,278,359,261,424,274,3301
+2009,Rio de Janeiro,Imunoglobulina humana anti-Rábica (IGHR),52,4,8,45,4,42,30,13,6,20,13,7,244
+2009,Rio de Janeiro,Imunoglobulina humana anti-Tetânica (IGHAT),5,28,13,2,7,155,7,37,4,6,6,29,299
+2009,Rio de Janeiro,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,52,0,31,73,2,141,75,103,95,119,93,48,832
+2009,Rio de Janeiro,Soro anti-Aracnídico (AC),34,23,9,25,10,6,26,22,28,15,12,22,232
+2009,Rio de Janeiro,Soro anti-Botrópico (BO),195,185,230,207,104,122,113,101,155,136,273,316,2137
+2009,Rio de Janeiro,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,0,0,21,0,0,10,0,0,31
+2009,Rio de Janeiro,Soro anti-Botrópico-Laquético (BL),15,0,0,0,4,0,0,0,0,0,0,16,35
+2009,Rio de Janeiro,Soro anti-Crotálico (CR),0,0,5,0,0,0,20,0,10,5,0,0,40
+2009,Rio de Janeiro,Soro anti-Diftérico (SAD),0,2,0,0,0,0,10,0,0,0,0,0,12
+2009,Rio de Janeiro,Soro anti-Elapídico (LP),6,0,0,0,0,0,25,0,0,0,0,0,31
+2009,Rio de Janeiro,Soro anti-Escorpiônico (ES),45,9,13,23,5,7,13,33,20,16,20,20,224
+2009,Rio de Janeiro,Soro anti-Latrodectus (LT),2,0,0,0,0,0,0,0,0,0,0,0,2
+2009,Rio de Janeiro,Soro anti-Lonomia (LN),0,0,0,5,0,0,0,0,0,0,0,0,5
+2009,Rio de Janeiro,Soro anti-Rábico (RB),403,846,670,760,678,446,631,643,536,273,592,943,7421
+2009,Rio de Janeiro,Soro anti-Tetânico (SAT),79,76,74,65,54,83,37,26,24,80,90,110,798
+2009,Rio de Janeiro,Ignorado,36809,32167,36821,31730,36276,37802,32797,37228,37539,30844,36305,31899,418217

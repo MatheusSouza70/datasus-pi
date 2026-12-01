@@ -1,0 +1,14 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Bahia,Dose única,Total,15550,15225,17204,20926,45595,29578,26508,22820,22350,15853,15715,17910,265234
+2022,Bahia,Dose única,BCG (BCG),13162,13167,14673,11495,23990,19935,19077,14456,11806,11082,11559,11515,175917
+2022,Bahia,Dose única,BCG - Hanseníase (BCG),43,45,47,51,192,88,59,19,97,82,129,73,925
+2022,Bahia,Dose única,Haemophilus influenzae tipo b (Hib),0,2,1,0,0,0,1,3,1,0,2,0,10
+2022,Bahia,Dose única,Hepatite A (HA),0,0,0,0,0,0,0,0,7,1,0,0,8
+2022,Bahia,Dose única,Influenza (INF),540,180,165,2018,4678,2023,2829,1886,794,398,304,290,16105
+2022,Bahia,Dose única,Meningocócica Conjugada - C (MncC),200,169,194,206,712,391,829,1902,1126,816,506,836,7887
+2022,Bahia,Dose única,Pneumocócica 10valente,72,57,59,65,83,44,79,90,90,76,89,78,882
+2022,Bahia,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,10,13,5,2,3,5,21,1,61
+2022,Bahia,Dose única,Pneumocócica 13 valente,81,102,147,3,6,4,4,9,2,1,2,3,364
+2022,Bahia,Dose única,Tríplice Viral (SCR),69,72,205,5488,12259,4654,973,663,365,116,80,69,25013
+2022,Bahia,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1361,1398,1683,1553,3619,2398,2459,2910,7884,1926,2906,4903,35000
+2022,Bahia,Dose única,Meningocócica ACWY135,22,33,29,47,46,28,193,880,175,1350,117,142,3062

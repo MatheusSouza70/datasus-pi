@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,350730 BORACEIA,Total,312,197,147,247,218,173,241,314,115,179,154,131,2428
+2018,São Paulo,350730 BORACEIA,BCG (BCG),4,5,1,4,5,7,6,6,7,3,9,5,62
+2018,São Paulo,350730 BORACEIA,Febre Amarela (FA),29,28,11,5,5,10,10,7,4,6,5,6,126
+2018,São Paulo,350730 BORACEIA,Hepatite A (HA),5,8,4,3,3,3,10,15,3,4,2,5,65
+2018,São Paulo,350730 BORACEIA,Hepatite B (HB),29,7,9,33,37,29,22,30,12,11,11,9,239
+2018,São Paulo,350730 BORACEIA,Influenza (INF),0,0,0,0,0,0,0,18,1,1,0,0,20
+2018,São Paulo,350730 BORACEIA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,1,1,0,0,0,2
+2018,São Paulo,350730 BORACEIA,Varicela,5,9,7,41,19,9,14,9,3,1,0,1,118
+2018,São Paulo,350730 BORACEIA,Dupla Adulto (dT),55,24,15,30,36,21,22,18,8,11,12,10,262
+2018,São Paulo,350730 BORACEIA,Poliomielite inativada (VIP),22,14,12,17,8,12,14,15,13,21,19,12,179
+2018,São Paulo,350730 BORACEIA,Meningocócica Conjugada - C (MncC),31,16,18,18,23,16,26,22,2,18,16,22,228
+2018,São Paulo,350730 BORACEIA,Oral Poliomielite (VOP),9,13,8,9,10,5,17,27,5,5,4,2,114
+2018,São Paulo,350730 BORACEIA,Oral de Rotavírus Humano (VORH),16,8,6,10,7,7,9,12,8,18,15,7,123
+2018,São Paulo,350730 BORACEIA,Pentavalente (DTP+HB+Hib) (PENTA),22,15,12,16,9,11,14,15,12,19,20,12,177
+2018,São Paulo,350730 BORACEIA,Pneumocócica 10valente,24,8,10,14,10,9,12,23,12,18,19,8,167
+2018,São Paulo,350730 BORACEIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,0,0,1,0,0,0,0,0,3
+2018,São Paulo,350730 BORACEIA,Tríplice Bacteriana (DTP),9,13,8,8,9,7,16,31,5,5,3,6,120
+2018,São Paulo,350730 BORACEIA,Tríplice Viral (SCR),27,19,15,17,21,14,18,28,8,6,9,5,187
+2018,São Paulo,350730 BORACEIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,7,16,2,4,2,5,36
+2018,São Paulo,350730 BORACEIA,HPV Quadrivalente - Feminino,6,4,2,7,3,5,10,3,2,11,2,2,57
+2018,São Paulo,350730 BORACEIA,HPV Quadrivalente - Masculino,12,2,4,7,4,3,11,12,6,13,0,4,78
+2018,São Paulo,350730 BORACEIA,dTpa,7,4,5,6,9,5,2,6,1,4,6,10,65

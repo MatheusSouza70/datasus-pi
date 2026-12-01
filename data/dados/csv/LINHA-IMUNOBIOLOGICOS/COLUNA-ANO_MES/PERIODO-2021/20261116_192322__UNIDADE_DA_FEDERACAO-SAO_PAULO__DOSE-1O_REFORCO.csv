@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,1º reforço,Total,154994,123370,134448,161629,145246,114678,122560,137686,124583,126649,126162,105155,1577160
+2021,São Paulo,1º reforço,Febre Amarela (FA),791,703,458,896,1096,1008,970,543,438,828,635,462,8828
+2021,São Paulo,1º reforço,Haemophilus influenzae tipo b (Hib),8,2,2,4,3,1,0,0,0,1,0,0,21
+2021,São Paulo,1º reforço,Raiva - Cultivo Celular/Vero (RV),9,5,7,3,13,6,4,3,6,4,5,4,69
+2021,São Paulo,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),2,1,0,1,1,0,0,0,0,0,0,0,5
+2021,São Paulo,1º reforço,Dupla Adulto (dT),1953,1663,1535,1634,2145,2111,2097,2006,1945,1988,2015,1913,23005
+2021,São Paulo,1º reforço,Dupla Infantil (DT),0,0,0,0,0,2,0,2,0,0,1,2,7
+2021,São Paulo,1º reforço,Hexavalente (HX),772,743,470,273,226,253,248,269,204,190,223,201,4072
+2021,São Paulo,1º reforço,Poliomielite inativada (VIP),48,28,45,39,43,32,35,30,31,35,46,31,443
+2021,São Paulo,1º reforço,Meningocócica Conjugada - C (MncC),40797,33228,38039,42332,37218,31371,30942,35097,33344,31646,32716,26457,413187
+2021,São Paulo,1º reforço,Oral Poliomielite (VOP),40358,31852,34982,43619,39688,31763,35270,38809,34325,35397,34027,28300,428390
+2021,São Paulo,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),987,832,408,622,465,269,268,237,204,269,231,176,4968
+2021,São Paulo,1º reforço,Pneumocócica 10valente,437,328,348,459,361,326,332,400,322,318,224,133,3988
+2021,São Paulo,1º reforço,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,0,0,0,0,0,0,1
+2021,São Paulo,1º reforço,Pneumocócica 13 valente,1812,1441,1431,1314,1408,1314,1315,1387,1137,1037,1149,1028,15773
+2021,São Paulo,1º reforço,Tríplice Acelular (DTPa),91,62,80,115,42,29,51,94,107,75,112,77,935
+2021,São Paulo,1º reforço,Tríplice Bacteriana (DTP),43579,34132,37209,46468,42327,33954,37307,39637,35380,35633,35375,28656,449657
+2021,São Paulo,1º reforço,Penta inativada (DTPa/Hib/Vip),0,0,1,0,0,0,2,1,0,0,0,2,6
+2021,São Paulo,1º reforço,dT/dTpa Gestante,4987,4086,4133,4918,4149,2156,2452,4100,3546,4152,4410,3852,46941
+2021,São Paulo,1º reforço,Meningocócica ACWY135,1805,1451,1386,2009,1793,1529,1763,1575,1212,1319,1236,1302,18380
+2021,São Paulo,1º reforço,dTpa,14876,11493,12735,15753,13173,7263,8210,12123,11401,12814,12733,11564,144138
+2021,São Paulo,1º reforço,Meningocócica  B,1682,1320,1179,1170,1095,1290,1294,1373,981,943,1024,995,14346

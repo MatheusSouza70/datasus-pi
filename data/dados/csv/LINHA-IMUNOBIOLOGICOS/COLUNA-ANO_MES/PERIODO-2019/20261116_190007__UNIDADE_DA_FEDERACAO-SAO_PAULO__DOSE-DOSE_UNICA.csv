@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,Dose única,Total,95581,78328,98253,111828,137598,122074,134082,134425,82910,70608,55640,53806,1175133
+2019,São Paulo,Dose única,BCG (BCG),49691,44762,47666,46024,48379,43250,42861,41810,40687,37971,34907,34357,512365
+2019,São Paulo,Dose única,BCG - Hanseníase (BCG),16,140,167,26,146,126,273,196,28,23,193,132,1466
+2019,São Paulo,Dose única,Febre Tifóide (FT),9,13,9,7,26,13,8,7,10,9,16,6,133
+2019,São Paulo,Dose única,Haemophilus influenzae tipo b (Hib),11,35,35,16,34,29,22,45,17,23,30,12,309
+2019,São Paulo,Dose única,Influenza (INF),134,65,327,11536,21182,9921,7570,1421,409,158,178,101,53002
+2019,São Paulo,Dose única,Meningococo A/C (MnAC),6,5,19,0,2,0,1,0,17,1,0,2,53
+2019,São Paulo,Dose única,Meningocócica Conjugada - C (MncC),22556,16508,25453,29855,36331,42232,49141,52940,35574,28698,17653,16708,373649
+2019,São Paulo,Dose única,Pneumocócica 10valente,676,599,648,388,439,260,444,487,394,328,307,600,5570
+2019,São Paulo,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),254,347,189,337,498,378,225,223,134,89,185,47,2906
+2019,São Paulo,Dose única,Pneumocócica 13 valente,104,86,162,116,160,114,206,207,144,101,96,80,1576
+2019,São Paulo,Dose única,Tríplice Viral (SCR),75,47,100,120,171,2274,8554,23733,4124,2093,1164,466,42921
+2019,São Paulo,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",21507,15396,21534,22753,29609,22843,24088,12933,1100,827,587,978,174155
+2019,São Paulo,Dose única,Meningocócica ACWY135,542,325,1944,650,621,634,689,423,272,287,324,317,7028

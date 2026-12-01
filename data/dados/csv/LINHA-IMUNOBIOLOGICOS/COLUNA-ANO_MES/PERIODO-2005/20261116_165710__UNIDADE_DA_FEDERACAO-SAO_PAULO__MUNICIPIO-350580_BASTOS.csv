@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,São Paulo,350580 BASTOS,Total,942,989,753,2423,1456,2726,983,3038,816,909,1296,886,17217
+2005,São Paulo,350580 BASTOS,BCG (BCG),25,27,29,37,36,42,20,24,35,23,29,24,351
+2005,São Paulo,350580 BASTOS,Febre Amarela (FA),184,218,105,99,337,162,92,249,130,154,359,155,2244
+2005,São Paulo,350580 BASTOS,Haemophilus influenzae tipo b (Hib),3,0,0,0,0,0,0,2,0,0,0,1,6
+2005,São Paulo,350580 BASTOS,Hepatite B (HB),118,112,122,114,127,145,115,160,131,116,192,141,1593
+2005,São Paulo,350580 BASTOS,Influenza (INF),0,0,0,0,219,49,149,38,9,6,1,1,472
+2005,São Paulo,350580 BASTOS,Influenza (Campanha) (INF),0,0,0,1691,0,0,0,0,0,0,0,0,1691
+2005,São Paulo,350580 BASTOS,Raiva - Cultivo Celular/Vero (RV),34,28,37,26,49,51,33,58,56,44,30,26,472
+2005,São Paulo,350580 BASTOS,Dupla Adulto (dT),134,151,104,88,175,162,146,182,122,127,217,146,1754
+2005,São Paulo,350580 BASTOS,Poliomielite inativada (VIP),0,0,0,0,0,0,0,0,0,0,0,1,1
+2005,São Paulo,350580 BASTOS,Oral Poliomielite (VOP),154,150,128,126,145,161,153,218,117,157,145,126,1780
+2005,São Paulo,350580 BASTOS,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,1665,0,0,0,0,0,0,1665
+2005,São Paulo,350580 BASTOS,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,1695,0,0,0,0,1695
+2005,São Paulo,350580 BASTOS,Pneumocócica Polissacarídica 23 Valente (Pn23),4,0,0,0,80,0,0,30,1,9,14,4,142
+2005,São Paulo,350580 BASTOS,Tetravalente (DTP/Hib) (TETRA),92,97,79,78,89,85,78,110,77,88,90,81,1044
+2005,São Paulo,350580 BASTOS,Tríplice Bacteriana (DTP),59,57,49,48,57,71,74,107,38,68,52,44,724
+2005,São Paulo,350580 BASTOS,Tríplice Viral (SCR),74,87,47,64,79,67,71,88,46,58,101,75,857
+2005,São Paulo,350580 BASTOS,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,0,0,2,0,2
+2005,São Paulo,350580 BASTOS,Soro anti-Escorpiônico (ES),0,0,0,0,0,0,0,1,0,0,0,0,1
+2005,São Paulo,350580 BASTOS,Soro anti-Rábico (RB),0,0,0,0,0,0,0,1,4,2,0,3,10
+2005,São Paulo,350580 BASTOS,Soro anti-Tetânico (SAT),0,0,0,0,0,0,0,1,0,0,0,0,1
+2005,São Paulo,350580 BASTOS,Ignorado,61,62,53,52,63,66,52,74,50,57,64,58,712

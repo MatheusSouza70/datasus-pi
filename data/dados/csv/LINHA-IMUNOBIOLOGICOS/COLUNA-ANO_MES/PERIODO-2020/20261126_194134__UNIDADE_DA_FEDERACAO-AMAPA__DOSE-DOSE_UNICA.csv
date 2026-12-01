@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Amapá,Dose única,Total,3113,3019,3238,2041,2868,2336,2435,2978,1479,2255,1408,1504,28674
+2020,Amapá,Dose única,BCG (BCG),1486,1184,1133,985,1000,1210,1282,1260,1088,1597,1248,1341,14814
+2020,Amapá,Dose única,BCG - Hanseníase (BCG),0,0,1,0,0,0,0,1,2,1,1,0,6
+2020,Amapá,Dose única,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,0,0,1,0,1
+2020,Amapá,Dose única,Influenza (INF),0,7,844,838,1603,529,358,165,60,72,6,6,4488
+2020,Amapá,Dose única,Meningocócica Conjugada - C (MncC),373,844,460,50,61,108,93,29,57,177,26,38,2316
+2020,Amapá,Dose única,Pneumocócica 10valente,25,21,16,6,0,5,12,3,13,28,7,17,153
+2020,Amapá,Dose única,Tríplice Viral (SCR),0,9,40,4,1,65,42,985,218,342,107,84,1897
+2020,Amapá,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1222,947,734,156,203,418,643,528,38,32,9,13,4943
+2020,Amapá,Dose única,Meningocócica ACWY135,7,7,10,2,0,1,5,7,3,6,3,5,56

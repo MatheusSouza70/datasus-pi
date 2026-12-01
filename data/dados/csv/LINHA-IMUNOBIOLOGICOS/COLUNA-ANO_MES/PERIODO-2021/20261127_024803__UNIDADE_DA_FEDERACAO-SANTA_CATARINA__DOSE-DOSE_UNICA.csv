@@ -1,0 +1,12 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Santa Catarina,Dose única,Total,13259,12276,13525,14378,34753,9965,10411,7561,6576,6171,5679,5081,139635
+2021,Santa Catarina,Dose única,BCG (BCG),6434,5926,7034,6100,5912,6082,5924,6049,5831,5326,4889,4433,69940
+2021,Santa Catarina,Dose única,BCG - Hanseníase (BCG),3,1,11,2,3,3,4,4,3,5,4,7,50
+2021,Santa Catarina,Dose única,Haemophilus influenzae tipo b (Hib),9,0,1,0,0,0,0,1,0,0,0,0,11
+2021,Santa Catarina,Dose única,Influenza (INF),16,2,5,7537,28230,3335,3948,854,183,187,100,184,44581
+2021,Santa Catarina,Dose única,Meningocócica Conjugada - C (MncC),98,141,96,111,121,97,144,139,123,193,232,89,1584
+2021,Santa Catarina,Dose única,Pneumocócica 10valente,172,159,144,178,173,171,149,181,187,186,208,127,2035
+2021,Santa Catarina,Dose única,Pneumocócica 13 valente,0,0,1,0,3,14,6,21,11,8,8,6,78
+2021,Santa Catarina,Dose única,Tríplice Viral (SCR),10,20,46,68,76,23,42,34,30,34,40,31,454
+2021,Santa Catarina,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",6453,5979,6131,312,174,179,135,186,174,179,163,136,20201
+2021,Santa Catarina,Dose única,Meningocócica ACWY135,64,48,56,70,61,61,59,92,34,53,35,68,701

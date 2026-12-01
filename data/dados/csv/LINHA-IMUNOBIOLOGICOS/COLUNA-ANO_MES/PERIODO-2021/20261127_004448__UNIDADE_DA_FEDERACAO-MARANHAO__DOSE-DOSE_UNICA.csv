@@ -1,0 +1,13 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Maranhão,Dose única,Total,7278,6989,8033,9776,11176,9505,9066,8246,8654,8577,6958,6827,101085
+2021,Maranhão,Dose única,BCG (BCG),6426,6192,7133,6884,7731,7182,6788,6908,6939,6985,5833,5972,80973
+2021,Maranhão,Dose única,BCG - Hanseníase (BCG),12,18,22,18,28,23,29,31,29,53,47,22,332
+2021,Maranhão,Dose única,Haemophilus influenzae tipo b (Hib),4,0,1,2,2,0,1,4,1,0,5,0,20
+2021,Maranhão,Dose única,Influenza (INF),70,41,40,1914,2435,1454,1168,458,361,398,243,232,8814
+2021,Maranhão,Dose única,Meningocócica Conjugada - C (MncC),308,335,400,432,414,399,541,423,384,671,337,167,4811
+2021,Maranhão,Dose única,Pneumocócica 10valente,68,54,70,76,78,78,68,71,49,86,67,30,795
+2021,Maranhão,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,Maranhão,Dose única,Pneumocócica 13 valente,0,1,0,1,2,0,0,4,1,0,2,0,11
+2021,Maranhão,Dose única,Tríplice Viral (SCR),51,37,42,19,41,32,37,31,480,56,62,39,927
+2021,Maranhão,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",285,268,286,359,356,279,358,293,378,288,342,344,3836
+2021,Maranhão,Dose única,Meningocócica ACWY135,53,43,39,71,89,58,76,23,32,40,20,21,565

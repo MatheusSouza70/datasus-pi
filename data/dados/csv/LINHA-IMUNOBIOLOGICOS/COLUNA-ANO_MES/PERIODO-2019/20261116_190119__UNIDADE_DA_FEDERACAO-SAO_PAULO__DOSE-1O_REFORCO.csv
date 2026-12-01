@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,1º reforço,Total,310076,244569,267417,311443,348513,276316,392844,408163,288459,266847,187212,136570,3438429
+2019,São Paulo,1º reforço,Febre Amarela (FA),2797,3399,2442,2117,2164,1854,2397,2154,1828,1756,1296,1042,25246
+2019,São Paulo,1º reforço,Febre Tifóide (FT),2,0,1,0,0,0,0,0,0,0,0,0,3
+2019,São Paulo,1º reforço,Haemophilus influenzae tipo b (Hib),1,23,14,29,25,20,27,48,36,2,10,4,239
+2019,São Paulo,1º reforço,Raiva - Cultivo Celular/Vero (RV),3,8,9,8,4,1,3,11,4,5,10,7,73
+2019,São Paulo,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,1,0,1,3,0,1,6
+2019,São Paulo,1º reforço,Dupla Adulto (dT),74446,64065,65151,94303,127563,103427,157781,172949,117831,87439,57252,32028,1154235
+2019,São Paulo,1º reforço,Dupla Infantil (DT),0,3,1,0,0,1,1,1,1,0,0,0,8
+2019,São Paulo,1º reforço,Hexavalente (HX),98,87,95,70,87,88,107,96,108,211,234,289,1570
+2019,São Paulo,1º reforço,Poliomielite inativada (VIP),77,48,54,73,66,60,55,103,71,91,45,37,780
+2019,São Paulo,1º reforço,Meningocócica Conjugada - C (MncC),57525,45399,50725,53042,52532,41111,56665,55632,41893,46788,36373,31160,568845
+2019,São Paulo,1º reforço,Oral Poliomielite (VOP),48827,35544,40459,43518,44926,34072,52338,51408,45256,50766,36894,29948,513956
+2019,São Paulo,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),5735,3701,15916,17793,18302,6815,3407,4281,1287,1864,3248,1100,83449
+2019,São Paulo,1º reforço,Pneumocócica 10valente,48975,37098,42283,44955,45710,34223,47796,46514,36536,39805,26378,18582,468855
+2019,São Paulo,1º reforço,Pneumocócica Polissacarídica 23 Valente (Pn23),57,140,153,169,591,289,242,274,186,82,31,33,2247
+2019,São Paulo,1º reforço,Pneumocócica 13 valente,1489,1407,1618,1319,1333,1268,1717,1622,1459,1416,1326,1251,17225
+2019,São Paulo,1º reforço,Tríplice Acelular (DTPa),178,474,67,106,195,160,261,313,701,47,37,59,2598
+2019,São Paulo,1º reforço,Tríplice Bacteriana (DTP),44774,32262,25463,27331,29856,27952,48209,34320,15665,8921,3283,5019,303055
+2019,São Paulo,1º reforço,Esq.Seq. VIP/VOP,164,122,188,107,186,77,102,255,161,236,121,54,1773
+2019,São Paulo,1º reforço,Penta inativada (DTPa/Hib/Vip),216,151,192,141,110,91,178,188,97,92,110,86,1652
+2019,São Paulo,1º reforço,Meningocócica ACWY135,787,823,1909,747,877,836,983,811,807,856,778,914,11128
+2019,São Paulo,1º reforço,dTpa,23925,19815,20677,25615,23986,23971,20574,37183,24531,26467,19786,14956,281486

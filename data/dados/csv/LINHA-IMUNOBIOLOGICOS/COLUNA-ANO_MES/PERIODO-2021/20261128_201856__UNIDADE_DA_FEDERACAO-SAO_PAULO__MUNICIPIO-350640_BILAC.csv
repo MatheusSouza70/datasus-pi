@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,350640 BILAC,Total,1,146,136,190,91,173,152,195,125,162,172,132,1675
+2021,São Paulo,350640 BILAC,BCG (BCG),0,1,0,0,2,2,0,1,3,3,2,0,14
+2021,São Paulo,350640 BILAC,Febre Amarela (FA),0,20,8,15,8,11,19,10,16,26,13,10,156
+2021,São Paulo,350640 BILAC,Hepatite A (HA),0,2,6,8,3,9,5,10,2,3,5,5,58
+2021,São Paulo,350640 BILAC,Hepatite B (HB),0,8,5,3,10,15,5,8,5,6,7,12,84
+2021,São Paulo,350640 BILAC,Hepatite B não soroconversão,0,0,0,2,0,0,0,0,0,0,0,0,2
+2021,São Paulo,350640 BILAC,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,2,0,0,0,0,0,2
+2021,São Paulo,350640 BILAC,Varicela,0,6,9,14,2,12,12,11,7,7,8,6,94
+2021,São Paulo,350640 BILAC,Dupla Adulto (dT),0,10,10,15,13,23,14,14,9,11,28,23,170
+2021,São Paulo,350640 BILAC,Poliomielite inativada (VIP),0,13,11,12,4,12,8,15,8,9,12,7,111
+2021,São Paulo,350640 BILAC,Meningocócica Conjugada - C (MncC),1,14,15,12,9,6,15,13,12,7,8,5,117
+2021,São Paulo,350640 BILAC,Oral Poliomielite (VOP),0,6,9,15,4,13,12,14,9,9,7,6,104
+2021,São Paulo,350640 BILAC,Oral de Rotavírus Humano (VORH),0,9,6,7,1,8,6,9,5,1,8,7,67
+2021,São Paulo,350640 BILAC,Pentavalente (DTP+HB+Hib) (PENTA),0,15,12,12,4,13,9,15,7,8,13,7,115
+2021,São Paulo,350640 BILAC,Pneumocócica 10valente,0,15,13,14,7,12,8,14,9,4,10,8,114
+2021,São Paulo,350640 BILAC,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,0,0,1,4,5
+2021,São Paulo,350640 BILAC,Tríplice Bacteriana (DTP),0,6,8,14,4,9,13,14,11,11,8,7,105
+2021,São Paulo,350640 BILAC,Tríplice Viral (SCR),0,16,20,22,9,17,11,24,9,15,21,11,175
+2021,São Paulo,350640 BILAC,HPV Quadrivalente - Feminino,0,3,1,8,4,5,5,5,4,17,4,5,61
+2021,São Paulo,350640 BILAC,HPV Quadrivalente - Masculino,0,1,1,6,1,2,3,5,3,12,3,2,39
+2021,São Paulo,350640 BILAC,dT/dTpa Gestante,0,0,0,1,0,1,1,2,0,0,2,0,7
+2021,São Paulo,350640 BILAC,Meningocócica ACWY135,0,0,1,4,1,2,1,5,4,5,6,5,34
+2021,São Paulo,350640 BILAC,dTpa,0,1,1,6,5,1,3,6,2,8,6,2,41

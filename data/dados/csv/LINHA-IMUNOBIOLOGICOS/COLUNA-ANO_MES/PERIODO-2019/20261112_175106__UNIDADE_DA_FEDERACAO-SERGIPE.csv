@@ -1,0 +1,46 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Sergipe,Total,102526,83179,85848,95396,103439,68847,94788,110549,109721,102830,102750,63335,1123208
+2019,Sergipe,BCG (BCG),2389,2741,2904,2822,2840,2921,2663,2231,2312,2121,2142,2177,30263
+2019,Sergipe,BCG - Hanseníase (BCG),15,20,14,16,20,8,14,11,33,24,21,14,210
+2019,Sergipe,Febre Amarela (FA),1448,2088,1250,1307,1167,793,956,647,868,866,759,749,12898
+2019,Sergipe,Haemophilus influenzae tipo b (Hib),0,15,21,21,24,19,21,18,23,18,29,21,230
+2019,Sergipe,Hepatite A (HA),2859,2296,2498,2504,2551,1673,2985,3104,2943,2982,1893,1386,29674
+2019,Sergipe,Hepatite B (HB),7743,7280,7318,8057,9687,6615,7721,8304,8566,8114,9591,6293,95289
+2019,Sergipe,Hepatite B não soroconversão,13,19,6,5,10,10,12,9,15,11,10,9,129
+2019,Sergipe,Influenza (INF),16,1,9,649,1205,223,17,3,2,4,2,3,2134
+2019,Sergipe,Raiva - Cultivo Celular/Vero (RV),224,201,176,215,244,136,191,210,229,214,210,185,2435
+2019,Sergipe,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,3,2,0,5
+2019,Sergipe,Varicela,5157,4052,4438,5344,5580,3002,5092,5420,5191,6077,3273,2305,54931
+2019,Sergipe,Dupla Adulto (dT),9550,8148,7276,9221,11447,6788,9478,9437,10549,9559,12220,7275,110948
+2019,Sergipe,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,1,2,0,3
+2019,Sergipe,Dupla Viral (rotina) (SR),0,0,0,1,0,0,0,0,0,0,1,0,2
+2019,Sergipe,Hexavalente (HX),36,35,33,37,36,32,30,44,51,82,78,110,604
+2019,Sergipe,Poliomielite inativada (VIP),9668,7137,7705,7309,7713,5880,8180,7949,7360,6946,5893,4705,86445
+2019,Sergipe,Meningocócica Conjugada - C (MncC),11898,9443,9800,11247,11228,7627,10846,10768,10904,10645,8623,6399,119428
+2019,Sergipe,Oral Poliomielite (VOP),5047,3931,4283,5308,5281,2828,4839,5086,4707,5468,2910,1934,51622
+2019,Sergipe,Oral de Rotavírus Humano (VORH),6105,4500,4992,4783,5061,4154,5541,5115,4927,4344,3676,2970,56168
+2019,Sergipe,Pentavalente (DTP+HB+Hib) (PENTA),10649,7765,8312,8254,8327,6194,8421,8236,6550,5838,6108,3436,88090
+2019,Sergipe,Pneumocócica 10valente,9574,7198,7581,7781,8339,6250,8681,8429,7710,7068,5505,4356,88472
+2019,Sergipe,Pneumocócica Polissacarídica 23 Valente (Pn23),61,18,66,130,453,127,140,172,104,130,69,71,1541
+2019,Sergipe,Pneumocócica 13 valente,49,48,56,60,42,57,45,65,78,96,100,98,794
+2019,Sergipe,Tríplice Acelular (DTPa),39,47,22,24,21,19,24,21,31,18,40,49,355
+2019,Sergipe,Tríplice Bacteriana (DTP),4531,3718,4076,4544,5001,2847,4865,5208,4052,2432,714,321,42309
+2019,Sergipe,Tríplice Viral (SCR),8764,6778,6900,7142,8374,5055,8460,21265,24208,21770,32280,13711,164707
+2019,Sergipe,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,2,3,3,2,2,2,4,2,5,1,3,29
+2019,Sergipe,Imunoglobulina humana anti-Rábica (IGHR),7,10,4,8,5,1,7,4,7,10,6,27,96
+2019,Sergipe,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,0,0,0,0,2,5,8,6,10,31
+2019,Sergipe,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,4,0,0,0,0,0,1,0,2,0,8
+2019,Sergipe,Soro anti-Aracnídico (AC),11,5,3,3,0,0,0,0,0,0,8,0,30
+2019,Sergipe,Soro anti-Botrópico (BO),5,4,7,19,36,4,4,0,8,2,0,0,89
+2019,Sergipe,Soro anti-Botrópico-Laquético (BL),10,0,0,0,0,0,0,8,0,0,0,0,18
+2019,Sergipe,Soro anti-Crotálico (CR),0,0,0,9,0,0,0,0,0,0,0,0,9
+2019,Sergipe,Soro anti-Escorpiônico (ES),11,1,13,15,6,0,0,0,0,1,0,0,47
+2019,Sergipe,Soro anti-Rábico (RB),47,45,65,76,80,2,2,8,6,5,13,4,353
+2019,Sergipe,Soro anti-Tetânico (SAT),223,220,272,247,203,11,19,28,25,19,19,13,1299
+2019,Sergipe,Esq.Seq. VIP/VOP,0,0,8,2,0,0,3,11,0,0,0,0,24
+2019,Sergipe,"Tetraviral (sarampo, rubéola, caxumbae varicela)",64,26,30,13,1,3,17,22,2,10,17,26,231
+2019,Sergipe,HPV Quadrivalente - Feminino,1875,1548,1766,3036,2942,1507,1820,2111,2286,2463,1785,1276,24415
+2019,Sergipe,HPV Quadrivalente - Masculino,1794,1509,1658,2893,2907,1495,1788,2089,2411,2572,1778,1190,24084
+2019,Sergipe,Rotavírus pentavalente,41,32,40,33,37,45,34,44,56,65,73,74,574
+2019,Sergipe,Meningocócica ACWY135,39,58,57,12,74,37,39,10,29,41,58,93,547
+2019,Sergipe,dTpa,2563,2240,2182,2246,2495,2482,1831,4456,3470,2798,2833,2042,31638

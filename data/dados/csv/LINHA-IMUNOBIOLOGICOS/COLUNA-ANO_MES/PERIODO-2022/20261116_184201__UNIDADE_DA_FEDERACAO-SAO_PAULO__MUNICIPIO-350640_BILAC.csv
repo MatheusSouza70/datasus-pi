@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350640 BILAC,Total,164,158,156,152,193,148,226,313,219,193,182,177,2281
+2022,São Paulo,350640 BILAC,BCG (BCG),4,4,7,3,5,1,1,3,1,5,8,6,48
+2022,São Paulo,350640 BILAC,Febre Amarela (FA),19,8,4,4,12,10,16,33,23,15,8,13,165
+2022,São Paulo,350640 BILAC,Hepatite A (HA),5,8,3,1,1,1,8,8,4,2,4,5,50
+2022,São Paulo,350640 BILAC,Hepatite B (HB),7,9,11,6,13,7,4,12,7,2,17,7,102
+2022,São Paulo,350640 BILAC,Hepatite B não soroconversão,0,2,1,0,1,0,0,0,0,1,0,0,5
+2022,São Paulo,350640 BILAC,Influenza (INF),0,0,0,0,2,0,0,0,0,0,0,0,2
+2022,São Paulo,350640 BILAC,Raiva - Cultivo Celular/Vero (RV),0,0,2,0,0,0,0,0,0,0,0,0,2
+2022,São Paulo,350640 BILAC,Varicela,12,11,6,5,5,9,14,20,11,10,6,8,117
+2022,São Paulo,350640 BILAC,Dupla Adulto (dT),12,11,10,25,21,18,21,23,15,14,15,16,201
+2022,São Paulo,350640 BILAC,Hexavalente (HX),0,0,0,0,0,0,0,0,0,0,1,0,1
+2022,São Paulo,350640 BILAC,Poliomielite inativada (VIP),6,11,13,14,15,16,17,12,19,12,17,10,162
+2022,São Paulo,350640 BILAC,Meningocócica Conjugada - C (MncC),10,8,16,10,15,14,10,18,22,26,15,19,183
+2022,São Paulo,350640 BILAC,Oral Poliomielite (VOP),11,12,6,5,10,8,12,20,10,10,7,10,121
+2022,São Paulo,350640 BILAC,Oral de Rotavírus Humano (VORH),5,9,10,11,13,8,10,7,13,7,7,8,108
+2022,São Paulo,350640 BILAC,Pentavalente (DTP+HB+Hib) (PENTA),6,11,13,14,17,16,13,13,19,10,18,10,160
+2022,São Paulo,350640 BILAC,Pneumocócica 10valente,7,10,12,16,15,9,14,13,14,14,11,14,149
+2022,São Paulo,350640 BILAC,Pneumocócica Polissacarídica 23 Valente (Pn23),3,0,8,2,10,0,8,13,5,10,0,0,59
+2022,São Paulo,350640 BILAC,Tríplice Bacteriana (DTP),11,12,6,5,10,6,15,24,12,10,7,9,127
+2022,São Paulo,350640 BILAC,Tríplice Viral (SCR),20,17,16,15,12,15,22,26,17,13,21,21,215
+2022,São Paulo,350640 BILAC,HPV Quadrivalente - Feminino,8,2,4,5,5,3,7,20,6,5,2,4,71
+2022,São Paulo,350640 BILAC,HPV Quadrivalente - Masculino,5,4,1,2,3,2,10,13,6,7,6,5,64
+2022,São Paulo,350640 BILAC,dT/dTpa Gestante,1,0,2,0,3,1,6,6,2,2,3,2,28
+2022,São Paulo,350640 BILAC,Meningocócica ACWY135,5,6,1,7,2,3,10,19,9,14,6,8,90
+2022,São Paulo,350640 BILAC,dTpa,7,3,4,2,3,1,8,10,4,4,3,2,51

@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,355310 TAIACU,Total,160,175,221,163,296,346,375,294,265,225,187,128,2835
+2022,São Paulo,355310 TAIACU,BCG (BCG),1,3,1,4,8,12,11,3,3,1,4,7,58
+2022,São Paulo,355310 TAIACU,Febre Amarela (FA),10,8,14,7,34,35,30,11,28,8,15,7,207
+2022,São Paulo,355310 TAIACU,Hepatite A (HA),3,5,4,7,8,7,10,8,10,5,6,5,78
+2022,São Paulo,355310 TAIACU,Hepatite B (HB),5,1,7,3,27,40,44,8,16,12,8,9,180
+2022,São Paulo,355310 TAIACU,Varicela,8,10,17,9,19,8,16,10,21,10,11,9,148
+2022,São Paulo,355310 TAIACU,Dupla Adulto (dT),11,4,25,10,20,16,23,14,22,14,8,5,172
+2022,São Paulo,355310 TAIACU,Poliomielite inativada (VIP),15,24,18,16,21,36,32,24,9,17,14,5,231
+2022,São Paulo,355310 TAIACU,Meningocócica Conjugada - C (MncC),22,23,23,11,17,22,31,18,20,13,17,8,225
+2022,São Paulo,355310 TAIACU,Oral Poliomielite (VOP),8,9,17,10,21,10,15,10,21,10,12,8,151
+2022,São Paulo,355310 TAIACU,Oral de Rotavírus Humano (VORH),12,11,14,10,11,14,10,16,5,7,7,2,119
+2022,São Paulo,355310 TAIACU,Pentavalente (DTP+HB+Hib) (PENTA),15,23,18,16,21,36,32,25,9,17,14,5,231
+2022,São Paulo,355310 TAIACU,Pneumocócica 10valente,13,11,16,14,14,26,22,27,9,15,15,6,188
+2022,São Paulo,355310 TAIACU,Pneumocócica Polissacarídica 23 Valente (Pn23),1,1,1,0,2,2,6,2,6,0,2,3,26
+2022,São Paulo,355310 TAIACU,Tríplice Bacteriana (DTP),8,10,18,9,20,10,15,9,24,10,7,10,150
+2022,São Paulo,355310 TAIACU,Tríplice Viral (SCR),14,28,16,23,25,51,58,24,26,27,26,15,333
+2022,São Paulo,355310 TAIACU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,1,3,0,0,0,0,0,0,4
+2022,São Paulo,355310 TAIACU,HPV Quadrivalente - Feminino,2,0,1,5,7,4,6,24,8,11,3,4,75
+2022,São Paulo,355310 TAIACU,HPV Quadrivalente - Masculino,3,0,2,2,3,3,4,20,15,17,5,6,80
+2022,São Paulo,355310 TAIACU,dT/dTpa Gestante,3,2,3,1,6,3,4,6,3,11,5,4,51
+2022,São Paulo,355310 TAIACU,Meningocócica ACWY135,3,0,3,2,4,5,2,29,7,9,2,6,72
+2022,São Paulo,355310 TAIACU,dTpa,3,2,3,4,7,3,4,6,3,11,6,4,56

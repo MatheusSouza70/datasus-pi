@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,353215 NANTES,Total,140,286,110,151,147,173,177,309,107,202,92,93,1987
+2020,São Paulo,353215 NANTES,BCG (BCG),1,4,0,0,2,5,2,3,3,3,0,0,23
+2020,São Paulo,353215 NANTES,Febre Amarela (FA),11,121,16,12,10,8,7,13,8,29,9,7,251
+2020,São Paulo,353215 NANTES,Haemophilus influenzae tipo b (Hib),0,0,1,0,1,0,1,0,0,0,0,0,3
+2020,São Paulo,353215 NANTES,Hepatite A (HA),4,1,2,4,2,7,5,3,3,4,2,1,38
+2020,São Paulo,353215 NANTES,Hepatite B (HB),1,7,3,2,4,1,3,6,2,4,0,5,38
+2020,São Paulo,353215 NANTES,Influenza (INF),0,0,0,0,19,15,26,6,0,1,0,0,67
+2020,São Paulo,353215 NANTES,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,1,0,5,0,4,1,0,11
+2020,São Paulo,353215 NANTES,Varicela,7,2,4,10,8,11,6,8,6,7,3,4,76
+2020,São Paulo,353215 NANTES,Dupla Adulto (dT),13,46,11,8,17,12,13,75,16,23,7,8,249
+2020,São Paulo,353215 NANTES,Poliomielite inativada (VIP),11,5,10,10,7,12,15,14,9,11,8,11,123
+2020,São Paulo,353215 NANTES,Meningocócica Conjugada - C (MncC),13,15,9,16,12,12,13,7,7,8,12,5,129
+2020,São Paulo,353215 NANTES,Oral Poliomielite (VOP),7,2,4,9,5,11,6,8,5,8,3,4,72
+2020,São Paulo,353215 NANTES,Oral de Rotavírus Humano (VORH),6,4,9,7,5,9,10,8,5,10,5,6,84
+2020,São Paulo,353215 NANTES,Pentavalente (DTP+HB+Hib) (PENTA),11,5,9,10,6,12,14,14,9,11,8,11,120
+2020,São Paulo,353215 NANTES,Pneumocócica 10valente,14,4,11,14,8,15,13,9,6,12,8,9,123
+2020,São Paulo,353215 NANTES,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,0,9,0,0,9
+2020,São Paulo,353215 NANTES,Tríplice Acelular (DTPa),0,0,1,0,1,0,1,0,0,0,0,0,3
+2020,São Paulo,353215 NANTES,Tríplice Bacteriana (DTP),6,4,4,9,5,11,6,8,5,7,3,4,72
+2020,São Paulo,353215 NANTES,Tríplice Viral (SCR),23,30,7,12,10,18,23,102,14,10,10,12,271
+2020,São Paulo,353215 NANTES,HPV Quadrivalente - Feminino,2,16,2,6,4,1,7,10,2,9,6,0,65
+2020,São Paulo,353215 NANTES,HPV Quadrivalente - Masculino,1,10,1,4,4,0,0,3,2,7,1,0,33
+2020,São Paulo,353215 NANTES,dT/dTpa Gestante,4,5,4,7,2,3,1,1,1,2,2,3,35
+2020,São Paulo,353215 NANTES,Meningocócica ACWY135,0,0,0,3,5,4,5,4,3,21,2,0,47
+2020,São Paulo,353215 NANTES,dTpa,5,5,2,8,10,5,0,2,1,2,2,3,45

@@ -1,0 +1,12 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Rio de Janeiro,Dose única,Total,15637,13174,16586,18943,31228,25257,21246,17250,15316,14664,16266,17362,222929
+2021,Rio de Janeiro,Dose única,BCG (BCG),12064,10475,13297,11818,11781,10943,11277,11489,11037,10077,10812,10709,135779
+2021,Rio de Janeiro,Dose única,BCG - Hanseníase (BCG),181,111,85,72,62,96,63,97,89,79,113,162,1210
+2021,Rio de Janeiro,Dose única,Haemophilus influenzae tipo b (Hib),19,8,13,2,6,2,6,2,2,0,0,0,60
+2021,Rio de Janeiro,Dose única,Influenza (INF),250,79,129,3921,15915,11030,6415,2332,1013,1141,1953,3776,47954
+2021,Rio de Janeiro,Dose única,Meningocócica Conjugada - C (MncC),226,143,218,154,217,229,231,248,178,271,258,300,2673
+2021,Rio de Janeiro,Dose única,Pneumocócica 10valente,35,24,62,27,33,37,26,43,38,40,43,30,438
+2021,Rio de Janeiro,Dose única,Pneumocócica 13 valente,1,0,2,1,8,28,43,31,43,45,46,44,292
+2021,Rio de Janeiro,Dose única,Tríplice Viral (SCR),414,272,306,269,399,332,348,320,373,314,348,255,3950
+2021,Rio de Janeiro,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2394,2011,2416,2615,2700,2416,2641,2548,2427,2538,2551,1973,29230
+2021,Rio de Janeiro,Dose única,Meningocócica ACWY135,53,51,58,64,107,144,196,140,116,159,142,113,1343

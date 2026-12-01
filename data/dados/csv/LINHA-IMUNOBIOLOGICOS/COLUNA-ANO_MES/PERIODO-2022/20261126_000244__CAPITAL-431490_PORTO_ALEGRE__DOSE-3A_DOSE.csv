@@ -1,0 +1,22 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,431490 Porto Alegre,3ª dose,Total,2834,2797,3157,2864,3310,3581,3325,3584,3322,3371,3501,3185,38831
+2022,431490 Porto Alegre,3ª dose,Haemophilus influenzae tipo b (Hib),3,3,5,0,1,5,1,1,2,1,1,1,24
+2022,431490 Porto Alegre,3ª dose,Hepatite B (HB),333,242,304,314,397,722,528,287,396,305,378,333,4539
+2022,431490 Porto Alegre,3ª dose,Hepatite B não soroconversão,4,1,2,2,7,3,5,3,1,5,0,2,35
+2022,431490 Porto Alegre,3ª dose,Raiva - Cultivo Celular/Vero (RV),21,30,25,13,18,16,22,16,31,40,21,25,278
+2022,431490 Porto Alegre,3ª dose,Dupla Adulto (dT),248,228,293,276,285,372,285,281,243,218,245,243,3217
+2022,431490 Porto Alegre,3ª dose,Hexavalente (HX),150,134,146,142,145,131,125,143,145,196,179,171,1807
+2022,431490 Porto Alegre,3ª dose,Poliomielite inativada (VIP),817,894,991,832,1003,941,982,1239,1022,1005,1071,952,11749
+2022,431490 Porto Alegre,3ª dose,Oral Poliomielite (VOP),0,0,1,0,0,0,0,35,16,42,2,0,96
+2022,431490 Porto Alegre,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),845,912,1001,897,1061,1018,1006,1201,1021,995,1078,968,12003
+2022,431490 Porto Alegre,3ª dose,Pneumocócica 10valente,8,5,5,4,3,1,0,2,7,7,3,4,49
+2022,431490 Porto Alegre,3ª dose,Pneumocócica 13 valente,153,138,164,150,153,136,136,141,167,206,189,175,1908
+2022,431490 Porto Alegre,3ª dose,Tríplice Acelular (DTPa),1,0,1,0,1,0,0,0,0,0,0,1,4
+2022,431490 Porto Alegre,3ª dose,Tríplice Bacteriana (DTP),1,1,0,0,0,0,0,0,0,0,0,0,2
+2022,431490 Porto Alegre,3ª dose,HPV Quadrivalente - Feminino,41,36,31,45,41,50,40,41,44,50,43,54,516
+2022,431490 Porto Alegre,3ª dose,HPV Quadrivalente - Masculino,16,13,14,8,23,17,18,15,15,22,22,15,198
+2022,431490 Porto Alegre,3ª dose,dT/dTpa Gestante,21,23,20,36,23,26,28,25,17,29,27,23,298
+2022,431490 Porto Alegre,3ª dose,Rotavírus pentavalente,111,90,116,104,108,97,87,86,107,135,126,115,1282
+2022,431490 Porto Alegre,3ª dose,Meningocócica ACWY135,32,23,24,27,19,24,35,38,50,57,62,55,446
+2022,431490 Porto Alegre,3ª dose,dTpa,4,3,1,2,2,0,0,1,1,1,2,1,18
+2022,431490 Porto Alegre,3ª dose,Meningocócica  B,25,21,13,12,20,22,27,29,37,57,52,47,362

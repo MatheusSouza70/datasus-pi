@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353380 OLEO,Total,127,69,101,91,127,70,88,106,125,141,114,56,1215
+2019,São Paulo,353380 OLEO,BCG (BCG),3,0,2,0,0,1,1,0,1,0,0,0,8
+2019,São Paulo,353380 OLEO,Febre Amarela (FA),10,2,5,5,8,4,7,4,3,1,6,8,63
+2019,São Paulo,353380 OLEO,Hepatite A (HA),1,1,1,1,1,0,2,0,1,2,2,2,14
+2019,São Paulo,353380 OLEO,Hepatite B (HB),3,3,3,2,4,1,5,5,2,11,8,5,52
+2019,São Paulo,353380 OLEO,Varicela,6,1,0,9,8,2,3,0,2,8,3,2,44
+2019,São Paulo,353380 OLEO,Dupla Adulto (dT),15,7,7,9,35,13,7,14,25,30,6,7,175
+2019,São Paulo,353380 OLEO,Poliomielite inativada (VIP),12,8,11,10,10,7,6,6,7,3,12,2,94
+2019,São Paulo,353380 OLEO,Meningocócica Conjugada - C (MncC),15,13,15,14,7,8,14,14,13,16,7,9,145
+2019,São Paulo,353380 OLEO,Oral Poliomielite (VOP),3,0,9,0,12,0,4,1,0,7,3,1,40
+2019,São Paulo,353380 OLEO,Oral de Rotavírus Humano (VORH),9,6,8,7,4,5,4,6,5,2,11,0,67
+2019,São Paulo,353380 OLEO,Pentavalente (DTP+HB+Hib) (PENTA),20,9,15,14,17,9,9,0,1,8,19,3,124
+2019,São Paulo,353380 OLEO,Pneumocócica 10valente,11,8,10,10,5,6,9,5,8,2,15,2,91
+2019,São Paulo,353380 OLEO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,5,0,0,1,0,0,0,0,6
+2019,São Paulo,353380 OLEO,Tríplice Bacteriana (DTP),0,0,1,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,353380 OLEO,Tríplice Viral (SCR),11,4,3,5,4,7,7,42,53,39,18,13,206
+2019,São Paulo,353380 OLEO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,2,0,0,0,0,0,2
+2019,São Paulo,353380 OLEO,HPV Quadrivalente - Feminino,3,2,0,1,2,2,2,2,1,4,3,0,22
+2019,São Paulo,353380 OLEO,HPV Quadrivalente - Masculino,3,2,4,4,3,2,3,4,2,7,0,1,35
+2019,São Paulo,353380 OLEO,dTpa,2,3,7,0,2,3,3,2,1,1,1,1,26

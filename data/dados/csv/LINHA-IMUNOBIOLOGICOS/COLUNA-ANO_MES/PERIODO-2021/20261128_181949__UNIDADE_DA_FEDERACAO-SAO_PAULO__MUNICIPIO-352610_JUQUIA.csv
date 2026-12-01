@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352610 JUQUIA,Total,626,596,732,614,712,577,610,621,615,582,693,455,7433
+2021,São Paulo,352610 JUQUIA,BCG (BCG),12,15,20,21,17,7,21,24,18,2,2,6,165
+2021,São Paulo,352610 JUQUIA,Febre Amarela (FA),32,38,53,28,49,41,35,48,33,47,57,46,507
+2021,São Paulo,352610 JUQUIA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,2,0,0,0,0,0,2
+2021,São Paulo,352610 JUQUIA,Hepatite A (HA),17,15,24,25,12,12,16,24,12,14,23,10,204
+2021,São Paulo,352610 JUQUIA,Hepatite B (HB),27,25,18,20,37,16,26,24,32,13,30,19,287
+2021,São Paulo,352610 JUQUIA,Influenza (INF),0,0,0,1,28,0,3,0,0,0,0,0,32
+2021,São Paulo,352610 JUQUIA,Varicela,30,28,43,37,29,35,39,37,26,27,43,23,397
+2021,São Paulo,352610 JUQUIA,Dupla Adulto (dT),28,56,42,47,58,53,83,75,59,50,39,32,622
+2021,São Paulo,352610 JUQUIA,Dupla Viral (rotina) (SR),1,0,0,1,0,0,0,0,0,0,0,0,2
+2021,São Paulo,352610 JUQUIA,Poliomielite inativada (VIP),62,51,67,52,63,52,39,47,58,54,61,33,639
+2021,São Paulo,352610 JUQUIA,Meningocócica Conjugada - C (MncC),65,61,56,60,50,52,44,39,57,54,54,44,636
+2021,São Paulo,352610 JUQUIA,Oral Poliomielite (VOP),34,26,42,18,34,22,41,32,33,30,37,22,371
+2021,São Paulo,352610 JUQUIA,Oral de Rotavírus Humano (VORH),39,24,43,31,46,37,23,30,34,34,41,25,407
+2021,São Paulo,352610 JUQUIA,Pentavalente (DTP+HB+Hib) (PENTA),64,52,65,52,64,52,41,46,57,54,61,35,643
+2021,São Paulo,352610 JUQUIA,Pneumocócica 10valente,66,43,68,45,68,57,32,40,60,49,55,36,619
+2021,São Paulo,352610 JUQUIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,2,1,1,2,0,1,7
+2021,São Paulo,352610 JUQUIA,Tríplice Acelular (DTPa),0,0,0,0,0,0,2,0,0,2,0,0,4
+2021,São Paulo,352610 JUQUIA,Tríplice Bacteriana (DTP),31,29,46,39,31,39,42,30,28,34,46,26,421
+2021,São Paulo,352610 JUQUIA,Tríplice Viral (SCR),67,70,71,73,50,43,53,75,49,43,39,50,683
+2021,São Paulo,352610 JUQUIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,0,0,1,0,1,2,1,1,1,0,1,11
+2021,São Paulo,352610 JUQUIA,HPV Quadrivalente - Feminino,11,16,28,18,25,16,11,12,12,15,18,8,190
+2021,São Paulo,352610 JUQUIA,HPV Quadrivalente - Masculino,9,6,13,15,11,15,23,10,11,15,7,7,142
+2021,São Paulo,352610 JUQUIA,dT/dTpa Gestante,12,19,12,11,13,10,11,8,11,15,33,13,168
+2021,São Paulo,352610 JUQUIA,Meningocócica ACWY135,4,7,9,9,9,7,10,12,13,14,9,5,108
+2021,São Paulo,352610 JUQUIA,dTpa,12,15,12,10,18,10,9,6,10,13,38,13,166

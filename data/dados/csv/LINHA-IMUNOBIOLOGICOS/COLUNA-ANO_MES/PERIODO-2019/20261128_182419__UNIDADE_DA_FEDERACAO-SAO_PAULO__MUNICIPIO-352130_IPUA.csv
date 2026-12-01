@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352130 IPUA,Total,744,605,601,1000,1042,657,863,1302,879,722,585,403,9403
+2019,São Paulo,352130 IPUA,BCG (BCG),14,17,11,9,4,8,7,13,5,24,12,10,134
+2019,São Paulo,352130 IPUA,Febre Amarela (FA),52,36,32,34,40,30,36,29,22,25,22,23,381
+2019,São Paulo,352130 IPUA,Hepatite A (HA),15,21,16,23,16,18,10,24,6,11,11,8,179
+2019,São Paulo,352130 IPUA,Hepatite B (HB),48,43,23,115,185,68,92,72,54,64,46,28,838
+2019,São Paulo,352130 IPUA,Hepatite B não soroconversão,0,0,0,0,0,1,0,0,0,0,0,0,1
+2019,São Paulo,352130 IPUA,Influenza (INF),0,0,0,1,9,5,1,1,0,0,0,0,17
+2019,São Paulo,352130 IPUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,0,4,0,0,0,4
+2019,São Paulo,352130 IPUA,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,0,1,0,1
+2019,São Paulo,352130 IPUA,Varicela,39,24,23,28,37,11,19,35,20,19,20,18,293
+2019,São Paulo,352130 IPUA,Dupla Adulto (dT),81,62,48,156,184,68,150,235,145,84,80,44,1337
+2019,São Paulo,352130 IPUA,Poliomielite inativada (VIP),46,54,45,66,28,31,51,32,51,45,37,33,519
+2019,São Paulo,352130 IPUA,Meningocócica Conjugada - C (MncC),77,39,78,72,78,48,57,90,65,77,34,31,746
+2019,São Paulo,352130 IPUA,Oral Poliomielite (VOP),46,31,42,60,58,27,24,42,18,19,19,18,404
+2019,São Paulo,352130 IPUA,Oral de Rotavírus Humano (VORH),31,33,26,53,27,27,32,21,34,25,26,22,357
+2019,São Paulo,352130 IPUA,Pentavalente (DTP+HB+Hib) (PENTA),46,55,50,78,38,41,54,32,52,40,42,33,561
+2019,São Paulo,352130 IPUA,Pneumocócica 10valente,50,47,60,71,50,46,46,41,48,57,39,29,584
+2019,São Paulo,352130 IPUA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,7,1,10,2,1,0,2,0,23
+2019,São Paulo,352130 IPUA,Tríplice Bacteriana (DTP),44,36,45,61,59,28,25,44,22,20,20,18,422
+2019,São Paulo,352130 IPUA,Tríplice Viral (SCR),74,62,57,70,74,59,134,414,235,161,124,57,1521
+2019,São Paulo,352130 IPUA,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,0,0,1,8,9
+2019,São Paulo,352130 IPUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,5,14,24,13,15,3,10,0,2,1,1,91
+2019,São Paulo,352130 IPUA,HPV Quadrivalente - Feminino,26,13,6,34,35,29,40,69,34,9,16,7,318
+2019,São Paulo,352130 IPUA,HPV Quadrivalente - Masculino,41,15,11,35,63,35,52,91,51,21,23,10,448
+2019,São Paulo,352130 IPUA,dTpa,11,12,14,10,37,61,20,5,12,19,9,5,215

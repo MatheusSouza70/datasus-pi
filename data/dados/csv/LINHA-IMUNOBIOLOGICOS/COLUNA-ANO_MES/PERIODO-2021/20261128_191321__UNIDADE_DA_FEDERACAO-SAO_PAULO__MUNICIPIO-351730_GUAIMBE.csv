@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351730 GUAIMBE,Total,204,150,184,228,238,243,273,238,216,219,223,152,2568
+2021,São Paulo,351730 GUAIMBE,BCG (BCG),1,2,2,2,2,0,2,2,4,0,0,3,20
+2021,São Paulo,351730 GUAIMBE,Febre Amarela (FA),26,17,25,17,25,20,36,18,21,24,19,10,258
+2021,São Paulo,351730 GUAIMBE,Hepatite A (HA),4,4,1,5,4,7,9,8,11,3,10,4,70
+2021,São Paulo,351730 GUAIMBE,Hepatite B (HB),4,2,3,5,32,14,8,3,1,8,3,5,88
+2021,São Paulo,351730 GUAIMBE,Raiva - Cultivo Celular/Vero (RV),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,351730 GUAIMBE,Varicela,7,4,7,13,12,10,22,14,20,9,19,6,143
+2021,São Paulo,351730 GUAIMBE,Dupla Adulto (dT),14,17,8,13,34,28,29,21,8,18,16,12,218
+2021,São Paulo,351730 GUAIMBE,Poliomielite inativada (VIP),19,15,17,22,10,18,12,18,15,13,19,16,194
+2021,São Paulo,351730 GUAIMBE,Meningocócica Conjugada - C (MncC),18,17,17,17,21,14,21,22,12,16,13,16,204
+2021,São Paulo,351730 GUAIMBE,Oral Poliomielite (VOP),8,3,7,8,14,13,23,15,20,9,20,7,147
+2021,São Paulo,351730 GUAIMBE,Oral de Rotavírus Humano (VORH),15,6,10,16,4,14,11,10,13,5,13,9,126
+2021,São Paulo,351730 GUAIMBE,Pentavalente (DTP+HB+Hib) (PENTA),19,15,17,22,10,18,12,18,15,13,19,16,194
+2021,São Paulo,351730 GUAIMBE,Pneumocócica 10valente,21,12,19,23,15,25,16,18,18,11,19,12,209
+2021,São Paulo,351730 GUAIMBE,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,2,1,2,0,1,0,0,0,6
+2021,São Paulo,351730 GUAIMBE,Tríplice Bacteriana (DTP),9,3,7,14,13,11,23,14,21,9,20,7,151
+2021,São Paulo,351730 GUAIMBE,Tríplice Viral (SCR),15,19,19,18,27,28,23,31,17,19,19,16,251
+2021,São Paulo,351730 GUAIMBE,HPV Quadrivalente - Feminino,5,2,3,8,2,6,5,7,9,18,2,5,72
+2021,São Paulo,351730 GUAIMBE,HPV Quadrivalente - Masculino,6,6,3,4,3,7,10,3,3,16,0,1,62
+2021,São Paulo,351730 GUAIMBE,dT/dTpa Gestante,6,1,6,7,3,1,0,6,1,5,6,2,44
+2021,São Paulo,351730 GUAIMBE,Meningocócica ACWY135,0,3,5,5,2,6,9,4,5,17,0,3,59
+2021,São Paulo,351730 GUAIMBE,dTpa,6,2,8,9,3,2,0,6,1,6,6,2,51

@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,354480 SALES,Total,149,153,186,184,229,148,122,332,198,163,172,176,2212
+2019,São Paulo,354480 SALES,BCG (BCG),0,0,1,1,0,0,0,0,0,0,1,0,3
+2019,São Paulo,354480 SALES,Febre Amarela (FA),8,10,5,6,13,12,5,8,6,11,8,11,103
+2019,São Paulo,354480 SALES,Hepatite A (HA),7,5,3,5,6,1,4,13,8,3,3,12,70
+2019,São Paulo,354480 SALES,Hepatite B (HB),0,3,4,7,7,5,9,8,3,8,4,4,62
+2019,São Paulo,354480 SALES,Hepatite B não soroconversão,0,0,0,0,0,1,1,0,0,0,0,0,2
+2019,São Paulo,354480 SALES,Raiva - Cultivo Celular/Vero (RV),2,0,0,1,3,0,0,3,2,0,0,0,11
+2019,São Paulo,354480 SALES,Varicela,4,10,18,6,10,6,2,26,12,14,6,18,132
+2019,São Paulo,354480 SALES,Dupla Adulto (dT),10,14,11,22,32,17,9,29,21,19,25,15,224
+2019,São Paulo,354480 SALES,Poliomielite inativada (VIP),13,15,16,19,18,18,10,21,15,9,12,18,184
+2019,São Paulo,354480 SALES,Meningocócica Conjugada - C (MncC),16,18,17,22,29,15,14,33,23,15,20,19,241
+2019,São Paulo,354480 SALES,Oral Poliomielite (VOP),12,10,19,9,14,7,5,25,14,13,6,16,150
+2019,São Paulo,354480 SALES,Oral de Rotavírus Humano (VORH),11,7,10,14,12,12,7,13,10,10,8,5,119
+2019,São Paulo,354480 SALES,Pentavalente (DTP+HB+Hib) (PENTA),13,15,21,22,33,11,1,4,0,14,27,3,164
+2019,São Paulo,354480 SALES,Pneumocócica 10valente,17,10,15,25,19,15,10,26,19,12,16,11,195
+2019,São Paulo,354480 SALES,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,2,0,0,0,1,1,0,1,6
+2019,São Paulo,354480 SALES,Tríplice Bacteriana (DTP),12,10,14,6,0,5,5,26,13,0,0,0,91
+2019,São Paulo,354480 SALES,Tríplice Viral (SCR),8,8,13,9,10,5,12,77,41,22,25,34,264
+2019,São Paulo,354480 SALES,"Tetraviral (sarampo, rubéola, caxumbae varicela)",8,1,1,4,6,1,3,0,0,0,0,0,24
+2019,São Paulo,354480 SALES,HPV Quadrivalente - Feminino,2,3,4,0,4,2,7,3,3,2,1,4,35
+2019,São Paulo,354480 SALES,HPV Quadrivalente - Masculino,3,8,11,4,8,3,4,5,5,6,8,2,67
+2019,São Paulo,354480 SALES,dTpa,3,6,3,1,3,12,14,12,2,4,2,3,65

@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,355560 UCHOA,Total,218,165,165,176,9,269,461,209,265,249,225,206,2617
+2021,São Paulo,355560 UCHOA,BCG (BCG),2,2,0,0,3,0,4,1,0,1,0,2,15
+2021,São Paulo,355560 UCHOA,Febre Amarela (FA),15,16,12,14,0,18,28,12,22,21,12,10,180
+2021,São Paulo,355560 UCHOA,Hepatite A (HA),8,6,6,4,0,6,16,11,7,5,6,5,80
+2021,São Paulo,355560 UCHOA,Hepatite B (HB),6,2,6,5,3,16,11,12,6,6,6,9,88
+2021,São Paulo,355560 UCHOA,Hepatite B não soroconversão,0,3,3,0,0,1,0,0,0,0,0,0,7
+2021,São Paulo,355560 UCHOA,Raiva - Cultivo Celular/Vero (RV),0,2,0,0,0,0,0,0,0,0,2,1,5
+2021,São Paulo,355560 UCHOA,Varicela,10,12,9,13,0,14,34,18,20,12,11,6,159
+2021,São Paulo,355560 UCHOA,Dupla Adulto (dT),22,12,11,10,0,45,62,14,14,15,20,20,245
+2021,São Paulo,355560 UCHOA,Poliomielite inativada (VIP),19,13,15,10,0,20,20,11,21,22,23,19,193
+2021,São Paulo,355560 UCHOA,Meningocócica Conjugada - C (MncC),16,15,11,17,1,24,27,17,15,23,20,23,209
+2021,São Paulo,355560 UCHOA,Oral Poliomielite (VOP),9,10,9,13,0,14,33,19,19,11,12,5,154
+2021,São Paulo,355560 UCHOA,Oral de Rotavírus Humano (VORH),13,7,8,8,0,14,17,7,14,15,16,18,137
+2021,São Paulo,355560 UCHOA,Pentavalente (DTP+HB+Hib) (PENTA),22,13,14,10,0,21,20,11,20,21,23,19,194
+2021,São Paulo,355560 UCHOA,Pneumocócica 10valente,14,11,10,15,1,21,18,13,23,20,17,20,183
+2021,São Paulo,355560 UCHOA,Pneumocócica Polissacarídica 23 Valente (Pn23),4,0,0,0,0,4,2,0,0,1,1,2,14
+2021,São Paulo,355560 UCHOA,Tríplice Bacteriana (DTP),6,10,9,13,0,14,34,18,20,14,11,6,155
+2021,São Paulo,355560 UCHOA,Tríplice Viral (SCR),26,16,17,18,1,25,29,22,25,13,14,12,218
+2021,São Paulo,355560 UCHOA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,1,2,3
+2021,São Paulo,355560 UCHOA,HPV Quadrivalente - Feminino,8,5,2,6,0,4,31,3,14,13,11,5,102
+2021,São Paulo,355560 UCHOA,HPV Quadrivalente - Masculino,6,3,6,1,0,2,33,7,9,15,1,5,88
+2021,São Paulo,355560 UCHOA,dT/dTpa Gestante,3,0,4,6,0,0,5,3,4,3,9,8,45
+2021,São Paulo,355560 UCHOA,Meningocócica ACWY135,4,7,9,4,0,5,31,7,8,15,0,1,91
+2021,São Paulo,355560 UCHOA,dTpa,5,0,4,9,0,1,6,3,4,3,9,8,52

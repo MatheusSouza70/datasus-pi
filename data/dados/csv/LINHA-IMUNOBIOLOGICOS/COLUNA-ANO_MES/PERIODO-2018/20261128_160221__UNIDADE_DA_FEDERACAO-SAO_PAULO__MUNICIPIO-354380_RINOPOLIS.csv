@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,354380 RINOPOLIS,Total,445,255,237,310,337,305,395,498,327,349,233,220,3911
+2018,São Paulo,354380 RINOPOLIS,BCG (BCG),11,9,10,9,11,8,6,3,3,10,7,3,90
+2018,São Paulo,354380 RINOPOLIS,BCG - Hanseníase (BCG),0,0,0,0,3,0,0,0,3,4,3,0,13
+2018,São Paulo,354380 RINOPOLIS,Febre Amarela (FA),85,27,14,11,10,14,8,6,4,15,12,12,218
+2018,São Paulo,354380 RINOPOLIS,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,1,0,0,0,0,1
+2018,São Paulo,354380 RINOPOLIS,Hepatite A (HA),8,8,7,9,7,7,6,17,4,3,5,4,85
+2018,São Paulo,354380 RINOPOLIS,Hepatite B (HB),25,19,17,24,14,41,50,37,40,47,27,26,367
+2018,São Paulo,354380 RINOPOLIS,Influenza (INF),0,0,0,0,0,0,0,10,0,0,0,0,10
+2018,São Paulo,354380 RINOPOLIS,Raiva - Cultivo Celular/Vero (RV),0,0,3,5,0,0,0,0,0,0,2,0,10
+2018,São Paulo,354380 RINOPOLIS,Varicela,8,8,6,13,12,7,15,16,28,8,4,4,129
+2018,São Paulo,354380 RINOPOLIS,Dupla Adulto (dT),85,37,35,50,61,50,49,56,41,41,23,26,554
+2018,São Paulo,354380 RINOPOLIS,Poliomielite inativada (VIP),26,14,21,22,28,20,33,35,21,34,24,28,306
+2018,São Paulo,354380 RINOPOLIS,Meningocócica Conjugada - C (MncC),32,25,22,34,28,35,39,42,26,32,31,15,361
+2018,São Paulo,354380 RINOPOLIS,Oral Poliomielite (VOP),13,12,0,14,20,11,16,45,14,11,6,8,170
+2018,São Paulo,354380 RINOPOLIS,Oral de Rotavírus Humano (VORH),18,8,15,10,24,18,27,23,11,22,12,15,203
+2018,São Paulo,354380 RINOPOLIS,Pentavalente (DTP+HB+Hib) (PENTA),26,15,21,22,28,20,33,35,21,33,25,28,307
+2018,São Paulo,354380 RINOPOLIS,Pneumocócica 10valente,29,15,22,20,34,22,41,30,19,31,15,18,296
+2018,São Paulo,354380 RINOPOLIS,Pneumocócica Polissacarídica 23 Valente (Pn23),2,6,2,2,0,3,2,12,3,0,0,0,32
+2018,São Paulo,354380 RINOPOLIS,Tríplice Bacteriana (DTP),15,11,6,14,20,10,15,18,31,11,7,8,166
+2018,São Paulo,354380 RINOPOLIS,Tríplice Viral (SCR),31,20,17,26,13,20,31,96,35,21,13,7,330
+2018,São Paulo,354380 RINOPOLIS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,1,7,4,0,0,2,3,3,5,25
+2018,São Paulo,354380 RINOPOLIS,HPV Quadrivalente - Feminino,6,8,8,8,5,3,8,5,6,2,3,4,66
+2018,São Paulo,354380 RINOPOLIS,HPV Quadrivalente - Masculino,12,8,6,12,7,5,10,5,8,10,3,2,88
+2018,São Paulo,354380 RINOPOLIS,dTpa,13,5,5,4,5,7,6,6,7,11,8,7,84

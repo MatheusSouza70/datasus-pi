@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,354180 QUEIROZ,Total,124,157,158,135,233,133,152,190,153,418,115,93,2061
+2020,São Paulo,354180 QUEIROZ,BCG (BCG),0,5,6,2,5,5,1,1,2,2,6,3,38
+2020,São Paulo,354180 QUEIROZ,Febre Amarela (FA),6,31,15,15,32,15,17,30,17,92,17,9,296
+2020,São Paulo,354180 QUEIROZ,Hepatite A (HA),4,5,2,3,5,3,6,4,4,8,3,3,50
+2020,São Paulo,354180 QUEIROZ,Hepatite B (HB),2,3,4,4,10,4,2,8,8,20,7,2,74
+2020,São Paulo,354180 QUEIROZ,Influenza (INF),0,0,0,0,11,6,0,0,0,4,0,0,21
+2020,São Paulo,354180 QUEIROZ,Raiva - Cultivo Celular/Vero (RV),0,0,0,1,0,0,0,0,0,0,0,0,1
+2020,São Paulo,354180 QUEIROZ,Varicela,6,8,9,7,19,7,9,7,6,21,6,5,110
+2020,São Paulo,354180 QUEIROZ,Dupla Adulto (dT),0,16,16,16,13,6,13,28,17,31,5,3,164
+2020,São Paulo,354180 QUEIROZ,Poliomielite inativada (VIP),11,7,10,9,15,12,12,10,12,18,9,8,133
+2020,São Paulo,354180 QUEIROZ,Meningocócica Conjugada - C (MncC),12,13,13,9,14,13,10,11,13,23,9,6,146
+2020,São Paulo,354180 QUEIROZ,Oral Poliomielite (VOP),5,7,6,7,15,5,12,6,5,21,4,5,98
+2020,São Paulo,354180 QUEIROZ,Oral de Rotavírus Humano (VORH),7,5,6,6,8,8,10,7,6,14,4,4,85
+2020,São Paulo,354180 QUEIROZ,Pentavalente (DTP+HB+Hib) (PENTA),19,14,17,10,15,12,12,10,13,18,9,8,157
+2020,São Paulo,354180 QUEIROZ,Pneumocócica 10valente,15,5,8,13,13,11,10,10,11,22,6,7,131
+2020,São Paulo,354180 QUEIROZ,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,4,0,0,0,0,0,0,0,0,0,4
+2020,São Paulo,354180 QUEIROZ,Tríplice Bacteriana (DTP),18,7,8,8,21,9,9,7,5,25,6,5,128
+2020,São Paulo,354180 QUEIROZ,Tríplice Viral (SCR),14,23,26,19,23,16,18,37,19,38,14,14,261
+2020,São Paulo,354180 QUEIROZ,HPV Quadrivalente - Feminino,5,3,2,3,7,0,3,7,1,36,3,1,71
+2020,São Paulo,354180 QUEIROZ,HPV Quadrivalente - Masculino,0,4,4,1,4,0,5,2,2,6,0,2,30
+2020,São Paulo,354180 QUEIROZ,Meningocócica ACWY135,0,0,0,0,0,0,3,5,4,13,1,4,30
+2020,São Paulo,354180 QUEIROZ,dTpa,0,1,2,2,3,1,0,0,8,6,6,4,33

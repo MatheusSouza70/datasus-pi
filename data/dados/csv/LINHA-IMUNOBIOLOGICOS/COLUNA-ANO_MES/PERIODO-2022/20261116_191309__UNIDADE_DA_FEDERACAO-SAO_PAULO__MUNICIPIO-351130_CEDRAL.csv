@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351130 CEDRAL,Total,333,170,304,150,369,360,478,423,379,411,457,318,4152
+2022,São Paulo,351130 CEDRAL,BCG (BCG),0,0,2,0,5,18,16,4,0,5,3,3,56
+2022,São Paulo,351130 CEDRAL,Febre Amarela (FA),22,8,16,8,30,25,32,38,31,23,48,21,302
+2022,São Paulo,351130 CEDRAL,Hepatite A (HA),11,4,9,0,8,6,10,11,11,13,14,6,103
+2022,São Paulo,351130 CEDRAL,Hepatite B (HB),5,5,7,3,18,13,22,12,11,6,10,4,116
+2022,São Paulo,351130 CEDRAL,Hepatite B não soroconversão,0,0,1,0,0,0,0,2,0,1,0,0,4
+2022,São Paulo,351130 CEDRAL,Influenza (INF),0,0,0,0,2,4,0,0,0,1,0,0,7
+2022,São Paulo,351130 CEDRAL,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,5,4,3,0,0,0,0,12
+2022,São Paulo,351130 CEDRAL,Varicela,20,4,15,1,18,9,23,28,20,19,32,13,202
+2022,São Paulo,351130 CEDRAL,Dupla Adulto (dT),16,13,28,13,33,26,34,29,19,19,22,14,266
+2022,São Paulo,351130 CEDRAL,Poliomielite inativada (VIP),33,16,30,18,35,41,55,33,35,44,32,35,407
+2022,São Paulo,351130 CEDRAL,Meningocócica Conjugada - C (MncC),24,20,31,15,24,40,33,32,37,36,40,27,359
+2022,São Paulo,351130 CEDRAL,Oral Poliomielite (VOP),20,8,15,1,17,10,19,28,20,18,30,12,198
+2022,São Paulo,351130 CEDRAL,Oral de Rotavírus Humano (VORH),21,12,19,16,18,22,28,26,25,25,20,20,252
+2022,São Paulo,351130 CEDRAL,Pentavalente (DTP+HB+Hib) (PENTA),34,16,30,18,34,41,55,33,35,45,32,36,409
+2022,São Paulo,351130 CEDRAL,Pneumocócica 10valente,21,13,14,19,29,36,42,35,39,37,36,29,350
+2022,São Paulo,351130 CEDRAL,Pneumocócica Polissacarídica 23 Valente (Pn23),0,2,5,0,1,1,3,2,2,4,0,0,20
+2022,São Paulo,351130 CEDRAL,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,0,0,0,1,1
+2022,São Paulo,351130 CEDRAL,Tríplice Bacteriana (DTP),23,9,15,1,19,9,18,28,20,21,34,16,213
+2022,São Paulo,351130 CEDRAL,Tríplice Viral (SCR),26,15,34,13,40,33,45,34,37,46,47,34,404
+2022,São Paulo,351130 CEDRAL,HPV Quadrivalente - Feminino,11,4,5,1,6,2,8,9,7,5,15,8,81
+2022,São Paulo,351130 CEDRAL,HPV Quadrivalente - Masculino,10,1,4,4,4,2,7,11,8,9,15,10,85
+2022,São Paulo,351130 CEDRAL,dT/dTpa Gestante,10,10,10,8,13,9,8,5,8,13,7,7,108
+2022,São Paulo,351130 CEDRAL,Meningocócica ACWY135,16,1,3,4,2,0,8,11,6,7,11,16,85
+2022,São Paulo,351130 CEDRAL,dTpa,10,9,11,7,13,8,8,9,8,14,9,6,112

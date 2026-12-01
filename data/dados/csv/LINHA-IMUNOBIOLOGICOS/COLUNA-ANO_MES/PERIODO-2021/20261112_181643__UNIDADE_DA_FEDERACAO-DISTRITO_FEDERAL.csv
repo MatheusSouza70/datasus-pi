@@ -1,0 +1,44 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Distrito Federal,Total,113508,89392,113155,113683,132143,117250,120033,96880,94419,109426,89707,96919,1286515
+2021,Distrito Federal,BCG (BCG),3333,3181,4084,3852,4163,3802,3750,3599,3841,3575,3810,3943,44933
+2021,Distrito Federal,BCG - Hanseníase (BCG),0,1,13,2,11,1,3,3,10,2,0,1,47
+2021,Distrito Federal,Febre Amarela (FA),9833,7575,8994,10522,11767,10210,11711,7778,7224,10707,7297,8019,111637
+2021,Distrito Federal,Haemophilus influenzae tipo b (Hib),79,80,41,12,17,19,9,12,11,13,8,11,312
+2021,Distrito Federal,Hepatite A (HA),3408,2590,3206,3366,3716,3100,3007,2657,2547,2880,2311,2465,35253
+2021,Distrito Federal,Hepatite B (HB),6425,5566,6533,6232,9111,8050,7276,6005,6171,6040,5988,6486,79883
+2021,Distrito Federal,Hepatite B não soroconversão,180,143,165,140,220,219,232,157,203,184,131,172,2146
+2021,Distrito Federal,Influenza (INF),4,0,0,265,1242,291,178,77,116,100,37,134,2444
+2021,Distrito Federal,Raiva - Cultivo Celular/Vero (RV),383,368,274,301,480,382,330,353,293,296,350,378,4188
+2021,Distrito Federal,Raiva - Cultivo Celular/Embrionário (RG),1,2,2,0,2,0,1,1,2,0,3,1,15
+2021,Distrito Federal,Varicela,5463,4406,5248,6595,7151,5567,5479,4467,4253,5498,4112,4266,62505
+2021,Distrito Federal,Dupla Adulto (dT),7227,5742,6878,6306,9497,9047,10963,6527,6265,7012,5770,7162,88396
+2021,Distrito Federal,Hexavalente (HX),779,740,663,466,633,535,603,702,652,621,734,642,7770
+2021,Distrito Federal,Poliomielite inativada (VIP),8362,6542,8821,7659,8682,7886,7375,7403,7188,7338,6752,7161,91169
+2021,Distrito Federal,Meningocócica Conjugada - C (MncC),8348,6543,8877,8262,8916,7826,7433,6943,7206,7178,6344,6815,90691
+2021,Distrito Federal,Oral Poliomielite (VOP),4946,3993,4705,6382,6619,4997,4927,4071,3970,5180,3796,4043,57629
+2021,Distrito Federal,Oral de Rotavírus Humano (VORH),5433,4173,5752,4887,5669,5350,5037,5111,4857,4827,4441,4749,60286
+2021,Distrito Federal,Pentavalente (DTP+HB+Hib) (PENTA),8471,6582,8905,7736,8800,7934,7484,7522,7198,7374,6790,7178,91974
+2021,Distrito Federal,Pneumocócica 10valente,8422,6419,8971,8195,9119,8230,7601,7374,7181,7382,6541,6920,92355
+2021,Distrito Federal,Pneumocócica Polissacarídica 23 Valente (Pn23),1928,5,238,206,172,199,175,251,318,256,225,275,4248
+2021,Distrito Federal,Pneumocócica 13 valente,1081,1029,992,730,953,915,1011,879,827,824,915,844,11000
+2021,Distrito Federal,Tríplice Acelular (DTPa),224,116,68,28,36,12,0,1,2,1,6,25,519
+2021,Distrito Federal,Tríplice Bacteriana (DTP),5375,4314,4980,6823,7223,5467,5398,4393,4163,5499,3997,4268,61900
+2021,Distrito Federal,Tríplice Viral (SCR),9845,7783,11051,9937,11174,10140,10015,7569,7489,8037,7031,7358,107429
+2021,Distrito Federal,Imunoglobulina humana anti-Hepatite B (IGHAHB),1,0,4,1,0,1,5,1,1,2,0,0,16
+2021,Distrito Federal,Imunoglobulina humana anti-Rábica (IGHR),14,4,6,9,3,0,5,20,24,18,55,9,167
+2021,Distrito Federal,Imunoglobulina humana anti-Tetânica (IGHAT),4,5,5,7,4,6,3,3,3,1,1,0,42
+2021,Distrito Federal,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,0,0,0,0,1,0,0,0,1
+2021,Distrito Federal,Soro anti-Aracnídico (AC),0,2,2,2,0,0,3,0,3,0,0,5,17
+2021,Distrito Federal,Soro anti-Botrópico (BO),0,1,14,0,0,3,0,0,0,7,12,3,40
+2021,Distrito Federal,Soro anti-Crotálico (CR),1,0,12,0,0,0,0,0,0,6,0,0,19
+2021,Distrito Federal,Soro anti-Escorpiônico (ES),4,0,26,2,3,3,4,0,0,5,7,4,58
+2021,Distrito Federal,Soro anti-Rábico (RB),45,27,21,26,49,56,55,30,23,36,48,40,456
+2021,Distrito Federal,"Tetraviral (sarampo, rubéola, caxumbae varicela)",185,84,89,60,84,112,117,91,89,110,76,61,1158
+2021,Distrito Federal,HPV Quadrivalente - Feminino,2351,1885,2136,3061,4255,3538,4950,2726,2487,4311,2309,2670,36679
+2021,Distrito Federal,HPV Quadrivalente - Masculino,1427,1248,1492,2097,2319,2906,4067,1999,1587,3475,1570,1935,26122
+2021,Distrito Federal,dT/dTpa Gestante,2939,2287,3079,2882,2604,2446,2057,2047,2202,2623,2365,2618,30149
+2021,Distrito Federal,Rotavírus pentavalente,604,563,521,381,505,467,497,469,450,446,535,513,5951
+2021,Distrito Federal,Meningocócica ACWY135,2494,2265,2524,2741,3195,4203,5370,2895,2625,4338,2276,2497,37423
+2021,Distrito Federal,HPV,0,0,0,0,0,0,0,0,2,0,0,0,2
+2021,Distrito Federal,dTpa,2747,2171,2818,2716,2744,2396,1927,1935,2059,2446,2221,2477,28657
+2021,Distrito Federal,Meningocócica  B,1142,957,945,794,1005,934,975,809,876,778,843,771,10829

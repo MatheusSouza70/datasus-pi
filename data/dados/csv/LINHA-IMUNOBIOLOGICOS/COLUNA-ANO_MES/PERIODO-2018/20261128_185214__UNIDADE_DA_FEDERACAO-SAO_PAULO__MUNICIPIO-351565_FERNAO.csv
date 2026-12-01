@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351565 FERNAO,Total,68,38,145,96,115,53,101,86,67,79,98,58,1004
+2018,São Paulo,351565 FERNAO,BCG (BCG),1,0,3,1,4,0,1,1,1,6,2,3,23
+2018,São Paulo,351565 FERNAO,Febre Amarela (FA),14,4,12,4,4,2,1,1,2,5,2,5,56
+2018,São Paulo,351565 FERNAO,Hepatite A (HA),1,1,2,0,3,1,2,4,1,3,1,1,20
+2018,São Paulo,351565 FERNAO,Hepatite B (HB),1,0,5,2,9,4,4,6,9,6,51,3,100
+2018,São Paulo,351565 FERNAO,Influenza (INF),0,0,0,0,0,0,3,9,0,0,0,0,12
+2018,São Paulo,351565 FERNAO,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,2,0,0,0,0,0,0,2
+2018,São Paulo,351565 FERNAO,Varicela,1,0,14,3,1,1,3,4,1,2,1,1,32
+2018,São Paulo,351565 FERNAO,Dupla Adulto (dT),6,5,16,12,16,6,14,10,3,7,10,3,108
+2018,São Paulo,351565 FERNAO,Poliomielite inativada (VIP),4,5,3,4,7,4,10,1,9,3,5,9,64
+2018,São Paulo,351565 FERNAO,Meningocócica Conjugada - C (MncC),8,2,19,18,14,10,4,11,8,7,2,3,106
+2018,São Paulo,351565 FERNAO,Oral Poliomielite (VOP),5,1,5,2,3,2,6,7,1,6,2,2,42
+2018,São Paulo,351565 FERNAO,Oral de Rotavírus Humano (VORH),1,3,2,4,7,3,7,1,3,2,3,7,43
+2018,São Paulo,351565 FERNAO,Pentavalente (DTP+HB+Hib) (PENTA),4,5,3,4,7,4,10,1,9,3,5,9,64
+2018,São Paulo,351565 FERNAO,Pneumocócica 10valente,1,4,7,5,11,4,10,2,5,3,3,8,63
+2018,São Paulo,351565 FERNAO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,1,3,4,0,0,0,5,6,2,0,22
+2018,São Paulo,351565 FERNAO,Tríplice Acelular (DTPa),0,0,0,1,0,0,0,0,0,0,0,0,1
+2018,São Paulo,351565 FERNAO,Tríplice Bacteriana (DTP),2,1,4,2,3,2,6,6,2,6,2,2,38
+2018,São Paulo,351565 FERNAO,Tríplice Viral (SCR),2,1,33,17,14,3,13,11,3,2,1,0,100
+2018,São Paulo,351565 FERNAO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,2,0,3,1,1,7,0,3,1,1,20
+2018,São Paulo,351565 FERNAO,HPV Quadrivalente - Feminino,3,2,2,5,1,0,1,1,0,0,2,0,17
+2018,São Paulo,351565 FERNAO,HPV Quadrivalente - Masculino,9,2,10,6,1,0,2,2,4,5,1,0,42
+2018,São Paulo,351565 FERNAO,dTpa,5,0,2,3,3,4,3,1,1,4,2,1,29

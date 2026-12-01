@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,350930 CAJOBI,Total,280,349,351,338,429,308,459,610,489,528,389,225,4755
+2019,São Paulo,350930 CAJOBI,BCG (BCG),8,13,2,15,6,12,6,9,8,9,7,3,98
+2019,São Paulo,350930 CAJOBI,Febre Amarela (FA),9,7,9,16,16,5,22,13,12,20,22,6,157
+2019,São Paulo,350930 CAJOBI,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,1,0,0,0,0,0,0,1
+2019,São Paulo,350930 CAJOBI,Hepatite A (HA),5,5,9,2,5,4,11,10,13,10,7,5,86
+2019,São Paulo,350930 CAJOBI,Hepatite B (HB),28,30,37,50,53,40,42,40,35,23,24,14,416
+2019,São Paulo,350930 CAJOBI,Hepatite B não soroconversão,2,0,3,0,1,1,1,1,2,0,3,0,14
+2019,São Paulo,350930 CAJOBI,Influenza (INF),0,0,0,6,45,0,0,0,0,0,0,0,51
+2019,São Paulo,350930 CAJOBI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,1,0,0,0,4,0,3,8
+2019,São Paulo,350930 CAJOBI,Varicela,12,14,15,6,8,6,13,17,17,43,19,6,176
+2019,São Paulo,350930 CAJOBI,Dupla Adulto (dT),30,48,29,55,74,35,51,51,41,46,38,26,524
+2019,São Paulo,350930 CAJOBI,Poliomielite inativada (VIP),13,26,22,26,20,31,28,29,27,34,22,25,303
+2019,São Paulo,350930 CAJOBI,Meningocócica Conjugada - C (MncC),37,32,44,25,33,25,53,36,42,46,47,27,447
+2019,São Paulo,350930 CAJOBI,Oral Poliomielite (VOP),6,7,15,4,11,8,21,23,19,37,18,6,175
+2019,São Paulo,350930 CAJOBI,Oral de Rotavírus Humano (VORH),10,18,18,19,16,22,14,26,21,20,18,13,215
+2019,São Paulo,350930 CAJOBI,Pentavalente (DTP+HB+Hib) (PENTA),13,26,22,26,21,31,27,1,0,28,28,9,232
+2019,São Paulo,350930 CAJOBI,Pneumocócica 10valente,16,25,29,25,20,27,24,35,29,30,22,18,300
+2019,São Paulo,350930 CAJOBI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,25,4,3,6,0,2,1,0,43
+2019,São Paulo,350930 CAJOBI,Tríplice Bacteriana (DTP),17,19,25,8,14,9,24,24,19,13,0,0,172
+2019,São Paulo,350930 CAJOBI,Tríplice Viral (SCR),40,33,42,28,32,24,72,252,182,115,82,48,950
+2019,São Paulo,350930 CAJOBI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",5,4,9,2,5,4,11,0,0,0,0,0,40
+2019,São Paulo,350930 CAJOBI,HPV Quadrivalente - Feminino,7,6,8,8,11,3,13,8,5,18,10,4,101
+2019,São Paulo,350930 CAJOBI,HPV Quadrivalente - Masculino,12,29,9,5,6,5,12,10,12,23,18,6,147
+2019,São Paulo,350930 CAJOBI,dTpa,10,7,4,10,7,10,11,19,5,7,3,6,99

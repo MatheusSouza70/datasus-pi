@@ -1,0 +1,46 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2013/Jan,2013/Fev,2013/Mar,2013/Abr,2013/Mai,2013/Jun,2013/Jul,2013/Ago,2013/Set,2013/Out,2013/Nov,2013/Dez,Total
+2013,Roraima,Total,31861,34102,31632,31958,58061,88181,76660,26552,36693,27728,10474,42470,496372
+2013,Roraima,BCG (BCG),961,889,957,752,899,956,946,779,1156,903,93,88,9379
+2013,Roraima,BCG - Hanseníase (BCG),23,15,22,4,14,10,46,11,23,4,6,2,180
+2013,Roraima,Febre Amarela (FA),3025,3093,2672,2871,3954,3790,3051,2203,2417,2053,757,1544,31430
+2013,Roraima,Haemophilus influenzae tipo b (Hib),0,0,0,2,0,25,74,33,22,2,0,0,158
+2013,Roraima,Hepatite A (HA),6,6,6,8,10,8,5,5,0,0,0,2,56
+2013,Roraima,Hepatite B (HB),3915,4909,5076,5831,7618,6795,5169,4282,4832,4731,1581,2701,57440
+2013,Roraima,Hepatite B não soroconversão,0,0,0,0,0,0,52,128,137,154,76,38,585
+2013,Roraima,Influenza (INF),653,3,0,137,989,249,1698,657,818,806,34,0,6044
+2013,Roraima,Influenza (Campanha) (INF),0,0,0,851,14986,30862,11624,0,0,0,0,18698,77021
+2013,Roraima,Influenza (Gestantes) (INF),7,0,0,33,748,2145,1006,121,136,81,6,513,4796
+2013,Roraima,Meningococo A/C (MnAC),0,0,0,5,0,9,0,3,0,0,0,0,17
+2013,Roraima,Raiva - Cultivo Celular/Vero (RV),496,280,390,436,459,324,435,330,318,186,205,257,4116
+2013,Roraima,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,35,5,13,0,0,119,172
+2013,Roraima,Varicela,337,221,256,53,349,213,130,108,100,87,24,48,1926
+2013,Roraima,Dupla Adulto (dT),3813,4976,4189,4935,6733,4963,6062,2909,3761,3701,1108,2468,49618
+2013,Roraima,Dupla Infantil (DT),4,0,0,0,9,0,2,3,0,0,0,0,18
+2013,Roraima,Poliomielite inativada (VIP),88,110,13,0,0,8,408,74,34,1,0,5,741
+2013,Roraima,Meningocócica Conjugada - C (MncC),2318,2396,2236,2085,2533,2531,2300,1859,2309,1838,877,1593,24875
+2013,Roraima,Oral Poliomielite (VOP),1340,1685,1555,943,1731,1481,1102,195,148,329,55,195,10759
+2013,Roraima,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,17291,27108,0,0,0,0,3416,47815
+2013,Roraima,Oral de Rotavírus Humano (VORH),1530,1460,1484,1387,1625,1589,1481,1312,1377,1197,600,1101,16143
+2013,Roraima,Pentavalente (DTP+HB+Hib) (PENTA),2675,2814,2701,2078,2739,2678,2398,1968,2183,1807,940,1744,26725
+2013,Roraima,Pneumocócica 10valente,3262,3372,2963,2760,3418,3419,3006,2427,3003,2496,1146,2127,33399
+2013,Roraima,Pneumocócica Polissacarídica 23 Valente (Pn23),300,384,193,142,417,241,111,154,229,150,58,21,2400
+2013,Roraima,Tetravalente (DTP/Hib) (TETRA),6,0,6,5,15,0,0,0,0,0,0,0,32
+2013,Roraima,Tríplice Acelular (DTPa),14,5,4,1,4,6,82,31,41,5,6,0,199
+2013,Roraima,Tríplice Bacteriana (DTP),1751,2030,1697,1377,1885,2066,1698,938,2504,1023,404,935,18308
+2013,Roraima,Tríplice Viral (SCR),2968,3063,2634,2513,3946,3826,3047,2740,5927,2514,1042,1864,36084
+2013,Roraima,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,8,0,0,3,0,12,2,5,0,0,0,30
+2013,Roraima,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,4,0,0,0,0,0,4
+2013,Roraima,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,10,0,0,1,0,17,14,1,0,0,0,43
+2013,Roraima,Soro anti-Aracnídico (AC),5,1,1,0,1,0,0,0,0,0,0,0,8
+2013,Roraima,Soro anti-Botrópico (BO),25,6,48,23,65,29,80,73,30,55,0,0,434
+2013,Roraima,Soro anti-Botrópico-Crotálico (BC),15,5,0,24,48,21,45,75,18,1,0,0,252
+2013,Roraima,Soro anti-Botrópico-Laquético (BL),16,0,36,42,19,72,32,11,59,12,0,0,299
+2013,Roraima,Soro anti-Crotálico (CR),0,0,7,25,10,10,0,0,17,6,0,0,75
+2013,Roraima,Soro anti-Diftérico (SAD),0,0,0,0,0,8,0,0,0,0,0,0,8
+2013,Roraima,Soro anti-Escorpiônico (ES),5,0,0,0,0,0,11,0,6,0,0,0,22
+2013,Roraima,Soro anti-Rábico (RB),9,0,6,0,6,0,0,13,8,0,0,0,42
+2013,Roraima,Soro anti-Tetânico (SAT),9,0,24,6,5,10,0,9,17,0,0,0,80
+2013,Roraima,Esq.Seq. VIP/VOP,2285,2361,2456,2629,2822,2546,2931,2835,4400,2429,1220,2658,31572
+2013,Roraima,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,19,9,44,0,0,72
+2013,Roraima,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,60,331,128,204,723
+2013,Roraima,dTpa,0,0,0,0,0,0,452,226,575,782,108,129,2272

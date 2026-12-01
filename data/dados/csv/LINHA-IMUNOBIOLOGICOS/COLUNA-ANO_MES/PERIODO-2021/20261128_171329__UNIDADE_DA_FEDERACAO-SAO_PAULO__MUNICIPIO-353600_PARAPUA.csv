@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,353600 PARAPUA,Total,228,304,277,423,468,345,267,390,325,354,328,238,3947
+2021,São Paulo,353600 PARAPUA,BCG (BCG),4,11,9,6,9,8,4,9,11,5,3,4,83
+2021,São Paulo,353600 PARAPUA,Febre Amarela (FA),27,29,23,33,18,15,22,32,29,48,62,23,361
+2021,São Paulo,353600 PARAPUA,Hepatite A (HA),6,6,7,12,11,10,6,17,11,6,9,5,106
+2021,São Paulo,353600 PARAPUA,Hepatite B (HB),9,7,4,6,31,27,12,24,19,15,13,12,179
+2021,São Paulo,353600 PARAPUA,Influenza (INF),0,0,0,94,137,33,1,0,0,0,0,0,265
+2021,São Paulo,353600 PARAPUA,Raiva - Cultivo Celular/Vero (RV),0,3,2,0,0,0,0,0,0,0,0,4,9
+2021,São Paulo,353600 PARAPUA,Varicela,16,7,10,28,21,14,11,25,19,17,15,10,193
+2021,São Paulo,353600 PARAPUA,Dupla Adulto (dT),29,30,15,16,43,50,26,38,23,22,23,14,329
+2021,São Paulo,353600 PARAPUA,Poliomielite inativada (VIP),17,26,26,27,21,26,22,27,26,19,22,21,280
+2021,São Paulo,353600 PARAPUA,Meningocócica Conjugada - C (MncC),13,31,29,30,29,17,31,23,27,20,26,18,294
+2021,São Paulo,353600 PARAPUA,Oral Poliomielite (VOP),13,7,12,30,17,12,14,14,29,17,15,11,191
+2021,São Paulo,353600 PARAPUA,Oral de Rotavírus Humano (VORH),12,18,20,15,14,22,16,20,12,17,14,18,198
+2021,São Paulo,353600 PARAPUA,Pentavalente (DTP+HB+Hib) (PENTA),17,27,26,27,22,26,22,27,26,19,23,21,283
+2021,São Paulo,353600 PARAPUA,Pneumocócica 10valente,17,31,29,28,24,26,27,29,20,27,21,23,302
+2021,São Paulo,353600 PARAPUA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,1,1,1,1,0,0,4
+2021,São Paulo,353600 PARAPUA,Pneumocócica 13 valente,0,0,0,0,0,0,0,1,0,1,0,0,2
+2021,São Paulo,353600 PARAPUA,Tríplice Acelular (DTPa),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,353600 PARAPUA,Tríplice Bacteriana (DTP),15,9,12,24,20,11,12,25,18,19,18,10,193
+2021,São Paulo,353600 PARAPUA,Tríplice Viral (SCR),12,26,26,14,15,20,15,28,19,32,16,13,236
+2021,São Paulo,353600 PARAPUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,3,1,0,0,1,0,2,2,0,0,0,9
+2021,São Paulo,353600 PARAPUA,HPV Quadrivalente - Feminino,5,4,5,6,5,15,3,13,6,22,13,6,103
+2021,São Paulo,353600 PARAPUA,HPV Quadrivalente - Masculino,1,6,5,6,7,5,5,13,6,10,13,5,82
+2021,São Paulo,353600 PARAPUA,dT/dTpa Gestante,6,9,6,8,9,1,4,9,8,11,6,6,83
+2021,São Paulo,353600 PARAPUA,Rotavírus pentavalente,0,0,0,0,0,0,0,1,0,1,0,0,2
+2021,São Paulo,353600 PARAPUA,Meningocócica ACWY135,2,6,4,3,1,5,9,3,5,14,11,8,71
+2021,São Paulo,353600 PARAPUA,dTpa,6,8,6,10,14,1,4,9,8,11,5,6,88

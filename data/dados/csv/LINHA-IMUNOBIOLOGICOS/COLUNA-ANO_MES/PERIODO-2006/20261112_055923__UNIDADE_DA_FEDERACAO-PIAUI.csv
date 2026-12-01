@@ -1,0 +1,41 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2006/Jan,2006/Fev,2006/Mar,2006/Abr,2006/Mai,2006/Jun,2006/Jul,2006/Ago,2006/Set,2006/Out,2006/Nov,2006/Dez,Total
+2006,Piauí,Total,112345,99521,120897,356464,134167,451706,111087,441448,107071,112247,138354,119888,2305195
+2006,Piauí,BCG (BCG),6064,5314,6179,5633,6132,6045,5620,5989,5302,5496,5369,4922,68065
+2006,Piauí,Febre Amarela (FA),7917,8031,8953,9567,10881,12292,8706,8441,6626,5259,11260,9270,107203
+2006,Piauí,Febre Tifóide (FT),2,18,0,0,0,1,1,0,5,0,2,3,32
+2006,Piauí,Haemophilus influenzae tipo b (Hib),32,37,17,17,22,20,45,29,42,39,32,27,359
+2006,Piauí,Hepatite A (HA),39,34,45,12,19,39,45,21,34,38,51,41,418
+2006,Piauí,Hepatite B (HB),22427,19155,23794,21876,23262,22657,20661,23112,19402,23806,30980,26358,277490
+2006,Piauí,Influenza (INF),918,1010,0,821,4329,4146,557,503,559,126,464,200,13633
+2006,Piauí,Influenza (Campanha) (INF),0,0,0,237332,0,0,0,0,0,0,0,0,237332
+2006,Piauí,Meningococo A/C (MnAC),7,0,0,0,0,0,0,0,0,40,25,0,72
+2006,Piauí,Raiva - Cultivo Celular/Vero (RV),1754,1603,2250,1901,2156,2075,2256,3588,4150,2691,2157,1978,28559
+2006,Piauí,Varicela,40,30,19,9,7,18,17,51,27,37,26,16,297
+2006,Piauí,Dupla Adulto (dT),20428,18968,21605,32338,32834,22940,22277,21728,20410,20493,28454,25660,288135
+2006,Piauí,Poliomielite inativada (VIP),3,6,0,2,7,6,5,5,3,3,5,7,52
+2006,Piauí,Meningocócica Conjugada - C (MncC),0,10,0,9,9,9,18,22,35,0,0,27,139
+2006,Piauí,Oral Poliomielite (VOP),20534,17510,21855,17333,19206,31023,17892,31192,17216,19056,19184,15509,247510
+2006,Piauí,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,304886,0,0,0,0,0,0,304886
+2006,Piauí,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,300136,0,0,0,0,300136
+2006,Piauí,Oral de Rotavírus Humano (VORH),8,5,3988,3669,5605,6302,5361,6330,6348,6325,7048,6016,57005
+2006,Piauí,Pentavalente (DTP+HB+Hib) (PENTA),22,6,4,7,7,5,2,2,4,2,9,6,76
+2006,Piauí,Pneumocócica Conjugada 7 Valente (Pnc7),26,60,12,14,18,29,33,57,0,48,26,38,361
+2006,Piauí,Pneumocócica Polissacarídica 23 Valente (Pn23),68,38,34,148,303,114,71,67,87,64,45,48,1087
+2006,Piauí,Tetravalente (DTP/Hib) (TETRA),16245,13189,16743,13369,14480,15556,13828,17444,12314,14742,14493,11994,174397
+2006,Piauí,Tríplice Acelular (DTPa),21,33,29,23,25,25,42,35,38,38,32,31,372
+2006,Piauí,Tríplice Bacteriana (DTP),7160,5945,7167,5599,6255,13970,6588,12864,6738,6416,7536,5970,92208
+2006,Piauí,Tríplice Viral (SCR),8478,8384,7787,6494,8183,9210,6844,9574,7474,7204,10905,11522,102059
+2006,Piauí,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,2,0,0,1,0,2,3,2,0,0,10
+2006,Piauí,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,5,25,11,14,39,46,25,0,0,165
+2006,Piauí,Imunoglobulina humana anti-Tetânica (IGHAT),4,0,2,1,2,4,6,3,0,4,10,1,37
+2006,Piauí,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,9,2,28,0,14,1,8,8,3,16,0,9,98
+2006,Piauí,Soro anti-Aracnídico (AC),0,0,5,1,4,2,0,10,4,5,2,3,36
+2006,Piauí,Soro anti-Botrópico (BO),16,23,109,75,114,78,43,16,33,71,32,54,664
+2006,Piauí,Soro anti-Botrópico-Crotálico (BC),13,6,48,52,34,17,16,23,9,23,12,27,280
+2006,Piauí,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,0,0,0,0,10,0,0,10
+2006,Piauí,Soro anti-Crotálico (CR),13,40,81,45,26,63,5,29,46,13,27,26,414
+2006,Piauí,Soro anti-Diftérico (SAD),2,0,0,0,0,0,0,0,0,0,0,5,7
+2006,Piauí,Soro anti-Elapídico (LP),1,1,0,0,12,14,15,11,0,1,0,8,63
+2006,Piauí,Soro anti-Escorpiônico (ES),9,6,9,31,14,35,18,24,30,34,23,30,263
+2006,Piauí,Soro anti-Rábico (RB),53,31,63,47,105,85,76,43,64,86,99,34,786
+2006,Piauí,Soro anti-Tetânico (SAT),32,26,69,34,77,27,17,50,19,34,46,48,479

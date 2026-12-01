@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351400 DOBRADA,Total,296,278,311,411,614,442,223,320,292,252,300,326,4065
+2022,São Paulo,351400 DOBRADA,BCG (BCG),0,0,0,1,11,4,3,3,1,0,1,3,27
+2022,São Paulo,351400 DOBRADA,Febre Amarela (FA),29,25,22,20,72,49,25,35,24,30,27,30,388
+2022,São Paulo,351400 DOBRADA,Hepatite A (HA),9,5,12,11,10,13,1,7,5,5,12,9,99
+2022,São Paulo,351400 DOBRADA,Hepatite B (HB),6,7,5,7,51,28,10,12,6,3,8,13,156
+2022,São Paulo,351400 DOBRADA,Hepatite B não soroconversão,0,1,0,1,0,1,0,0,0,0,0,0,3
+2022,São Paulo,351400 DOBRADA,Influenza (INF),0,0,0,0,1,0,0,1,0,0,0,0,2
+2022,São Paulo,351400 DOBRADA,Raiva - Cultivo Celular/Vero (RV),0,0,0,2,1,0,0,0,0,1,0,0,4
+2022,São Paulo,351400 DOBRADA,Varicela,17,17,16,18,15,18,10,18,10,10,19,19,187
+2022,São Paulo,351400 DOBRADA,Dupla Adulto (dT),31,19,25,21,63,46,19,35,21,20,21,23,344
+2022,São Paulo,351400 DOBRADA,Hexavalente (HX),0,0,0,2,0,0,0,0,0,0,0,0,2
+2022,São Paulo,351400 DOBRADA,Poliomielite inativada (VIP),16,27,25,24,40,27,28,29,23,27,28,23,317
+2022,São Paulo,351400 DOBRADA,Meningocócica Conjugada - C (MncC),26,27,38,24,39,27,23,20,24,26,20,25,319
+2022,São Paulo,351400 DOBRADA,Oral Poliomielite (VOP),13,17,17,18,14,17,11,13,42,5,15,18,200
+2022,São Paulo,351400 DOBRADA,Oral de Rotavírus Humano (VORH),12,17,18,26,21,14,15,16,19,18,15,19,210
+2022,São Paulo,351400 DOBRADA,Pentavalente (DTP+HB+Hib) (PENTA),16,28,25,34,30,29,26,28,23,27,28,24,318
+2022,São Paulo,351400 DOBRADA,Pneumocócica 10valente,21,32,18,34,30,26,13,22,28,28,30,12,294
+2022,São Paulo,351400 DOBRADA,Pneumocócica Polissacarídica 23 Valente (Pn23),2,0,2,6,3,1,0,1,2,2,0,0,19
+2022,São Paulo,351400 DOBRADA,Tríplice Bacteriana (DTP),20,16,17,18,12,20,11,22,23,9,16,23,207
+2022,São Paulo,351400 DOBRADA,Tríplice Viral (SCR),34,26,26,116,162,72,9,19,15,17,30,16,542
+2022,São Paulo,351400 DOBRADA,HPV Quadrivalente - Feminino,15,6,6,8,8,13,7,8,5,7,9,12,104
+2022,São Paulo,351400 DOBRADA,HPV Quadrivalente - Masculino,8,1,8,8,7,11,6,9,5,7,3,30,103
+2022,São Paulo,351400 DOBRADA,dT/dTpa Gestante,6,2,13,3,11,11,3,7,6,2,6,4,74
+2022,São Paulo,351400 DOBRADA,Meningocócica ACWY135,8,2,6,5,3,5,0,8,4,6,4,18,69
+2022,São Paulo,351400 DOBRADA,dTpa,7,3,12,4,10,10,3,7,6,2,8,5,77

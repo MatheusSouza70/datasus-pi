@@ -1,0 +1,49 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2008/Jan,2008/Fev,2008/Mar,2008/Abr,2008/Mai,2008/Jun,2008/Jul,2008/Ago,2008/Set,2008/Out,2008/Nov,2008/Dez,Total
+2008,Piauí,Total,242915,153958,132154,374631,114494,415988,110717,1237769,170501,107247,136194,111202,3307770
+2008,Piauí,BCG (BCG),4894,4728,4595,5050,4882,4785,4785,4519,5160,4780,4637,4071,56886
+2008,Piauí,Febre Amarela (FA),103875,45970,20802,18459,11296,10265,9178,12900,8509,5943,7200,5682,260079
+2008,Piauí,Febre Tifóide (FT),0,3,0,0,0,0,23,2,0,0,0,0,28
+2008,Piauí,Haemophilus influenzae tipo b (Hib),28,32,1,2,32,41,42,34,42,19,62,34,369
+2008,Piauí,Hepatite A (HA),32,35,0,1,17,40,67,40,40,57,28,57,414
+2008,Piauí,Hepatite B (HB),24846,19864,19735,19586,18926,18951,18584,20842,21434,17623,17480,14660,232531
+2008,Piauí,Hepatite B não soroconversão,0,196,0,0,197,0,134,29,95,87,122,61,921
+2008,Piauí,Influenza (INF),311,1062,0,3166,2822,2503,1758,538,364,301,421,652,13898
+2008,Piauí,Influenza (Campanha) (INF),0,0,0,236048,0,0,0,0,0,0,0,0,236048
+2008,Piauí,Raiva - Cultivo Celular/Vero (RV),2327,2165,2244,2401,2208,1993,1888,2372,2314,2297,2179,1969,26357
+2008,Piauí,Varicela,19,23,0,0,27,65,11,29,26,38,55,28,321
+2008,Piauí,Dupla Adulto (dT),31192,22787,21621,29118,21089,19824,19088,26645,20818,15403,16449,12698,256732
+2008,Piauí,Dupla Infantil (DT),0,1,0,0,0,1,0,0,0,0,0,0,2
+2008,Piauí,Dupla Viral (rotina) (SR),1424,404,869,357,55,107,146,101,76,34,88,114,3775
+2008,Piauí,Dupla Viral (mulheres idade fértil) (SR),5912,3332,6517,3472,1486,1446,1357,6467,1720,1165,1475,1022,35371
+2008,Piauí,Dupla Viral (mulheres idade fértil campanha) (SR),0,0,0,0,0,0,0,437652,27792,3459,16946,13473,499322
+2008,Piauí,Dupla Viral (homens) (SR),1853,1814,4296,1725,458,523,406,5217,964,193,579,804,18832
+2008,Piauí,Dupla Viral (homens campanha) (SR),0,0,0,0,0,0,0,384655,24030,3784,15708,12562,440739
+2008,Piauí,Hexavalente (HX),0,0,0,0,0,0,0,57,0,0,0,0,57
+2008,Piauí,Poliomielite inativada (VIP),6,12,0,0,6,8,41,24,8,12,23,8,148
+2008,Piauí,Meningocócica Conjugada - C (MncC),29,38,0,0,32,0,29,50,34,21,36,22,291
+2008,Piauí,Oral Poliomielite (VOP),21343,16776,17055,18096,16695,22161,17051,19556,17013,17248,17093,14123,214210
+2008,Piauí,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,290102,0,0,0,0,0,0,290102
+2008,Piauí,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,273992,0,0,0,0,273992
+2008,Piauí,Oral de Rotavírus Humano (VORH),8905,7385,7781,8216,7446,7632,8144,7902,8225,8229,7928,7090,94883
+2008,Piauí,Pentavalente (DTP+HB+Hib) (PENTA),5,3,0,0,37,33,1,6,3,9,8,4,109
+2008,Piauí,Pneumocócica Conjugada 7 Valente (Pnc7),36,38,0,0,44,0,0,64,48,50,63,38,381
+2008,Piauí,Pneumocócica Polissacarídica 23 Valente (Pn23),29,52,0,15,90,244,19,80,59,35,52,23,698
+2008,Piauí,Tetravalente (DTP/Hib) (TETRA),15379,12416,13025,13701,12467,13578,13232,13527,13266,13199,13233,10906,157929
+2008,Piauí,Tríplice Acelular (DTPa),29,43,1,1,41,43,39,42,39,36,70,30,414
+2008,Piauí,Tríplice Bacteriana (DTP),8415,6690,5999,6807,6190,9546,6807,9031,6978,6485,6869,5118,84935
+2008,Piauí,Tríplice Viral (SCR),11670,7756,7424,8087,7458,11813,7591,9352,6744,6499,7148,5678,97220
+2008,Piauí,Tríplice Viral (homens campanha) (SCR),0,0,0,0,0,0,0,854,2177,0,0,0,3031
+2008,Piauí,Tríplice Viral (mulheres idade fértil camp) (SCR),0,0,0,0,0,0,0,876,2270,0,0,0,3146
+2008,Piauí,Imunoglobulina humana anti-Hepatite B (IGHAHB),1,1,0,0,2,0,1,0,1,2,1,1,10
+2008,Piauí,Imunoglobulina humana anti-Rábica (IGHR),37,14,15,0,25,15,16,23,16,7,17,31,216
+2008,Piauí,Imunoglobulina humana anti-Tetânica (IGHAT),1,4,0,0,27,4,5,0,9,4,13,13,80
+2008,Piauí,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,19,0,0,0,12,14,14,16,2,4,1,5,87
+2008,Piauí,Soro anti-Aracnídico (AC),0,4,3,9,5,1,12,4,0,5,8,6,57
+2008,Piauí,Soro anti-Botrópico (BO),30,44,46,55,54,47,9,30,29,40,18,31,433
+2008,Piauí,Soro anti-Botrópico-Crotálico (BC),17,26,18,48,26,56,11,27,19,4,21,18,291
+2008,Piauí,Soro anti-Botrópico-Laquético (BL),0,0,0,0,1,0,0,0,0,0,0,0,1
+2008,Piauí,Soro anti-Crotálico (CR),61,63,10,16,34,22,37,23,11,46,12,30,365
+2008,Piauí,Soro anti-Elapídico (LP),0,0,0,0,0,0,0,5,0,0,5,0,10
+2008,Piauí,Soro anti-Escorpiônico (ES),44,38,30,35,69,62,53,61,45,63,34,27,561
+2008,Piauí,Soro anti-Rábico (RB),114,79,40,106,127,22,88,90,61,26,49,64,866
+2008,Piauí,Soro anti-Tetânico (SAT),32,60,27,54,111,41,50,35,60,40,63,49,622

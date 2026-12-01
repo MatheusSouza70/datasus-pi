@@ -1,0 +1,44 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2007/Jan,2007/Fev,2007/Mar,2007/Abr,2007/Mai,2007/Jun,2007/Jul,2007/Ago,2007/Set,2007/Out,2007/Nov,2007/Dez,Total
+2007,Piauí,Total,130954,118010,143460,406568,170796,471643,136371,454412,125451,144503,138119,120382,2560669
+2007,Piauí,BCG (BCG),5533,4901,5631,5030,5527,5427,5325,5106,5211,5066,4939,4582,62278
+2007,Piauí,Febre Amarela (FA),9918,9281,10322,13652,14185,12729,11879,12464,9767,11123,11271,25653,152244
+2007,Piauí,Febre Tifóide (FT),0,0,26,3,2,0,0,0,0,0,0,0,31
+2007,Piauí,Haemophilus influenzae tipo b (Hib),1,43,39,47,30,48,0,40,35,39,18,33,373
+2007,Piauí,Hepatite A (HA),0,44,64,51,26,24,0,39,33,41,20,28,370
+2007,Piauí,Hepatite B (HB),25430,21595,28488,24628,27597,28316,24675,23192,20771,24389,20197,17431,286709
+2007,Piauí,Influenza (INF),428,205,12,2567,7102,1364,287,202,1048,186,206,185,13792
+2007,Piauí,Influenza (Campanha) (INF),0,0,0,242230,0,0,0,0,0,0,0,0,242230
+2007,Piauí,Meningococo A/C (MnAC),0,32,0,0,0,0,0,0,0,0,0,0,32
+2007,Piauí,Raiva - Cultivo Celular/Vero (RV),2245,1953,2298,2153,2264,2150,2145,2307,2501,2174,2432,1894,26516
+2007,Piauí,Varicela,0,22,37,24,16,10,0,22,6,21,12,27,197
+2007,Piauí,Dupla Adulto (dT),21376,22970,28984,40157,34899,25358,25889,25153,21692,22720,23471,16408,309077
+2007,Piauí,Dupla Viral (rotina) (SR),27,1,909,10812,5827,8007,3751,3857,2260,6337,5850,2663,50301
+2007,Piauí,Dupla Viral (mulheres idade fértil) (SR),81,0,2053,9877,13525,11230,6981,4891,5944,10843,11005,5526,81956
+2007,Piauí,Dupla Viral (homens) (SR),0,0,0,0,0,0,0,6,0,0,0,0,6
+2007,Piauí,Poliomielite inativada (VIP),10,10,32,10,7,9,0,8,7,14,7,7,121
+2007,Piauí,Meningocócica Conjugada - C (MncC),0,0,44,41,10,44,0,38,35,35,31,85,363
+2007,Piauí,Oral Poliomielite (VOP),21795,16281,20201,17825,19194,26523,18012,25790,16466,18483,18327,14916,233813
+2007,Piauí,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,300562,0,0,0,0,0,0,300562
+2007,Piauí,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,300986,0,0,0,0,300986
+2007,Piauí,Oral de Rotavírus Humano (VORH),8434,6542,8211,7179,7999,7315,8097,8620,7688,8280,7721,6657,92743
+2007,Piauí,Pentavalente (DTP+HB+Hib) (PENTA),12,15,6,16,21,6,0,3,4,4,2,3,92
+2007,Piauí,Pneumocócica Conjugada 7 Valente (Pnc7),42,38,26,50,0,60,0,18,74,35,43,33,419
+2007,Piauí,Pneumocócica Polissacarídica 23 Valente (Pn23),65,48,79,107,117,62,0,55,51,36,93,39,752
+2007,Piauí,Tetravalente (DTP/Hib) (TETRA),16464,12252,15405,13375,14506,13867,13575,16383,12527,14260,13933,11219,167766
+2007,Piauí,Tríplice Acelular (DTPa),52,36,41,44,34,44,3,43,43,37,22,43,442
+2007,Piauí,Tríplice Bacteriana (DTP),8412,6420,7608,7303,7769,15485,7497,12971,7173,7281,7620,5792,101331
+2007,Piauí,Tríplice Viral (SCR),10496,15068,12656,9109,9837,12698,7961,12026,11971,12899,10728,7022,132471
+2007,Piauí,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,2,0,0,5,9,0,2,0,0,1,0,19
+2007,Piauí,Imunoglobulina humana anti-Rábica (IGHR),0,28,27,17,41,63,0,25,20,20,25,0,266
+2007,Piauí,Imunoglobulina humana anti-Tetânica (IGHAT),0,3,2,4,3,5,0,1,2,10,4,0,34
+2007,Piauí,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,4,0,0,1,0,8,2,19,20,0,54
+2007,Piauí,Soro anti-Aracnídico (AC),1,1,6,5,1,3,5,0,6,1,0,0,29
+2007,Piauí,Soro anti-Botrópico (BO),62,42,110,65,61,56,57,33,24,33,17,43,603
+2007,Piauí,Soro anti-Botrópico-Crotálico (BC),20,58,46,49,25,33,59,16,12,16,13,7,354
+2007,Piauí,Soro anti-Botrópico-Laquético (BL),0,3,0,0,0,0,0,0,0,0,0,8,11
+2007,Piauí,Soro anti-Crotálico (CR),1,34,12,62,41,36,41,1,4,5,20,16,273
+2007,Piauí,Soro anti-Elapídico (LP),0,10,10,0,20,1,10,0,2,1,0,0,54
+2007,Piauí,Soro anti-Escorpiônico (ES),12,25,21,24,35,40,27,31,37,46,24,23,345
+2007,Piauí,Soro anti-Lonomia (LN),0,0,0,3,0,0,0,0,0,0,0,0,3
+2007,Piauí,Soro anti-Rábico (RB),17,16,10,17,39,33,61,30,14,20,16,9,282
+2007,Piauí,Soro anti-Tetânico (SAT),20,31,40,32,31,25,34,45,21,29,31,30,369

@@ -1,0 +1,15 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S17,Dose,SDose,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S17,Dose,SDose,selecao,1,Dose única,"Dose única|04,09|2","04,09",2,,False
+S17,Dose,SDose,selecao,2,1ª dose,"1ª dose|01,32|2","01,32",2,,False
+S17,Dose,SDose,selecao,3,2ª dose,"2ª dose|02,33|2","02,33",2,,False
+S17,Dose,SDose,selecao,4,3ª dose,"3ª dose|03,34|2","03,34",2,,False
+S17,Dose,SDose,selecao,5,4ª dose,"4ª dose|07,35|2","07,35",2,,False
+S17,Dose,SDose,selecao,6,1º reforço,"1º reforço|05,5|2","05,5",2,,False
+S17,Dose,SDose,selecao,7,2º reforço,2º reforço|06|2,06,2,,False
+S17,Dose,SDose,selecao,8,Revacinacao,Revacinacao|10|2,10,2,,False
+S17,Dose,SDose,selecao,9,Dose Inicial,Dose Inicial|36|2,36,2,,False
+S17,Dose,SDose,selecao,10,Dose Adicional,Dose Adicional|37|2,37,2,,False
+S17,Dose,SDose,selecao,11,Dose,Dose|08|2,08,2,,False
+S17,Dose,SDose,selecao,12,Tratamento,Tratamento|11-31|2,11-31,2,,False
+S17,Dose,SDose,selecao,13,Reforço,Reforço|38|2,38,2,,False

@@ -1,0 +1,12 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Roraima,Dose única,Total,1332,1213,1338,1271,1578,1476,1500,1484,1468,1474,1555,1825,17514
+2022,Roraima,Dose única,BCG (BCG),1023,853,911,897,1044,1052,1115,1008,1052,1004,1089,1064,12112
+2022,Roraima,Dose única,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,0,0,0,1,0,1
+2022,Roraima,Dose única,Hepatite A (HA),0,0,0,0,0,0,0,0,1,0,0,0,1
+2022,Roraima,Dose única,Influenza (INF),5,10,12,17,19,30,29,17,3,5,6,6,159
+2022,Roraima,Dose única,Meningocócica Conjugada - C (MncC),159,163,229,169,132,142,196,309,268,255,254,179,2455
+2022,Roraima,Dose única,Pneumocócica 10valente,96,133,129,66,57,61,90,90,97,90,84,81,1074
+2022,Roraima,Dose única,Pneumocócica 13 valente,0,0,0,0,0,1,0,0,0,0,0,0,1
+2022,Roraima,Dose única,Tríplice Viral (SCR),14,14,16,76,278,153,28,16,5,46,10,3,659
+2022,Roraima,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",35,40,41,45,46,37,42,43,40,74,109,489,1041
+2022,Roraima,Dose única,Meningocócica ACWY135,0,0,0,1,2,0,0,1,2,0,2,3,11

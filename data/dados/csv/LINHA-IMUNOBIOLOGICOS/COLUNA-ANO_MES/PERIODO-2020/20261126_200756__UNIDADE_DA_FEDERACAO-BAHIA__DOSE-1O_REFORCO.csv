@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Bahia,1º reforço,Total,52991,60225,44160,31088,50213,47637,54088,47615,45870,66009,40815,27890,568601
+2020,Bahia,1º reforço,Febre Amarela (FA),3505,10951,5510,1178,2308,1655,1372,921,804,2889,840,265,32198
+2020,Bahia,1º reforço,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,0,0,0,0,0,1
+2020,Bahia,1º reforço,Raiva - Cultivo Celular/Vero (RV),1,1,2,4,2,2,4,3,0,4,7,1,31
+2020,Bahia,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,2,0,0,0,0,0,2
+2020,Bahia,1º reforço,Dupla Adulto (dT),1720,2470,1853,827,1018,770,645,255,189,236,174,150,10307
+2020,Bahia,1º reforço,Dupla Infantil (DT),3,2,0,1,4,0,1,4,0,2,0,1,18
+2020,Bahia,1º reforço,Hexavalente (HX),4,1,2,2,0,3,1,0,7,8,8,5,41
+2020,Bahia,1º reforço,Poliomielite inativada (VIP),11,5,10,4,3,5,7,10,7,11,6,6,85
+2020,Bahia,1º reforço,Meningocócica Conjugada - C (MncC),15933,14102,12090,8929,14219,14636,15748,14493,14157,16292,11440,8620,160659
+2020,Bahia,1º reforço,Oral Poliomielite (VOP),11884,10049,7516,5426,10295,10243,13726,12688,12265,24217,11958,6505,136772
+2020,Bahia,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),398,171,92,89,102,91,83,112,98,152,151,108,1647
+2020,Bahia,1º reforço,Pneumocócica 10valente,1448,1115,869,628,797,497,453,76,25,30,22,18,5978
+2020,Bahia,1º reforço,Pneumocócica 13 valente,77,77,56,28,44,40,66,58,88,79,63,79,755
+2020,Bahia,1º reforço,Tríplice Acelular (DTPa),20,19,16,14,28,27,16,13,10,15,7,8,193
+2020,Bahia,1º reforço,Tríplice Bacteriana (DTP),10357,15315,10299,8545,15402,13834,15861,13947,13704,17930,11997,8507,155698
+2020,Bahia,1º reforço,dT/dTpa Gestante,2722,2005,1839,1759,1831,1698,1735,1288,1257,1166,1105,914,19319
+2020,Bahia,1º reforço,Meningocócica ACWY135,86,52,65,30,64,60,93,80,133,118,119,98,998
+2020,Bahia,1º reforço,dTpa,4793,3867,3917,3618,4079,4065,4240,3630,3050,2796,2847,2541,43443
+2020,Bahia,1º reforço,Meningocócica  B,29,23,24,6,17,11,34,37,76,64,71,64,456

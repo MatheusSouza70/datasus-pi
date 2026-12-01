@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,352180 ITAI,Total,1325,1322,1019,663,1310,922,1371,985,529,1599,1013,721,12779
+2020,São Paulo,352180 ITAI,BCG (BCG),3,2,2,1,1,1,3,4,6,4,8,2,37
+2020,São Paulo,352180 ITAI,Febre Amarela (FA),164,395,205,57,180,85,92,74,45,434,123,69,1923
+2020,São Paulo,352180 ITAI,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,1,0,0,0,0,2
+2020,São Paulo,352180 ITAI,Hepatite A (HA),35,27,20,18,37,26,19,16,13,23,27,24,285
+2020,São Paulo,352180 ITAI,Hepatite B (HB),29,45,33,19,27,28,48,32,12,17,43,12,345
+2020,São Paulo,352180 ITAI,Hepatite B não soroconversão,0,0,0,0,0,1,0,0,0,0,0,0,1
+2020,São Paulo,352180 ITAI,Influenza (INF),0,0,2,0,8,4,3,2,0,1,0,0,20
+2020,São Paulo,352180 ITAI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,0,3,0,0,0,2,0,6
+2020,São Paulo,352180 ITAI,Varicela,73,51,38,33,88,52,41,29,21,78,43,40,587
+2020,São Paulo,352180 ITAI,Dupla Adulto (dT),107,140,81,65,120,83,198,145,39,146,99,49,1272
+2020,São Paulo,352180 ITAI,Poliomielite inativada (VIP),110,59,71,69,80,73,96,67,53,88,77,75,918
+2020,São Paulo,352180 ITAI,Meningocócica Conjugada - C (MncC),113,111,102,61,99,78,96,64,46,61,101,65,997
+2020,São Paulo,352180 ITAI,Oral Poliomielite (VOP),73,49,39,1,62,55,46,30,20,79,36,34,524
+2020,São Paulo,352180 ITAI,Oral de Rotavírus Humano (VORH),76,44,38,48,49,49,71,40,33,57,48,42,595
+2020,São Paulo,352180 ITAI,Pentavalente (DTP+HB+Hib) (PENTA),145,59,71,68,81,73,95,66,54,101,76,77,966
+2020,São Paulo,352180 ITAI,Pneumocócica 10valente,107,58,66,70,87,77,108,55,51,81,75,61,896
+2020,São Paulo,352180 ITAI,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,1,2,2,1,12,3,5,4,0,0,31
+2020,São Paulo,352180 ITAI,Tríplice Acelular (DTPa),1,3,0,0,0,1,1,0,0,0,0,0,6
+2020,São Paulo,352180 ITAI,Tríplice Bacteriana (DTP),32,49,40,32,90,55,43,29,19,68,42,38,537
+2020,São Paulo,352180 ITAI,Tríplice Viral (SCR),147,112,101,72,110,88,214,191,49,73,78,62,1297
+2020,São Paulo,352180 ITAI,HPV Quadrivalente - Feminino,31,26,32,12,33,24,31,32,12,47,33,25,338
+2020,São Paulo,352180 ITAI,HPV Quadrivalente - Masculino,23,56,28,11,28,16,22,22,16,81,33,8,344
+2020,São Paulo,352180 ITAI,dT/dTpa Gestante,27,17,24,9,40,14,34,24,5,4,7,2,207
+2020,São Paulo,352180 ITAI,Meningocócica ACWY135,0,0,0,6,47,23,61,35,19,131,47,18,387
+2020,São Paulo,352180 ITAI,dTpa,28,19,25,9,40,15,33,24,11,21,15,18,258

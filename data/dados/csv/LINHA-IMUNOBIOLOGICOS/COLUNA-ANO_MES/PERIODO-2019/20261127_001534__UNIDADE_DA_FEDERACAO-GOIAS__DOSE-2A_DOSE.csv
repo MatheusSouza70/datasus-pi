@@ -1,0 +1,31 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Goiás,2ª dose,Total,64760,50630,62645,63728,63848,49496,60110,68157,63886,65752,58350,32705,704067
+2019,Goiás,2ª dose,Haemophilus influenzae tipo b (Hib),15,31,37,32,39,32,31,30,42,15,18,4,326
+2019,Goiás,2ª dose,Hepatite A (HA),52,142,185,106,116,100,241,227,193,179,201,145,1887
+2019,Goiás,2ª dose,Hepatite B (HB),3523,3223,3736,4312,5352,3927,3977,3837,4252,4203,3747,2240,46329
+2019,Goiás,2ª dose,Hepatite B não soroconversão,19,44,37,24,31,20,25,35,44,50,16,12,357
+2019,Goiás,2ª dose,Influenza (INF),0,0,0,5,16,19,5,7,2,0,0,0,54
+2019,Goiás,2ª dose,Raiva - Cultivo Celular/Vero (RV),115,97,93,91,123,90,114,124,105,119,110,99,1280
+2019,Goiás,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,1,1,0,0,0,1,0,0,0,0,1,4
+2019,Goiás,2ª dose,Varicela,4551,3297,4457,6935,5281,2806,4395,4623,4547,6490,3665,2046,53093
+2019,Goiás,2ª dose,Dupla Adulto (dT),3976,3293,3663,4395,5237,3494,3819,4836,4744,4101,4588,2384,48530
+2019,Goiás,2ª dose,Dupla Infantil (DT),0,1,0,0,0,0,0,0,0,1,0,0,2
+2019,Goiás,2ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,3,0,1,0,4
+2019,Goiás,2ª dose,Hexavalente (HX),25,58,86,53,76,70,144,146,136,212,224,295,1525
+2019,Goiás,2ª dose,Poliomielite inativada (VIP),9156,6653,7379,7201,7626,6699,8141,7995,7134,6989,5552,4062,84587
+2019,Goiás,2ª dose,Meningocócica Conjugada - C (MncC),8921,6916,7540,7185,7169,5904,8171,7617,7502,7334,6105,4176,84540
+2019,Goiás,2ª dose,Oral Poliomielite (VOP),233,155,162,220,161,102,171,192,204,314,113,59,2086
+2019,Goiás,2ª dose,Oral de Rotavírus Humano (VORH),8623,6246,7054,6635,7214,6328,7687,7552,6858,6638,5495,4097,80427
+2019,Goiás,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),8919,6666,7312,7108,7596,6592,6951,5455,1358,3303,5673,383,67316
+2019,Goiás,2ª dose,Pneumocócica 10valente,8855,6553,7382,7103,7585,6453,7884,7828,7272,7104,5763,4249,84031
+2019,Goiás,2ª dose,Pneumocócica 13 valente,37,162,137,98,141,155,223,257,234,254,179,203,2080
+2019,Goiás,2ª dose,Tríplice Acelular (DTPa),25,36,31,39,40,28,81,46,21,0,28,8,383
+2019,Goiás,2ª dose,Tríplice Bacteriana (DTP),339,193,54,250,243,63,213,36,8,3,1,1,1404
+2019,Goiás,2ª dose,Tríplice Viral (SCR),3053,2684,2888,3195,3337,2397,3379,12402,12596,11396,11841,5084,74252
+2019,Goiás,2ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,6,0,0,0,0,0,0,0,6
+2019,Goiás,2ª dose,HPV Quadrivalente - Feminino,1867,1822,5150,4331,2998,1699,1860,2060,2942,3198,2250,1309,31486
+2019,Goiás,2ª dose,HPV Quadrivalente - Masculino,1745,1497,4415,3596,2588,1648,1591,1772,2599,2685,1795,1058,26989
+2019,Goiás,2ª dose,Rotavírus pentavalente,30,138,96,77,107,127,191,205,189,221,147,277,1805
+2019,Goiás,2ª dose,Quadrupla viral,0,0,0,0,0,0,0,0,2,0,0,0,2
+2019,Goiás,2ª dose,Meningocócica ACWY135,47,157,161,75,166,205,297,251,225,247,211,201,2243
+2019,Goiás,2ª dose,dTpa,634,565,589,662,600,538,518,624,674,696,627,312,7039

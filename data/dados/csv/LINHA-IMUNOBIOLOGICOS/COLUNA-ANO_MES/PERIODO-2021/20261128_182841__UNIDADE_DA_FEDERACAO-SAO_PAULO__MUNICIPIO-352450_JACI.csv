@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352450 JACI,Total,260,171,293,409,263,247,282,259,221,353,285,260,3303
+2021,São Paulo,352450 JACI,BCG (BCG),6,0,5,3,7,1,6,4,3,4,3,3,45
+2021,São Paulo,352450 JACI,Febre Amarela (FA),25,15,21,52,20,19,13,21,19,54,21,25,305
+2021,São Paulo,352450 JACI,Haemophilus influenzae tipo b (Hib),0,1,0,0,2,1,0,0,0,0,0,0,4
+2021,São Paulo,352450 JACI,Hepatite A (HA),10,4,6,13,3,8,11,11,4,7,9,9,95
+2021,São Paulo,352450 JACI,Hepatite B (HB),1,0,5,1,2,7,3,3,1,4,6,4,37
+2021,São Paulo,352450 JACI,Influenza (INF),0,0,0,1,0,0,1,0,0,0,0,0,2
+2021,São Paulo,352450 JACI,Varicela,11,10,14,42,14,15,15,16,11,20,20,17,205
+2021,São Paulo,352450 JACI,Dupla Adulto (dT),13,10,11,12,12,18,11,18,14,16,14,9,158
+2021,São Paulo,352450 JACI,Poliomielite inativada (VIP),26,17,32,23,23,21,30,22,20,19,27,24,284
+2021,São Paulo,352450 JACI,Meningocócica Conjugada - C (MncC),23,18,24,35,25,19,26,20,22,27,23,18,280
+2021,São Paulo,352450 JACI,Oral Poliomielite (VOP),12,9,14,43,14,15,14,16,11,20,19,16,203
+2021,São Paulo,352450 JACI,Oral de Rotavírus Humano (VORH),14,11,24,13,17,13,19,12,15,10,14,17,179
+2021,São Paulo,352450 JACI,Pentavalente (DTP+HB+Hib) (PENTA),25,17,31,23,21,22,30,22,20,19,28,25,283
+2021,São Paulo,352450 JACI,Pneumocócica 10valente,22,16,35,27,28,19,28,16,22,21,21,21,276
+2021,São Paulo,352450 JACI,Pneumocócica Polissacarídica 23 Valente (Pn23),2,0,0,0,0,2,0,1,1,0,0,0,6
+2021,São Paulo,352450 JACI,Tríplice Acelular (DTPa),0,1,0,0,2,1,0,0,0,0,0,0,4
+2021,São Paulo,352450 JACI,Tríplice Bacteriana (DTP),13,9,14,48,14,15,15,16,11,22,19,18,214
+2021,São Paulo,352450 JACI,Tríplice Viral (SCR),28,17,29,37,32,29,35,29,19,35,29,30,349
+2021,São Paulo,352450 JACI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,1,1,0,2
+2021,São Paulo,352450 JACI,HPV Quadrivalente - Feminino,6,5,6,14,9,5,9,8,4,30,11,3,110
+2021,São Paulo,352450 JACI,HPV Quadrivalente - Masculino,2,3,3,5,5,6,7,5,4,14,3,3,60
+2021,São Paulo,352450 JACI,dT/dTpa Gestante,8,3,6,6,4,3,2,4,7,4,6,8,61
+2021,São Paulo,352450 JACI,Meningocócica ACWY135,7,2,6,5,5,6,5,10,5,22,4,2,79
+2021,São Paulo,352450 JACI,dTpa,6,3,7,6,4,2,2,5,8,4,7,8,62

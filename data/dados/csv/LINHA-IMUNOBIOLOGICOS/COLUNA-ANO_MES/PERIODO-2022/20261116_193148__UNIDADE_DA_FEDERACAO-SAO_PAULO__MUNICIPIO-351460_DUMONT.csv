@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351460 DUMONT,Total,376,269,338,374,467,520,404,570,305,359,271,264,4517
+2022,São Paulo,351460 DUMONT,BCG (BCG),6,12,11,13,8,5,17,5,6,5,4,8,100
+2022,São Paulo,351460 DUMONT,BCG - Hanseníase (BCG),0,0,0,2,0,0,0,0,0,0,0,0,2
+2022,São Paulo,351460 DUMONT,Febre Amarela (FA),29,31,29,17,21,31,23,56,30,26,12,16,321
+2022,São Paulo,351460 DUMONT,Hepatite A (HA),10,6,5,6,8,10,15,12,8,16,12,8,116
+2022,São Paulo,351460 DUMONT,Hepatite B (HB),13,2,12,9,13,14,22,14,12,9,13,22,155
+2022,São Paulo,351460 DUMONT,Hepatite B não soroconversão,1,1,0,0,0,0,0,0,0,0,0,0,2
+2022,São Paulo,351460 DUMONT,Raiva - Cultivo Celular/Vero (RV),0,3,0,0,0,0,0,1,0,0,0,0,4
+2022,São Paulo,351460 DUMONT,Varicela,20,16,18,13,17,21,23,36,16,25,16,7,228
+2022,São Paulo,351460 DUMONT,Dupla Adulto (dT),44,20,31,32,36,28,33,39,25,19,22,19,348
+2022,São Paulo,351460 DUMONT,Hexavalente (HX),0,0,1,0,0,0,0,0,1,0,0,0,2
+2022,São Paulo,351460 DUMONT,Poliomielite inativada (VIP),29,22,36,17,30,24,25,29,21,28,18,16,295
+2022,São Paulo,351460 DUMONT,Meningocócica Conjugada - C (MncC),30,22,26,27,26,25,33,25,26,26,21,21,308
+2022,São Paulo,351460 DUMONT,Oral Poliomielite (VOP),20,12,14,13,16,22,25,32,14,27,17,14,226
+2022,São Paulo,351460 DUMONT,Oral de Rotavírus Humano (VORH),21,13,26,14,18,19,13,22,16,17,12,8,199
+2022,São Paulo,351460 DUMONT,Pentavalente (DTP+HB+Hib) (PENTA),30,22,37,18,31,24,25,29,21,28,18,16,299
+2022,São Paulo,351460 DUMONT,Pneumocócica 10valente,26,13,16,22,27,29,24,30,21,26,24,14,272
+2022,São Paulo,351460 DUMONT,Pneumocócica Polissacarídica 23 Valente (Pn23),2,1,1,2,2,2,2,0,1,0,0,0,13
+2022,São Paulo,351460 DUMONT,Tríplice Acelular (DTPa),0,0,0,1,0,1,0,0,0,0,0,0,2
+2022,São Paulo,351460 DUMONT,Tríplice Bacteriana (DTP),21,14,16,12,16,19,25,34,15,31,16,18,237
+2022,São Paulo,351460 DUMONT,Tríplice Viral (SCR),38,30,29,119,176,213,76,52,32,47,31,18,861
+2022,São Paulo,351460 DUMONT,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,0,8,8
+2022,São Paulo,351460 DUMONT,HPV Quadrivalente - Feminino,5,2,3,7,11,5,8,31,8,3,7,6,96
+2022,São Paulo,351460 DUMONT,HPV Quadrivalente - Masculino,7,4,4,5,4,4,4,55,11,8,6,19,131
+2022,São Paulo,351460 DUMONT,dT/dTpa Gestante,8,10,11,9,2,10,3,10,7,9,8,10,97
+2022,São Paulo,351460 DUMONT,Meningocócica ACWY135,8,5,1,7,3,4,5,49,7,1,6,7,103
+2022,São Paulo,351460 DUMONT,dTpa,8,8,11,9,2,10,3,9,7,8,8,9,92

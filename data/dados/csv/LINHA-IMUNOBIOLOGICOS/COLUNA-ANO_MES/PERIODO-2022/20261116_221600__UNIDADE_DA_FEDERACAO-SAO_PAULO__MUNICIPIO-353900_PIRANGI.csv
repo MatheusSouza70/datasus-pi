@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,353900 PIRANGI,Total,302,172,316,571,1666,1349,1056,502,409,371,315,286,7315
+2022,São Paulo,353900 PIRANGI,BCG (BCG),0,0,2,2,149,63,86,10,10,12,10,12,356
+2022,São Paulo,353900 PIRANGI,Febre Amarela (FA),25,16,33,18,410,381,195,34,32,21,23,22,1210
+2022,São Paulo,353900 PIRANGI,Hepatite A (HA),15,1,14,10,15,17,18,13,10,12,14,6,145
+2022,São Paulo,353900 PIRANGI,Hepatite B (HB),2,2,5,2,103,132,50,17,9,16,16,11,365
+2022,São Paulo,353900 PIRANGI,Hepatite B não soroconversão,0,0,0,0,2,2,0,0,0,0,0,1,5
+2022,São Paulo,353900 PIRANGI,Influenza (INF),0,0,0,0,0,1,6,0,0,0,0,0,7
+2022,São Paulo,353900 PIRANGI,Raiva - Cultivo Celular/Vero (RV),0,0,0,1,0,2,2,0,0,0,0,0,5
+2022,São Paulo,353900 PIRANGI,Varicela,27,5,21,16,18,16,30,25,33,21,18,13,243
+2022,São Paulo,353900 PIRANGI,Dupla Adulto (dT),21,13,15,28,236,294,151,59,26,35,14,14,906
+2022,São Paulo,353900 PIRANGI,Poliomielite inativada (VIP),21,24,24,26,67,56,57,33,30,29,18,28,413
+2022,São Paulo,353900 PIRANGI,Meningocócica Conjugada - C (MncC),31,16,32,27,55,43,42,39,26,21,25,24,381
+2022,São Paulo,353900 PIRANGI,Oral Poliomielite (VOP),27,5,19,13,21,22,29,26,33,19,18,11,243
+2022,São Paulo,353900 PIRANGI,Oral de Rotavírus Humano (VORH),12,12,14,22,26,20,27,13,16,23,12,19,216
+2022,São Paulo,353900 PIRANGI,Pentavalente (DTP+HB+Hib) (PENTA),21,24,24,26,69,56,57,32,30,30,18,28,415
+2022,São Paulo,353900 PIRANGI,Pneumocócica 10valente,19,16,25,33,49,41,39,33,21,33,19,26,354
+2022,São Paulo,353900 PIRANGI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,3,14,1,2,8,1,5,7,3,0,0,44
+2022,São Paulo,353900 PIRANGI,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,0,0,1,0,1
+2022,São Paulo,353900 PIRANGI,Tríplice Bacteriana (DTP),28,4,18,16,25,20,33,32,30,17,17,12,252
+2022,São Paulo,353900 PIRANGI,Tríplice Viral (SCR),20,7,28,281,330,129,138,42,35,36,26,23,1095
+2022,São Paulo,353900 PIRANGI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7,0,8,8,7,12,8,8,9,8,9,3,87
+2022,São Paulo,353900 PIRANGI,HPV Quadrivalente - Feminino,4,3,3,13,25,8,21,14,7,5,10,5,118
+2022,São Paulo,353900 PIRANGI,HPV Quadrivalente - Masculino,6,1,1,12,19,4,22,21,14,9,10,6,125
+2022,São Paulo,353900 PIRANGI,dT/dTpa Gestante,5,9,7,4,6,7,13,12,9,8,12,10,102
+2022,São Paulo,353900 PIRANGI,Meningocócica ACWY135,5,1,2,7,14,5,20,17,12,6,12,2,103
+2022,São Paulo,353900 PIRANGI,dTpa,6,10,7,5,18,10,11,17,10,7,13,10,124

@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,352880 MARACAI,Total,625,570,435,314,299,464,564,764,519,658,670,354,6236
+2020,São Paulo,352880 MARACAI,BCG (BCG),11,10,21,7,2,9,6,5,10,2,4,2,89
+2020,São Paulo,352880 MARACAI,Febre Amarela (FA),44,89,36,17,14,45,25,48,36,124,78,28,584
+2020,São Paulo,352880 MARACAI,Haemophilus influenzae tipo b (Hib),0,1,0,1,0,1,0,0,0,0,0,0,3
+2020,São Paulo,352880 MARACAI,Hepatite A (HA),12,8,7,10,7,10,15,8,11,13,13,12,126
+2020,São Paulo,352880 MARACAI,Hepatite B (HB),34,31,29,10,7,11,6,16,18,19,23,6,210
+2020,São Paulo,352880 MARACAI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,1,0,0,3,0,4
+2020,São Paulo,352880 MARACAI,Varicela,26,14,17,17,13,26,29,18,20,38,36,18,272
+2020,São Paulo,352880 MARACAI,Dupla Adulto (dT),76,60,45,23,25,32,41,116,63,59,66,29,635
+2020,São Paulo,352880 MARACAI,Hexavalente (HX),2,0,0,0,0,0,0,0,0,0,0,0,2
+2020,São Paulo,352880 MARACAI,Poliomielite inativada (VIP),42,28,26,28,46,44,48,47,46,34,44,32,465
+2020,São Paulo,352880 MARACAI,Meningocócica Conjugada - C (MncC),50,58,42,33,32,43,62,55,54,31,54,28,542
+2020,São Paulo,352880 MARACAI,Oral Poliomielite (VOP),33,14,19,16,17,28,18,11,8,48,40,19,271
+2020,São Paulo,352880 MARACAI,Oral de Rotavírus Humano (VORH),33,16,19,19,8,33,35,30,17,20,32,21,283
+2020,São Paulo,352880 MARACAI,Pentavalente (DTP+HB+Hib) (PENTA),70,33,35,29,39,49,47,49,45,36,42,31,505
+2020,São Paulo,352880 MARACAI,Pneumocócica 10valente,43,30,27,32,30,45,46,43,31,36,53,28,444
+2020,São Paulo,352880 MARACAI,Pneumocócica Polissacarídica 23 Valente (Pn23),1,1,1,1,4,2,21,4,3,0,0,0,38
+2020,São Paulo,352880 MARACAI,Tríplice Acelular (DTPa),0,1,0,1,0,1,0,0,0,0,0,0,3
+2020,São Paulo,352880 MARACAI,Tríplice Bacteriana (DTP),42,20,19,17,16,26,28,21,21,41,35,18,304
+2020,São Paulo,352880 MARACAI,Tríplice Viral (SCR),63,83,53,26,23,30,67,189,77,69,103,53,836
+2020,São Paulo,352880 MARACAI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,3,4,0,0,0,0,0,7
+2020,São Paulo,352880 MARACAI,HPV Quadrivalente - Feminino,16,30,13,1,5,4,13,23,9,16,10,4,144
+2020,São Paulo,352880 MARACAI,HPV Quadrivalente - Masculino,9,32,15,2,3,4,14,22,10,21,4,4,140
+2020,São Paulo,352880 MARACAI,dT/dTpa Gestante,9,6,6,12,4,9,12,4,6,8,8,7,91
+2020,São Paulo,352880 MARACAI,Meningocócica ACWY135,0,0,0,0,0,0,10,43,25,30,8,7,123
+2020,São Paulo,352880 MARACAI,dTpa,9,5,5,12,4,9,17,11,9,13,14,7,115

@@ -1,0 +1,33 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352530 JAU,Total,4168,2788,3086,2990,3049,2771,3932,6015,3585,8346,3792,2524,47046
+2019,São Paulo,352530 JAU,BCG (BCG),146,91,122,98,115,88,92,102,96,93,62,53,1158
+2019,São Paulo,352530 JAU,Febre Amarela (FA),251,155,159,125,132,130,164,481,161,265,240,157,2420
+2019,São Paulo,352530 JAU,Haemophilus influenzae tipo b (Hib),0,0,2,1,1,4,0,1,0,2,1,1,13
+2019,São Paulo,352530 JAU,Hepatite A (HA),90,64,76,79,73,70,94,94,79,108,76,66,969
+2019,São Paulo,352530 JAU,Hepatite B (HB),455,358,353,347,339,302,364,424,350,387,238,279,4196
+2019,São Paulo,352530 JAU,Hepatite B não soroconversão,0,0,0,2,3,0,2,1,0,0,0,0,8
+2019,São Paulo,352530 JAU,Influenza (INF),0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,352530 JAU,Raiva - Cultivo Celular/Vero (RV),2,6,0,3,5,20,9,3,5,11,0,5,69
+2019,São Paulo,352530 JAU,Varicela,81,86,66,71,73,56,193,130,118,243,130,112,1359
+2019,São Paulo,352530 JAU,Dupla Adulto (dT),268,245,192,220,206,208,434,589,391,890,334,258,4235
+2019,São Paulo,352530 JAU,Hexavalente (HX),2,1,1,3,4,2,7,6,17,18,10,5,76
+2019,São Paulo,352530 JAU,Poliomielite inativada (VIP),387,247,326,274,276,248,297,278,228,280,248,190,3279
+2019,São Paulo,352530 JAU,Meningocócica Conjugada - C (MncC),482,297,331,305,324,305,401,400,367,462,302,225,4201
+2019,São Paulo,352530 JAU,Oral Poliomielite (VOP),189,108,131,165,159,127,185,175,138,241,119,104,1841
+2019,São Paulo,352530 JAU,Oral de Rotavírus Humano (VORH),254,168,185,187,194,181,212,188,175,198,175,135,2252
+2019,São Paulo,352530 JAU,Pentavalente (DTP+HB+Hib) (PENTA),391,249,344,310,395,304,145,117,9,237,353,229,3083
+2019,São Paulo,352530 JAU,Pneumocócica 10valente,372,249,287,270,285,261,306,306,264,293,230,186,3309
+2019,São Paulo,352530 JAU,Pneumocócica Polissacarídica 23 Valente (Pn23),16,17,13,8,28,19,23,22,31,11,14,13,215
+2019,São Paulo,352530 JAU,Pneumocócica 13 valente,1,1,4,3,4,3,6,3,3,7,5,4,44
+2019,São Paulo,352530 JAU,Tríplice Acelular (DTPa),0,3,1,2,0,4,1,0,0,0,0,0,11
+2019,São Paulo,352530 JAU,Tríplice Bacteriana (DTP),185,105,126,112,35,68,197,183,143,228,32,18,1432
+2019,São Paulo,352530 JAU,Tríplice Viral (SCR),261,207,181,192,200,174,603,1972,814,4042,1044,355,10045
+2019,São Paulo,352530 JAU,Soro anti-Aracnídico (AC),0,2,0,0,0,0,0,0,0,0,0,0,2
+2019,São Paulo,352530 JAU,Soro anti-Rábico (RB),0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,São Paulo,352530 JAU,Soro anti-Tetânico (SAT),0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,352530 JAU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",89,22,59,76,72,70,1,1,0,1,0,0,391
+2019,São Paulo,352530 JAU,HPV Quadrivalente - Feminino,92,29,29,58,33,38,69,66,71,122,58,40,705
+2019,São Paulo,352530 JAU,HPV Quadrivalente - Masculino,67,24,40,30,44,57,90,77,71,136,77,31,744
+2019,São Paulo,352530 JAU,Rotavírus pentavalente,0,0,0,0,2,1,2,1,2,2,1,0,11
+2019,São Paulo,352530 JAU,Meningocócica ACWY135,0,1,0,0,1,3,1,0,0,3,6,4,19
+2019,São Paulo,352530 JAU,dTpa,87,51,58,49,46,28,34,395,52,66,37,53,956

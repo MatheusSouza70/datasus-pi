@@ -1,0 +1,33 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Maranhão,1ª dose,Total,115647,92491,91537,109205,110715,86645,103365,115311,125381,118067,117496,70889,1256749
+2019,Maranhão,1ª dose,Febre Amarela (FA),2,1,0,0,0,0,1,42,33,45,49,64,237
+2019,Maranhão,1ª dose,Febre Tifóide (FT),1,0,0,0,0,0,0,0,0,2,0,0,3
+2019,Maranhão,1ª dose,Haemophilus influenzae tipo b (Hib),0,15,5,1,3,1,13,30,39,6,0,0,113
+2019,Maranhão,1ª dose,Hepatite A (HA),9311,7715,7467,8086,7875,5639,7757,8517,8860,9326,5825,4305,90683
+2019,Maranhão,1ª dose,Hepatite B (HB),8706,8219,8084,10546,12060,8833,9224,9944,11236,9212,8742,5830,110636
+2019,Maranhão,1ª dose,Hepatite B não soroconversão,22,38,28,33,29,40,64,53,22,19,168,3,519
+2019,Maranhão,1ª dose,Influenza (INF),11,0,0,22,55,4,9,46,124,23,4,6,304
+2019,Maranhão,1ª dose,Raiva - Cultivo Celular/Vero (RV),702,628,619,611,629,549,662,756,748,566,614,385,7469
+2019,Maranhão,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,6,0,0,45,1,0,3,1,3,59
+2019,Maranhão,1ª dose,Varicela,9850,6908,5147,7420,6430,4260,7887,9183,9113,11975,6258,4687,89118
+2019,Maranhão,1ª dose,Dupla Adulto (dT),9110,9004,8713,11753,12927,9743,9401,8677,12566,11072,9438,6015,118419
+2019,Maranhão,1ª dose,Dupla Infantil (DT),0,0,0,1,0,0,1,1,1,0,0,0,4
+2019,Maranhão,1ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,1,0,0,1,0,2
+2019,Maranhão,1ª dose,Hexavalente (HX),0,0,0,1,8,5,12,0,0,0,0,7,33
+2019,Maranhão,1ª dose,Poliomielite inativada (VIP),11598,8104,7769,8410,8696,7689,9348,8615,7917,8311,7313,5623,99393
+2019,Maranhão,1ª dose,Meningocócica Conjugada - C (MncC),11208,8506,7349,7803,8653,6804,9149,8494,7929,8163,6357,5249,95664
+2019,Maranhão,1ª dose,Oral Poliomielite (VOP),26,13,33,34,35,36,57,61,71,72,66,91,595
+2019,Maranhão,1ª dose,Oral de Rotavírus Humano (VORH),10985,7648,7883,8242,8036,7380,8986,8080,7516,7925,6788,5143,94612
+2019,Maranhão,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),11618,8061,7895,8411,8564,6949,7860,5362,1893,3213,7575,3150,80551
+2019,Maranhão,1ª dose,Pneumocócica 10valente,11283,8066,7792,8327,8483,7685,9417,8963,8364,8318,6942,5610,99250
+2019,Maranhão,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,5,0,1,0,0,6
+2019,Maranhão,1ª dose,Pneumocócica 13 valente,0,0,0,1,4,5,38,33,22,0,0,0,103
+2019,Maranhão,1ª dose,Tríplice Acelular (DTPa),6,9,4,5,3,3,10,12,19,58,3,7,139
+2019,Maranhão,1ª dose,Tríplice Bacteriana (DTP),557,462,409,492,419,344,539,458,263,124,43,38,4148
+2019,Maranhão,1ª dose,Tríplice Viral (SCR),13324,11778,12383,16284,15274,12134,15161,28060,37645,29374,44428,19806,255651
+2019,Maranhão,1ª dose,Esq.Seq. VIP/VOP,0,0,6,0,0,0,0,0,39,0,0,0,45
+2019,Maranhão,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,1,0,0,0,3,0,0,0,2,6
+2019,Maranhão,1ª dose,HPV Quadrivalente - Feminino,2745,2968,4273,5783,5315,3100,2935,3153,4868,4585,2919,1942,44586
+2019,Maranhão,1ª dose,HPV Quadrivalente - Masculino,2301,2486,3905,5096,4797,2880,2560,2856,4704,3869,2327,1437,39218
+2019,Maranhão,1ª dose,Rotavírus pentavalente,0,1,1,1,4,7,34,29,23,22,1,5,128
+2019,Maranhão,1ª dose,dTpa,2281,1861,1772,1835,2416,2555,2195,3876,1366,1783,1634,1481,25055

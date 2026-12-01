@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,São Paulo,350810 BURITAMA,Total,430,316,849,1711,616,1565,345,1424,445,510,414,362,8987
+2005,São Paulo,350810 BURITAMA,BCG (BCG),19,12,18,23,11,13,13,17,19,16,12,15,188
+2005,São Paulo,350810 BURITAMA,Febre Amarela (FA),31,29,415,107,104,70,43,53,56,106,57,40,1111
+2005,São Paulo,350810 BURITAMA,Haemophilus influenzae tipo b (Hib),0,10,0,0,0,0,0,0,0,0,0,0,10
+2005,São Paulo,350810 BURITAMA,Hepatite B (HB),66,83,75,53,88,96,63,73,65,68,75,82,887
+2005,São Paulo,350810 BURITAMA,Influenza (INF),0,0,0,0,125,98,3,0,0,0,0,0,226
+2005,São Paulo,350810 BURITAMA,Influenza (Campanha) (INF),0,0,0,1280,0,0,0,0,0,0,0,0,1280
+2005,São Paulo,350810 BURITAMA,Raiva - Cultivo Celular/Vero (RV),13,18,18,10,3,6,6,15,22,31,20,9,171
+2005,São Paulo,350810 BURITAMA,Dupla Adulto (dT),76,32,110,64,93,78,67,70,75,114,75,55,909
+2005,São Paulo,350810 BURITAMA,Oral Poliomielite (VOP),76,44,81,74,69,112,57,101,78,61,60,57,870
+2005,São Paulo,350810 BURITAMA,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,909,0,0,0,0,0,0,909
+2005,São Paulo,350810 BURITAMA,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,923,0,0,0,0,923
+2005,São Paulo,350810 BURITAMA,Pneumocócica Conjugada 7 Valente (Pnc7),0,0,0,0,0,0,0,0,1,0,1,0,2
+2005,São Paulo,350810 BURITAMA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,13,2,0,0,1,1,0,0,17
+2005,São Paulo,350810 BURITAMA,Tetravalente (DTP/Hib) (TETRA),48,23,38,32,37,45,35,64,41,39,37,36,475
+2005,São Paulo,350810 BURITAMA,Tríplice Bacteriana (DTP),28,21,43,42,31,52,22,37,37,22,23,21,379
+2005,São Paulo,350810 BURITAMA,Tríplice Viral (SCR),37,27,23,8,15,46,13,43,16,20,28,20,296
+2005,São Paulo,350810 BURITAMA,Soro anti-Botrópico (BO),0,0,0,0,0,1,0,0,0,0,0,0,1
+2005,São Paulo,350810 BURITAMA,Soro anti-Botrópico-Laquético (BL),1,0,0,0,0,0,0,0,0,0,0,0,1
+2005,São Paulo,350810 BURITAMA,Soro anti-Rábico (RB),2,2,0,0,0,3,3,1,3,4,2,0,20
+2005,São Paulo,350810 BURITAMA,Soro anti-Tetânico (SAT),1,0,0,0,0,0,1,0,1,1,1,0,5
+2005,São Paulo,350810 BURITAMA,Ignorado,32,15,28,18,27,34,19,27,30,27,23,27,307

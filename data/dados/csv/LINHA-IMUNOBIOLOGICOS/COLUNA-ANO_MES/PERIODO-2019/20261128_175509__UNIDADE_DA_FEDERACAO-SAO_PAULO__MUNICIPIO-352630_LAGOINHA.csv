@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352630 LAGOINHA,Total,183,155,164,274,325,190,300,238,333,202,181,133,2678
+2019,São Paulo,352630 LAGOINHA,BCG (BCG),7,2,11,8,15,1,2,7,4,1,5,4,67
+2019,São Paulo,352630 LAGOINHA,Febre Amarela (FA),15,19,15,15,15,5,12,5,19,17,5,4,146
+2019,São Paulo,352630 LAGOINHA,Hepatite A (HA),4,1,3,7,9,4,6,2,5,8,3,4,56
+2019,São Paulo,352630 LAGOINHA,Hepatite B (HB),1,3,3,4,8,6,6,10,11,6,7,3,68
+2019,São Paulo,352630 LAGOINHA,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,São Paulo,352630 LAGOINHA,Influenza (INF),0,0,0,0,22,0,0,0,0,0,0,0,22
+2019,São Paulo,352630 LAGOINHA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,4,0,0,2,0,0,0,6
+2019,São Paulo,352630 LAGOINHA,Varicela,6,4,3,18,9,4,10,5,6,13,6,9,93
+2019,São Paulo,352630 LAGOINHA,Dupla Adulto (dT),23,23,7,21,45,2,21,24,30,11,24,17,248
+2019,São Paulo,352630 LAGOINHA,Poliomielite inativada (VIP),19,14,12,12,19,17,29,10,32,14,14,7,199
+2019,São Paulo,352630 LAGOINHA,Meningocócica Conjugada - C (MncC),14,15,22,34,20,22,29,29,28,19,13,13,258
+2019,São Paulo,352630 LAGOINHA,Oral Poliomielite (VOP),11,4,7,23,21,8,18,5,8,13,6,10,134
+2019,São Paulo,352630 LAGOINHA,Oral de Rotavírus Humano (VORH),15,6,9,10,12,14,26,7,15,6,6,2,128
+2019,São Paulo,352630 LAGOINHA,Pentavalente (DTP+HB+Hib) (PENTA),19,13,13,12,18,17,29,11,26,16,17,3,194
+2019,São Paulo,352630 LAGOINHA,Pneumocócica 10valente,17,13,17,17,14,18,35,12,19,10,9,10,191
+2019,São Paulo,352630 LAGOINHA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,9,1,0,1,2,13
+2019,São Paulo,352630 LAGOINHA,Tríplice Bacteriana (DTP),11,4,7,24,23,6,18,5,8,15,6,11,138
+2019,São Paulo,352630 LAGOINHA,Tríplice Viral (SCR),7,19,14,21,39,29,36,76,95,33,51,21,441
+2019,São Paulo,352630 LAGOINHA,Soro anti-Aracnídico (AC),0,0,5,0,0,0,0,0,0,0,0,0,5
+2019,São Paulo,352630 LAGOINHA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4,0,3,6,12,4,7,0,0,0,0,0,36
+2019,São Paulo,352630 LAGOINHA,HPV Quadrivalente - Feminino,2,7,5,15,13,4,6,2,7,7,6,4,78
+2019,São Paulo,352630 LAGOINHA,HPV Quadrivalente - Masculino,5,4,4,19,8,6,5,8,13,5,0,6,83
+2019,São Paulo,352630 LAGOINHA,dTpa,3,4,4,8,3,19,5,11,3,8,2,3,73

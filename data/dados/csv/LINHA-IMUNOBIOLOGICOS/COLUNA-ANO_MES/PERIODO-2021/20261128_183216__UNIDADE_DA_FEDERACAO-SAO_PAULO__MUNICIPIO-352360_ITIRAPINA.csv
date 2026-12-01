@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Nov,2021/Dez,Total
+2021,São Paulo,352360 ITIRAPINA,Total,527,369,611,425,447,506,478,434,417,4214
+2021,São Paulo,352360 ITIRAPINA,BCG (BCG),0,0,3,0,1,0,1,1,2,8
+2021,São Paulo,352360 ITIRAPINA,Febre Amarela (FA),47,47,58,25,38,33,29,39,24,340
+2021,São Paulo,352360 ITIRAPINA,Haemophilus influenzae tipo b (Hib),0,0,0,1,0,0,0,0,0,1
+2021,São Paulo,352360 ITIRAPINA,Hepatite A (HA),16,15,22,14,6,15,12,14,14,128
+2021,São Paulo,352360 ITIRAPINA,Hepatite B (HB),10,8,12,7,12,8,10,11,12,90
+2021,São Paulo,352360 ITIRAPINA,Hepatite B não soroconversão,0,0,0,0,1,1,0,1,0,3
+2021,São Paulo,352360 ITIRAPINA,Raiva - Cultivo Celular/Vero (RV),0,0,5,3,3,0,0,0,0,11
+2021,São Paulo,352360 ITIRAPINA,Varicela,27,12,48,13,20,29,18,15,26,208
+2021,São Paulo,352360 ITIRAPINA,Dupla Adulto (dT),45,40,33,39,39,51,54,36,25,362
+2021,São Paulo,352360 ITIRAPINA,Poliomielite inativada (VIP),44,24,50,33,47,46,46,44,38,372
+2021,São Paulo,352360 ITIRAPINA,Meningocócica Conjugada - C (MncC),42,34,45,42,40,56,43,49,40,391
+2021,São Paulo,352360 ITIRAPINA,Oral Poliomielite (VOP),25,13,44,34,6,24,20,23,27,216
+2021,São Paulo,352360 ITIRAPINA,Oral de Rotavírus Humano (VORH),33,19,37,27,33,30,24,25,25,253
+2021,São Paulo,352360 ITIRAPINA,Pentavalente (DTP+HB+Hib) (PENTA),46,25,49,37,42,49,42,45,39,374
+2021,São Paulo,352360 ITIRAPINA,Pneumocócica 10valente,55,28,53,39,50,50,40,39,28,382
+2021,São Paulo,352360 ITIRAPINA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,2,1,0,2,5
+2021,São Paulo,352360 ITIRAPINA,Tríplice Acelular (DTPa),0,0,0,1,0,0,0,0,0,1
+2021,São Paulo,352360 ITIRAPINA,Tríplice Bacteriana (DTP),27,23,40,32,9,28,23,24,26,232
+2021,São Paulo,352360 ITIRAPINA,Tríplice Viral (SCR),62,42,76,31,54,55,60,31,51,462
+2021,São Paulo,352360 ITIRAPINA,HPV Quadrivalente - Feminino,12,8,11,9,8,8,14,10,4,84
+2021,São Paulo,352360 ITIRAPINA,HPV Quadrivalente - Masculino,7,5,5,5,8,6,16,10,6,68
+2021,São Paulo,352360 ITIRAPINA,dT/dTpa Gestante,15,9,7,11,10,3,5,5,11,76
+2021,São Paulo,352360 ITIRAPINA,Meningocócica ACWY135,0,7,5,3,8,9,14,5,5,56
+2021,São Paulo,352360 ITIRAPINA,dTpa,14,10,8,19,12,3,6,7,12,91

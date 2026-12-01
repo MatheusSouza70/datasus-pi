@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Paraná,3ª dose,Total,31015,27155,33444,26316,32123,33982,36716,37411,33637,35376,35954,28670,391799
+2022,Paraná,3ª dose,Haemophilus influenzae tipo b (Hib),3,2,5,1,0,3,1,1,1,2,4,2,25
+2022,Paraná,3ª dose,Hepatite B (HB),3929,2794,3193,4147,5182,5088,4621,3854,3001,3736,4116,3236,46897
+2022,Paraná,3ª dose,Hepatite B não soroconversão,48,46,88,61,91,102,101,99,85,92,111,100,1024
+2022,Paraná,3ª dose,Raiva - Cultivo Celular/Vero (RV),73,106,107,81,112,109,104,112,139,125,147,115,1330
+2022,Paraná,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,1,0,0,2,0,1,1,1,1,1,0,8
+2022,Paraná,3ª dose,Dupla Adulto (dT),4799,3768,5063,4897,5856,6653,6203,5964,4817,5551,5552,3912,63035
+2022,Paraná,3ª dose,Hexavalente (HX),551,544,648,544,523,531,599,721,567,679,586,632,7125
+2022,Paraná,3ª dose,Poliomielite inativada (VIP),9761,8999,11062,6287,9230,9826,11671,12229,11480,11660,11790,9331,123326
+2022,Paraná,3ª dose,Oral Poliomielite (VOP),21,20,41,23,23,29,37,402,294,67,61,14,1032
+2022,Paraná,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),9744,9065,11337,8490,9420,9875,11509,12001,11308,11424,11604,9215,124992
+2022,Paraná,3ª dose,Pneumocócica 10valente,46,45,46,45,35,48,52,68,39,47,34,32,537
+2022,Paraná,3ª dose,Pneumocócica 13 valente,449,460,517,444,446,471,504,568,506,596,542,563,6066
+2022,Paraná,3ª dose,Tetravalente (DTP/Hib) (TETRA),0,0,0,0,0,1,0,0,0,0,0,0,1
+2022,Paraná,3ª dose,Tríplice Acelular (DTPa),4,4,7,8,1,1,3,0,3,2,2,1,36
+2022,Paraná,3ª dose,Tríplice Bacteriana (DTP),11,13,33,13,18,29,16,39,27,35,26,14,274
+2022,Paraná,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,1,0,0,1,1,2,0,1,0,1,7
+2022,Paraná,3ª dose,HPV Quadrivalente - Feminino,118,94,105,122,106,98,101,101,96,120,115,108,1284
+2022,Paraná,3ª dose,HPV Quadrivalente - Masculino,63,54,58,69,48,72,65,70,60,135,202,79,975
+2022,Paraná,3ª dose,dT/dTpa Gestante,275,250,288,329,334,313,298,285,286,247,269,263,3437
+2022,Paraná,3ª dose,Rotavírus pentavalente,337,357,407,349,336,338,371,438,389,443,397,423,4585
+2022,Paraná,3ª dose,Meningocócica ACWY135,134,114,116,91,80,126,147,150,144,104,85,84,1375
+2022,Paraná,3ª dose,dTpa,533,343,224,227,185,181,164,187,262,186,204,449,3145
+2022,Paraná,3ª dose,Meningocócica  B,116,76,98,88,95,87,147,119,132,123,106,96,1283

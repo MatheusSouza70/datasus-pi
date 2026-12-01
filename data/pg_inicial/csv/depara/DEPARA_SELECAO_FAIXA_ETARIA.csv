@@ -1,0 +1,107 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S20,Faixa_Etária,SFaixa_Etária,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S20,Faixa_Etária,SFaixa_Etária,selecao,1,Ate 30 dias,"Ate 30 dias|A9,F1,F2|2","A9,F1,F2",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,2,30 dias a 1 ano,30 dias a 1 ano|B0|2,B0,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,3,2 meses,2 meses|72|2,72,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,4,3 meses,3 meses|73|2,73,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,5,4 meses,4 meses|74|2,74,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,6,5 meses,5 meses|75|2,75,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,7,6 meses,6 meses|A0|2,A0,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,8,7 meses,7 meses|A1|2,A1,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,9,6 a 8 meses,"6 a 8 meses|G0,H1|2","G0,H1",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,10,6 meses a 1 ano,"6 meses a 1 ano|--,G1,H2|2","--,G1,H2",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,11,Menor de 1 ano,"Menor de 1 ano|50,X3,X4,X6|2","50,X3,X4,X6",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,12,Menor de 5 anos,Menor de 5 anos|71|2,71,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,13,1 ano,"1 ano|51,F0,G2,X5|2","51,F0,G2,X5",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,14,2 anos,"2 anos|52,F3,G3|2","52,F3,G3",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,15,3 anos,"3 anos|53,F4,G4|2","53,F4,G4",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,16,4 anos,"4 anos|54,F5,G5|2","54,F5,G5",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,17,5 anos,5 anos|58|2,58,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,18,6 anos,6 anos|A2|2,A2,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,19,7 anos,7 anos|E8|2,E8,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,20,8 anos,8 anos|E9|2,E9,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,21,9 anos,"9 anos|A5,C4,D6|2","A5,C4,D6",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,22,10 anos,"10 anos|B3,C5,D7|2","B3,C5,D7",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,23,11 anos,"11 anos|B4,C6,D8|2","B4,C6,D8",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,24,12 anos,"12 anos|27,S2,R2|2","27,S2,R2",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,25,13 anos,"13 anos|B5,C7,D9|2","B5,C7,D9",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,26,14 anos,"14 anos|B6,C8,E0|2","B6,C8,E0",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,27,15 anos,"15 anos|B7,C9,E1|2","B7,C9,E1",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,28,16 anos,"16 anos|B8,D0,E2|2","B8,D0,E2",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,29,17 anos,"17 anos|B9,D1,E3|2","B9,D1,E3",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,30,18 anos,"18 anos|C0,D2,E4|2","C0,D2,E4",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,31,19 anos,"19 anos|C1,D3,E5|2","C1,D3,E5",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,32,1 a 2 anos,1 a 2 anos|17|2,17,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,33,1 a 4 anos,1 a 4 anos|59|2,59,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,34,1 a 11 anos,1 a 11 anos|10|2,10,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,35,2 a 4 anos,2 a 4 anos|12|2,12,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,36,3 a 8 anos,3 a 8 anos|18|2,18,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,37,5 a 6 anos,5 a 6 anos|55|2,55,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,38,5 a 8 anos,5 a 8 anos|13|2,13,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,39,5 a 9 anos,"5 a 9 anos|67,F7,G7|2","67,F7,G7",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,40,5 a 10 anos,5 a 10 anos|21|2,21,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,41,5 a 12 anos,5 a 12 anos|B2|2,B2,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,42,5 a 14 anos,5 a 14 anos|19|2,19,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,43,5 anos e mais,5 anos e mais|63|2,63,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,44,6 a 12 anos,6 a 12 anos|--|2,--,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,45,6 a 14 anos,6 a 14 anos|60|2,60,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,46,7 a 9 anos,7 a 9 anos|08|2,08,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,47,7 a 11 anos,7 a 11 anos|64|2,64,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,48,7 a 14 anos,7 a 14 anos|56|2,56,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,49,7 a 17 anos,7 a 17 anos|25|2,25,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,50,7 anos e mais,7 anos e mais|11|2,11,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,51,9 a 12 anos,"9 a 12 anos|14,76|2","14,76",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,52,10 a 11 anos,10 a 11 anos|A3|2,A3,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,53,10 a 14 anos,"10 a 14 anos|68,F8,G8|2","68,F8,G8",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,54,11 a 14 anos,11 a 14 anos|22|2,22,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,55,11 a 19 anos,11 a 19 anos|B1|2,B1,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,56,7 a 8 anos,7 a 8 anos|A8|2,A8,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,57,12 a 14 anos,12 a 14 anos|77|2,77,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,58,12 anos e mais,12 anos e mais|65|2,65,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,59,12 a 49 anos,12 a 49 anos|99|2,99,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,60,13 a 14 anos,"13 a 14 anos|28,S3,R3|2","28,S3,R3",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,61,13 a 19 anos,13 a 19 anos|15|2,15,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,62,15 a 16 anos,"15 a 16 anos|29,W1,W2|2","29,W1,W2",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,63,15 a 19 anos,"15 a 19 anos|20,87,S1,X1,X2,R1|2","20,87,S1,X1,X2,R1",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,64,15 a 49 anos,15 a 49 anos|A4|2,A4,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,65,15 a 59 anos,"15 a 59 anos|57,F6,G6|2","57,F6,G6",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,66,17 a 19 anos,"17 a 19 anos|30,S4,R4|2","30,S4,R4",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,67,18 a 19 anos,18 a 19 anos|26|2,26,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,68,18 e mais,18 e mais|H3|2,H3,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,69,20 a 24 anos,"20 a 24 anos|31,S5,R5|2","31,S5,R5",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,70,20 a 29 anos,"20 a 29 anos|78,96|2","78,96",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,71,20 a 59 anos,20 a 59 anos|16|2,16,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,72,20 a 25 anos,20 a 25 anos|A6|2,A6,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,73,20 a 26 anos,"20 a 26 anos|C2,D4,E6|2","C2,D4,E6",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,74,26 a 27 anos,26 a 27 anos|A7|2,A7,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,75,27 e mais,"27 e mais|C3,D5,E7|2","C3,D5,E7",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,76,25 a 29 anos,"25 a 29 anos|32,A6,S6,R6|2","32,A6,S6,R6",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,77,30 a 34 anos,"30 a 34 anos|33,S7,R7|2","33,S7,R7",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,78,30 a 39 anos,"30 a 39 anos|79,97|2","79,97",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,79,35 a 39 anos,"35 a 39 anos|34,S8,R8|2","34,S8,R8",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,80,40 a 44 anos,"40 a 44 anos|35,S9,R9|2","35,S9,R9",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,81,40 a 49 anos,"40 a 49 anos|80,94|2","80,94",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,82,45 a 49 anos,"45 a 49 anos|36,S0,R0|2","36,S0,R0",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,83,50 a 59 anos,50 a 59 anos|09|2,09,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,84,60 a 64 anos,60 a 64 anos|05|2,05,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,85,60 anos e mais,60 anos e mais|69|2,69,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,86,65 a 69 anos,65 a 69 anos|81|2,81,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,87,65 anos e mais,"65 anos e mais|70,F9,G9|2","70,F9,G9",2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,88,70 a 74 anos,70 a 74 anos|82|2,82,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,89,75 a 79 anos,75 a 79 anos|83|2,83,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,90,80 a 84 anos,80 a 84 anos|84|2,84,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,91,85 a 89 anos,85 a 89 anos|85|2,85,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,92,90 anos e mais,90 anos e mais|86|2,86,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,93,Gestantes 10 a 11 anos,Gestantes 10 a 11 anos|W3|2,W3,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,94,Gestantes 12 a 14 anos,Gestantes 12 a 14 anos|03|2,03,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,95,Gestantes 15 a 49 anos,Gestantes 15 a 49 anos|01|2,01,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,96,Puérperas,Puérperas|66|2,66,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,97,Não gestantes 12 a 14 anos,Não gestantes 12 a 14 anos|04|2,04,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,98,Não gestantes 12 a 49 anos,Não gestantes 12 a 49 anos|24|2,24,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,99,Não gestantes 15 a 49 anos,Não gestantes 15 a 49 anos|61|2,61,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,100,Homens 12 a 14 anos,Homens 12 a 14 anos|06|2,06,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,101,Homens 12 a 49 anos,Homens 12 a 49 anos|23|2,23,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,102,Homens 15 a 49 anos,Homens 15 a 49 anos|07|2,07,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,103,Homens sem discriminação de idade,Homens sem discriminação de idade|02|2,02,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,104,Sem discriminação de idade,Sem discriminação de idade|62|2,62,2,,False
+S20,Faixa_Etária,SFaixa_Etária,selecao,105,9 a 19 anos,9 a 19 anos|X7|2,X7,2,,False

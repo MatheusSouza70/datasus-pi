@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351590 FLOREAL,Total,59,60,22,57,37,101,61,55,37,4,71,4,568
+2021,São Paulo,351590 FLOREAL,BCG (BCG),0,0,0,0,0,1,0,0,0,0,0,0,1
+2021,São Paulo,351590 FLOREAL,Febre Amarela (FA),3,6,3,6,3,12,3,6,4,0,4,1,51
+2021,São Paulo,351590 FLOREAL,Hepatite A (HA),1,0,1,0,0,4,2,2,0,0,3,0,13
+2021,São Paulo,351590 FLOREAL,Hepatite B (HB),3,8,3,6,0,7,2,3,3,1,4,0,40
+2021,São Paulo,351590 FLOREAL,Varicela,1,3,1,2,1,9,4,5,0,0,4,1,31
+2021,São Paulo,351590 FLOREAL,Dupla Adulto (dT),4,4,3,6,4,9,3,10,6,2,0,0,51
+2021,São Paulo,351590 FLOREAL,Hexavalente (HX),0,0,0,0,0,0,1,0,0,0,0,0,1
+2021,São Paulo,351590 FLOREAL,Poliomielite inativada (VIP),6,4,3,4,5,4,7,1,4,0,5,0,43
+2021,São Paulo,351590 FLOREAL,Meningocócica Conjugada - C (MncC),4,7,0,4,3,7,2,4,1,0,7,0,39
+2021,São Paulo,351590 FLOREAL,Oral Poliomielite (VOP),1,3,0,2,1,9,4,5,0,0,4,1,30
+2021,São Paulo,351590 FLOREAL,Oral de Rotavírus Humano (VORH),6,1,1,3,3,3,4,1,1,0,4,0,27
+2021,São Paulo,351590 FLOREAL,Pentavalente (DTP+HB+Hib) (PENTA),6,4,3,4,5,4,7,1,4,0,5,0,43
+2021,São Paulo,351590 FLOREAL,Pneumocócica 10valente,7,2,1,5,6,4,5,4,1,0,8,0,43
+2021,São Paulo,351590 FLOREAL,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,0,4,0,0,0,4
+2021,São Paulo,351590 FLOREAL,Tríplice Bacteriana (DTP),1,3,0,2,1,9,5,5,0,0,4,1,31
+2021,São Paulo,351590 FLOREAL,Tríplice Viral (SCR),5,11,3,7,4,10,8,6,6,1,10,0,71
+2021,São Paulo,351590 FLOREAL,HPV Quadrivalente - Feminino,2,0,0,0,0,1,3,0,0,0,0,0,6
+2021,São Paulo,351590 FLOREAL,HPV Quadrivalente - Masculino,1,0,0,4,1,2,0,1,1,0,1,0,11
+2021,São Paulo,351590 FLOREAL,dT/dTpa Gestante,2,1,0,1,0,0,0,1,1,0,4,0,10
+2021,São Paulo,351590 FLOREAL,Meningocócica ACWY135,4,2,0,0,0,6,1,0,0,0,0,0,13
+2021,São Paulo,351590 FLOREAL,dTpa,2,1,0,1,0,0,0,0,1,0,4,0,9

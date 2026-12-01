@@ -1,0 +1,31 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Rondônia,2ª dose,Total,13460,12547,15755,14233,17709,18075,16169,20109,16914,17055,15438,13533,190997
+2022,Rondônia,2ª dose,Haemophilus influenzae tipo b (Hib),0,1,1,3,4,4,3,3,9,4,15,10,57
+2022,Rondônia,2ª dose,Hepatite A (HA),16,7,9,8,0,6,7,12,10,6,6,8,95
+2022,Rondônia,2ª dose,Hepatite B (HB),475,437,480,592,1035,1043,792,724,558,565,544,435,7680
+2022,Rondônia,2ª dose,Hepatite B não soroconversão,4,5,2,7,5,4,3,4,2,0,3,2,41
+2022,Rondônia,2ª dose,Influenza (INF),1,2,1,12,10,6,20,4,4,3,17,10,90
+2022,Rondônia,2ª dose,Raiva - Cultivo Celular/Vero (RV),46,61,54,64,61,40,47,50,34,38,39,31,565
+2022,Rondônia,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,1,1,0,1,0,0,1,0,4
+2022,Rondônia,2ª dose,Varicela,1318,1112,1312,1316,1288,1312,1558,2417,2031,1892,1750,1568,18874
+2022,Rondônia,2ª dose,Dupla Adulto (dT),607,548,656,652,973,1160,872,838,667,671,702,538,8884
+2022,Rondônia,2ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,1,0,0,1
+2022,Rondônia,2ª dose,Hexavalente (HX),22,23,25,8,15,23,10,13,19,31,31,19,239
+2022,Rondônia,2ª dose,Poliomielite inativada (VIP),1687,1675,2129,1676,2255,2224,1941,2367,2058,2136,1900,1750,23798
+2022,Rondônia,2ª dose,Meningocócica Conjugada - C (MncC),1578,1566,1984,1730,2051,1887,1852,2078,1950,1993,1893,1635,22197
+2022,Rondônia,2ª dose,Oral Poliomielite (VOP),3,7,8,6,17,22,2,161,183,46,6,1,462
+2022,Rondônia,2ª dose,Oral de Rotavírus Humano (VORH),1567,1545,2001,1647,1739,1882,1679,2125,1839,1914,1734,1616,21288
+2022,Rondônia,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),1695,1687,2130,1796,2347,2299,1937,2362,2026,2124,1896,1756,24055
+2022,Rondônia,2ª dose,Pneumocócica 10valente,1631,1638,2071,1750,2003,2033,1783,2267,1925,2024,1827,1706,22658
+2022,Rondônia,2ª dose,Pneumocócica 13 valente,27,13,20,13,10,15,18,16,14,19,11,20,196
+2022,Rondônia,2ª dose,Tríplice Acelular (DTPa),0,0,1,2,0,0,3,1,1,1,1,0,10
+2022,Rondônia,2ª dose,Tríplice Bacteriana (DTP),35,32,24,24,32,39,34,76,61,75,66,49,547
+2022,Rondônia,2ª dose,Tríplice Viral (SCR),1563,1277,1727,1835,2167,2274,2117,2629,2063,2006,1604,768,22030
+2022,Rondônia,2ª dose,HPV Quadrivalente - Feminino,640,438,542,560,884,906,787,969,757,753,694,807,8737
+2022,Rondônia,2ª dose,HPV Quadrivalente - Masculino,392,277,340,375,585,681,515,708,475,526,463,589,5926
+2022,Rondônia,2ª dose,dT/dTpa Gestante,64,98,118,85,131,122,94,118,78,98,113,90,1209
+2022,Rondônia,2ª dose,Rotavírus pentavalente,20,10,17,10,5,13,11,11,10,9,8,18,142
+2022,Rondônia,2ª dose,Meningocócica ACWY135,20,17,17,7,12,7,19,25,13,18,19,17,191
+2022,Rondônia,2ª dose,HPV,0,0,0,0,0,2,0,6,0,0,0,0,8
+2022,Rondônia,2ª dose,dTpa,28,48,58,47,68,59,42,79,69,70,67,63,698
+2022,Rondônia,2ª dose,Meningocócica  B,21,23,28,8,11,11,23,45,58,32,28,27,315

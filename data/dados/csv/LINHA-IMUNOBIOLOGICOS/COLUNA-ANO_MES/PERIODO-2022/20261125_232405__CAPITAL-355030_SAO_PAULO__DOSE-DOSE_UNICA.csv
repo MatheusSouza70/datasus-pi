@@ -1,0 +1,12 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,355030 São Paulo,Dose única,Total,45994,12325,14726,39384,96778,64519,72730,103638,54540,47919,28723,29518,610794
+2022,355030 São Paulo,Dose única,BCG (BCG),8123,8128,9713,8826,9138,7641,8011,7875,7160,7512,8279,8866,99272
+2022,355030 São Paulo,Dose única,BCG - Hanseníase (BCG),0,0,4,0,1,0,0,1,0,0,0,0,6
+2022,355030 São Paulo,Dose única,Haemophilus influenzae tipo b (Hib),0,7,10,7,0,1,0,9,4,5,2,2,47
+2022,355030 São Paulo,Dose única,Influenza (INF),34929,35,1052,24072,80112,54129,60262,86001,41550,26264,15657,11877,435940
+2022,355030 São Paulo,Dose única,Meningocócica Conjugada - C (MncC),257,282,341,4686,1413,311,2697,8174,4820,10231,2344,1747,37303
+2022,355030 São Paulo,Dose única,Pneumocócica 10valente,47,43,37,101,132,84,97,138,110,141,120,86,1136
+2022,355030 São Paulo,Dose única,Pneumocócica 13 valente,2361,3586,3369,4,0,5,11,0,4,1,3,2,9346
+2022,355030 São Paulo,Dose única,Tríplice Viral (SCR),28,32,19,1380,5673,2090,1322,1128,313,223,88,118,12414
+2022,355030 São Paulo,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",19,25,31,23,17,14,15,20,26,23,1574,6472,8259
+2022,355030 São Paulo,Dose única,Meningocócica ACWY135,230,187,150,285,292,244,315,292,553,3519,656,348,7071

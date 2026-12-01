@@ -1,0 +1,29 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355340 TANABI,Total,893,1449,1016,814,1024,962,976,927,800,1384,789,571,11605
+2020,São Paulo,355340 TANABI,BCG (BCG),2,3,5,2,2,3,2,3,4,3,4,3,36
+2020,São Paulo,355340 TANABI,Febre Amarela (FA),85,351,121,63,84,77,65,52,48,146,76,44,1212
+2020,São Paulo,355340 TANABI,Hepatite A (HA),23,22,22,16,34,23,33,32,21,29,17,20,292
+2020,São Paulo,355340 TANABI,Hepatite B (HB),31,65,74,52,43,24,41,32,50,35,17,12,476
+2020,São Paulo,355340 TANABI,Hepatite B não soroconversão,0,1,1,2,0,0,0,0,0,2,1,0,7
+2020,São Paulo,355340 TANABI,Influenza (INF),0,0,3,3,50,22,4,12,0,24,4,0,122
+2020,São Paulo,355340 TANABI,Raiva - Cultivo Celular/Vero (RV),3,0,0,2,2,0,5,1,2,3,1,1,20
+2020,São Paulo,355340 TANABI,Varicela,39,55,48,37,55,49,41,45,30,87,35,29,550
+2020,São Paulo,355340 TANABI,Dupla Adulto (dT),67,124,101,72,70,37,60,49,61,74,39,29,783
+2020,São Paulo,355340 TANABI,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,2,0,0,0,0,2
+2020,São Paulo,355340 TANABI,Poliomielite inativada (VIP),58,48,60,65,74,87,87,95,72,91,67,54,858
+2020,São Paulo,355340 TANABI,Meningocócica Conjugada - C (MncC),86,121,78,76,74,82,92,75,74,74,65,62,959
+2020,São Paulo,355340 TANABI,Oral Poliomielite (VOP),28,46,23,18,27,54,34,21,39,107,28,28,453
+2020,São Paulo,355340 TANABI,Oral de Rotavírus Humano (VORH),38,30,41,44,53,60,61,65,42,52,44,32,562
+2020,São Paulo,355340 TANABI,Pentavalente (DTP+HB+Hib) (PENTA),119,77,76,71,81,89,89,97,73,91,69,53,985
+2020,São Paulo,355340 TANABI,Pneumocócica 10valente,65,59,63,76,80,91,87,87,59,84,62,45,858
+2020,São Paulo,355340 TANABI,Pneumocócica Polissacarídica 23 Valente (Pn23),2,1,4,13,5,3,17,4,0,1,0,0,50
+2020,São Paulo,355340 TANABI,Tríplice Acelular (DTPa),0,0,1,0,1,0,0,0,0,0,0,0,2
+2020,São Paulo,355340 TANABI,Tríplice Bacteriana (DTP),65,74,52,36,56,51,42,46,28,87,35,29,601
+2020,São Paulo,355340 TANABI,Tríplice Viral (SCR),115,237,139,106,148,98,121,120,116,172,72,63,1507
+2020,São Paulo,355340 TANABI,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,0,6,0,0,6
+2020,São Paulo,355340 TANABI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,0,0,1,0,0,1,0,0,0,0,0,4
+2020,São Paulo,355340 TANABI,HPV Quadrivalente - Feminino,11,45,37,6,10,23,22,16,12,65,31,13,291
+2020,São Paulo,355340 TANABI,HPV Quadrivalente - Masculino,13,53,28,13,10,17,16,9,7,49,32,15,262
+2020,São Paulo,355340 TANABI,dT/dTpa Gestante,19,16,20,15,19,16,16,23,21,14,19,12,210
+2020,São Paulo,355340 TANABI,Meningocócica ACWY135,0,0,0,9,24,29,18,13,11,67,44,15,230
+2020,São Paulo,355340 TANABI,dTpa,22,21,19,16,22,27,22,28,30,21,27,12,267

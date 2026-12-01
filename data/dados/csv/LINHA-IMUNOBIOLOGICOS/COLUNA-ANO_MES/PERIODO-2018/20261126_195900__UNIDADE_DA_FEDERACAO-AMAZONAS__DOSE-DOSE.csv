@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Amazonas,Dose,Total,5559,4658,6525,11339,6049,5883,10106,50635,13127,8836,8538,7971,139226
+2018,Amazonas,Dose,Febre Amarela (FA),0,0,0,0,0,3,0,0,19,0,17,0,39
+2018,Amazonas,Dose,Hepatite B (HB),5454,4549,5062,5253,5371,4988,5430,5484,5380,5394,5399,5015,62779
+2018,Amazonas,Dose,Tríplice Viral (SCR),30,26,1420,6031,573,755,4616,45138,7636,3398,3081,2855,75559
+2018,Amazonas,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,1,0,0,0,1,0,0,0,1,0,0,3
+2018,Amazonas,Dose,Soro anti-Aracnídico (AC),9,0,2,0,0,0,0,0,0,0,0,0,11
+2018,Amazonas,Dose,Soro anti-Botrópico (BO),43,19,30,38,40,54,35,12,39,32,24,16,382
+2018,Amazonas,Dose,Soro anti-Botrópico-Crotálico (BC),10,12,0,0,0,0,0,0,0,0,0,0,22
+2018,Amazonas,Dose,Soro anti-Botrópico-Laquético (BL),13,15,10,10,16,16,25,0,16,5,14,25,165
+2018,Amazonas,Dose,Soro anti-Botulínico (BTU),0,10,0,0,0,0,0,0,0,0,0,0,10
+2018,Amazonas,Dose,Soro anti-Crotálico (CR),0,0,0,0,12,0,0,0,0,0,0,0,12
+2018,Amazonas,Dose,Soro anti-Elapídico (LP),0,0,0,0,2,0,0,0,0,0,0,0,2
+2018,Amazonas,Dose,Soro anti-Escorpiônico (ES),0,6,0,0,0,0,0,0,0,0,0,0,6
+2018,Amazonas,Dose,Soro anti-Rábico (RB),0,20,1,7,35,66,0,1,37,6,3,60,236

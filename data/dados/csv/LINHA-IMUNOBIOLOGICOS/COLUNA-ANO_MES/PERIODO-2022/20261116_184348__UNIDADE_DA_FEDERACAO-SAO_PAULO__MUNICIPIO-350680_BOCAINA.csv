@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350680 BOCAINA,Total,290,197,301,478,328,283,394,381,601,319,330,293,4195
+2022,São Paulo,350680 BOCAINA,BCG (BCG),13,8,8,15,8,8,2,0,1,2,0,2,67
+2022,São Paulo,350680 BOCAINA,Febre Amarela (FA),17,20,19,26,8,25,43,43,125,30,19,21,396
+2022,São Paulo,350680 BOCAINA,Hepatite A (HA),12,6,7,6,8,9,13,12,12,12,13,16,126
+2022,São Paulo,350680 BOCAINA,Hepatite B (HB),6,3,4,6,4,1,7,5,6,6,5,7,60
+2022,São Paulo,350680 BOCAINA,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,0,1,1
+2022,São Paulo,350680 BOCAINA,Influenza (INF),0,0,0,8,1,4,2,0,0,0,0,0,15
+2022,São Paulo,350680 BOCAINA,Raiva - Cultivo Celular/Vero (RV),2,0,0,3,0,0,0,2,0,0,3,1,11
+2022,São Paulo,350680 BOCAINA,Varicela,16,11,14,26,17,22,25,27,46,19,13,19,255
+2022,São Paulo,350680 BOCAINA,Dupla Adulto (dT),15,13,24,40,16,18,29,24,35,15,25,16,270
+2022,São Paulo,350680 BOCAINA,Hexavalente (HX),0,0,0,0,0,0,0,1,0,0,0,0,1
+2022,São Paulo,350680 BOCAINA,Poliomielite inativada (VIP),24,15,38,5,28,25,34,27,29,24,29,24,302
+2022,São Paulo,350680 BOCAINA,Meningocócica Conjugada - C (MncC),30,27,22,31,15,20,30,47,39,29,27,17,334
+2022,São Paulo,350680 BOCAINA,Oral Poliomielite (VOP),17,9,8,22,16,18,31,28,43,19,15,22,248
+2022,São Paulo,350680 BOCAINA,Oral de Rotavírus Humano (VORH),17,6,23,12,19,21,18,15,24,13,18,15,201
+2022,São Paulo,350680 BOCAINA,Pentavalente (DTP+HB+Hib) (PENTA),23,15,38,17,20,23,31,27,29,24,31,24,302
+2022,São Paulo,350680 BOCAINA,Pneumocócica 10valente,17,9,10,16,18,19,20,17,29,18,22,15,210
+2022,São Paulo,350680 BOCAINA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,3,1,0,1,0,2,0,1,2,12,1,23
+2022,São Paulo,350680 BOCAINA,Pneumocócica 13 valente,0,2,4,0,0,0,0,0,0,0,0,0,6
+2022,São Paulo,350680 BOCAINA,Tríplice Bacteriana (DTP),16,12,16,25,19,23,35,23,50,21,10,28,278
+2022,São Paulo,350680 BOCAINA,Tríplice Viral (SCR),38,24,44,187,89,23,34,44,37,30,37,27,614
+2022,São Paulo,350680 BOCAINA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,2,7,9
+2022,São Paulo,350680 BOCAINA,HPV Quadrivalente - Feminino,6,3,7,14,9,4,12,14,37,11,14,5,136
+2022,São Paulo,350680 BOCAINA,HPV Quadrivalente - Masculino,5,1,2,4,12,7,5,8,18,21,16,6,105
+2022,São Paulo,350680 BOCAINA,dT/dTpa Gestante,5,4,5,5,3,4,5,3,9,5,3,8,59
+2022,São Paulo,350680 BOCAINA,Meningocócica ACWY135,5,2,1,5,14,5,11,9,22,13,13,2,102
+2022,São Paulo,350680 BOCAINA,dTpa,6,4,6,5,3,4,5,5,9,5,3,9,64

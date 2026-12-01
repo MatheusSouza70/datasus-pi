@@ -1,0 +1,41 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2007/Jan,2007/Fev,2007/Mar,2007/Abr,2007/Mai,2007/Jun,2007/Jul,2007/Ago,2007/Set,2007/Out,2007/Nov,2007/Dez,Total
+2007,Rio Grande do Norte,Total,88371,77969,88762,335881,106779,367613,90542,381490,93509,97744,91037,78231,1897928
+2007,Rio Grande do Norte,BCG (BCG),4466,4366,4578,5015,5016,4946,5037,5035,4647,4650,4180,4141,56077
+2007,Rio Grande do Norte,Febre Amarela (FA),754,450,467,916,516,603,666,297,477,458,573,612,6789
+2007,Rio Grande do Norte,Febre Tifóide (FT),3,1,4,1,0,0,0,0,3,0,0,0,12
+2007,Rio Grande do Norte,Haemophilus influenzae tipo b (Hib),8,10,6,15,14,14,9,5,3,11,5,1,101
+2007,Rio Grande do Norte,Hepatite A (HA),12,9,27,34,30,26,31,9,37,24,20,5,264
+2007,Rio Grande do Norte,Hepatite B (HB),15348,15023,16679,17783,18719,16759,17303,17108,17856,17466,16402,14943,201389
+2007,Rio Grande do Norte,Influenza (INF),290,18,9,1828,6134,4707,702,546,328,228,135,98,15023
+2007,Rio Grande do Norte,Influenza (Campanha) (INF),0,0,0,236364,0,0,0,0,0,0,0,0,236364
+2007,Rio Grande do Norte,Influenza (Gestantes) (INF),5,0,0,0,0,0,70,0,0,0,0,0,75
+2007,Rio Grande do Norte,Meningococo A/C (MnAC),0,0,0,12,1,0,13,0,0,0,0,0,26
+2007,Rio Grande do Norte,Raiva - Cultivo Celular/Vero (RV),819,757,1102,685,927,835,753,874,910,850,733,734,9979
+2007,Rio Grande do Norte,Varicela,27,27,29,37,32,49,67,23,51,38,33,0,413
+2007,Rio Grande do Norte,Dupla Adulto (dT),16660,14826,17383,28688,28130,18349,19695,22690,21823,22456,20530,16808,248038
+2007,Rio Grande do Norte,Dupla Infantil (DT),0,0,0,0,1,0,0,1,0,0,0,1,3
+2007,Rio Grande do Norte,Dupla Viral (rotina) (SR),35,2,14,10,38,1,7,5,14,304,252,511,1193
+2007,Rio Grande do Norte,Dupla Viral (mulheres idade fértil) (SR),0,1,0,60,11,10,15,7,0,43,127,594,868
+2007,Rio Grande do Norte,Poliomielite inativada (VIP),4,4,7,2,4,3,8,5,3,9,8,2,59
+2007,Rio Grande do Norte,Meningocócica Conjugada - C (MncC),71,33,62,41,48,34,38,30,42,37,32,4,472
+2007,Rio Grande do Norte,Oral Poliomielite (VOP),17849,14332,16798,15412,16296,17842,15325,21679,15017,16972,15663,13534,196719
+2007,Rio Grande do Norte,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,266393,0,0,0,0,0,0,266393
+2007,Rio Grande do Norte,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,272069,0,0,0,0,272069
+2007,Rio Grande do Norte,Oral de Rotavírus Humano (VORH),6037,5432,6224,5821,6083,5776,6383,7376,6469,7141,6803,5744,75289
+2007,Rio Grande do Norte,Pneumocócica Conjugada 7 Valente (Pnc7),86,66,108,71,94,69,0,10,181,120,127,3,935
+2007,Rio Grande do Norte,Pneumocócica Polissacarídica 23 Valente (Pn23),49,27,58,95,144,101,108,59,72,74,56,57,900
+2007,Rio Grande do Norte,Tetravalente (DTP/Hib) (TETRA),13570,11007,13028,11694,12116,11760,12350,14241,10893,13333,12010,10559,146561
+2007,Rio Grande do Norte,Tríplice Acelular (DTPa),9,6,14,3,8,5,5,11,5,13,7,2,88
+2007,Rio Grande do Norte,Tríplice Bacteriana (DTP),6123,4750,5955,5304,5771,10941,6103,10480,6977,5880,5816,4522,78622
+2007,Rio Grande do Norte,Tríplice Viral (SCR),5968,6643,6127,5895,6473,8189,5653,8703,7522,7429,7347,5178,81127
+2007,Rio Grande do Norte,Imunoglobulina humana anti-Hepatite B (IGHAHB),10,4,0,6,8,16,10,5,8,11,7,0,85
+2007,Rio Grande do Norte,Imunoglobulina humana anti-Rábica (IGHR),11,6,0,8,2,2,1,12,10,11,3,0,66
+2007,Rio Grande do Norte,Imunoglobulina humana anti-Tetânica (IGHAT),30,9,8,1,4,8,4,2,6,11,7,0,90
+2007,Rio Grande do Norte,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,7,21,0,7,2,2,13,2,6,16,12,0,88
+2007,Rio Grande do Norte,Soro anti-Aracnídico (AC),0,0,0,0,0,0,7,0,0,1,0,0,8
+2007,Rio Grande do Norte,Soro anti-Botrópico (BO),18,24,9,14,66,56,64,88,35,24,3,27,428
+2007,Rio Grande do Norte,Soro anti-Botrópico-Crotálico (BC),0,4,0,0,17,52,28,31,15,9,23,12,191
+2007,Rio Grande do Norte,Soro anti-Crotálico (CR),0,0,0,0,0,1,0,0,0,0,0,0,1
+2007,Rio Grande do Norte,Soro anti-Escorpiônico (ES),8,0,0,0,0,0,0,0,0,0,0,0,8
+2007,Rio Grande do Norte,Soro anti-Rábico (RB),16,13,10,7,9,6,11,16,12,18,39,26,183
+2007,Rio Grande do Norte,Soro anti-Tetânico (SAT),78,98,56,52,65,58,63,71,87,107,84,113,932

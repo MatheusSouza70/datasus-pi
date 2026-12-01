@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Espírito Santo,2ª dose,Total,35693,32216,35104,30776,33834,35090,35380,43694,40532,38731,38378,32120,431548
+2022,Espírito Santo,2ª dose,Haemophilus influenzae tipo b (Hib),3,0,7,0,0,0,0,0,0,3,0,0,13
+2022,Espírito Santo,2ª dose,Hepatite A (HA),73,81,94,59,150,83,72,92,105,86,70,80,1045
+2022,Espírito Santo,2ª dose,Hepatite B (HB),1859,1610,1842,1707,2356,2347,2142,2148,1958,1803,1784,1497,23053
+2022,Espírito Santo,2ª dose,Hepatite B não soroconversão,77,85,108,15,2,52,74,72,92,93,85,95,850
+2022,Espírito Santo,2ª dose,Influenza (INF),0,0,0,1,2,1,1,2,2,1,1,1,12
+2022,Espírito Santo,2ª dose,Raiva - Cultivo Celular/Vero (RV),92,93,97,87,78,70,73,74,77,78,63,72,954
+2022,Espírito Santo,2ª dose,Varicela,3786,3494,3084,3147,3123,4275,3919,5524,5009,4067,4299,2734,46461
+2022,Espírito Santo,2ª dose,Dupla Adulto (dT),2897,2418,2609,2095,2625,2501,2300,2674,2190,2215,2286,1889,28699
+2022,Espírito Santo,2ª dose,Dupla Infantil (DT),5,0,0,0,0,0,0,0,0,0,0,0,5
+2022,Espírito Santo,2ª dose,Hexavalente (HX),78,66,90,70,83,77,116,103,111,228,124,95,1241
+2022,Espírito Santo,2ª dose,Poliomielite inativada (VIP),3556,3336,4056,2984,3249,3669,3748,4544,4231,3888,3498,3403,44162
+2022,Espírito Santo,2ª dose,Meningocócica Conjugada - C (MncC),3269,3324,3683,2989,2937,3005,3608,3854,3818,3918,3428,3345,41178
+2022,Espírito Santo,2ª dose,Oral Poliomielite (VOP),44,32,20,6,0,1,0,34,20,4,0,0,161
+2022,Espírito Santo,2ª dose,Oral de Rotavírus Humano (VORH),3346,3055,3787,2908,2797,3243,3275,4309,3797,3802,3326,3317,40962
+2022,Espírito Santo,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3576,3369,4078,3200,3326,3717,3791,4654,4349,4005,3566,3439,45070
+2022,Espírito Santo,2ª dose,Pneumocócica 10valente,3555,3301,3980,3007,3013,3550,3617,4423,4080,3941,3413,3375,43255
+2022,Espírito Santo,2ª dose,Pneumocócica 13 valente,136,125,151,143,133,127,160,168,189,205,199,172,1908
+2022,Espírito Santo,2ª dose,Tríplice Acelular (DTPa),4,1,4,0,0,1,1,2,1,5,0,2,21
+2022,Espírito Santo,2ª dose,Tríplice Bacteriana (DTP),158,123,60,12,5,2,2,0,2,3,0,3,370
+2022,Espírito Santo,2ª dose,Tríplice Viral (SCR),4296,4427,4345,4935,4714,3273,3868,6149,5757,5242,4626,3934,55566
+2022,Espírito Santo,2ª dose,Penta inativada (DTPa/Hib/Vip),0,0,1,0,0,1,0,0,0,0,0,0,2
+2022,Espírito Santo,2ª dose,HPV Quadrivalente - Feminino,2058,1134,1122,1413,2259,2327,1966,2063,1939,2114,3172,1826,23393
+2022,Espírito Santo,2ª dose,HPV Quadrivalente - Masculino,1875,1151,917,1098,1948,1930,1667,1735,1582,1790,3295,1610,20598
+2022,Espírito Santo,2ª dose,dT/dTpa Gestante,240,254,278,150,214,178,215,243,306,243,217,242,2780
+2022,Espírito Santo,2ª dose,Rotavírus pentavalente,123,110,137,124,110,114,130,144,153,172,158,126,1601
+2022,Espírito Santo,2ª dose,Meningocócica ACWY135,197,232,129,225,218,194,207,206,222,291,253,272,2646
+2022,Espírito Santo,2ª dose,dTpa,151,156,204,158,206,146,183,206,256,213,211,242,2332
+2022,Espírito Santo,2ª dose,Meningocócica  B,239,239,221,243,286,206,245,271,286,321,304,349,3210

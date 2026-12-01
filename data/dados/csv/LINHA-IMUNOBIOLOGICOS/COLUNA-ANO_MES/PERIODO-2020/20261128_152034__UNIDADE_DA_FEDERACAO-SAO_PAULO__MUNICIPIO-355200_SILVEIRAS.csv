@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355200 SILVEIRAS,Total,246,175,159,85,77,97,344,495,205,263,246,135,2527
+2020,São Paulo,355200 SILVEIRAS,BCG (BCG),6,4,4,4,2,3,2,2,1,0,0,0,28
+2020,São Paulo,355200 SILVEIRAS,Febre Amarela (FA),16,18,9,9,4,10,9,36,15,30,25,6,187
+2020,São Paulo,355200 SILVEIRAS,Hepatite A (HA),7,5,7,2,2,3,11,4,7,5,8,5,66
+2020,São Paulo,355200 SILVEIRAS,Hepatite B (HB),7,3,6,4,5,1,1,19,7,2,8,7,70
+2020,São Paulo,355200 SILVEIRAS,Influenza (INF),0,0,0,0,0,1,0,20,1,2,3,0,27
+2020,São Paulo,355200 SILVEIRAS,Varicela,11,6,11,6,4,5,17,16,6,22,17,6,127
+2020,São Paulo,355200 SILVEIRAS,Dupla Adulto (dT),15,8,10,5,10,4,4,49,30,23,40,12,210
+2020,São Paulo,355200 SILVEIRAS,Hexavalente (HX),1,0,2,0,0,0,0,0,0,0,0,0,3
+2020,São Paulo,355200 SILVEIRAS,Poliomielite inativada (VIP),19,15,12,11,7,13,42,33,17,15,16,15,215
+2020,São Paulo,355200 SILVEIRAS,Meningocócica Conjugada - C (MncC),29,19,17,5,4,10,52,50,19,19,10,12,246
+2020,São Paulo,355200 SILVEIRAS,Oral Poliomielite (VOP),12,5,10,2,6,3,18,19,8,30,18,6,137
+2020,São Paulo,355200 SILVEIRAS,Oral de Rotavírus Humano (VORH),12,5,8,8,4,7,37,17,12,6,6,10,132
+2020,São Paulo,355200 SILVEIRAS,Pentavalente (DTP+HB+Hib) (PENTA),33,25,15,12,7,16,42,39,17,18,16,14,254
+2020,São Paulo,355200 SILVEIRAS,Pneumocócica 10valente,20,14,13,10,5,8,57,26,14,18,16,13,214
+2020,São Paulo,355200 SILVEIRAS,Pneumocócica Polissacarídica 23 Valente (Pn23),3,2,0,0,0,0,0,0,0,0,0,0,5
+2020,São Paulo,355200 SILVEIRAS,Pneumocócica 13 valente,0,0,1,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,355200 SILVEIRAS,Tríplice Acelular (DTPa),0,0,0,0,1,0,0,0,0,0,0,0,1
+2020,São Paulo,355200 SILVEIRAS,Tríplice Bacteriana (DTP),18,6,11,5,2,5,18,17,11,21,18,6,138
+2020,São Paulo,355200 SILVEIRAS,Tríplice Viral (SCR),20,26,18,1,2,6,28,132,30,15,15,10,303
+2020,São Paulo,355200 SILVEIRAS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,0,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,355200 SILVEIRAS,HPV Quadrivalente - Feminino,3,7,3,0,2,1,3,9,8,14,19,9,78
+2020,São Paulo,355200 SILVEIRAS,HPV Quadrivalente - Masculino,7,3,2,1,0,0,0,3,0,7,1,0,24
+2020,São Paulo,355200 SILVEIRAS,dT/dTpa Gestante,2,2,0,0,5,0,0,0,0,3,2,0,14
+2020,São Paulo,355200 SILVEIRAS,Meningocócica ACWY135,0,0,0,0,0,0,1,0,0,10,3,0,14
+2020,São Paulo,355200 SILVEIRAS,dTpa,2,2,0,0,5,1,2,4,2,3,5,4,30
+2020,São Paulo,355200 SILVEIRAS,Meningocócica  B,2,0,0,0,0,0,0,0,0,0,0,0,2

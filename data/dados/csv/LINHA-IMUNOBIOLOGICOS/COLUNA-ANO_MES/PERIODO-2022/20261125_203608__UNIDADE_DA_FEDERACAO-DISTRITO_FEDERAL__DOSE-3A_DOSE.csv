@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Distrito Federal,3ª dose,Total,6741,6265,7430,6636,7369,6555,7017,8261,7312,7502,7078,7119,85285
+2022,Distrito Federal,3ª dose,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,1,0,1,1,1,5
+2022,Distrito Federal,3ª dose,Hepatite B (HB),664,488,644,818,983,737,720,756,583,721,791,713,8618
+2022,Distrito Federal,3ª dose,Hepatite B não soroconversão,25,32,21,22,34,29,28,29,23,27,29,24,323
+2022,Distrito Federal,3ª dose,Raiva - Cultivo Celular/Vero (RV),16,22,26,43,36,41,65,77,67,75,68,64,600
+2022,Distrito Federal,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,1,0,0,2,2,0,5
+2022,Distrito Federal,3ª dose,Dupla Adulto (dT),291,220,284,266,272,265,239,261,233,212,212,250,3005
+2022,Distrito Federal,3ª dose,Hexavalente (HX),206,245,253,235,274,238,208,250,254,375,223,226,2987
+2022,Distrito Federal,3ª dose,Poliomielite inativada (VIP),2497,2292,2728,2312,2482,2292,2511,3043,2723,2642,2427,2503,30452
+2022,Distrito Federal,3ª dose,Oral Poliomielite (VOP),0,0,0,1,1,2,1,117,91,55,23,16,307
+2022,Distrito Federal,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),2509,2326,2756,2324,2474,2288,2563,3060,2707,2662,2425,2552,30646
+2022,Distrito Federal,3ª dose,Pneumocócica 10valente,1,5,10,7,5,7,12,5,8,10,8,15,93
+2022,Distrito Federal,3ª dose,Pneumocócica 13 valente,178,233,250,218,236,236,211,226,210,231,187,214,2630
+2022,Distrito Federal,3ª dose,Tríplice Acelular (DTPa),0,2,1,0,0,0,0,0,0,0,0,0,3
+2022,Distrito Federal,3ª dose,Tríplice Bacteriana (DTP),0,1,0,1,1,1,0,8,14,8,1,3,38
+2022,Distrito Federal,3ª dose,HPV Quadrivalente - Feminino,83,76,106,82,191,100,136,107,85,99,329,180,1574
+2022,Distrito Federal,3ª dose,HPV Quadrivalente - Masculino,23,20,28,32,83,29,53,30,49,66,76,73,562
+2022,Distrito Federal,3ª dose,dT/dTpa Gestante,44,52,48,47,45,51,41,48,40,45,45,52,558
+2022,Distrito Federal,3ª dose,Rotavírus pentavalente,155,183,196,172,200,177,165,171,160,170,154,155,2058
+2022,Distrito Federal,3ª dose,Meningocócica ACWY135,18,22,32,23,22,20,29,22,30,52,34,31,335
+2022,Distrito Federal,3ª dose,dTpa,16,25,17,12,12,15,17,13,15,13,13,13,181
+2022,Distrito Federal,3ª dose,Meningocócica  B,15,21,30,21,18,27,16,37,20,36,30,34,305

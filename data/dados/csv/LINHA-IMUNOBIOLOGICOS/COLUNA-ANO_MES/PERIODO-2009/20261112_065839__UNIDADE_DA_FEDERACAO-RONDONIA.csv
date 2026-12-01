@@ -1,0 +1,48 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2009/Jan,2009/Fev,2009/Mar,2009/Abr,2009/Mai,2009/Jun,2009/Jul,2009/Ago,2009/Set,2009/Out,2009/Nov,2009/Dez,Total
+2009,Rondônia,Total,71386,61200,78320,175826,102095,235537,78821,83649,231824,73700,71377,60858,1324593
+2009,Rondônia,BCG (BCG),2546,2220,2609,2724,2449,2331,2256,2261,2380,2263,2169,2185,28393
+2009,Rondônia,Febre Amarela (FA),8153,6853,8518,12096,16676,11679,8022,10069,10690,9055,8230,6800,116841
+2009,Rondônia,Haemophilus influenzae tipo b (Hib),5,2,0,0,0,0,0,3,4,7,10,4,35
+2009,Rondônia,Hepatite A (HA),15,101,21,2,19,29,7,20,8,36,29,14,301
+2009,Rondônia,Hepatite B (HB),11051,10104,13540,13320,15803,13750,12460,14018,13647,12082,11670,10305,151750
+2009,Rondônia,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,1,0,0,1
+2009,Rondônia,Influenza (INF),539,22,22,2011,3728,1912,3382,1316,763,694,1029,1447,16865
+2009,Rondônia,Influenza (Campanha) (INF),0,0,0,89503,0,0,0,0,0,0,0,0,89503
+2009,Rondônia,Influenza (Gestantes) (INF),2,0,0,0,43,0,73,0,0,0,0,0,118
+2009,Rondônia,Raiva - Cultivo Celular/Vero (RV),1545,1467,1612,1582,1440,1659,1695,1861,1482,1549,1644,1449,18985
+2009,Rondônia,Varicela,6,21,50,202,20,11,54,42,55,21,109,48,639
+2009,Rondônia,Dupla Adulto (dT),10539,9677,12221,15481,21606,17071,12828,16306,16380,13096,11319,9147,165671
+2009,Rondônia,Dupla Infantil (DT),0,0,1,0,0,0,0,0,0,0,0,0,1
+2009,Rondônia,Dupla Viral (rotina) (SR),15,1,0,11,21,70,15,2,5,25,0,1,166
+2009,Rondônia,Dupla Viral (mulheres idade fértil) (SR),292,442,596,514,561,481,601,436,571,416,232,315,5457
+2009,Rondônia,Dupla Viral (homens) (SR),144,174,289,232,587,395,639,652,563,842,594,654,5765
+2009,Rondônia,Poliomielite inativada (VIP),1,5,1,1,0,0,0,0,0,1,3,1,13
+2009,Rondônia,Meningocócica Conjugada - C (MncC),14,4,11,6,23,12,9,19,19,30,47,42,236
+2009,Rondônia,Oral Poliomielite (VOP),9946,8259,10432,9568,9922,11186,9858,9756,10259,9036,9333,7828,115383
+2009,Rondônia,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,143804,0,0,0,0,0,0,143804
+2009,Rondônia,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,0,144643,0,0,0,144643
+2009,Rondônia,Oral de Rotavírus Humano (VORH),4545,3423,4576,4277,4205,4090,4192,4003,4240,4048,4157,3685,49441
+2009,Rondônia,Pentavalente (DTP+HB+Hib) (PENTA),0,1,0,0,0,0,0,0,0,0,1,0,2
+2009,Rondônia,Pneumocócica Conjugada 7 Valente (Pnc7),45,69,65,22,49,18,26,26,33,72,55,20,500
+2009,Rondônia,Pneumocócica Polissacarídica 23 Valente (Pn23),22,52,102,533,178,87,138,72,68,87,214,130,1683
+2009,Rondônia,Tetravalente (DTP/Hib) (TETRA),7792,6105,7964,7431,7506,7618,7186,7229,7632,6920,7069,5907,86359
+2009,Rondônia,Tríplice Acelular (DTPa),7,8,5,1,3,2,5,23,10,8,18,13,103
+2009,Rondônia,Tríplice Bacteriana (DTP),3919,3593,4368,4937,5542,6941,5076,5284,6545,4149,3949,3045,57348
+2009,Rondônia,Tríplice Viral (SCR),4376,3872,5466,5945,6171,6802,5049,5024,6303,4036,4137,3261,60442
+2009,Rondônia,Imunoglobulina humana anti-Hepatite B (IGHAHB),23,13,16,12,13,27,14,17,10,45,25,13,228
+2009,Rondônia,Imunoglobulina humana anti-Rábica (IGHR),4,1,1,5,2,1,0,0,0,1,44,1,60
+2009,Rondônia,Imunoglobulina humana anti-Tetânica (IGHAT),1,0,0,0,0,0,0,0,0,0,0,0,1
+2009,Rondônia,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,3,0,0,0,7,0,0,0,0,0,0,10
+2009,Rondônia,Soro anti-Aracnídico (AC),7,10,2,2,2,7,3,8,19,5,11,9,85
+2009,Rondônia,Soro anti-Botrópico (BO),283,208,207,150,191,131,103,101,98,139,95,193,1899
+2009,Rondônia,Soro anti-Botrópico-Crotálico (BC),28,24,24,9,9,0,17,16,14,5,39,34,219
+2009,Rondônia,Soro anti-Botrópico-Laquético (BL),55,41,34,52,20,16,14,23,48,59,21,70,453
+2009,Rondônia,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,0,0,1,0,1
+2009,Rondônia,Soro anti-Crotálico (CR),6,2,0,0,8,6,10,6,4,1,20,2,65
+2009,Rondônia,Soro anti-Diftérico (SAD),5,0,0,25,0,0,0,0,0,0,1,0,31
+2009,Rondônia,Soro anti-Elapídico (LP),14,10,1,1,0,14,0,0,0,3,0,11,54
+2009,Rondônia,Soro anti-Escorpiônico (ES),7,12,12,11,5,8,26,21,9,14,17,20,162
+2009,Rondônia,Soro anti-Lonomia (LN),0,0,0,0,0,0,0,6,0,0,0,0,6
+2009,Rondônia,Soro anti-Rábico (RB),212,150,175,134,181,155,196,184,173,176,198,153,2087
+2009,Rondônia,Soro anti-Tetânico (SAT),114,125,85,104,71,104,94,117,88,117,111,84,1214
+2009,Rondônia,Ignorado,5108,4126,5294,4922,5041,5113,4773,4728,5061,4661,4776,3967,57570

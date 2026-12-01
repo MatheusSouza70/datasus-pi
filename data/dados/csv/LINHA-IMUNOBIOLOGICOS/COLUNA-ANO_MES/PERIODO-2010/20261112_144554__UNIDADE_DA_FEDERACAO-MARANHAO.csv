@@ -1,0 +1,50 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2010/Jan,2010/Fev,2010/Mar,2010/Abr,2010/Mai,2010/Jun,2010/Jul,2010/Ago,2010/Set,2010/Out,2010/Nov,2010/Dez,Total
+2010,Maranhão,Total,303349,281176,349391,755256,751223,1003083,287702,1014739,294632,306594,375187,312191,6034523
+2010,Maranhão,BCG (BCG),14017,13446,13372,12883,13295,13427,13039,13182,14283,13261,13899,10945,159049
+2010,Maranhão,Febre Amarela (FA),30401,31293,38731,44326,44248,40225,29794,36460,29719,32391,37716,30243,425547
+2010,Maranhão,Febre Tifóide (FT),0,0,0,13,0,0,0,0,0,0,0,0,13
+2010,Maranhão,Haemophilus influenzae tipo b (Hib),28,33,48,57,45,45,50,21,10,0,1,3,341
+2010,Maranhão,Hepatite A (HA),125,91,55,106,122,117,182,134,119,20,152,138,1361
+2010,Maranhão,Hepatite B (HB),49114,46874,57088,60332,58267,55694,55516,58255,54291,58566,78316,59944,692257
+2010,Maranhão,Influenza (INF),509,469,80,1,2100,2678,1407,635,756,396,614,1061,10706
+2010,Maranhão,Influenza (Campanha) (INF),0,0,0,413228,413967,3294,0,0,0,0,0,0,830489
+2010,Maranhão,Influenza (Gestantes) (INF),0,0,0,0,164,0,21,31,21,8,25,40,310
+2010,Maranhão,Meningococo A/C (MnAC),5,9,0,0,3,4,7,0,3,6,0,0,37
+2010,Maranhão,Meningococo B/C (MnBC),0,0,0,0,0,0,0,0,0,0,0,1,1
+2010,Maranhão,Raiva - Cultivo Celular/Vero (RV),4486,4187,4303,4505,4584,4365,4304,4509,4689,4331,4598,3948,52809
+2010,Maranhão,Varicela,153,70,33,110,215,182,402,145,342,65,201,156,2074
+2010,Maranhão,Dupla Adulto (dT),51086,46101,66423,72578,71638,55627,44429,52800,48494,51828,60114,43276,664394
+2010,Maranhão,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,1,0,1
+2010,Maranhão,Dupla Viral (rotina) (SR),101,257,106,140,106,66,52,78,16,102,255,136,1415
+2010,Maranhão,Dupla Viral (mulheres idade fértil) (SR),1036,1283,1532,1361,300,270,64,88,139,179,202,100,6554
+2010,Maranhão,Dupla Viral (homens) (SR),580,755,789,565,82,200,66,17,48,31,38,9,3180
+2010,Maranhão,Hexavalente (HX),0,0,0,0,0,0,0,0,0,0,0,47,47
+2010,Maranhão,Poliomielite inativada (VIP),29,93,45,67,84,92,110,116,153,36,46,172,1043
+2010,Maranhão,Meningocócica Conjugada - C (MncC),249,178,175,65,210,214,253,228,234,337,2096,8919,13158
+2010,Maranhão,Oral Poliomielite (VOP),49447,43793,54766,46318,45379,67127,47789,70269,44665,45188,46639,40102,601482
+2010,Maranhão,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,644066,0,0,0,0,0,0,644066
+2010,Maranhão,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,2408,0,655137,0,0,0,0,657545
+2010,Maranhão,Oral de Rotavírus Humano (VORH),19529,17252,19236,16661,16233,16246,15024,19493,17292,13483,17632,15650,203731
+2010,Maranhão,Pentavalente (DTP+HB+Hib) (PENTA),58,0,0,132,36,29,49,45,31,78,68,0,526
+2010,Maranhão,Pneumocócica 10valente,0,291,180,188,202,172,241,303,322,5715,19189,22465,49268
+2010,Maranhão,Pneumocócica Conjugada 7 Valente (Pnc7),237,142,75,146,91,193,125,109,218,103,201,246,1886
+2010,Maranhão,Pneumocócica Polissacarídica 23 Valente (Pn23),407,172,336,196,155,174,191,7,20,7,16,34,1715
+2010,Maranhão,Tetravalente (DTP/Hib) (TETRA),35360,31150,37507,32188,31951,33409,31694,36500,30865,32624,34195,29247,396690
+2010,Maranhão,Tríplice Acelular (DTPa),67,44,43,68,45,54,68,62,73,64,102,37,727
+2010,Maranhão,Tríplice Bacteriana (DTP),20995,20118,26111,22741,21843,28986,19312,30691,19687,19203,21641,17442,268770
+2010,Maranhão,Tríplice Viral (SCR),23959,21939,27062,25224,24581,32622,22373,34395,27166,27699,36031,26777,329828
+2010,Maranhão,Imunoglobulina humana anti-Hepatite B (IGHAHB),6,6,11,8,6,10,10,102,11,8,8,22,208
+2010,Maranhão,Imunoglobulina humana anti-Rábica (IGHR),11,14,16,22,18,12,8,9,10,11,16,16,163
+2010,Maranhão,Imunoglobulina humana anti-Tetânica (IGHAT),2,5,1,4,2,2,1,0,0,6,62,10,95
+2010,Maranhão,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,2,4,0,2,0,2,0,10,17,0,8,46
+2010,Maranhão,Soro anti-Aracnídico (AC),6,40,4,1,7,4,26,12,21,4,13,0,138
+2010,Maranhão,Soro anti-Botrópico (BO),394,397,480,394,543,436,333,190,140,157,213,255,3932
+2010,Maranhão,Soro anti-Botrópico-Crotálico (BC),90,70,82,46,87,91,59,38,61,28,45,51,748
+2010,Maranhão,Soro anti-Botrópico-Laquético (BL),23,28,16,32,2,62,21,23,14,22,25,30,298
+2010,Maranhão,Soro anti-Botulínico (BTU),0,0,0,8,8,0,0,0,0,4,0,0,20
+2010,Maranhão,Soro anti-Crotálico (CR),371,212,233,163,130,89,161,176,105,61,167,135,2003
+2010,Maranhão,Soro anti-Diftérico (SAD),0,0,0,0,0,0,2,0,0,0,8,0,10
+2010,Maranhão,Soro anti-Elapídico (LP),0,8,0,2,10,10,5,0,0,0,0,5,40
+2010,Maranhão,Soro anti-Escorpiônico (ES),27,5,24,15,37,85,24,39,25,14,40,30,365
+2010,Maranhão,Soro anti-Rábico (RB),138,187,320,206,173,120,245,225,277,259,390,212,2752
+2010,Maranhão,Soro anti-Tetânico (SAT),302,162,104,156,252,176,243,215,302,282,212,279,2685

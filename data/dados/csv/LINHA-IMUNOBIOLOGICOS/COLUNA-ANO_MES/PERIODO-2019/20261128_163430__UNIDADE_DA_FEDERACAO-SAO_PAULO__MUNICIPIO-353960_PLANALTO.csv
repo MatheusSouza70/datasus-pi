@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353960 PLANALTO,Total,489,355,391,258,229,246,277,348,242,209,251,126,3421
+2019,São Paulo,353960 PLANALTO,BCG (BCG),0,3,1,1,0,0,0,0,4,1,0,0,10
+2019,São Paulo,353960 PLANALTO,Febre Amarela (FA),8,16,18,13,13,8,9,6,16,6,4,4,121
+2019,São Paulo,353960 PLANALTO,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,1,0,0,0,0,2
+2019,São Paulo,353960 PLANALTO,Hepatite A (HA),16,2,17,7,9,5,1,7,4,7,7,3,85
+2019,São Paulo,353960 PLANALTO,Hepatite B (HB),18,36,20,11,10,5,11,4,9,8,11,3,146
+2019,São Paulo,353960 PLANALTO,Hepatite B não soroconversão,1,1,0,1,1,0,0,2,3,0,0,0,9
+2019,São Paulo,353960 PLANALTO,Raiva - Cultivo Celular/Vero (RV),7,0,4,0,0,0,0,0,1,0,0,0,12
+2019,São Paulo,353960 PLANALTO,Varicela,14,6,12,16,4,5,11,12,9,10,9,7,115
+2019,São Paulo,353960 PLANALTO,Dupla Adulto (dT),37,39,36,42,41,28,36,35,21,23,23,5,366
+2019,São Paulo,353960 PLANALTO,Poliomielite inativada (VIP),53,26,26,19,15,13,15,16,15,15,18,13,244
+2019,São Paulo,353960 PLANALTO,Meningocócica Conjugada - C (MncC),48,55,31,18,17,20,27,26,28,20,22,16,328
+2019,São Paulo,353960 PLANALTO,Oral Poliomielite (VOP),30,8,33,21,14,10,12,13,9,10,9,6,175
+2019,São Paulo,353960 PLANALTO,Oral de Rotavírus Humano (VORH),37,19,15,11,6,7,8,11,12,11,12,8,157
+2019,São Paulo,353960 PLANALTO,Pentavalente (DTP+HB+Hib) (PENTA),53,27,26,19,26,12,17,15,10,19,18,13,255
+2019,São Paulo,353960 PLANALTO,Pneumocócica 10valente,56,36,19,12,11,13,15,16,21,16,19,13,247
+2019,São Paulo,353960 PLANALTO,Pneumocócica Polissacarídica 23 Valente (Pn23),4,0,1,1,4,2,0,0,2,0,1,0,15
+2019,São Paulo,353960 PLANALTO,Tríplice Acelular (DTPa),0,0,0,0,0,0,1,1,0,0,0,0,2
+2019,São Paulo,353960 PLANALTO,Tríplice Bacteriana (DTP),28,8,33,21,3,10,12,13,9,10,3,0,150
+2019,São Paulo,353960 PLANALTO,Tríplice Viral (SCR),38,42,37,28,23,89,90,147,53,44,81,31,703
+2019,São Paulo,353960 PLANALTO,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,São Paulo,353960 PLANALTO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",16,2,17,6,9,5,1,0,0,0,0,0,56
+2019,São Paulo,353960 PLANALTO,HPV Quadrivalente - Feminino,10,10,22,5,9,3,3,12,4,5,4,1,88
+2019,São Paulo,353960 PLANALTO,HPV Quadrivalente - Masculino,6,3,13,3,9,4,4,9,7,2,4,1,65
+2019,São Paulo,353960 PLANALTO,dTpa,9,16,10,3,5,7,3,2,4,2,6,2,69

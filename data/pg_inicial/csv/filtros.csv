@@ -1,0 +1,24 @@
+﻿filter_id,label,param_name,kind,multiple,qtd_opcoes
+L,Linha,Linha,linha,0,15
+C,Coluna,Coluna,coluna,0,9
+I,Medidas,Incremento,medida,1,1
+A,Períodos Disponíveis,PAno,periodo,1,29
+S1,Região,SRegião,selecao,1,7
+S2,Unidade da Federação,SUnidade da Federação,selecao,1,29
+S3,Município,SMunicípio,selecao,1,5599
+S4,Capital,SCapital,selecao,1,28
+S5,Região de Saúde (CIR),SRegião de Saúde (CIR),selecao,1,5635
+S6,Macrorregião de Saúde,SMacrorregião de Saúde,selecao,1,5635
+S7,Microrregião IBGE,SMicrorregião IBGE,selecao,1,5634
+S8,Região Metropolitana - RIDE,SRegião Metropolitana - RIDE,selecao,1,1322
+S9,Território da Cidadania,STerritório da Cidadania,selecao,1,1852
+S10,Mesorregião PNDR,SMesorregião PNDR,selecao,1,1165
+S11,Amazônia Legal,SAmazônia Legal,selecao,1,782
+S12,Semiárido,SSemiárido,selecao,1,1135
+S13,Faixa de Fronteira,SFaixa de Fronteira,selecao,1,590
+S14,Zona de Fronteira,SZona de Fronteira,selecao,1,121
+S15,Município de extrema pobreza,SMunicípio de extrema pobreza,selecao,1,1584
+S16,Imunobiológicos,SImunobiológicos,selecao,1,88
+S17,Dose,SDose,selecao,1,14
+S18,Ano/mês,SAno/mês,selecao,1,251
+S20,Faixa_Etária,SFaixa_Etária,selecao,1,106

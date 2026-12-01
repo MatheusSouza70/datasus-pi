@@ -1,0 +1,43 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2011/Jan,2011/Fev,2011/Mar,2011/Abr,2011/Mai,2011/Jun,2011/Jul,2011/Ago,2011/Out,2011/Nov,2011/Set,2011/Dez,Total
+2011,Espírito Santo,Total,140854,129287,138264,146075,176964,183380,168914,181023,143259,140086,157890,136821,1842817
+2011,Espírito Santo,BCG (BCG),4583,4635,4635,4290,4259,4385,6053,4128,4129,3663,4064,5002,53826
+2011,Espírito Santo,Febre Amarela (FA),1660,1482,1502,1878,1442,2202,2260,2415,1689,1836,1779,2140,22285
+2011,Espírito Santo,Febre Tifóide (FT),9,4,3,0,14,11,18,15,25,9,38,0,146
+2011,Espírito Santo,Haemophilus influenzae tipo b (Hib),19,95,81,105,99,18,98,65,96,56,61,257,1050
+2011,Espírito Santo,Hepatite A (HA),291,451,181,108,255,104,558,269,521,253,458,111,3560
+2011,Espírito Santo,Hepatite B (HB),17623,17404,19090,19523,24796,23751,26609,28136,24002,23279,24492,24474,273179
+2011,Espírito Santo,Hepatite B não soroconversão,0,0,10,0,0,0,0,0,0,0,0,0,10
+2011,Espírito Santo,Influenza (INF),115,69,213,479,7573,13784,9312,3998,1466,173,2946,45,40173
+2011,Espírito Santo,Influenza (Gestantes) (INF),0,0,2,2,86,60,174,196,157,0,201,0,878
+2011,Espírito Santo,Meningococo A/C (MnAC),3,4,3,1,4,0,3,5,3,31,1,18,76
+2011,Espírito Santo,Raiva - Cultivo Celular/Vero (RV),1723,1725,1622,1444,1678,1717,1732,1923,1741,1833,1842,1939,20919
+2011,Espírito Santo,Varicela,187,211,180,117,159,66,657,325,792,341,360,143,3538
+2011,Espírito Santo,Dupla Adulto (dT),19628,18242,19754,27997,41807,23694,25898,26274,21779,21831,23628,20466,290998
+2011,Espírito Santo,Dupla Infantil (DT),0,0,0,0,1,2,173,0,0,0,0,0,176
+2011,Espírito Santo,Dupla Viral (rotina) (SR),0,1,0,0,0,0,0,0,0,0,0,0,1
+2011,Espírito Santo,Dupla Viral (mulheres idade fértil) (SR),0,1,0,0,0,0,0,0,0,0,0,0,1
+2011,Espírito Santo,Hexavalente (HX),17,21,24,4,12,10,11,9,25,35,4,3,175
+2011,Espírito Santo,Poliomielite inativada (VIP),62,54,49,49,40,1,30,96,93,64,148,214,900
+2011,Espírito Santo,Meningocócica Conjugada - C (MncC),20567,13965,14358,13331,13207,15854,15214,14136,13788,13439,14401,12644,174904
+2011,Espírito Santo,Oral Poliomielite (VOP),17832,16372,17258,16859,18095,21415,18901,22626,17395,17276,17416,16546,217991
+2011,Espírito Santo,Oral de Rotavírus Humano (VORH),8501,7486,8513,7981,8305,9723,9265,10153,8554,8265,8760,7857,103363
+2011,Espírito Santo,Pentavalente (DTP+HB+Hib) (PENTA),112,68,51,9,41,29,201,62,112,40,97,13,835
+2011,Espírito Santo,Pneumocócica 10valente,15961,17203,18629,18069,18674,20297,17832,20239,17437,17036,18037,16368,215782
+2011,Espírito Santo,Pneumocócica Conjugada 7 Valente (Pnc7),13,1,15,0,0,0,0,0,1,58,0,9,97
+2011,Espírito Santo,Pneumocócica Polissacarídica 23 Valente (Pn23),133,190,657,944,1189,279,463,395,291,696,284,126,5647
+2011,Espírito Santo,Pneumocócica 13 valente,29,0,61,26,33,20,32,23,36,22,21,8,311
+2011,Espírito Santo,Tetravalente (DTP/Hib) (TETRA),13554,12169,13202,12522,12863,14806,13391,15515,13533,13151,13417,12537,160660
+2011,Espírito Santo,Tríplice Acelular (DTPa),72,81,72,66,59,24,114,52,10,23,33,337,943
+2011,Espírito Santo,Tríplice Bacteriana (DTP),7692,7368,7348,7952,9256,13618,9505,13822,6716,6625,9250,6460,105612
+2011,Espírito Santo,Tríplice Viral (SCR),9732,9579,10251,11340,12173,16809,9900,15646,8228,9050,15596,8214,136518
+2011,Espírito Santo,Imunoglobulina humana anti-Hepatite B (IGHAHB),9,16,10,30,16,8,19,18,13,39,7,14,199
+2011,Espírito Santo,Imunoglobulina humana anti-Rábica (IGHR),1,0,0,8,1,0,1,28,0,1,3,4,47
+2011,Espírito Santo,Imunoglobulina humana anti-Tetânica (IGHAT),2,1,0,1,1,0,1,0,0,0,11,0,17
+2011,Espírito Santo,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,14,1,0,0,5,0,14,34,31,19,24,14,156
+2011,Espírito Santo,Soro anti-Aracnídico (AC),9,4,3,20,10,9,5,0,4,9,10,16,99
+2011,Espírito Santo,Soro anti-Botrópico (BO),473,220,311,743,599,416,229,219,364,435,307,541,4857
+2011,Espírito Santo,Soro anti-Botrópico-Crotálico (BC),0,0,0,7,4,0,18,0,0,15,0,0,44
+2011,Espírito Santo,Soro anti-Diftérico (SAD),0,2,0,0,0,0,0,0,0,0,0,0,2
+2011,Espírito Santo,Soro anti-Escorpiônico (ES),115,67,85,70,110,164,125,118,112,102,95,80,1243
+2011,Espírito Santo,Soro anti-Rábico (RB),83,77,78,89,83,77,92,80,114,359,92,185,1409
+2011,Espírito Santo,Soro anti-Tetânico (SAT),30,18,13,11,15,27,6,3,2,22,7,36,190

@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2011/Jan,2011/Fev,2011/Mar,2011/Abr,2011/Mai,2011/Jun,2011/Jul,2011/Ago,2011/Out,2011/Nov,2011/Set,2011/Dez,Total
+2011,Pernambuco,Total,364084,404118,351205,401524,408944,512142,455643,532473,395828,400925,396728,382710,5006324
+2011,Pernambuco,BCG (BCG),12754,12223,12447,14422,14543,14524,13713,13959,12519,13511,13195,12036,159846
+2011,Pernambuco,Febre Amarela (FA),1380,1649,1292,1837,1859,2146,1569,2152,1929,1693,1701,1434,20641
+2011,Pernambuco,Febre Tifóide (FT),3,0,0,0,0,0,0,0,0,24,1,0,28
+2011,Pernambuco,Haemophilus influenzae tipo b (Hib),0,3,9,7,15,141,9,26,8,53,6,13,290
+2011,Pernambuco,Hepatite A (HA),4,10,7,3,23,12,16,8,5,33,11,11,143
+2011,Pernambuco,Hepatite B (HB),54231,59648,54588,62370,64334,66813,64824,72943,72199,71919,70053,69031,782953
+2011,Pernambuco,Influenza (INF),58,88,10,64,6767,6964,5629,6662,1920,48,3157,299,31666
+2011,Pernambuco,Influenza (Gestantes) (INF),9,1,1,1,222,157,168,253,169,21,177,0,1179
+2011,Pernambuco,Meningococo A/C (MnAC),9,4,0,18,15,6,3,11,1,31,1,9,108
+2011,Pernambuco,Raiva - Cultivo Celular/Vero (RV),6498,6842,6544,6516,6531,6173,6373,7459,7437,6698,7669,7858,82598
+2011,Pernambuco,Varicela,46,155,125,144,360,177,71,272,128,322,80,138,2018
+2011,Pernambuco,Dupla Adulto (dT),50630,57968,48492,58259,70795,57652,57360,62923,57124,62462,59992,54951,698608
+2011,Pernambuco,Dupla Infantil (DT),0,0,0,0,0,0,0,1,0,0,0,2,3
+2011,Pernambuco,Dupla Viral (rotina) (SR),85,48,46,95,37,111,69,114,70,7,43,19,744
+2011,Pernambuco,Dupla Viral (mulheres idade fértil) (SR),15,190,82,7,28,1,2,8,5,18,20,133,509
+2011,Pernambuco,Dupla Viral (homens) (SR),1,24,6,123,0,1,0,0,0,0,51,2,208
+2011,Pernambuco,Poliomielite inativada (VIP),17,4,2,2,12,8,6,8,19,9,7,28,122
+2011,Pernambuco,Meningocócica Conjugada - C (MncC),39524,48622,39202,43260,38456,37467,34681,40206,35347,35688,35009,34597,462059
+2011,Pernambuco,Oral Poliomielite (VOP),48200,51422,45348,50045,50052,96398,62860,90348,52288,51715,51894,50759,701329
+2011,Pernambuco,Oral de Rotavírus Humano (VORH),21062,22054,20790,22872,20105,22491,21643,27121,24936,24450,23280,23306,274110
+2011,Pernambuco,Pentavalente (DTP+HB+Hib) (PENTA),13,49,54,89,82,73,59,77,80,18,69,44,707
+2011,Pernambuco,Pneumocócica 10valente,42995,47791,40579,46538,42036,44858,42769,52222,44804,45604,42806,45169,538171
+2011,Pernambuco,Pneumocócica Conjugada 7 Valente (Pnc7),47,0,7,55,0,0,0,0,0,0,0,0,109
+2011,Pernambuco,Pneumocócica Polissacarídica 23 Valente (Pn23),41,71,67,2027,775,560,174,360,281,1414,186,477,6433
+2011,Pernambuco,Tetravalente (DTP/Hib) (TETRA),34601,37651,34242,37530,36768,42025,38086,45051,39562,39288,36938,38607,460349
+2011,Pernambuco,Tríplice Acelular (DTPa),0,7,3,6,7,4,3,9,8,0,4,12,63
+2011,Pernambuco,Tríplice Bacteriana (DTP),20543,23966,19892,23226,24204,32467,31770,39597,18834,19879,22142,19419,295939
+2011,Pernambuco,Tríplice Viral (SCR),29657,32003,25343,29928,28496,78692,72238,68986,24734,24359,26466,22246,463148
+2011,Pernambuco,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,0,3,0,2,0,1,3,4,108,121
+2011,Pernambuco,Imunoglobulina humana anti-Rábica (IGHR),171,171,201,137,127,203,152,97,96,116,77,269,1817
+2011,Pernambuco,Imunoglobulina humana anti-Tetânica (IGHAT),246,264,214,231,156,272,248,54,82,88,86,362,2303
+2011,Pernambuco,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,4,0,0,0,0,1,0,0,5
+2011,Pernambuco,Soro anti-Aracnídico (AC),2,5,1,0,2,5,0,2,0,0,0,0,17
+2011,Pernambuco,Soro anti-Botrópico (BO),99,144,293,235,375,341,209,283,118,130,133,121,2481
+2011,Pernambuco,Soro anti-Botrópico-Crotálico (BC),53,84,74,214,272,137,31,31,22,64,56,45,1083
+2011,Pernambuco,Soro anti-Botrópico-Laquético (BL),12,0,4,0,64,8,14,28,12,8,6,0,156
+2011,Pernambuco,Soro anti-Botulínico (BTU),0,0,7,0,2,0,0,0,32,29,28,0,98
+2011,Pernambuco,Soro anti-Crotálico (CR),41,66,93,89,194,54,94,56,4,45,64,37,837
+2011,Pernambuco,Soro anti-Diftérico (SAD),6,0,0,0,0,0,1,0,51,74,45,0,177
+2011,Pernambuco,Soro anti-Elapídico (LP),15,5,0,60,24,15,0,15,0,31,50,10,225
+2011,Pernambuco,Soro anti-Escorpiônico (ES),20,32,26,20,22,54,8,29,7,27,15,27,287
+2011,Pernambuco,Soro anti-Rábico (RB),630,534,749,638,779,704,589,811,632,610,778,771,8225
+2011,Pernambuco,Soro anti-Tetânico (SAT),366,320,365,456,398,428,200,291,364,435,428,360,4411

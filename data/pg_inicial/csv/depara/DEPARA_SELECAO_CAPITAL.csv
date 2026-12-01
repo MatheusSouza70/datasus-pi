@@ -1,0 +1,29 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+S4,Capital,SCapital,selecao,0,Todas as categorias,TODAS_AS_CATEGORIAS__,,,,True
+S4,Capital,SCapital,selecao,1,110020 Porto Velho,110020 Porto Velho|110020|6,110020,6,,False
+S4,Capital,SCapital,selecao,2,120040 Rio Branco,120040 Rio Branco|120040|6,120040,6,,False
+S4,Capital,SCapital,selecao,3,130260 Manaus,"130260 Manaus|130260,132603|6","130260,132603",6,,False
+S4,Capital,SCapital,selecao,4,140010 Boa Vista,"140010 Boa Vista|140010,140100|6","140010,140100",6,,False
+S4,Capital,SCapital,selecao,5,150140 Belém,150140 Belém|150140|6,150140,6,,False
+S4,Capital,SCapital,selecao,6,160030 Macapá,160030 Macapá|160030|6,160030,6,,False
+S4,Capital,SCapital,selecao,7,172100 Palmas,172100 Palmas|172100|6,172100,6,,False
+S4,Capital,SCapital,selecao,8,211130 São Luís,211130 São Luís|211130|6,211130,6,,False
+S4,Capital,SCapital,selecao,9,221100 Teresina,221100 Teresina|221100|6,221100,6,,False
+S4,Capital,SCapital,selecao,10,230440 Fortaleza,230440 Fortaleza|230440|6,230440,6,,False
+S4,Capital,SCapital,selecao,11,240810 Natal,240810 Natal|240810|6,240810,6,,False
+S4,Capital,SCapital,selecao,12,250750 João Pessoa,"250750 João Pessoa|250750,257507|6","250750,257507",6,,False
+S4,Capital,SCapital,selecao,13,261160 Recife,261160 Recife|261160|6,261160,6,,False
+S4,Capital,SCapital,selecao,14,270430 Maceió,270430 Maceió|270430|6,270430,6,,False
+S4,Capital,SCapital,selecao,15,280030 Aracaju,280030 Aracaju|280030|6,280030,6,,False
+S4,Capital,SCapital,selecao,16,292740 Salvador,292740 Salvador|292740|6,292740,6,,False
+S4,Capital,SCapital,selecao,17,310620 Belo Horizonte,310620 Belo Horizonte|310620|6,310620,6,,False
+S4,Capital,SCapital,selecao,18,320530 Vitória,320530 Vitória|320530|6,320530,6,,False
+S4,Capital,SCapital,selecao,19,330455 Rio de Janeiro,"330455 Rio de Janeiro|330455,334501-334530|6","330455,334501-334530",6,,False
+S4,Capital,SCapital,selecao,20,355030 São Paulo,"355030 São Paulo|355030,358001-358058|6","355030,358001-358058",6,,False
+S4,Capital,SCapital,selecao,21,410690 Curitiba,410690 Curitiba|410690|6,410690,6,,False
+S4,Capital,SCapital,selecao,22,420540 Florianópolis,420540 Florianópolis|420540|6,420540,6,,False
+S4,Capital,SCapital,selecao,23,431490 Porto Alegre,431490 Porto Alegre|431490|6,431490,6,,False
+S4,Capital,SCapital,selecao,24,500270 Campo Grande,500270 Campo Grande|500270|6,500270,6,,False
+S4,Capital,SCapital,selecao,25,510340 Cuiabá,510340 Cuiabá|510340|6,510340,6,,False
+S4,Capital,SCapital,selecao,26,520870 Goiânia,"520870 Goiânia|520870,528707|6","520870,528707",6,,False
+S4,Capital,SCapital,selecao,27,530010 Brasília,"530010 Brasília|530010,530000-530009,530011-539999|6","530010,530000-530009,530011-539999",6,,False

@@ -1,0 +1,29 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,352610 JUQUIA,Total,627,468,612,572,1693,1168,1197,1048,772,761,896,554,10368
+2022,São Paulo,352610 JUQUIA,BCG (BCG),6,3,7,10,87,57,60,17,17,12,13,19,308
+2022,São Paulo,352610 JUQUIA,Febre Amarela (FA),60,35,39,33,143,120,107,75,58,53,60,43,826
+2022,São Paulo,352610 JUQUIA,Haemophilus influenzae tipo b (Hib),0,0,1,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,352610 JUQUIA,Hepatite A (HA),16,9,17,16,43,35,31,21,19,26,26,21,280
+2022,São Paulo,352610 JUQUIA,Hepatite B (HB),23,22,32,34,114,63,83,78,36,33,43,40,601
+2022,São Paulo,352610 JUQUIA,Influenza (INF),0,1,0,2,5,1,0,0,1,4,2,0,16
+2022,São Paulo,352610 JUQUIA,Varicela,33,25,37,30,68,54,49,53,41,45,44,27,506
+2022,São Paulo,352610 JUQUIA,Dupla Adulto (dT),39,30,41,40,114,50,64,53,51,50,65,29,626
+2022,São Paulo,352610 JUQUIA,Hexavalente (HX),0,1,0,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,352610 JUQUIA,Poliomielite inativada (VIP),64,46,54,42,168,97,106,77,62,72,83,41,912
+2022,São Paulo,352610 JUQUIA,Meningocócica Conjugada - C (MncC),51,48,56,48,108,86,75,100,79,56,65,54,826
+2022,São Paulo,352610 JUQUIA,Oral Poliomielite (VOP),31,22,47,28,81,58,49,50,36,46,44,26,518
+2022,São Paulo,352610 JUQUIA,Oral de Rotavírus Humano (VORH),37,30,32,28,57,43,51,57,34,44,44,26,483
+2022,São Paulo,352610 JUQUIA,Pentavalente (DTP+HB+Hib) (PENTA),65,47,54,43,186,114,148,77,63,73,82,41,993
+2022,São Paulo,352610 JUQUIA,Pneumocócica 10valente,48,38,38,46,114,81,81,89,68,51,63,42,759
+2022,São Paulo,352610 JUQUIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,3,0,1,1,0,7,0,3,1,0,16
+2022,São Paulo,352610 JUQUIA,Pneumocócica 13 valente,1,0,0,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,352610 JUQUIA,Tríplice Acelular (DTPa),0,0,1,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,352610 JUQUIA,Tríplice Bacteriana (DTP),33,27,40,34,84,66,66,54,46,44,46,24,564
+2022,São Paulo,352610 JUQUIA,Tríplice Viral (SCR),54,39,55,75,202,147,152,119,88,72,87,45,1135
+2022,São Paulo,352610 JUQUIA,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,0,8,0,5,0,0,0,0,0,13
+2022,São Paulo,352610 JUQUIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,1,6,3,9,1,9,2,1,0,1,3,37
+2022,São Paulo,352610 JUQUIA,HPV Quadrivalente - Feminino,15,8,8,11,21,21,20,29,25,23,29,15,225
+2022,São Paulo,352610 JUQUIA,HPV Quadrivalente - Masculino,10,6,8,5,24,18,8,20,18,17,39,17,190
+2022,São Paulo,352610 JUQUIA,dT/dTpa Gestante,14,12,17,20,22,22,13,27,6,11,20,17,201
+2022,São Paulo,352610 JUQUIA,Meningocócica ACWY135,12,5,4,4,19,14,10,15,17,15,19,6,140
+2022,São Paulo,352610 JUQUIA,dTpa,14,13,15,20,15,19,10,28,6,11,20,18,189

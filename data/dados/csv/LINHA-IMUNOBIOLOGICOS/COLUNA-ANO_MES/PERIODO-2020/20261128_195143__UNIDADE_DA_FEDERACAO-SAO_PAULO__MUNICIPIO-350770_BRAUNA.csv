@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,350770 BRAUNA,Total,213,246,207,163,195,28,166,199,249,315,220,147,2348
+2020,São Paulo,350770 BRAUNA,BCG (BCG),3,7,2,5,0,2,2,0,4,2,1,0,28
+2020,São Paulo,350770 BRAUNA,Febre Amarela (FA),4,42,11,5,26,2,11,17,30,36,15,11,210
+2020,São Paulo,350770 BRAUNA,Hepatite A (HA),6,4,5,5,10,0,7,2,7,3,5,2,56
+2020,São Paulo,350770 BRAUNA,Hepatite B (HB),5,9,11,6,2,1,0,7,13,12,4,4,74
+2020,São Paulo,350770 BRAUNA,Influenza (INF),0,1,0,0,0,0,0,0,1,1,2,1,6
+2020,São Paulo,350770 BRAUNA,Varicela,12,10,8,4,19,2,8,3,13,22,11,5,117
+2020,São Paulo,350770 BRAUNA,Dupla Adulto (dT),15,35,25,12,15,3,10,34,37,20,10,15,231
+2020,São Paulo,350770 BRAUNA,Poliomielite inativada (VIP),18,10,17,17,21,1,14,14,15,16,14,16,173
+2020,São Paulo,350770 BRAUNA,Meningocócica Conjugada - C (MncC),15,28,13,25,8,4,14,11,17,15,23,12,185
+2020,São Paulo,350770 BRAUNA,Oral Poliomielite (VOP),15,0,0,8,11,0,15,9,15,21,11,6,111
+2020,São Paulo,350770 BRAUNA,Oral de Rotavírus Humano (VORH),11,7,14,11,10,1,9,14,7,12,7,9,112
+2020,São Paulo,350770 BRAUNA,Pentavalente (DTP+HB+Hib) (PENTA),34,11,20,18,18,0,17,13,15,14,18,17,195
+2020,São Paulo,350770 BRAUNA,Pneumocócica 10valente,17,8,20,16,10,3,14,16,12,22,17,14,169
+2020,São Paulo,350770 BRAUNA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,8,3,0,0,0,0,1,0,0,0,12
+2020,São Paulo,350770 BRAUNA,Tríplice Bacteriana (DTP),0,0,0,7,21,0,20,12,21,28,14,4,127
+2020,São Paulo,350770 BRAUNA,Tríplice Viral (SCR),30,26,27,12,13,6,16,28,22,29,25,13,247
+2020,São Paulo,350770 BRAUNA,HPV Quadrivalente - Feminino,3,17,9,0,1,0,2,3,4,13,7,7,66
+2020,São Paulo,350770 BRAUNA,HPV Quadrivalente - Masculino,6,23,10,0,6,1,0,3,4,5,7,3,68
+2020,São Paulo,350770 BRAUNA,dT/dTpa Gestante,10,4,3,4,2,0,2,1,2,12,5,0,45
+2020,São Paulo,350770 BRAUNA,Meningocócica ACWY135,0,0,0,0,0,2,3,10,6,18,15,7,61
+2020,São Paulo,350770 BRAUNA,dTpa,9,4,4,5,2,0,2,2,3,14,9,1,55

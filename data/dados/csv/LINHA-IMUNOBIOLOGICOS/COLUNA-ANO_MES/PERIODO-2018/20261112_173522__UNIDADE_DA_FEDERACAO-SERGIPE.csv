@@ -1,0 +1,49 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Sergipe,Total,101967,81977,85538,91294,88229,80807,112735,144764,90263,100097,92158,65903,1135732
+2018,Sergipe,BCG (BCG),3252,2702,2663,3495,4059,3891,3694,2552,2544,2664,2741,1402,35659
+2018,Sergipe,BCG - Hanseníase (BCG),31,27,38,22,21,9,41,7,18,34,38,25,311
+2018,Sergipe,Febre Amarela (FA),13055,8147,5794,3230,2492,1694,2710,1976,1444,1001,1449,1855,44847
+2018,Sergipe,Haemophilus influenzae tipo b (Hib),0,0,1,4,5,25,29,17,19,17,14,13,144
+2018,Sergipe,Hepatite A (HA),2371,1816,1930,2205,2093,1975,3307,4289,2401,2661,2332,1821,29201
+2018,Sergipe,Hepatite B (HB),8771,8504,7671,8794,9707,8503,10093,10291,8121,8132,7714,5116,101417
+2018,Sergipe,Hepatite B não soroconversão,0,0,30,17,0,0,9,1,33,0,1,2,93
+2018,Sergipe,Influenza (INF),41,32,33,451,184,212,602,451,106,52,36,13,2213
+2018,Sergipe,Meningococo A/C (MnAC),0,0,2,0,0,0,0,0,0,0,0,0,2
+2018,Sergipe,Raiva - Cultivo Celular/Vero (RV),214,241,305,273,205,229,237,237,201,243,213,182,2780
+2018,Sergipe,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,2,0,0,0,0,0,0,0,0,2
+2018,Sergipe,Varicela,3659,3643,3935,4733,4839,3806,6558,8302,4067,4439,3963,2943,54887
+2018,Sergipe,Dupla Adulto (dT),9051,7399,7744,8118,8833,7196,10090,12218,9264,9897,9096,6372,105278
+2018,Sergipe,Hexavalente (HX),15,10,26,27,30,28,35,36,28,37,28,26,326
+2018,Sergipe,Poliomielite inativada (VIP),8511,6804,7171,7473,7133,7064,9252,9077,7602,8774,8052,6587,93500
+2018,Sergipe,Meningocócica Conjugada - C (MncC),9014,7731,8795,9596,8661,7773,10448,10024,7592,9194,8984,7036,104848
+2018,Sergipe,Oral Poliomielite (VOP),4390,3290,3609,4034,4046,3452,5986,10049,3691,3740,3398,2737,52422
+2018,Sergipe,Oral de Rotavírus Humano (VORH),5659,4520,4713,5019,4742,4944,6260,6004,5109,5666,5084,4166,61886
+2018,Sergipe,Pentavalente (DTP+HB+Hib) (PENTA),8835,7087,7258,7621,7297,7475,9524,9596,7869,10192,9724,7239,99717
+2018,Sergipe,Pneumocócica 10valente,8032,6773,7132,7625,7253,7351,9511,10293,7086,8079,7448,6090,92673
+2018,Sergipe,Pneumocócica Polissacarídica 23 Valente (Pn23),17,25,42,53,143,101,80,126,196,262,78,61,1184
+2018,Sergipe,Pneumocócica 13 valente,14,9,19,24,20,30,35,36,33,36,37,36,329
+2018,Sergipe,Tríplice Acelular (DTPa),0,0,0,0,19,10,19,22,20,16,17,12,135
+2018,Sergipe,Tríplice Bacteriana (DTP),4515,3492,3674,4354,4118,3585,5911,8337,4023,2999,2333,2387,49728
+2018,Sergipe,Tríplice Viral (SCR),6539,5061,5874,6654,6147,6348,11199,32745,10974,14889,13783,5828,126041
+2018,Sergipe,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,1,1,1,1,2,1,6,4,0,17
+2018,Sergipe,Imunoglobulina humana anti-Rábica (IGHR),8,0,0,0,0,0,20,52,29,0,0,5,114
+2018,Sergipe,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,1,0,0,50,0,0,0,0,0,51
+2018,Sergipe,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,0,0,5,0,5,0,0,0,0,11
+2018,Sergipe,Soro anti-Aracnídico (AC),2,0,0,0,0,0,9,0,2,0,0,0,13
+2018,Sergipe,Soro anti-Botrópico (BO),13,7,7,42,5,11,26,12,0,24,15,0,162
+2018,Sergipe,Soro anti-Botrópico-Crotálico (BC),0,0,8,3,0,0,10,4,0,0,5,0,30
+2018,Sergipe,Soro anti-Botrópico-Laquético (BL),10,0,0,0,0,0,0,0,0,0,0,0,10
+2018,Sergipe,Soro anti-Crotálico (CR),0,5,5,0,0,0,0,17,0,0,0,0,27
+2018,Sergipe,Soro anti-Diftérico (SAD),0,0,0,0,0,16,0,0,0,0,0,0,16
+2018,Sergipe,Soro anti-Elapídico (LP),0,2,0,0,4,0,8,0,0,0,0,0,14
+2018,Sergipe,Soro anti-Escorpiônico (ES),13,10,17,25,5,2,11,6,0,4,9,7,109
+2018,Sergipe,Soro anti-Rábico (RB),74,60,98,81,20,1,85,68,18,99,30,5,639
+2018,Sergipe,Soro anti-Tetânico (SAT),227,128,190,207,18,126,253,201,274,260,189,5,2078
+2018,Sergipe,Esq.Seq. VIP/VOP,127,214,183,0,0,9,1,0,0,5,0,0,539
+2018,Sergipe,Penta inativada (DTPa/Hib/Vip),0,21,0,0,0,0,0,0,0,0,0,0,21
+2018,Sergipe,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,11,6,8,13,15,39,235,5,8,14,44,409
+2018,Sergipe,HPV Quadrivalente - Feminino,1529,1082,2058,2273,2076,1627,2302,2819,2786,2360,1675,1049,23636
+2018,Sergipe,HPV Quadrivalente - Masculino,1510,1045,2437,2615,2123,1502,2185,2591,2821,2293,1504,1011,23637
+2018,Sergipe,Rotavírus pentavalente,4,8,12,18,16,20,22,26,24,26,32,25,233
+2018,Sergipe,Meningocócica ACWY135,0,4,18,31,30,15,49,38,31,15,20,34,285
+2018,Sergipe,dTpa,2452,2067,2040,2165,1871,1756,2034,2002,1831,1973,2098,1769,24058

@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Rio Grande do Sul,Dose única,Total,20492,18004,23890,27703,30431,31517,33328,39537,25270,29162,25464,19562,324360
+2018,Rio Grande do Sul,Dose única,BCG (BCG),11078,8096,11069,11565,11345,11080,11748,12177,9673,11338,9653,9104,127926
+2018,Rio Grande do Sul,Dose única,BCG - Hanseníase (BCG),117,111,148,141,132,127,125,1,1,1,1,0,905
+2018,Rio Grande do Sul,Dose única,Febre Tifóide (FT),3,3,0,1,4,3,3,3,1,9,1,4,35
+2018,Rio Grande do Sul,Dose única,Haemophilus influenzae tipo b (Hib),0,1,0,3,10,12,1,16,5,5,4,3,60
+2018,Rio Grande do Sul,Dose única,Hepatite A (HA),0,0,0,34,125,166,248,0,0,0,0,0,573
+2018,Rio Grande do Sul,Dose única,Influenza (INF),0,2,38,711,5645,5253,2500,574,1829,1785,6,36,18379
+2018,Rio Grande do Sul,Dose única,Meningocócica Conjugada - C (MncC),3959,4050,6208,7981,6060,5479,4164,4455,4039,4471,4795,2747,58408
+2018,Rio Grande do Sul,Dose única,Pneumocócica 10valente,119,107,126,120,107,108,136,196,107,82,122,47,1377
+2018,Rio Grande do Sul,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),37,37,70,64,82,200,128,87,17,39,48,26,835
+2018,Rio Grande do Sul,Dose única,Pneumocócica 13 valente,15,37,39,23,62,85,21,43,15,76,14,7,437
+2018,Rio Grande do Sul,Dose única,Tríplice Viral (SCR),0,0,0,0,0,6,25,1056,165,6,1,2,1261
+2018,Rio Grande do Sul,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",5162,5550,6178,7050,6857,8986,14170,20890,9401,11324,10799,7570,113937
+2018,Rio Grande do Sul,Dose única,Meningocócica ACWY135,2,10,14,10,2,12,59,39,17,26,20,16,227

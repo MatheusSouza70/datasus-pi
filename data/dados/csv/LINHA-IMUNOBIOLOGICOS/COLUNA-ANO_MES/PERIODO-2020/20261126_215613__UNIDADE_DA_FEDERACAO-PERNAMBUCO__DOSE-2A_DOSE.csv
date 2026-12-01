@@ -1,0 +1,33 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Pernambuco,2ª dose,Total,100319,86983,75917,58713,85591,77536,109555,102448,90273,125452,90332,60366,1063485
+2020,Pernambuco,2ª dose,Febre Tifóide (FT),0,0,0,0,2,0,0,0,0,0,0,0,2
+2020,Pernambuco,2ª dose,Haemophilus influenzae tipo b (Hib),2,9,2,1,3,2,5,4,6,4,11,5,54
+2020,Pernambuco,2ª dose,Hepatite A (HA),106,79,33,1,3,9,24,24,54,65,59,43,500
+2020,Pernambuco,2ª dose,Hepatite B (HB),4946,3799,4182,2513,3674,3730,5189,5196,3415,4382,4471,2430,47927
+2020,Pernambuco,2ª dose,Hepatite B não soroconversão,26,9,14,3,3,5,2,5,12,6,9,7,101
+2020,Pernambuco,2ª dose,Influenza (INF),1,1,0,1,48,73,135,91,42,111,47,7,557
+2020,Pernambuco,2ª dose,Raiva - Cultivo Celular/Vero (RV),362,228,270,202,203,238,324,354,316,367,406,283,3553
+2020,Pernambuco,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),3,3,2,3,1,3,0,4,1,3,1,0,24
+2020,Pernambuco,2ª dose,Varicela,7336,5638,5461,3321,8476,6914,8364,7223,6429,15014,7539,3256,84971
+2020,Pernambuco,2ª dose,Dupla Adulto (dT),7896,6247,6012,4455,6812,5697,8258,7834,6781,8147,6787,5041,79967
+2020,Pernambuco,2ª dose,Dupla Infantil (DT),6,3,3,1,2,1,6,0,0,3,0,0,25
+2020,Pernambuco,2ª dose,Dupla Viral (rotina) (SR),5,3,0,17,73,65,50,85,12,0,0,1,311
+2020,Pernambuco,2ª dose,Hexavalente (HX),36,19,16,11,0,1,1,15,35,18,30,36,218
+2020,Pernambuco,2ª dose,Poliomielite inativada (VIP),10478,6710,6887,6735,8771,8250,12023,11150,9940,10719,9902,7407,108972
+2020,Pernambuco,2ª dose,Meningocócica Conjugada - C (MncC),9816,6791,6457,6029,8633,7619,11035,10236,9322,10232,9855,7457,103482
+2020,Pernambuco,2ª dose,Oral Poliomielite (VOP),218,115,117,84,282,210,349,227,149,1622,472,88,3933
+2020,Pernambuco,2ª dose,Oral de Rotavírus Humano (VORH),9938,6222,6429,6492,7973,7534,10792,10130,8974,9483,9011,6924,99902
+2020,Pernambuco,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),10667,7103,5835,9037,9760,9403,13312,12186,10698,12860,10547,7876,119284
+2020,Pernambuco,2ª dose,Pneumocócica 10valente,10350,6618,6725,6596,8528,8118,11808,10933,9760,10336,9666,7296,106734
+2020,Pernambuco,2ª dose,Pneumocócica 13 valente,87,92,52,16,18,11,9,30,50,40,37,36,478
+2020,Pernambuco,2ª dose,Tríplice Acelular (DTPa),46,22,7,6,20,9,10,4,12,11,18,13,178
+2020,Pernambuco,2ª dose,Tríplice Bacteriana (DTP),412,439,573,392,872,725,971,732,705,1393,597,246,8057
+2020,Pernambuco,2ª dose,Tríplice Viral (SCR),19057,25627,16410,8506,12790,12265,18088,17384,15113,21148,11583,6625,184596
+2020,Pernambuco,2ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,0,5,0,0,0,1,9,15,10,13,1,56
+2020,Pernambuco,2ª dose,HPV Quadrivalente - Feminino,3510,5453,5015,1534,4282,3158,4404,4383,3840,10537,4620,2081,52817
+2020,Pernambuco,2ª dose,HPV Quadrivalente - Masculino,2507,4091,3778,1299,2784,2051,2517,2439,2783,7129,2862,1607,35847
+2020,Pernambuco,2ª dose,dT/dTpa Gestante,1522,970,1034,1048,1080,1014,1299,1208,1280,1199,1176,1120,13950
+2020,Pernambuco,2ª dose,Rotavírus pentavalente,73,71,51,13,14,13,7,26,53,34,35,33,423
+2020,Pernambuco,2ª dose,Meningocócica ACWY135,139,94,52,16,19,23,25,29,51,62,71,66,647
+2020,Pernambuco,2ª dose,dTpa,502,345,400,362,444,366,514,462,323,422,400,275,4815
+2020,Pernambuco,2ª dose,Meningocócica  B,270,182,95,19,21,29,33,45,102,95,107,106,1104

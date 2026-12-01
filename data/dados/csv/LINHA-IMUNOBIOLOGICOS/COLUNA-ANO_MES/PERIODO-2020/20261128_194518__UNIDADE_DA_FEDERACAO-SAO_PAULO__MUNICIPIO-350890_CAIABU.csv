@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,350890 CAIABU,Total,169,211,233,187,151,186,152,417,234,158,93,103,2294
+2020,São Paulo,350890 CAIABU,BCG (BCG),5,5,7,10,4,5,5,2,4,2,2,5,56
+2020,São Paulo,350890 CAIABU,Febre Amarela (FA),8,16,6,3,4,11,6,17,12,7,4,8,102
+2020,São Paulo,350890 CAIABU,Hepatite A (HA),3,3,1,7,1,1,1,9,8,2,1,5,42
+2020,São Paulo,350890 CAIABU,Hepatite B (HB),12,11,65,35,16,23,11,14,8,18,6,6,225
+2020,São Paulo,350890 CAIABU,Influenza (INF),0,0,0,0,0,0,1,2,0,0,0,0,3
+2020,São Paulo,350890 CAIABU,Varicela,10,4,10,8,5,1,5,21,10,2,1,6,83
+2020,São Paulo,350890 CAIABU,Dupla Adulto (dT),11,39,50,8,16,17,23,46,27,13,8,3,261
+2020,São Paulo,350890 CAIABU,Poliomielite inativada (VIP),7,8,9,14,11,29,14,19,10,16,9,8,154
+2020,São Paulo,350890 CAIABU,Meningocócica Conjugada - C (MncC),16,22,14,6,27,16,16,13,14,10,12,8,174
+2020,São Paulo,350890 CAIABU,Oral Poliomielite (VOP),9,4,10,8,5,2,5,21,10,2,1,6,83
+2020,São Paulo,350890 CAIABU,Oral de Rotavírus Humano (VORH),6,6,6,13,10,17,11,11,4,10,8,5,107
+2020,São Paulo,350890 CAIABU,Pentavalente (DTP+HB+Hib) (PENTA),7,8,11,15,10,28,14,19,10,16,9,8,155
+2020,São Paulo,350890 CAIABU,Pneumocócica 10valente,16,8,12,22,19,23,13,14,6,12,11,8,164
+2020,São Paulo,350890 CAIABU,Tríplice Bacteriana (DTP),9,4,10,8,5,2,5,21,10,2,1,6,83
+2020,São Paulo,350890 CAIABU,Tríplice Viral (SCR),16,31,5,25,8,3,6,168,93,24,8,12,399
+2020,São Paulo,350890 CAIABU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,1,0,0,1,0,1,0,0,1,0,4
+2020,São Paulo,350890 CAIABU,HPV Quadrivalente - Feminino,8,18,3,1,4,2,8,7,2,11,1,2,67
+2020,São Paulo,350890 CAIABU,HPV Quadrivalente - Masculino,4,16,6,2,0,1,0,3,2,7,1,1,43
+2020,São Paulo,350890 CAIABU,dT/dTpa Gestante,11,4,4,1,3,2,4,4,2,1,3,3,42
+2020,São Paulo,350890 CAIABU,Meningocócica ACWY135,0,0,0,0,0,0,0,1,0,2,0,1,4
+2020,São Paulo,350890 CAIABU,dTpa,11,4,3,1,3,2,4,4,2,1,6,2,43

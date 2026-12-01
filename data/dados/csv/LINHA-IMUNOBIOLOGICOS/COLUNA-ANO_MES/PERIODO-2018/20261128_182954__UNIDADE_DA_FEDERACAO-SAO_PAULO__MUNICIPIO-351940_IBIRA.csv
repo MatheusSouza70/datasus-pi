@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351940 IBIRA,Total,830,407,463,554,503,452,441,1186,392,462,415,355,6460
+2018,São Paulo,351940 IBIRA,BCG (BCG),1,1,4,2,3,0,1,1,0,0,1,0,14
+2018,São Paulo,351940 IBIRA,Febre Amarela (FA),302,55,59,46,38,13,25,27,23,21,19,17,645
+2018,São Paulo,351940 IBIRA,Hepatite A (HA),17,10,6,9,5,17,15,19,14,10,20,19,161
+2018,São Paulo,351940 IBIRA,Hepatite B (HB),61,22,28,41,67,19,27,25,44,26,44,13,417
+2018,São Paulo,351940 IBIRA,Influenza (INF),0,0,0,6,22,13,15,12,0,0,0,0,68
+2018,São Paulo,351940 IBIRA,Varicela,16,14,63,81,29,28,22,41,21,18,4,20,357
+2018,São Paulo,351940 IBIRA,Dupla Adulto (dT),119,38,42,53,65,37,40,55,59,66,60,32,666
+2018,São Paulo,351940 IBIRA,Poliomielite inativada (VIP),32,34,30,26,36,32,39,36,23,40,33,26,387
+2018,São Paulo,351940 IBIRA,Meningocócica Conjugada - C (MncC),41,32,54,56,47,62,47,73,35,29,35,25,536
+2018,São Paulo,351940 IBIRA,Oral Poliomielite (VOP),37,21,21,29,16,34,25,55,29,32,25,41,365
+2018,São Paulo,351940 IBIRA,Oral de Rotavírus Humano (VORH),22,20,17,22,27,18,25,24,14,26,20,16,251
+2018,São Paulo,351940 IBIRA,Pentavalente (DTP+HB+Hib) (PENTA),32,35,24,29,36,34,39,37,23,55,40,26,410
+2018,São Paulo,351940 IBIRA,Pneumocócica 10valente,36,35,26,42,37,39,36,57,27,37,36,33,441
+2018,São Paulo,351940 IBIRA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,2,5,6,3,2,3,2,3,0,0,27
+2018,São Paulo,351940 IBIRA,Tríplice Acelular (DTPa),0,0,0,0,0,0,1,0,0,0,0,0,1
+2018,São Paulo,351940 IBIRA,Tríplice Bacteriana (DTP),35,21,22,30,16,34,23,57,28,17,17,42,342
+2018,São Paulo,351940 IBIRA,Tríplice Viral (SCR),37,31,23,32,21,40,30,600,24,20,17,16,891
+2018,São Paulo,351940 IBIRA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,14,6,9,20,17,66
+2018,São Paulo,351940 IBIRA,HPV Quadrivalente - Feminino,13,11,11,11,12,12,10,9,6,13,4,1,113
+2018,São Paulo,351940 IBIRA,HPV Quadrivalente - Masculino,16,14,28,22,10,11,12,16,6,23,7,1,166
+2018,São Paulo,351940 IBIRA,dTpa,13,12,3,12,10,6,7,25,8,17,13,10,136

@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Paraná,3ª dose,Total,41055,32066,38853,36779,38196,33999,39547,44437,32576,41205,41578,29464,449755
+2018,Paraná,3ª dose,Haemophilus influenzae tipo b (Hib),8,11,13,13,14,21,21,36,32,51,35,26,281
+2018,Paraná,3ª dose,Hepatite B (HB),4115,3193,3229,4106,4459,3241,3510,4435,2990,4079,5742,3238,46337
+2018,Paraná,3ª dose,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,0,2,0,2
+2018,Paraná,3ª dose,Raiva - Cultivo Celular/Vero (RV),80,65,82,78,91,77,109,105,74,108,80,72,1021
+2018,Paraná,3ª dose,Dupla Adulto (dT),5834,4241,4410,5238,5993,5478,6452,7487,5326,6360,6177,4436,67432
+2018,Paraná,3ª dose,Hexavalente (HX),206,205,261,184,261,249,308,326,311,333,322,276,3242
+2018,Paraná,3ª dose,Poliomielite inativada (VIP),14668,10755,11688,10347,10581,10321,12500,13518,10742,13858,13150,9814,141942
+2018,Paraná,3ª dose,Oral Poliomielite (VOP),145,95,67,80,84,90,90,824,110,106,170,86,1947
+2018,Paraná,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),14864,10775,11752,10412,10581,10321,12605,13849,10759,13921,13297,9834,142970
+2018,Paraná,3ª dose,Pneumocócica 10valente,86,235,314,347,351,356,420,497,265,365,438,302,3976
+2018,Paraná,3ª dose,Pneumocócica 13 valente,272,247,285,215,268,261,333,343,310,338,322,299,3493
+2018,Paraná,3ª dose,Tríplice Acelular (DTPa),25,18,29,26,32,32,29,45,38,48,32,43,397
+2018,Paraná,3ª dose,Tríplice Bacteriana (DTP),57,34,29,40,33,37,42,68,29,23,33,19,444
+2018,Paraná,3ª dose,Esq.Seq. VIP/VOP,0,0,0,0,0,0,1,6,0,0,0,0,7
+2018,Paraná,3ª dose,Penta inativada (DTPa/Hib/Vip),3,0,0,0,0,0,0,0,0,0,0,0,3
+2018,Paraná,3ª dose,HPV Quadrivalente - Feminino,120,1137,3900,3300,3121,1728,1497,1316,537,581,543,230,18010
+2018,Paraná,3ª dose,HPV Quadrivalente - Masculino,38,537,2166,1873,1802,1173,936,823,407,382,612,246,10995
+2018,Paraná,3ª dose,Rotavírus pentavalente,184,168,195,127,166,182,207,198,215,241,234,187,2304
+2018,Paraná,3ª dose,Meningocócica ACWY135,23,56,135,83,70,144,194,224,144,77,55,69,1274
+2018,Paraná,3ª dose,dTpa,327,294,298,310,289,288,293,337,287,334,334,287,3678

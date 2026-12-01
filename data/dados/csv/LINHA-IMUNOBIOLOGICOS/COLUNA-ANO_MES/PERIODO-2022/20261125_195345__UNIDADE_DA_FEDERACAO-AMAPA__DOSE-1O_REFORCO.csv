@@ -1,0 +1,18 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Amapá,1º reforço,Total,2533,2594,2618,2460,2503,2443,2416,3819,3263,3381,3463,3509,35002
+2022,Amapá,1º reforço,Febre Amarela (FA),2,1,1,1,0,2,1,2,2,1,1,1,15
+2022,Amapá,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,0,0,0,0,0,0,0,1
+2022,Amapá,1º reforço,Dupla Adulto (dT),193,215,233,188,233,183,161,201,212,221,236,190,2466
+2022,Amapá,1º reforço,Dupla Infantil (DT),1,0,0,0,0,0,1,0,0,1,0,0,3
+2022,Amapá,1º reforço,Hexavalente (HX),0,0,0,2,0,0,0,0,0,0,0,0,2
+2022,Amapá,1º reforço,Meningocócica Conjugada - C (MncC),653,660,691,748,682,705,670,985,828,934,989,958,9503
+2022,Amapá,1º reforço,Oral Poliomielite (VOP),628,675,624,650,750,713,652,1204,957,977,917,920,9667
+2022,Amapá,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),4,0,4,6,3,1,2,4,1,5,1,8,39
+2022,Amapá,1º reforço,Pneumocócica 10valente,22,16,10,18,23,14,14,26,13,8,11,5,180
+2022,Amapá,1º reforço,Pneumocócica 13 valente,3,5,6,4,0,5,9,11,5,11,8,12,79
+2022,Amapá,1º reforço,Tríplice Acelular (DTPa),0,0,0,1,0,1,5,4,0,0,0,1,12
+2022,Amapá,1º reforço,Tríplice Bacteriana (DTP),689,728,792,579,651,669,702,1074,862,853,939,1027,9565
+2022,Amapá,1º reforço,dT/dTpa Gestante,134,117,103,110,69,51,74,120,151,149,139,157,1374
+2022,Amapá,1º reforço,Meningocócica ACWY135,6,8,7,6,1,6,4,7,14,11,3,8,81
+2022,Amapá,1º reforço,dTpa,195,161,141,143,89,86,117,174,210,199,214,217,1946
+2022,Amapá,1º reforço,Meningocócica  B,3,8,6,4,1,7,4,7,8,11,5,5,69

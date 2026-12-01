@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,1º reforço,Total,127005,122803,133157,116470,136191,122366,141932,164151,139407,141945,128385,117206,1591018
+2022,São Paulo,1º reforço,Febre Amarela (FA),558,333,305,267,353,317,427,605,333,352,222,253,4325
+2022,São Paulo,1º reforço,Haemophilus influenzae tipo b (Hib),2,2,6,2,1,2,1,10,19,6,10,3,64
+2022,São Paulo,1º reforço,Raiva - Cultivo Celular/Vero (RV),5,1,9,5,4,4,10,4,2,1,4,3,52
+2022,São Paulo,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,1,0,0,0,0,0,0,0,1,2
+2022,São Paulo,1º reforço,Dupla Adulto (dT),1858,2057,2304,2185,2408,1948,2457,2445,2052,2491,2411,2215,26831
+2022,São Paulo,1º reforço,Dupla Infantil (DT),0,0,0,10,11,14,7,15,22,20,9,23,131
+2022,São Paulo,1º reforço,Hexavalente (HX),241,196,212,201,190,224,245,326,254,460,236,297,3082
+2022,São Paulo,1º reforço,Poliomielite inativada (VIP),29,23,20,37,36,27,35,60,34,44,43,29,417
+2022,São Paulo,1º reforço,Meningocócica Conjugada - C (MncC),34723,34026,37156,32413,38391,34714,38085,41895,36144,36168,32511,28595,424821
+2022,São Paulo,1º reforço,Oral Poliomielite (VOP),35019,32580,35679,31252,37278,33295,40323,47636,38910,37165,35250,30807,435194
+2022,São Paulo,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),309,296,193,227,258,225,307,285,235,273,644,181,3433
+2022,São Paulo,1º reforço,Pneumocócica 10valente,70,57,193,470,492,515,573,623,499,402,344,308,4546
+2022,São Paulo,1º reforço,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,0,1,2,0,2,0,0,6
+2022,São Paulo,1º reforço,Pneumocócica 13 valente,1192,1085,1097,957,1126,1133,1308,1373,1247,2131,1224,1105,14978
+2022,São Paulo,1º reforço,Tríplice Acelular (DTPa),87,110,162,52,71,41,46,56,50,33,34,30,772
+2022,São Paulo,1º reforço,Tríplice Bacteriana (DTP),35054,32877,35874,30898,36825,33461,39070,47931,39669,37391,34189,31392,434631
+2022,São Paulo,1º reforço,Penta inativada (DTPa/Hib/Vip),0,1,2,3,7,4,4,3,6,7,4,5,46
+2022,São Paulo,1º reforço,dT/dTpa Gestante,3823,4003,4443,3720,4249,3524,3771,4442,4094,4294,4559,4195,49117
+2022,São Paulo,1º reforço,Meningocócica ACWY135,1363,1105,1145,1334,1290,1202,1544,1816,1806,4346,1603,1408,19962
+2022,São Paulo,1º reforço,dTpa,11638,13009,13304,11501,12226,10748,12526,13242,12723,13540,13946,15265,153668
+2022,São Paulo,1º reforço,Meningocócica  B,1034,1042,1053,935,974,968,1192,1382,1308,2819,1142,1091,14940

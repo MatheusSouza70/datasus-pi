@@ -1,0 +1,38 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Rio de Janeiro,1ª dose,Total,133762,123870,144770,145109,171950,166938,175017,203249,165947,174730,144777,130783,1880902
+2022,Rio de Janeiro,1ª dose,Febre Amarela (FA),12208,11688,12272,10015,7818,10942,13566,15953,11337,12663,11971,10653,141086
+2022,Rio de Janeiro,1ª dose,Febre Tifóide (FT),0,0,1,0,0,1,0,0,0,0,0,0,2
+2022,Rio de Janeiro,1ª dose,Haemophilus influenzae tipo b (Hib),7,133,114,89,94,172,198,111,92,29,89,92,1220
+2022,Rio de Janeiro,1ª dose,Hepatite A (HA),9824,8924,9454,8981,10062,10069,11836,15917,13111,13541,11227,9945,132891
+2022,Rio de Janeiro,1ª dose,Hepatite B (HB),7514,8205,9459,9795,11198,10720,11293,11964,10218,10578,10710,10379,122033
+2022,Rio de Janeiro,1ª dose,Hepatite B não soroconversão,17,27,26,20,32,33,24,23,18,12,19,18,269
+2022,Rio de Janeiro,1ª dose,Influenza (INF),28,9,6,103,263,228,231,140,72,62,57,55,1254
+2022,Rio de Janeiro,1ª dose,Raiva - Cultivo Celular/Vero (RV),550,474,580,486,359,344,279,202,221,273,246,262,4276
+2022,Rio de Janeiro,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),2,3,5,0,2,1,1,2,2,2,3,0,23
+2022,Rio de Janeiro,1ª dose,Varicela,9303,8248,8780,8426,10254,9614,10971,13840,11485,11402,9486,8531,120340
+2022,Rio de Janeiro,1ª dose,Dupla Adulto (dT),7792,8293,9441,8912,11232,10318,11073,12117,9696,10100,9280,8524,116778
+2022,Rio de Janeiro,1ª dose,Dupla Infantil (DT),9,13,17,10,8,13,10,13,8,6,5,5,117
+2022,Rio de Janeiro,1ª dose,Dupla Viral (rotina) (SR),12,9,0,3,0,5,7,17,5,9,5,1,73
+2022,Rio de Janeiro,1ª dose,Hexavalente (HX),178,189,254,275,220,245,261,282,290,634,259,288,3375
+2022,Rio de Janeiro,1ª dose,Poliomielite inativada (VIP),10792,9576,12406,10888,12944,14101,14971,14980,12216,12195,9849,9022,143940
+2022,Rio de Janeiro,1ª dose,Meningocócica Conjugada - C (MncC),9358,8904,11192,9672,11336,10822,12327,12795,11226,11417,9949,9056,128054
+2022,Rio de Janeiro,1ª dose,Oral Poliomielite (VOP),380,340,353,467,416,383,504,3284,1912,1297,440,234,10010
+2022,Rio de Janeiro,1ª dose,Oral de Rotavírus Humano (VORH),10072,8924,11688,10435,9982,11342,13988,13475,11350,11620,9113,8537,130526
+2022,Rio de Janeiro,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),10879,9737,12486,11264,13019,14130,14888,14520,12131,12306,9994,9073,144427
+2022,Rio de Janeiro,1ª dose,Pneumocócica 10valente,10263,9151,12003,10722,11838,12839,13372,13442,11271,11760,9331,8574,134566
+2022,Rio de Janeiro,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),279,562,1484,527,1307,1096,728,927,1179,401,651,635,9776
+2022,Rio de Janeiro,1ª dose,Pneumocócica 13 valente,153,146,193,253,215,235,255,249,270,289,243,247,2748
+2022,Rio de Janeiro,1ª dose,Tríplice Acelular (DTPa),11,23,12,20,44,14,18,27,34,11,20,13,247
+2022,Rio de Janeiro,1ª dose,Tríplice Bacteriana (DTP),1751,1519,1733,2043,2079,2107,2518,3946,2554,2288,1794,1413,25745
+2022,Rio de Janeiro,1ª dose,Tríplice Viral (SCR),14463,13784,15736,26755,37940,28438,21089,26752,21493,22301,18223,16952,263926
+2022,Rio de Janeiro,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,3,3,5,4,1,6,4,3,29
+2022,Rio de Janeiro,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,1,0,2,1,4,4,12
+2022,Rio de Janeiro,1ª dose,HPV Quadrivalente - Feminino,4673,2841,3331,4139,6108,6676,7834,11757,7814,9103,6440,5001,75717
+2022,Rio de Janeiro,1ª dose,HPV Quadrivalente - Masculino,3114,2425,2134,2728,4359,4346,5178,8457,7869,11646,7702,5785,65743
+2022,Rio de Janeiro,1ª dose,dT/dTpa Gestante,4398,4252,4122,3104,3452,2905,2581,2599,2622,2778,2517,2430,37760
+2022,Rio de Janeiro,1ª dose,"HEPATITE A, B RECOMBINANTE",0,0,0,0,0,0,0,0,0,2,3,1,6
+2022,Rio de Janeiro,1ª dose,Rotavírus pentavalente,110,100,140,182,141,195,173,185,176,201,155,153,1911
+2022,Rio de Janeiro,1ª dose,Meningocócica ACWY135,268,228,256,313,326,279,378,432,456,514,431,419,4300
+2022,Rio de Janeiro,1ª dose,HPV,0,0,0,2,10,26,2,10,14,16,8,10,98
+2022,Rio de Janeiro,1ª dose,dTpa,4996,4862,4790,4125,4499,3939,4019,4346,4303,4422,3965,3970,52236
+2022,Rio de Janeiro,1ª dose,Meningocócica  B,358,281,302,355,390,357,438,481,499,845,584,498,5388

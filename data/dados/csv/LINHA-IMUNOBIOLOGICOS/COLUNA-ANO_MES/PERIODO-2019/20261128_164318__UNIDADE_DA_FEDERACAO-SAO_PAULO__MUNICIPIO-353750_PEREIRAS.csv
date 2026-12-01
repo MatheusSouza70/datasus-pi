@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353750 PEREIRAS,Total,446,407,381,464,463,364,438,453,479,490,368,328,5081
+2019,São Paulo,353750 PEREIRAS,BCG (BCG),13,10,8,8,13,0,16,14,5,7,6,4,104
+2019,São Paulo,353750 PEREIRAS,Febre Amarela (FA),47,41,34,33,23,25,33,22,14,31,25,25,353
+2019,São Paulo,353750 PEREIRAS,Hepatite A (HA),11,7,5,11,15,6,14,12,12,13,4,6,116
+2019,São Paulo,353750 PEREIRAS,Hepatite B (HB),43,35,28,29,34,29,23,34,32,28,16,18,349
+2019,São Paulo,353750 PEREIRAS,Hepatite B não soroconversão,2,4,2,2,3,2,0,0,3,2,0,0,20
+2019,São Paulo,353750 PEREIRAS,Raiva - Cultivo Celular/Vero (RV),4,1,0,0,0,0,0,0,0,0,0,0,5
+2019,São Paulo,353750 PEREIRAS,Varicela,7,15,19,25,11,11,23,24,18,34,9,14,210
+2019,São Paulo,353750 PEREIRAS,Dupla Adulto (dT),51,57,52,73,73,45,66,55,55,51,53,42,673
+2019,São Paulo,353750 PEREIRAS,Poliomielite inativada (VIP),24,28,30,26,25,27,31,28,33,27,26,25,330
+2019,São Paulo,353750 PEREIRAS,Meningocócica Conjugada - C (MncC),43,36,36,45,49,42,32,32,33,41,34,21,444
+2019,São Paulo,353750 PEREIRAS,Oral Poliomielite (VOP),19,15,19,19,27,16,24,23,17,37,12,14,242
+2019,São Paulo,353750 PEREIRAS,Oral de Rotavírus Humano (VORH),16,20,19,21,20,15,20,16,22,21,13,19,222
+2019,São Paulo,353750 PEREIRAS,Pentavalente (DTP+HB+Hib) (PENTA),24,28,30,26,25,27,31,30,35,29,26,26,337
+2019,São Paulo,353750 PEREIRAS,Pneumocócica 10valente,31,32,23,40,29,29,25,29,30,28,21,27,344
+2019,São Paulo,353750 PEREIRAS,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,0,8,3,2,1,1,0,0,0,16
+2019,São Paulo,353750 PEREIRAS,Tríplice Bacteriana (DTP),19,14,19,25,24,16,23,23,18,37,16,12,246
+2019,São Paulo,353750 PEREIRAS,Tríplice Viral (SCR),55,44,31,57,42,42,58,96,136,83,88,57,789
+2019,São Paulo,353750 PEREIRAS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,0,0,0,13,6,0,0,0,0,0,0,30
+2019,São Paulo,353750 PEREIRAS,HPV Quadrivalente - Feminino,5,6,7,6,5,7,7,6,7,7,4,5,72
+2019,São Paulo,353750 PEREIRAS,HPV Quadrivalente - Masculino,8,5,12,6,13,11,7,4,3,8,6,6,89
+2019,São Paulo,353750 PEREIRAS,dTpa,12,9,7,12,11,5,3,4,5,6,9,7,90

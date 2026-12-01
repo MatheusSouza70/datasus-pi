@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351130 CEDRAL,Total,253,272,258,280,344,281,301,270,263,274,329,255,3380
+2021,São Paulo,351130 CEDRAL,BCG (BCG),0,0,1,0,0,1,1,0,0,1,0,0,4
+2021,São Paulo,351130 CEDRAL,Febre Amarela (FA),19,18,16,22,17,14,16,20,13,23,34,23,235
+2021,São Paulo,351130 CEDRAL,Hepatite A (HA),10,7,6,6,2,11,11,5,11,7,8,10,94
+2021,São Paulo,351130 CEDRAL,Hepatite B (HB),6,6,5,4,8,11,3,4,5,3,7,3,65
+2021,São Paulo,351130 CEDRAL,Hepatite B não soroconversão,0,1,1,1,2,0,1,0,0,0,0,0,6
+2021,São Paulo,351130 CEDRAL,Influenza (INF),0,0,0,1,1,1,0,0,0,0,0,0,3
+2021,São Paulo,351130 CEDRAL,Raiva - Cultivo Celular/Vero (RV),3,1,0,0,1,0,0,0,0,0,0,0,5
+2021,São Paulo,351130 CEDRAL,Varicela,11,13,14,7,13,18,13,9,17,18,23,15,171
+2021,São Paulo,351130 CEDRAL,Dupla Adulto (dT),31,23,14,27,32,27,30,29,25,26,27,24,315
+2021,São Paulo,351130 CEDRAL,Poliomielite inativada (VIP),17,26,27,27,33,20,28,21,21,21,24,19,284
+2021,São Paulo,351130 CEDRAL,Meningocócica Conjugada - C (MncC),30,23,19,29,35,22,22,30,19,13,24,24,290
+2021,São Paulo,351130 CEDRAL,Oral Poliomielite (VOP),10,12,14,7,12,19,11,9,17,17,23,14,165
+2021,São Paulo,351130 CEDRAL,Oral de Rotavírus Humano (VORH),10,15,19,22,23,13,20,13,9,14,19,10,187
+2021,São Paulo,351130 CEDRAL,Pentavalente (DTP+HB+Hib) (PENTA),17,27,27,27,33,21,27,22,20,21,23,19,284
+2021,São Paulo,351130 CEDRAL,Pneumocócica 10valente,19,24,29,33,37,16,28,22,18,20,25,18,289
+2021,São Paulo,351130 CEDRAL,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,0,1,2,1,0,0,1,0,0,6
+2021,São Paulo,351130 CEDRAL,Tríplice Bacteriana (DTP),11,12,14,7,13,19,11,10,17,20,24,15,173
+2021,São Paulo,351130 CEDRAL,Tríplice Viral (SCR),29,28,25,26,39,33,31,26,29,21,21,30,338
+2021,São Paulo,351130 CEDRAL,HPV Quadrivalente - Feminino,7,4,2,9,3,6,8,9,8,14,17,11,98
+2021,São Paulo,351130 CEDRAL,HPV Quadrivalente - Masculino,8,10,3,4,12,6,11,9,4,11,10,3,91
+2021,São Paulo,351130 CEDRAL,dT/dTpa Gestante,8,11,11,9,10,8,10,12,13,7,5,7,111
+2021,São Paulo,351130 CEDRAL,Meningocócica ACWY135,0,0,2,4,6,5,10,8,5,9,10,5,64
+2021,São Paulo,351130 CEDRAL,dTpa,6,11,9,8,11,8,8,12,12,7,5,5,102

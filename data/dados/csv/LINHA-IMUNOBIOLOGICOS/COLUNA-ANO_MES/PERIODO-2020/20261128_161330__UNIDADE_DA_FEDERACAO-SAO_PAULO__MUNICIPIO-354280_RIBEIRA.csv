@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,354280 RIBEIRA,Total,79,149,187,127,123,77,61,120,143,144,113,72,1395
+2020,São Paulo,354280 RIBEIRA,BCG (BCG),0,1,0,0,0,0,0,2,0,0,1,0,4
+2020,São Paulo,354280 RIBEIRA,Febre Amarela (FA),8,2,36,9,23,4,2,7,6,6,11,3,117
+2020,São Paulo,354280 RIBEIRA,Hepatite A (HA),2,4,4,1,2,1,1,3,9,5,3,3,38
+2020,São Paulo,354280 RIBEIRA,Hepatite B (HB),6,4,8,0,2,3,1,1,2,1,3,1,32
+2020,São Paulo,354280 RIBEIRA,Influenza (INF),0,0,3,4,1,0,0,0,0,0,1,1,10
+2020,São Paulo,354280 RIBEIRA,Varicela,1,7,11,5,5,2,1,8,11,6,6,6,69
+2020,São Paulo,354280 RIBEIRA,Dupla Adulto (dT),9,9,14,8,18,7,5,3,5,8,14,2,102
+2020,São Paulo,354280 RIBEIRA,Poliomielite inativada (VIP),8,9,7,13,4,7,6,9,10,12,8,8,101
+2020,São Paulo,354280 RIBEIRA,Meningocócica Conjugada - C (MncC),6,24,20,14,10,9,11,6,12,12,5,7,136
+2020,São Paulo,354280 RIBEIRA,Oral Poliomielite (VOP),2,9,11,5,5,2,1,7,11,6,5,5,69
+2020,São Paulo,354280 RIBEIRA,Oral de Rotavírus Humano (VORH),3,5,3,10,3,5,2,5,9,5,7,5,62
+2020,São Paulo,354280 RIBEIRA,Pentavalente (DTP+HB+Hib) (PENTA),10,8,7,13,4,7,6,9,9,12,8,7,100
+2020,São Paulo,354280 RIBEIRA,Pneumocócica 10valente,5,9,9,18,6,10,8,6,13,10,8,8,110
+2020,São Paulo,354280 RIBEIRA,Tríplice Bacteriana (DTP),0,10,11,6,7,2,1,6,11,6,6,6,72
+2020,São Paulo,354280 RIBEIRA,Tríplice Viral (SCR),10,18,25,16,14,8,13,34,12,23,9,8,190
+2020,São Paulo,354280 RIBEIRA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,0,0,0,0,0,2,3,8,0,2,0,16
+2020,São Paulo,354280 RIBEIRA,HPV Quadrivalente - Feminino,1,13,4,2,5,2,1,4,4,10,5,0,51
+2020,São Paulo,354280 RIBEIRA,HPV Quadrivalente - Masculino,1,11,7,1,0,5,0,2,1,2,0,0,30
+2020,São Paulo,354280 RIBEIRA,dT/dTpa Gestante,3,3,4,2,7,0,0,3,4,4,6,1,37
+2020,São Paulo,354280 RIBEIRA,Meningocócica ACWY135,0,0,1,0,5,3,0,0,2,13,3,0,27
+2020,São Paulo,354280 RIBEIRA,dTpa,3,3,2,0,2,0,0,2,4,3,2,1,22

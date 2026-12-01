@@ -1,0 +1,48 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2006/Jan,2006/Fev,2006/Mar,2006/Abr,2006/Mai,2006/Jun,2006/Jul,2006/Ago,2006/Set,2006/Out,2006/Nov,2006/Dez,Total
+2006,Goiás,Total,200871,195624,185704,580908,263134,791601,224177,762312,251030,212829,198805,196790,4063785
+2006,Goiás,BCG (BCG),9802,9514,9758,10990,9857,10418,9747,9037,9661,9644,8973,8853,116254
+2006,Goiás,Febre Amarela (FA),20681,20758,18735,19231,39674,26229,23282,21562,23573,18972,19679,19213,271589
+2006,Goiás,Haemophilus influenzae tipo b (Hib),39,195,38,16,28,40,22,33,27,31,34,43,546
+2006,Goiás,Hepatite A (HA),51,32,43,48,237,286,324,66,82,418,77,103,1767
+2006,Goiás,Hepatite B (HB),36063,34919,34505,35625,38308,40098,35838,36715,37610,35724,35422,32897,433724
+2006,Goiás,Influenza (INF),3301,1205,7,1014,12922,9865,5978,3680,4450,5427,1021,1382,50252
+2006,Goiás,Influenza (Campanha) (INF),0,0,0,388156,0,0,0,0,0,0,0,0,388156
+2006,Goiás,Influenza (Gestantes) (INF),0,59,0,0,0,0,0,0,0,0,0,0,59
+2006,Goiás,Meningococo A/C (MnAC),1,26,27,26,4,1,1,39,1,12,39,33,210
+2006,Goiás,Meningococo B/C (MnBC),25,0,0,0,23,42,69,0,2,2,0,0,163
+2006,Goiás,Raiva - Cultivo Celular/Diplóide (RC),7,0,0,0,0,0,0,0,0,0,0,0,7
+2006,Goiás,Raiva - Cultivo Celular/Vero (RV),5449,5247,4166,5280,5028,4723,5365,5722,6014,5299,5000,4667,61960
+2006,Goiás,Varicela,21,19,19,34,159,199,213,61,115,189,74,55,1158
+2006,Goiás,Dupla Adulto (dT),42354,43510,38235,40867,70365,47113,50128,43993,49832,45153,42683,40986,555219
+2006,Goiás,Dupla Infantil (DT),0,0,0,0,0,0,1,0,0,0,0,0,1
+2006,Goiás,Dupla Viral (rotina) (SR),331,187,6,8,114,85,39,21,21,6,10,0,828
+2006,Goiás,Dupla Viral (mulheres idade fértil) (SR),0,7,0,2,0,1,1,4,7,1,14,1,38
+2006,Goiás,Hexavalente (HX),0,0,0,0,0,61,63,0,0,0,0,0,124
+2006,Goiás,Poliomielite inativada (VIP),3,4,1,3,1,803,6,4,10,8,16,4,863
+2006,Goiás,Meningocócica Conjugada - C (MncC),66,57,70,73,330,397,387,87,191,733,100,110,2601
+2006,Goiás,Oral Poliomielite (VOP),33439,30931,30671,30413,30999,40709,35721,36090,42181,32291,30462,31253,405160
+2006,Goiás,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,528506,0,0,0,0,0,0,528506
+2006,Goiás,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,543617,0,0,0,0,543617
+2006,Goiás,Oral de Rotavírus Humano (VORH),0,0,2613,3854,6994,7297,8513,10727,10126,10225,9644,9812,79805
+2006,Goiás,Pentavalente (DTP+HB+Hib) (PENTA),2,1,3,0,2,99,60,0,4,35,1,4,211
+2006,Goiás,Pneumocócica Conjugada 7 Valente (Pnc7),251,217,230,282,649,588,437,429,380,650,376,113,4602
+2006,Goiás,Pneumocócica Polissacarídica 23 Valente (Pn23),212,170,125,140,736,812,484,187,365,272,131,156,3790
+2006,Goiás,Tetravalente (DTP/Hib) (TETRA),25755,24240,24066,23398,23328,25695,23085,25413,25098,24080,23165,23545,290868
+2006,Goiás,Tríplice Acelular (DTPa),40,52,41,42,42,69,61,33,49,67,37,61,594
+2006,Goiás,Tríplice Bacteriana (DTP),11319,11280,10843,10801,11983,32306,14029,13570,25597,11570,10735,11382,175415
+2006,Goiás,Tríplice Viral (SCR),10970,12356,10945,10020,10746,14567,9681,10699,15053,11413,10601,11586,138637
+2006,Goiás,Imunoglobulina humana anti-Hepatite B (IGHAHB),239,41,76,28,92,29,216,60,20,44,44,35,924
+2006,Goiás,Imunoglobulina humana anti-Rábica (IGHR),0,38,1,9,35,18,4,1,0,1,0,0,107
+2006,Goiás,Imunoglobulina humana anti-Tetânica (IGHAT),12,19,4,10,19,33,10,8,0,0,0,1,116
+2006,Goiás,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,0,0,0,4,1,0,2,8,10,21,1,48
+2006,Goiás,Soro anti-Aracnídico (AC),7,8,1,8,1,3,1,1,0,0,1,0,31
+2006,Goiás,Soro anti-Botrópico (BO),59,107,76,88,60,60,25,31,45,70,71,42,734
+2006,Goiás,Soro anti-Botrópico-Crotálico (BC),13,4,26,28,15,12,3,1,32,12,15,14,175
+2006,Goiás,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,0,1,0,0,0,0,0,1
+2006,Goiás,Soro anti-Botulínico (BTU),0,0,0,0,0,1,0,0,0,0,0,3,4
+2006,Goiás,Soro anti-Crotálico (CR),16,57,33,42,2,0,8,0,32,32,21,18,261
+2006,Goiás,Soro anti-Diftérico (SAD),0,0,20,25,13,17,0,0,0,0,19,8,102
+2006,Goiás,Soro anti-Elapídico (LP),0,1,0,1,0,0,2,0,0,0,0,0,4
+2006,Goiás,Soro anti-Escorpiônico (ES),13,7,5,6,21,19,6,6,7,6,7,5,108
+2006,Goiás,Soro anti-Rábico (RB),132,149,137,124,158,203,172,182,173,187,112,167,1896
+2006,Goiás,Soro anti-Tetânico (SAT),197,207,178,216,185,196,194,231,264,245,200,237,2550

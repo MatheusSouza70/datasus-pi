@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,351360 CUNHA,Total,802,262,9,20,19,312,748,724,567,692,517,463,5135
+2021,São Paulo,351360 CUNHA,BCG (BCG),9,1,2,1,6,6,13,9,7,15,14,8,91
+2021,São Paulo,351360 CUNHA,Febre Amarela (FA),58,13,0,0,1,21,39,37,33,47,27,19,295
+2021,São Paulo,351360 CUNHA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,3,0,1,0,3,7
+2021,São Paulo,351360 CUNHA,Hepatite A (HA),26,7,0,0,0,7,22,18,11,26,14,15,146
+2021,São Paulo,351360 CUNHA,Hepatite B (HB),18,2,2,4,3,7,15,13,17,15,21,10,127
+2021,São Paulo,351360 CUNHA,Hepatite B não soroconversão,0,0,0,0,0,0,1,0,1,0,0,0,2
+2021,São Paulo,351360 CUNHA,Influenza (INF),0,0,0,1,2,6,4,0,0,1,0,0,14
+2021,São Paulo,351360 CUNHA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,2,2,0,0,0,4
+2021,São Paulo,351360 CUNHA,Varicela,48,33,0,1,1,20,58,41,29,25,34,25,315
+2021,São Paulo,351360 CUNHA,Dupla Adulto (dT),53,25,1,0,2,20,53,32,34,60,43,20,343
+2021,São Paulo,351360 CUNHA,Poliomielite inativada (VIP),75,20,0,3,0,25,52,54,61,55,38,45,428
+2021,São Paulo,351360 CUNHA,Meningocócica Conjugada - C (MncC),82,22,0,2,1,28,56,69,44,54,53,38,449
+2021,São Paulo,351360 CUNHA,Oral Poliomielite (VOP),38,15,1,1,0,18,54,39,28,41,28,30,293
+2021,São Paulo,351360 CUNHA,Oral de Rotavírus Humano (VORH),49,10,0,1,0,14,29,38,34,32,23,29,259
+2021,São Paulo,351360 CUNHA,Pentavalente (DTP+HB+Hib) (PENTA),76,17,0,2,0,23,48,58,63,50,39,47,423
+2021,São Paulo,351360 CUNHA,Pneumocócica 10valente,77,22,1,0,1,72,108,123,78,77,52,45,656
+2021,São Paulo,351360 CUNHA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,3,1,2,2,3,3,1,15
+2021,São Paulo,351360 CUNHA,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,1,4,1,0,6,12
+2021,São Paulo,351360 CUNHA,Tríplice Bacteriana (DTP),31,17,0,2,0,7,48,42,26,36,28,41,278
+2021,São Paulo,351360 CUNHA,Tríplice Viral (SCR),92,34,2,2,2,22,70,64,33,44,47,35,447
+2021,São Paulo,351360 CUNHA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,1,0,0,0,0,0,0,1
+2021,São Paulo,351360 CUNHA,HPV Quadrivalente - Feminino,10,9,0,0,0,6,20,15,12,22,14,9,117
+2021,São Paulo,351360 CUNHA,HPV Quadrivalente - Masculino,3,4,0,0,0,3,14,9,7,27,5,11,83
+2021,São Paulo,351360 CUNHA,dT/dTpa Gestante,23,4,0,0,0,1,10,21,17,19,12,9,116
+2021,São Paulo,351360 CUNHA,Meningocócica ACWY135,10,3,0,0,0,1,22,13,7,22,11,7,96
+2021,São Paulo,351360 CUNHA,dTpa,24,4,0,0,0,1,11,21,17,19,11,10,118

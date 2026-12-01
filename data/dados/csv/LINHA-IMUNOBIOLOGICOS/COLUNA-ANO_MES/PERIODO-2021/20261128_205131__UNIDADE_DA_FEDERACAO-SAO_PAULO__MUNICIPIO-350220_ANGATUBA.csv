@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,350220 ANGATUBA,Total,550,588,591,816,1140,1004,1006,1008,825,935,968,681,10112
+2021,São Paulo,350220 ANGATUBA,BCG (BCG),12,7,12,18,29,12,20,22,24,17,11,18,202
+2021,São Paulo,350220 ANGATUBA,Febre Amarela (FA),39,51,60,91,110,80,78,97,69,90,119,73,957
+2021,São Paulo,350220 ANGATUBA,Haemophilus influenzae tipo b (Hib),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,350220 ANGATUBA,Hepatite A (HA),17,20,18,28,24,23,36,25,31,20,25,21,288
+2021,São Paulo,350220 ANGATUBA,Hepatite B (HB),7,9,11,22,28,17,11,12,12,12,10,5,156
+2021,São Paulo,350220 ANGATUBA,Influenza (INF),0,0,0,59,89,25,45,6,6,4,2,0,236
+2021,São Paulo,350220 ANGATUBA,Raiva - Cultivo Celular/Vero (RV),2,0,0,0,0,0,0,0,0,0,0,0,2
+2021,São Paulo,350220 ANGATUBA,Varicela,26,34,25,56,58,47,60,49,56,46,70,42,569
+2021,São Paulo,350220 ANGATUBA,Dupla Adulto (dT),37,37,28,24,85,66,51,36,22,62,42,26,516
+2021,São Paulo,350220 ANGATUBA,Poliomielite inativada (VIP),49,48,62,46,85,101,76,105,71,85,86,52,866
+2021,São Paulo,350220 ANGATUBA,Meningocócica Conjugada - C (MncC),41,58,50,64,83,80,93,84,81,72,66,56,828
+2021,São Paulo,350220 ANGATUBA,Oral Poliomielite (VOP),22,29,20,59,46,37,64,41,57,48,54,26,503
+2021,São Paulo,350220 ANGATUBA,Oral de Rotavírus Humano (VORH),35,35,43,31,56,69,57,74,47,44,52,34,577
+2021,São Paulo,350220 ANGATUBA,Pentavalente (DTP+HB+Hib) (PENTA),48,48,61,46,79,103,77,107,72,81,88,52,862
+2021,São Paulo,350220 ANGATUBA,Pneumocócica 10valente,45,56,54,64,92,108,68,103,69,62,69,44,834
+2021,São Paulo,350220 ANGATUBA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,1,1,0,1,2,1,0,6
+2021,São Paulo,350220 ANGATUBA,Pneumocócica 13 valente,1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,350220 ANGATUBA,Tríplice Acelular (DTPa),1,0,0,0,0,0,0,0,0,0,0,1,2
+2021,São Paulo,350220 ANGATUBA,Tríplice Bacteriana (DTP),26,35,31,60,63,48,58,53,58,51,72,41,596
+2021,São Paulo,350220 ANGATUBA,Tríplice Viral (SCR),42,51,54,84,86,91,78,92,86,94,80,74,912
+2021,São Paulo,350220 ANGATUBA,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,0,0,5,0,0,0,0,0,0,5
+2021,São Paulo,350220 ANGATUBA,Imunoglobulina humana anti-Rábica (IGHR),0,0,4,0,4,3,3,0,9,0,2,0,25
+2021,São Paulo,350220 ANGATUBA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,2,0,1,2,0,0,0,0,5
+2021,São Paulo,350220 ANGATUBA,HPV Quadrivalente - Feminino,18,15,9,18,27,19,40,29,20,38,29,33,295
+2021,São Paulo,350220 ANGATUBA,HPV Quadrivalente - Masculino,20,9,6,14,19,21,32,27,3,30,15,33,229
+2021,São Paulo,350220 ANGATUBA,dT/dTpa Gestante,18,19,18,12,22,13,13,12,11,28,30,11,207
+2021,São Paulo,350220 ANGATUBA,Meningocócica ACWY135,25,11,6,8,23,22,32,19,10,24,13,28,221
+2021,São Paulo,350220 ANGATUBA,dTpa,18,16,19,12,30,13,12,13,10,25,32,11,211

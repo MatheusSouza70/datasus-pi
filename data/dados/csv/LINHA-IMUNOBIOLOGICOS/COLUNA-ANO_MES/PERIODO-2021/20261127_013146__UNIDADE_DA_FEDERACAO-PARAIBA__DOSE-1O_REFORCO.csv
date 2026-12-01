@@ -1,0 +1,19 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Paraíba,1º reforço,Total,12334,10008,11007,13588,10422,10071,12686,11494,11084,12941,10262,8381,134278
+2021,Paraíba,1º reforço,Febre Amarela (FA),9,11,13,23,12,17,10,15,9,4,5,4,132
+2021,Paraíba,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,0,0,1,1,1,1,2,3,0,2,0,11
+2021,Paraíba,1º reforço,Dupla Adulto (dT),223,149,206,158,198,261,332,248,205,183,189,169,2521
+2021,Paraíba,1º reforço,Dupla Infantil (DT),0,1,0,3,0,0,0,1,1,2,5,0,13
+2021,Paraíba,1º reforço,Hexavalente (HX),32,29,29,7,11,7,5,0,3,5,3,2,133
+2021,Paraíba,1º reforço,Poliomielite inativada (VIP),0,1,0,1,0,1,0,2,0,0,0,1,6
+2021,Paraíba,1º reforço,Meningocócica Conjugada - C (MncC),3454,2965,3480,4079,3218,3155,3668,3473,3496,3640,3190,2535,40353
+2021,Paraíba,1º reforço,Oral Poliomielite (VOP),3306,2617,2755,3898,2798,2642,3588,3208,3030,4141,2869,2350,37202
+2021,Paraíba,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),79,63,66,47,36,20,22,17,17,15,4,7,393
+2021,Paraíba,1º reforço,Pneumocócica 10valente,127,104,125,142,108,98,119,122,142,67,78,75,1307
+2021,Paraíba,1º reforço,Pneumocócica 13 valente,57,43,57,10,10,10,10,8,9,15,12,7,248
+2021,Paraíba,1º reforço,Tríplice Acelular (DTPa),6,3,10,9,15,25,11,3,7,7,9,11,116
+2021,Paraíba,1º reforço,Tríplice Bacteriana (DTP),3585,2876,3033,3984,3156,3019,3953,3499,3418,4140,3106,2543,40312
+2021,Paraíba,1º reforço,dT/dTpa Gestante,451,399,445,460,312,302,367,352,281,279,295,270,4213
+2021,Paraíba,1º reforço,Meningocócica ACWY135,71,48,57,10,6,11,11,12,17,14,21,10,288
+2021,Paraíba,1º reforço,dTpa,888,650,692,747,532,497,578,519,432,423,458,390,6806
+2021,Paraíba,1º reforço,Meningocócica  B,46,49,39,9,9,5,11,13,14,6,16,7,224

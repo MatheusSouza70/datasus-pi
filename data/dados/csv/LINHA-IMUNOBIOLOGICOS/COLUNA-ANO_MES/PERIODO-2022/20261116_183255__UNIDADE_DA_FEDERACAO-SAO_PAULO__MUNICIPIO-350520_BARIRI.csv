@@ -1,0 +1,29 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,350520 BARIRI,Total,710,792,826,645,557,622,770,1182,753,701,788,588,8934
+2022,São Paulo,350520 BARIRI,BCG (BCG),23,19,24,21,22,17,22,34,21,20,21,15,259
+2022,São Paulo,350520 BARIRI,Febre Amarela (FA),46,123,67,50,38,45,82,117,78,51,76,49,822
+2022,São Paulo,350520 BARIRI,Hepatite A (HA),22,17,28,21,10,19,29,46,29,21,31,5,278
+2022,São Paulo,350520 BARIRI,Hepatite B (HB),18,14,15,16,10,12,7,8,7,11,8,16,142
+2022,São Paulo,350520 BARIRI,Hepatite B não soroconversão,1,0,0,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,350520 BARIRI,Raiva - Cultivo Celular/Vero (RV),2,0,0,0,6,9,2,3,14,15,1,0,52
+2022,São Paulo,350520 BARIRI,Varicela,48,44,55,36,19,29,60,120,52,39,28,14,544
+2022,São Paulo,350520 BARIRI,Dupla Adulto (dT),52,33,47,44,50,48,55,62,30,35,40,40,536
+2022,São Paulo,350520 BARIRI,Hexavalente (HX),36,30,81,74,55,78,65,93,86,77,50,83,808
+2022,São Paulo,350520 BARIRI,Poliomielite inativada (VIP),31,43,8,0,0,0,0,0,0,0,43,1,126
+2022,São Paulo,350520 BARIRI,Meningocócica Conjugada - C (MncC),76,69,99,68,66,51,73,84,69,90,76,83,904
+2022,São Paulo,350520 BARIRI,Oral Poliomielite (VOP),24,41,44,26,18,28,61,113,44,34,35,17,485
+2022,São Paulo,350520 BARIRI,Oral de Rotavírus Humano (VORH),49,48,54,48,38,51,41,54,64,49,62,58,616
+2022,São Paulo,350520 BARIRI,Pentavalente (DTP+HB+Hib) (PENTA),31,42,8,0,0,0,0,0,1,0,63,0,145
+2022,São Paulo,350520 BARIRI,Pneumocócica 10valente,49,49,41,52,41,60,27,37,48,31,50,56,541
+2022,São Paulo,350520 BARIRI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,0,3,0,4,2,2,1,3,1,0,17
+2022,São Paulo,350520 BARIRI,Pneumocócica 13 valente,0,0,0,0,0,0,0,1,0,0,0,0,1
+2022,São Paulo,350520 BARIRI,Tríplice Acelular (DTPa),1,0,0,0,0,0,0,0,0,0,0,0,1
+2022,São Paulo,350520 BARIRI,Tríplice Bacteriana (DTP),49,47,59,38,23,27,62,133,50,47,16,22,573
+2022,São Paulo,350520 BARIRI,Tríplice Viral (SCR),66,78,105,83,56,81,83,124,76,87,74,56,969
+2022,São Paulo,350520 BARIRI,Soro anti-Rábico (RB),0,0,0,1,0,1,0,0,0,2,0,0,4
+2022,São Paulo,350520 BARIRI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,0,0,0,9,11,20
+2022,São Paulo,350520 BARIRI,HPV Quadrivalente - Feminino,28,18,20,25,30,19,29,51,23,16,23,16,298
+2022,São Paulo,350520 BARIRI,HPV Quadrivalente - Masculino,11,25,10,11,23,8,17,32,19,22,22,16,216
+2022,São Paulo,350520 BARIRI,dT/dTpa Gestante,9,12,22,9,10,7,11,12,10,13,17,8,140
+2022,São Paulo,350520 BARIRI,Meningocócica ACWY135,20,19,12,5,24,10,21,39,17,13,20,9,209
+2022,São Paulo,350520 BARIRI,dTpa,18,20,27,14,18,18,21,17,14,25,22,13,227

@@ -1,0 +1,58 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2013/Jan,2013/Fev,2013/Mar,2013/Abr,2013/Mai,2013/Jun,2013/Jul,2013/Ago,2013/Set,2013/Out,2013/Nov,2013/Dez,Total
+2013,Rio de Janeiro,Total,572959,509565,550368,590944,1474786,1566601,2448415,914058,890731,597464,558933,665988,11340812
+2013,Rio de Janeiro,BCG (BCG),21016,18740,19203,19418,20647,20564,21030,21484,20409,18329,17609,17886,236335
+2013,Rio de Janeiro,BCG - Hanseníase (BCG),260,142,264,113,639,176,148,391,189,412,295,408,3437
+2013,Rio de Janeiro,Febre Amarela (FA),9995,6418,7600,8227,8181,8989,9914,8741,7682,7677,7195,7187,97806
+2013,Rio de Janeiro,Febre Tifóide (FT),5,3,38,2,16,2,8,6,0,1,2,0,83
+2013,Rio de Janeiro,Haemophilus influenzae tipo b (Hib),159,163,137,116,49,132,118,138,154,168,123,33,1490
+2013,Rio de Janeiro,Hepatite A (HA),1998,2337,969,688,309,505,1940,1229,1267,1700,1351,893,15186
+2013,Rio de Janeiro,Hepatite B (HB),75677,71311,74710,76992,81133,91131,94280,120324,106772,97102,82266,76025,1047723
+2013,Rio de Janeiro,Hepatite B não soroconversão,214,199,261,215,445,386,939,1167,1449,795,1229,896,8195
+2013,Rio de Janeiro,Influenza (INF),186,75,208,3898,23903,31846,7897,4453,2792,1531,594,574,77957
+2013,Rio de Janeiro,Influenza (Campanha) (INF),0,0,0,8337,841754,516671,1086641,66656,4314,0,0,65257,2589630
+2013,Rio de Janeiro,Influenza (Gestantes) (INF),2,0,0,1385,35909,20674,37953,3346,494,156,110,1942,101971
+2013,Rio de Janeiro,Meningococo A/C (MnAC),1,6,1,3,0,12,4,2,2,1,3,4,39
+2013,Rio de Janeiro,Raiva - Cultivo Celular/Vero (RV),12596,10954,10950,10425,10797,11087,11931,12318,13161,12294,11251,11868,139632
+2013,Rio de Janeiro,Raiva - Cultivo Celular/Embrionário (RG),0,10,9,0,21,0,11,174,134,83,133,118,693
+2013,Rio de Janeiro,Varicela,264,274,2937,119,195,354,1243,1280,1350,1341,872,472,10701
+2013,Rio de Janeiro,Dupla Adulto (dT),101951,89265,96779,110238,107828,104750,138294,148481,123980,88298,96418,104314,1310596
+2013,Rio de Janeiro,Dupla Infantil (DT),0,0,0,16,0,0,0,20,7,0,0,0,43
+2013,Rio de Janeiro,Hexavalente (HX),96,88,96,101,96,100,81,92,30,9,120,106,1015
+2013,Rio de Janeiro,Poliomielite inativada (VIP),370,240,262,198,182,201,377,439,304,465,324,231,3593
+2013,Rio de Janeiro,Meningocócica Conjugada - C (MncC),51465,45649,48479,48088,48707,56070,53969,64274,69229,53514,49031,45225,633700
+2013,Rio de Janeiro,Oral Poliomielite (VOP),20107,15954,15775,15377,13165,35259,9109,14123,6793,3597,2436,1672,153367
+2013,Rio de Janeiro,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,279162,656926,0,0,0,0,1904,937992
+2013,Rio de Janeiro,Oral de Rotavírus Humano (VORH),35307,30923,33128,33000,32671,37253,35565,42509,42410,36371,33945,31816,424898
+2013,Rio de Janeiro,Pentavalente (DTP+HB+Hib) (PENTA),54408,47490,51562,51869,49565,57422,51569,63722,66907,60244,58969,49423,663150
+2013,Rio de Janeiro,Pneumocócica 10valente,66549,58874,63396,65511,63399,72065,65873,81864,87620,68021,63242,58035,814449
+2013,Rio de Janeiro,Pneumocócica Conjugada 7 Valente (Pnc7),2,0,0,0,0,0,0,0,0,0,0,0,2
+2013,Rio de Janeiro,Pneumocócica Polissacarídica 23 Valente (Pn23),123,414,540,916,2059,2092,1118,931,896,834,665,830,11418
+2013,Rio de Janeiro,Pneumocócica 13 valente,7,5,189,189,2,33,470,341,322,248,254,762,2822
+2013,Rio de Janeiro,Tetravalente (DTP/Hib) (TETRA),562,343,546,380,187,142,0,0,0,0,0,0,2160
+2013,Rio de Janeiro,Tríplice Acelular (DTPa),170,108,104,121,113,118,145,402,229,162,203,186,2061
+2013,Rio de Janeiro,Tríplice Bacteriana (DTP),30302,25490,27564,29182,29774,53280,28418,56988,73723,18921,16731,20867,411240
+2013,Rio de Janeiro,Tríplice Viral (SCR),35784,35867,41680,51918,50335,98665,69195,120114,161513,43536,34991,30678,774276
+2013,Rio de Janeiro,Imunoglobulina humana anti-Hepatite B (IGHAHB),185,198,169,246,48,218,325,52,54,322,224,193,2234
+2013,Rio de Janeiro,Imunoglobulina humana anti-Rábica (IGHR),22,8,16,10,1,5,1,0,1,12,39,6,121
+2013,Rio de Janeiro,Imunoglobulina humana anti-Tetânica (IGHAT),14,3,3,3,1,1,7,2,2,10,62,4,112
+2013,Rio de Janeiro,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,13,0,5,5,3,40,30,10,8,236,124,87,561
+2013,Rio de Janeiro,Soro anti-Aracnídico (AC),18,17,8,21,29,46,6,37,11,27,39,166,425
+2013,Rio de Janeiro,Soro anti-Botrópico (BO),162,184,156,133,142,72,61,78,64,208,193,750,2203
+2013,Rio de Janeiro,Soro anti-Botrópico-Crotálico (BC),0,20,12,0,0,0,0,18,4,0,4,0,58
+2013,Rio de Janeiro,Soro anti-Botrópico-Laquético (BL),1,0,0,0,0,0,0,0,0,0,1,75,77
+2013,Rio de Janeiro,Soro anti-Botulínico (BTU),21,0,0,0,21,0,0,25,0,0,10,20,97
+2013,Rio de Janeiro,Soro anti-Crotálico (CR),0,10,0,0,10,0,0,0,0,0,3,90,113
+2013,Rio de Janeiro,Soro anti-Diftérico (SAD),0,0,0,0,0,0,0,0,3,18,2,10,33
+2013,Rio de Janeiro,Soro anti-Elapídico (LP),0,0,8,0,0,0,1,0,0,10,0,45,64
+2013,Rio de Janeiro,Soro anti-Escorpiônico (ES),25,37,14,8,13,8,17,40,73,39,28,99,401
+2013,Rio de Janeiro,Soro anti-Lonomia (LN),0,0,0,0,0,0,0,0,0,0,0,20,20
+2013,Rio de Janeiro,Soro anti-Rábico (RB),274,265,194,200,317,384,169,248,239,209,201,7636,10336
+2013,Rio de Janeiro,Soro anti-Tetânico (SAT),61,71,58,56,58,72,45,45,181,70,86,377,1180
+2013,Rio de Janeiro,Esq.Seq. VIP/VOP,52429,47272,52146,53012,51877,66442,61185,76422,92736,66019,62276,65595,747411
+2013,Rio de Janeiro,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,215,103,98,125,86,58,685
+2013,Rio de Janeiro,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,3,0,49,76,423,13572,13803,11851,39777
+2013,Rio de Janeiro,HPV Quadrivalente - Feminino,0,0,0,0,0,0,0,0,13,1,392,48022,48428
+2013,Rio de Janeiro,"HEPATITE A, B RECOMBINANTE",0,0,0,0,0,0,0,0,5,2,0,2,9
+2013,Rio de Janeiro,Rotavírus pentavalente,0,0,0,0,0,0,6,8,78,8,13,10,123
+2013,Rio de Janeiro,HPV,158,138,192,208,182,172,412,384,288,352,246,288,3020
+2013,Rio de Janeiro,dTpa,0,0,0,0,0,0,720,501,2318,414,739,972,5664

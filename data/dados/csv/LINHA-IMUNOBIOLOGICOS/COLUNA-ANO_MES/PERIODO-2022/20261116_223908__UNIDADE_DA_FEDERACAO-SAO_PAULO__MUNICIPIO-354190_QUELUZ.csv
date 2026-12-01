@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,354190 QUELUZ,Total,138,83,107,127,412,271,297,293,271,262,250,213,2724
+2022,São Paulo,354190 QUELUZ,BCG (BCG),1,1,2,3,12,13,15,3,3,9,3,3,68
+2022,São Paulo,354190 QUELUZ,Febre Amarela (FA),5,7,3,0,17,26,18,28,32,13,17,23,189
+2022,São Paulo,354190 QUELUZ,Hepatite A (HA),6,1,3,5,9,1,5,8,9,14,14,9,84
+2022,São Paulo,354190 QUELUZ,Hepatite B (HB),3,4,7,6,14,19,9,9,4,11,9,3,98
+2022,São Paulo,354190 QUELUZ,Influenza (INF),0,0,0,0,1,1,0,1,0,0,0,1,4
+2022,São Paulo,354190 QUELUZ,Varicela,11,7,5,6,19,9,13,6,14,19,15,10,134
+2022,São Paulo,354190 QUELUZ,Dupla Adulto (dT),7,2,3,2,4,4,9,6,2,2,10,11,62
+2022,São Paulo,354190 QUELUZ,Poliomielite inativada (VIP),20,11,18,3,54,38,41,35,32,25,27,24,328
+2022,São Paulo,354190 QUELUZ,Meningocócica Conjugada - C (MncC),16,14,6,7,51,22,43,36,35,36,24,22,312
+2022,São Paulo,354190 QUELUZ,Oral Poliomielite (VOP),9,7,5,9,20,7,12,12,17,15,19,11,143
+2022,São Paulo,354190 QUELUZ,Oral de Rotavírus Humano (VORH),10,3,10,9,20,25,25,22,24,14,13,15,190
+2022,São Paulo,354190 QUELUZ,Pentavalente (DTP+HB+Hib) (PENTA),14,10,18,12,56,31,39,35,31,26,23,22,317
+2022,São Paulo,354190 QUELUZ,Pneumocócica 10valente,13,4,12,11,53,32,36,39,31,28,15,20,294
+2022,São Paulo,354190 QUELUZ,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,0,0,7,0,8
+2022,São Paulo,354190 QUELUZ,Tríplice Bacteriana (DTP),8,7,6,8,18,6,13,12,16,19,18,14,145
+2022,São Paulo,354190 QUELUZ,Tríplice Viral (SCR),5,5,5,38,47,22,12,24,11,20,16,14,219
+2022,São Paulo,354190 QUELUZ,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,0,0,1,3,0,3,4,3,3,8,2,29
+2022,São Paulo,354190 QUELUZ,HPV Quadrivalente - Feminino,3,0,2,5,7,6,2,2,2,4,4,1,38
+2022,São Paulo,354190 QUELUZ,HPV Quadrivalente - Masculino,4,0,2,1,2,4,2,4,3,2,3,3,30
+2022,São Paulo,354190 QUELUZ,dT/dTpa Gestante,0,0,0,0,2,2,0,2,0,0,2,2,10
+2022,São Paulo,354190 QUELUZ,Meningocócica ACWY135,1,0,0,1,1,0,0,3,2,2,0,2,12
+2022,São Paulo,354190 QUELUZ,dTpa,0,0,0,0,2,3,0,1,0,0,3,1,10

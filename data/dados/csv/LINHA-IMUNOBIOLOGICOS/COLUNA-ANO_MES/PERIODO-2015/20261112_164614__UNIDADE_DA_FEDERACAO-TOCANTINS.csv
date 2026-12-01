@@ -1,0 +1,47 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2015/Jan,2015/Fev,2015/Mar,2015/Abr,2015/Mai,2015/Jun,2015/Jul,2015/Ago,2015/Set,2015/Out,2015/Nov,2015/Dez,Total
+2015,Tocantins,Total,74848,60455,92935,77705,89448,73534,67625,137333,75133,70745,63693,44990,928444
+2015,Tocantins,BCG (BCG),2116,1754,1280,2730,2090,2842,2365,2543,2626,2349,2217,1539,26451
+2015,Tocantins,BCG - Hanseníase (BCG),29,31,10,7,8,2,3,7,29,93,0,6,225
+2015,Tocantins,Febre Amarela (FA),6475,5201,8744,7600,10300,11525,8763,23834,12197,9675,8817,5142,118273
+2015,Tocantins,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,3,5,5,2,15
+2015,Tocantins,Hepatite A (HA),1961,1763,2081,2072,1904,1697,1693,4839,1743,1609,1057,416,22835
+2015,Tocantins,Hepatite B (HB),8269,7307,9291,8625,8927,5968,6653,7212,6658,5437,4237,1917,80501
+2015,Tocantins,Hepatite B não soroconversão,36,32,20,50,51,10,8,9,11,8,3,4,242
+2015,Tocantins,Influenza (INF),3,2,3,1248,7311,1670,898,1622,1017,1615,951,747,17087
+2015,Tocantins,Influenza (Gestantes) (INF),0,0,0,0,0,6,9,43,40,4,20,11,133
+2015,Tocantins,Raiva - Cultivo Celular/Vero (RV),782,435,208,450,517,426,501,475,431,474,155,111,4965
+2015,Tocantins,Raiva - Cultivo Celular/Embrionário (RG),4,5,0,0,0,0,0,0,0,0,0,0,9
+2015,Tocantins,Varicela,109,36,14,10,29,19,39,100,19,25,544,327,1271
+2015,Tocantins,Dupla Adulto (dT),8613,7137,9133,9351,12413,9729,8170,8329,6287,5023,2450,1872,88507
+2015,Tocantins,Hexavalente (HX),0,2,2,2,1,1,1,2,0,0,0,0,11
+2015,Tocantins,Poliomielite inativada (VIP),3034,2264,3160,2748,3126,3421,3368,6476,3642,3986,4185,3284,42694
+2015,Tocantins,Meningocócica Conjugada - C (MncC),6383,5192,5923,5484,5567,5171,5109,10247,5136,5193,5409,4543,69357
+2015,Tocantins,Oral Poliomielite (VOP),2690,2128,3185,2828,3893,3353,3136,15195,3133,3701,3940,3054,50236
+2015,Tocantins,Oral de Rotavírus Humano (VORH),4723,3511,4129,3761,3735,3813,3779,6225,3657,3779,3923,3076,48111
+2015,Tocantins,Pentavalente (DTP+HB+Hib) (PENTA),7284,5246,6638,5880,6128,5998,5885,10322,5472,5983,6263,5152,76251
+2015,Tocantins,Pneumocócica 10valente,8692,6774,7878,7097,7772,7173,7108,14193,6538,7319,7527,5831,93902
+2015,Tocantins,Pneumocócica Polissacarídica 23 Valente (Pn23),9,8,7,4,1,5,18,4,6,1,0,0,63
+2015,Tocantins,Pneumocócica 13 valente,0,2,1,2,1,1,0,0,0,0,0,0,7
+2015,Tocantins,Tríplice Acelular (DTPa),1265,1397,1682,1426,1555,1424,1299,1417,1946,2050,2252,1768,19481
+2015,Tocantins,Tríplice Bacteriana (DTP),3009,2435,3119,2944,4054,2747,2510,11279,2756,2537,2570,1660,41620
+2015,Tocantins,Tríplice Viral (SCR),3345,3079,4396,3476,3737,3022,3072,6183,3034,2791,3259,2171,41565
+2015,Tocantins,Imunoglobulina humana anti-Hepatite B (IGHAHB),3,8,2,7,1,2,1,0,4,0,1,1,30
+2015,Tocantins,Imunoglobulina humana anti-Rábica (IGHR),0,14,0,0,0,21,5,0,0,0,0,0,40
+2015,Tocantins,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,1,0,0,0,0,0,0,0,0,1
+2015,Tocantins,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,1,0,0,0,7,0,10,0,1,0,1,20
+2015,Tocantins,Soro anti-Aracnídico (AC),0,0,0,4,0,2,1,4,4,3,0,0,18
+2015,Tocantins,Soro anti-Botrópico (BO),113,94,79,28,102,32,18,8,5,21,0,8,508
+2015,Tocantins,Soro anti-Botrópico-Crotálico (BC),0,6,0,3,0,0,0,0,0,0,0,0,9
+2015,Tocantins,Soro anti-Botrópico-Laquético (BL),0,18,3,0,0,0,0,5,0,4,0,0,30
+2015,Tocantins,Soro anti-Crotálico (CR),26,3,0,0,22,5,25,0,5,22,0,0,108
+2015,Tocantins,Soro anti-Escorpiônico (ES),18,4,4,17,23,6,16,28,9,8,0,0,133
+2015,Tocantins,Soro anti-Rábico (RB),38,30,61,37,36,20,8,7,16,11,0,1,265
+2015,Tocantins,Soro anti-Tetânico (SAT),9,8,6,4,9,1,1,2,1,1,0,0,42
+2015,Tocantins,Esq.Seq. VIP/VOP,3657,2811,2566,2361,2381,1348,1484,1946,608,91,97,36,19386
+2015,Tocantins,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,1,0,0,0,0,0,0,1
+2015,Tocantins,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1048,689,667,927,852,829,831,3637,1190,1171,706,952,13499
+2015,Tocantins,HPV Quadrivalente - Feminino,1011,1026,18607,6519,2899,1237,847,1130,6904,5754,3104,1358,50396
+2015,Tocantins,HPV Quadrivalente - Masculino,0,1,29,2,2,0,0,0,6,1,1,0,42
+2015,Tocantins,"HEPATITE A, B RECOMBINANTE",0,0,7,0,0,0,0,0,0,0,0,0,7
+2015,Tocantins,Rotavírus pentavalente,0,1,0,0,1,0,1,0,0,0,0,0,3
+2015,Tocantins,HPV,94,0,0,0,0,0,0,0,0,0,0,0,94

@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,354350 RIVERSUL,Total,251,222,207,258,236,243,231,227,177,436,207,185,2880
+2021,São Paulo,354350 RIVERSUL,Febre Amarela (FA),34,34,22,43,36,20,27,11,7,158,32,16,440
+2021,São Paulo,354350 RIVERSUL,Haemophilus influenzae tipo b (Hib),0,0,2,0,0,0,0,0,0,0,0,0,2
+2021,São Paulo,354350 RIVERSUL,Hepatite A (HA),6,5,6,6,7,10,4,11,6,7,6,9,83
+2021,São Paulo,354350 RIVERSUL,Hepatite B (HB),0,6,0,3,6,4,1,1,2,0,2,0,25
+2021,São Paulo,354350 RIVERSUL,Influenza (INF),0,0,0,1,0,0,0,0,0,0,0,0,1
+2021,São Paulo,354350 RIVERSUL,Varicela,15,9,10,13,13,19,13,18,7,15,12,13,157
+2021,São Paulo,354350 RIVERSUL,Dupla Adulto (dT),21,11,11,13,17,10,11,16,11,47,20,10,198
+2021,São Paulo,354350 RIVERSUL,Hexavalente (HX),0,0,0,0,2,1,1,1,0,0,0,0,5
+2021,São Paulo,354350 RIVERSUL,Poliomielite inativada (VIP),16,20,20,28,17,22,21,21,20,13,13,10,221
+2021,São Paulo,354350 RIVERSUL,Meningocócica Conjugada - C (MncC),27,15,24,19,20,21,25,20,22,16,13,17,239
+2021,São Paulo,354350 RIVERSUL,Oral Poliomielite (VOP),15,9,10,13,13,19,13,16,6,15,12,13,154
+2021,São Paulo,354350 RIVERSUL,Oral de Rotavírus Humano (VORH),8,15,11,17,11,13,13,12,11,7,9,7,134
+2021,São Paulo,354350 RIVERSUL,Pentavalente (DTP+HB+Hib) (PENTA),16,20,16,26,17,22,21,21,20,13,13,10,215
+2021,São Paulo,354350 RIVERSUL,Pneumocócica 10valente,18,21,21,22,15,20,25,19,21,13,16,8,219
+2021,São Paulo,354350 RIVERSUL,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,1,0,0,0,0,0,1
+2021,São Paulo,354350 RIVERSUL,Tríplice Acelular (DTPa),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,354350 RIVERSUL,Tríplice Bacteriana (DTP),16,9,10,12,13,19,13,16,7,15,11,13,154
+2021,São Paulo,354350 RIVERSUL,Tríplice Viral (SCR),25,14,22,26,10,13,19,13,24,25,19,29,239
+2021,São Paulo,354350 RIVERSUL,"Tetraviral (sarampo, rubéola, caxumbae varicela)",5,5,3,3,7,10,3,12,2,0,0,0,50
+2021,São Paulo,354350 RIVERSUL,HPV Quadrivalente - Feminino,9,11,0,3,12,8,7,4,0,21,8,11,94
+2021,São Paulo,354350 RIVERSUL,HPV Quadrivalente - Masculino,7,5,3,3,7,4,2,5,2,27,5,4,74
+2021,São Paulo,354350 RIVERSUL,dT/dTpa Gestante,4,4,4,2,1,2,2,3,3,5,3,5,38
+2021,São Paulo,354350 RIVERSUL,Meningocócica ACWY135,3,5,6,1,10,4,5,4,2,34,10,5,89
+2021,São Paulo,354350 RIVERSUL,dTpa,5,4,6,4,2,2,4,3,4,5,3,5,47

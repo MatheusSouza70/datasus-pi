@@ -1,0 +1,20 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Sergipe,1º reforço,Total,9205,7394,7605,5459,7817,7214,8168,8678,7131,10112,7108,5114,91005
+2020,Sergipe,1º reforço,Febre Amarela (FA),0,0,0,0,0,0,0,0,1,0,0,0,1
+2020,Sergipe,1º reforço,Haemophilus influenzae tipo b (Hib),0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,Sergipe,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,0,0,2,3,2,1,2,0,0,0,1,11
+2020,Sergipe,1º reforço,Dupla Adulto (dT),326,590,461,108,88,39,54,8,16,36,17,8,1751
+2020,Sergipe,1º reforço,Dupla Infantil (DT),0,0,0,0,0,1,0,1,2,2,0,0,6
+2020,Sergipe,1º reforço,Hexavalente (HX),19,9,1,1,2,8,0,1,15,11,14,11,92
+2020,Sergipe,1º reforço,Poliomielite inativada (VIP),3,0,2,1,0,0,0,1,0,0,1,0,8
+2020,Sergipe,1º reforço,Meningocócica Conjugada - C (MncC),2112,1999,1883,1522,2294,2194,2402,2618,1975,2769,2028,1370,25166
+2020,Sergipe,1º reforço,Oral Poliomielite (VOP),1935,1436,1651,1187,1937,1919,2205,2536,2057,3230,1951,1405,23449
+2020,Sergipe,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),57,58,16,13,11,2,6,16,9,15,5,5,213
+2020,Sergipe,1º reforço,Pneumocócica 10valente,441,244,212,174,160,74,52,6,7,15,5,3,1393
+2020,Sergipe,1º reforço,Pneumocócica 13 valente,27,17,17,17,8,22,19,14,21,19,19,14,214
+2020,Sergipe,1º reforço,Tríplice Acelular (DTPa),18,6,7,4,8,4,6,1,11,22,11,7,105
+2020,Sergipe,1º reforço,Tríplice Bacteriana (DTP),2438,1938,2139,1362,2105,1998,2199,2426,2053,2947,2051,1440,25096
+2020,Sergipe,1º reforço,dT/dTpa Gestante,725,387,435,374,390,303,397,299,317,297,320,282,4526
+2020,Sergipe,1º reforço,Meningocócica ACWY135,44,34,26,15,16,23,22,14,31,34,25,18,302
+2020,Sergipe,1º reforço,dTpa,1035,655,737,667,787,605,794,727,590,687,642,544,8470
+2020,Sergipe,1º reforço,Meningocócica  B,25,20,18,12,8,20,11,8,26,28,19,6,201

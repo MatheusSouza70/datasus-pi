@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2006/Jan,2006/Fev,2006/Mar,2006/Abr,2006/Mai,2006/Jun,2006/Jul,2006/Ago,2006/Set,2006/Out,2006/Nov,2006/Dez,Total
+2006,Rio Grande do Norte,Total,85442,75623,87779,310118,104114,378013,93789,382725,87351,85029,84249,67448,1841680
+2006,Rio Grande do Norte,BCG (BCG),4994,4405,5447,5079,5636,5107,5222,5565,4867,4545,4574,3601,59042
+2006,Rio Grande do Norte,Febre Amarela (FA),843,791,934,469,1231,1030,999,1114,1319,948,423,377,10478
+2006,Rio Grande do Norte,Febre Tifóide (FT),0,0,8,3,0,0,5,8,0,1,6,0,31
+2006,Rio Grande do Norte,Haemophilus influenzae tipo b (Hib),11,6,6,8,15,12,27,21,8,11,8,0,133
+2006,Rio Grande do Norte,Hepatite A (HA),54,46,34,17,28,19,28,36,19,35,20,5,341
+2006,Rio Grande do Norte,Hepatite B (HB),17668,15805,18741,16179,18198,18006,19335,19767,16339,17267,17065,12917,207287
+2006,Rio Grande do Norte,Influenza (INF),299,354,3,979,9409,3957,1054,1517,385,331,233,197,18718
+2006,Rio Grande do Norte,Influenza (Campanha) (INF),0,0,0,226872,0,0,0,0,0,0,0,0,226872
+2006,Rio Grande do Norte,Influenza (Gestantes) (INF),0,0,0,0,1,24,0,0,0,0,0,0,25
+2006,Rio Grande do Norte,Meningococo A/C (MnAC),0,1,0,0,0,0,0,0,0,0,0,0,1
+2006,Rio Grande do Norte,Raiva - Cultivo Celular/Vero (RV),683,668,696,662,747,794,765,942,1026,917,573,500,8973
+2006,Rio Grande do Norte,Varicela,56,64,48,15,13,22,98,74,49,41,32,6,518
+2006,Rio Grande do Norte,Dupla Adulto (dT),15979,14534,16015,23190,25460,17528,18713,17932,16338,16060,15086,11641,208476
+2006,Rio Grande do Norte,Dupla Infantil (DT),0,3,0,0,0,3,0,0,2,2,0,0,10
+2006,Rio Grande do Norte,Dupla Viral (rotina) (SR),0,11,2,9,7,18,31,12,7,11,0,56,164
+2006,Rio Grande do Norte,Dupla Viral (mulheres idade fértil) (SR),0,0,0,5,0,0,32,38,22,19,0,0,116
+2006,Rio Grande do Norte,Poliomielite inativada (VIP),169,86,139,83,125,24,44,31,27,7,2,4,741
+2006,Rio Grande do Norte,Meningocócica Conjugada - C (MncC),73,29,46,29,35,24,47,49,63,62,59,1,517
+2006,Rio Grande do Norte,Oral Poliomielite (VOP),17966,15787,17364,13557,15501,23034,16604,20778,16750,16317,16952,13700,204310
+2006,Rio Grande do Norte,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,270120,0,0,0,0,0,0,270120
+2006,Rio Grande do Norte,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,275044,0,0,0,0,275044
+2006,Rio Grande do Norte,Oral de Rotavírus Humano (VORH),51,102,3013,2908,4454,4893,5504,5871,4932,5631,5133,4826,47318
+2006,Rio Grande do Norte,Pentavalente (DTP+HB+Hib) (PENTA),5,3,3,0,20,0,0,0,0,0,0,0,31
+2006,Rio Grande do Norte,Pneumocócica Conjugada 7 Valente (Pnc7),86,57,82,60,60,80,93,87,77,106,94,94,976
+2006,Rio Grande do Norte,Pneumocócica Polissacarídica 23 Valente (Pn23),225,294,125,146,181,106,170,136,147,97,90,65,1782
+2006,Rio Grande do Norte,Tetravalente (DTP/Hib) (TETRA),14108,12273,13758,10937,12013,13505,12938,15631,12065,12766,12964,10667,153625
+2006,Rio Grande do Norte,Tríplice Acelular (DTPa),50,31,42,19,22,20,40,44,28,15,24,35,370
+2006,Rio Grande do Norte,Tríplice Bacteriana (DTP),5639,4996,5655,4426,5193,11798,5925,9921,6687,4684,5611,4338,74873
+2006,Rio Grande do Norte,Tríplice Viral (SCR),6159,4939,5354,4132,5446,7504,5668,7683,5756,4918,5231,4346,67136
+2006,Rio Grande do Norte,Imunoglobulina humana anti-Hepatite B (IGHAHB),5,5,7,4,20,2,7,9,9,42,4,0,114
+2006,Rio Grande do Norte,Imunoglobulina humana anti-Rábica (IGHR),35,5,23,12,24,22,22,8,15,12,11,6,195
+2006,Rio Grande do Norte,Imunoglobulina humana anti-Tetânica (IGHAT),148,0,2,7,10,4,26,1,2,118,7,0,325
+2006,Rio Grande do Norte,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,4,10,1,1,2,5,3,11,22,19,8,0,86
+2006,Rio Grande do Norte,Soro anti-Aracnídico (AC),0,0,0,0,4,3,0,0,0,10,0,5,22
+2006,Rio Grande do Norte,Soro anti-Botrópico (BO),0,24,3,36,5,59,145,90,54,21,13,27,477
+2006,Rio Grande do Norte,Soro anti-Botrópico-Crotálico (BC),5,9,6,3,0,31,27,13,26,0,4,12,136
+2006,Rio Grande do Norte,Soro anti-Botulínico (BTU),0,0,2,0,0,0,0,0,0,0,0,0,2
+2006,Rio Grande do Norte,Soro anti-Crotálico (CR),0,0,2,3,0,5,1,0,10,0,10,5,36
+2006,Rio Grande do Norte,Soro anti-Diftérico (SAD),0,0,0,0,13,0,0,0,15,0,0,0,28
+2006,Rio Grande do Norte,Soro anti-Elapídico (LP),0,0,0,0,0,0,1,0,0,0,0,0,1
+2006,Rio Grande do Norte,Soro anti-Escorpiônico (ES),0,0,0,0,0,0,0,6,0,0,0,0,6
+2006,Rio Grande do Norte,Soro anti-Rábico (RB),34,47,36,20,20,36,29,25,32,10,4,2,295
+2006,Rio Grande do Norte,Soro anti-Tetânico (SAT),93,238,182,248,221,218,186,261,253,6,8,15,1929

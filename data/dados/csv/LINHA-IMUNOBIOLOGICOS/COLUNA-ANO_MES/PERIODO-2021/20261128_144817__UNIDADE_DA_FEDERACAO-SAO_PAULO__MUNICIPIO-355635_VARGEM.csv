@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,355635 VARGEM,Total,376,258,314,290,265,239,369,43,477,372,307,35,3345
+2021,São Paulo,355635 VARGEM,BCG (BCG),3,3,1,4,2,2,3,3,3,0,3,2,29
+2021,São Paulo,355635 VARGEM,BCG - Hanseníase (BCG),0,0,0,0,0,0,0,0,0,1,0,0,1
+2021,São Paulo,355635 VARGEM,Febre Amarela (FA),24,27,20,16,14,10,17,0,27,24,42,0,221
+2021,São Paulo,355635 VARGEM,Hepatite A (HA),14,8,7,10,9,8,14,2,18,16,6,0,112
+2021,São Paulo,355635 VARGEM,Hepatite B (HB),9,10,15,3,9,6,9,3,9,7,7,3,90
+2021,São Paulo,355635 VARGEM,Raiva - Cultivo Celular/Vero (RV),0,2,1,0,2,0,2,0,0,0,0,0,7
+2021,São Paulo,355635 VARGEM,Varicela,21,16,13,15,23,14,27,2,26,27,21,2,207
+2021,São Paulo,355635 VARGEM,Dupla Adulto (dT),40,15,37,25,19,19,36,0,34,30,39,2,296
+2021,São Paulo,355635 VARGEM,Poliomielite inativada (VIP),40,21,35,27,26,27,30,7,54,33,23,3,326
+2021,São Paulo,355635 VARGEM,Meningocócica Conjugada - C (MncC),30,27,26,32,26,25,42,1,58,25,28,3,323
+2021,São Paulo,355635 VARGEM,Oral Poliomielite (VOP),22,11,13,11,16,9,24,1,26,23,17,2,175
+2021,São Paulo,355635 VARGEM,Oral de Rotavírus Humano (VORH),26,13,21,18,19,24,22,7,32,21,12,3,218
+2021,São Paulo,355635 VARGEM,Pentavalente (DTP+HB+Hib) (PENTA),41,21,35,28,26,29,31,8,53,34,23,4,333
+2021,São Paulo,355635 VARGEM,Pneumocócica 10valente,25,13,21,20,21,23,21,6,34,21,13,3,221
+2021,São Paulo,355635 VARGEM,Tríplice Bacteriana (DTP),23,15,14,16,17,17,26,2,29,23,28,2,212
+2021,São Paulo,355635 VARGEM,Tríplice Viral (SCR),31,26,25,33,16,18,27,1,31,31,14,1,254
+2021,São Paulo,355635 VARGEM,HPV Quadrivalente - Feminino,7,7,7,8,3,4,9,0,7,16,9,0,77
+2021,São Paulo,355635 VARGEM,HPV Quadrivalente - Masculino,4,4,7,10,5,2,12,0,9,10,6,2,71
+2021,São Paulo,355635 VARGEM,dT/dTpa Gestante,5,5,1,1,2,0,2,0,7,7,3,1,34
+2021,São Paulo,355635 VARGEM,Meningocócica ACWY135,4,6,5,8,3,1,11,0,4,11,4,0,57
+2021,São Paulo,355635 VARGEM,dTpa,7,8,10,5,7,1,4,0,16,12,9,2,81

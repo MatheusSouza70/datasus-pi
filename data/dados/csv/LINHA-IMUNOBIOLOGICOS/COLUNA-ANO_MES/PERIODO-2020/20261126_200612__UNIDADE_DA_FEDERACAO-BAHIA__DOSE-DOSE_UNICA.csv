@@ -1,0 +1,13 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Bahia,Dose única,Total,19414,19585,47373,43564,51813,33103,35873,28260,20396,21930,16169,11047,348527
+2020,Bahia,Dose única,BCG (BCG),14647,11539,15026,15119,14203,16728,16198,12394,12378,11105,11636,9335,160308
+2020,Bahia,Dose única,BCG - Hanseníase (BCG),32,22,25,35,36,33,50,37,24,30,29,31,384
+2020,Bahia,Dose única,Haemophilus influenzae tipo b (Hib),0,1,0,0,1,3,0,1,5,0,2,1,14
+2020,Bahia,Dose única,Influenza (INF),84,109,26275,25038,31086,11775,13222,6521,2642,4224,1766,390,123132
+2020,Bahia,Dose única,Meningocócica Conjugada - C (MncC),3287,5928,3855,1105,1980,1495,1378,779,609,1545,607,280,22848
+2020,Bahia,Dose única,Pneumocócica 10valente,255,203,173,141,168,147,165,120,107,97,101,77,1754
+2020,Bahia,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,0,0,0,0,0,0,0,0,1,1,3
+2020,Bahia,Dose única,Pneumocócica 13 valente,0,0,0,0,0,1,0,1,1,0,0,1,4
+2020,Bahia,Dose única,Tríplice Viral (SCR),190,1048,1444,1687,3703,1992,3834,7325,3444,3525,1013,227,29432
+2020,Bahia,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",914,717,560,428,583,706,957,1041,1130,1275,960,645,9916
+2020,Bahia,Dose única,Meningocócica ACWY135,4,18,15,11,53,223,69,41,56,129,54,59,732

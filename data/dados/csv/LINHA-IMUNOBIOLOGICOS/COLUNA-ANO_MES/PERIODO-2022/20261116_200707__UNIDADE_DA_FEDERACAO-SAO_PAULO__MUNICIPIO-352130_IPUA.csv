@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,352130 IPUA,Total,440,284,447,778,1057,1044,918,726,535,474,500,536,7739
+2022,São Paulo,352130 IPUA,BCG (BCG),7,5,6,11,27,28,42,15,7,9,16,8,181
+2022,São Paulo,352130 IPUA,Febre Amarela (FA),32,22,30,46,113,122,89,43,44,25,41,37,644
+2022,São Paulo,352130 IPUA,Hepatite A (HA),17,13,8,24,14,22,13,20,21,15,16,14,197
+2022,São Paulo,352130 IPUA,Hepatite B (HB),9,5,22,23,124,115,64,17,15,17,23,20,454
+2022,São Paulo,352130 IPUA,Hepatite B não soroconversão,0,0,0,0,0,1,0,0,0,0,0,0,1
+2022,São Paulo,352130 IPUA,Influenza (INF),1,1,1,1,19,5,3,2,0,0,0,0,33
+2022,São Paulo,352130 IPUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,2,0,0,0,0,2,0,0,0,4
+2022,São Paulo,352130 IPUA,Varicela,30,23,21,39,23,33,34,43,38,20,33,26,363
+2022,São Paulo,352130 IPUA,Dupla Adulto (dT),34,20,29,57,144,125,78,35,27,40,38,36,663
+2022,São Paulo,352130 IPUA,Poliomielite inativada (VIP),36,19,40,42,53,64,63,47,35,45,30,39,513
+2022,São Paulo,352130 IPUA,Meningocócica Conjugada - C (MncC),34,26,45,38,63,55,66,49,45,26,51,39,537
+2022,São Paulo,352130 IPUA,Oral Poliomielite (VOP),32,23,21,41,27,33,34,134,44,24,35,30,478
+2022,São Paulo,352130 IPUA,Oral de Rotavírus Humano (VORH),19,13,28,36,25,32,38,27,23,31,20,23,315
+2022,São Paulo,352130 IPUA,Pentavalente (DTP+HB+Hib) (PENTA),36,20,40,43,60,66,69,48,35,45,30,39,531
+2022,São Paulo,352130 IPUA,Pneumocócica 10valente,34,25,45,44,48,48,60,46,37,36,38,39,500
+2022,São Paulo,352130 IPUA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,0,0,4,8,2,2,0,2,0,2,21
+2022,São Paulo,352130 IPUA,Tríplice Bacteriana (DTP),27,24,23,44,28,35,40,42,37,20,33,30,383
+2022,São Paulo,352130 IPUA,Tríplice Viral (SCR),54,24,50,221,187,167,132,71,33,33,40,54,1066
+2022,São Paulo,352130 IPUA,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,12,0,0,0,0,12
+2022,São Paulo,352130 IPUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4,5,4,14,10,12,10,16,15,12,14,13,129
+2022,São Paulo,352130 IPUA,HPV Quadrivalente - Feminino,14,4,2,11,28,26,29,21,18,16,6,38,213
+2022,São Paulo,352130 IPUA,HPV Quadrivalente - Masculino,4,2,3,5,21,23,14,7,27,27,9,29,171
+2022,São Paulo,352130 IPUA,dT/dTpa Gestante,5,4,14,14,12,4,16,4,4,0,8,2,87
+2022,São Paulo,352130 IPUA,Meningocócica ACWY135,4,1,2,10,16,16,11,21,23,27,12,12,155
+2022,São Paulo,352130 IPUA,dTpa,7,4,13,12,11,4,11,4,5,4,7,6,88

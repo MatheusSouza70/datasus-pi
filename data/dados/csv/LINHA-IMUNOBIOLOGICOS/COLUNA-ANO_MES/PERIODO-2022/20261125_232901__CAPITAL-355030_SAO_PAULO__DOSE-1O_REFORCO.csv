@@ -1,0 +1,19 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,355030 São Paulo,1º reforço,Total,31118,33325,32438,28375,33215,26710,37401,37240,30956,38544,32447,35557,397326
+2022,355030 São Paulo,1º reforço,Febre Amarela (FA),121,67,57,58,79,54,52,51,39,47,31,47,703
+2022,355030 São Paulo,1º reforço,Haemophilus influenzae tipo b (Hib),0,2,4,1,1,0,0,2,3,2,2,0,17
+2022,355030 São Paulo,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,1,0,0,0,0,2,0,3
+2022,355030 São Paulo,1º reforço,Dupla Adulto (dT),755,713,902,863,952,791,934,973,840,919,858,767,10267
+2022,355030 São Paulo,1º reforço,Hexavalente (HX),21,26,28,31,42,39,44,86,44,99,37,46,543
+2022,355030 São Paulo,1º reforço,Poliomielite inativada (VIP),14,6,9,14,21,15,12,16,15,11,15,13,161
+2022,355030 São Paulo,1º reforço,Meningocócica Conjugada - C (MncC),7568,8140,7975,7134,8358,6478,9106,9095,7614,8552,7464,8030,95514
+2022,355030 São Paulo,1º reforço,Oral Poliomielite (VOP),8315,8658,8500,7248,8937,6668,9928,9935,7766,8889,8255,9032,102131
+2022,355030 São Paulo,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),130,134,78,72,72,53,92,95,99,89,123,60,1097
+2022,355030 São Paulo,1º reforço,Pneumocócica 10valente,32,22,27,91,95,81,110,119,96,91,75,67,906
+2022,355030 São Paulo,1º reforço,Pneumocócica 13 valente,382,454,433,385,437,358,431,521,453,1093,448,420,5815
+2022,355030 São Paulo,1º reforço,Tríplice Acelular (DTPa),29,26,20,14,22,4,13,10,15,7,12,9,181
+2022,355030 São Paulo,1º reforço,Tríplice Bacteriana (DTP),8299,8571,8546,7196,8822,7013,9675,10382,7984,8926,8129,9099,102642
+2022,355030 São Paulo,1º reforço,dT/dTpa Gestante,486,464,547,455,495,491,577,520,474,603,653,643,6408
+2022,355030 São Paulo,1º reforço,Meningocócica ACWY135,371,331,307,361,462,357,452,454,619,2243,531,475,6963
+2022,355030 São Paulo,1º reforço,dTpa,4297,5335,4670,4154,4064,4038,5571,4526,4372,5533,5394,6436,58390
+2022,355030 São Paulo,1º reforço,Meningocócica  B,298,376,335,298,356,269,404,455,523,1440,418,413,5585

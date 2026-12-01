@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353900 PIRANGI,Total,318,302,263,316,281,273,374,515,421,353,296,345,4057
+2019,São Paulo,353900 PIRANGI,BCG (BCG),7,7,7,8,7,0,0,0,7,4,2,2,51
+2019,São Paulo,353900 PIRANGI,Febre Amarela (FA),10,9,17,13,19,9,20,8,11,15,13,23,167
+2019,São Paulo,353900 PIRANGI,Hepatite A (HA),12,8,4,8,5,6,12,12,12,11,10,14,114
+2019,São Paulo,353900 PIRANGI,Hepatite B (HB),17,22,13,16,21,7,10,16,18,10,4,18,172
+2019,São Paulo,353900 PIRANGI,Hepatite B não soroconversão,0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,353900 PIRANGI,Varicela,15,16,9,12,8,10,11,27,19,23,13,23,186
+2019,São Paulo,353900 PIRANGI,Dupla Adulto (dT),21,31,19,22,42,19,36,44,35,28,11,30,338
+2019,São Paulo,353900 PIRANGI,Hexavalente (HX),0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,São Paulo,353900 PIRANGI,Poliomielite inativada (VIP),33,22,32,41,24,36,34,40,32,27,29,36,386
+2019,São Paulo,353900 PIRANGI,Meningocócica Conjugada - C (MncC),33,39,29,32,34,34,64,59,53,47,29,30,483
+2019,São Paulo,353900 PIRANGI,Oral Poliomielite (VOP),16,17,9,15,11,14,21,26,18,16,15,15,193
+2019,São Paulo,353900 PIRANGI,Oral de Rotavírus Humano (VORH),22,15,19,19,18,30,22,23,23,19,19,29,258
+2019,São Paulo,353900 PIRANGI,Pentavalente (DTP+HB+Hib) (PENTA),33,22,32,41,29,6,25,4,0,33,55,7,287
+2019,São Paulo,353900 PIRANGI,Pneumocócica 10valente,29,25,29,33,24,44,49,31,38,29,21,39,391
+2019,São Paulo,353900 PIRANGI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,0,1,0,1,1,1,0,0,0,5
+2019,São Paulo,353900 PIRANGI,Tríplice Bacteriana (DTP),16,17,9,14,5,13,21,27,8,1,0,0,131
+2019,São Paulo,353900 PIRANGI,Tríplice Viral (SCR),20,26,20,16,8,18,26,163,122,67,56,52,594
+2019,São Paulo,353900 PIRANGI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,0,0,6,5,6,10,0,0,0,0,0,30
+2019,São Paulo,353900 PIRANGI,HPV Quadrivalente - Feminino,11,7,3,8,4,3,3,10,9,8,4,8,78
+2019,São Paulo,353900 PIRANGI,HPV Quadrivalente - Masculino,8,4,6,8,11,15,6,13,9,11,7,11,109
+2019,São Paulo,353900 PIRANGI,dTpa,12,14,5,4,5,3,3,10,6,4,8,8,82

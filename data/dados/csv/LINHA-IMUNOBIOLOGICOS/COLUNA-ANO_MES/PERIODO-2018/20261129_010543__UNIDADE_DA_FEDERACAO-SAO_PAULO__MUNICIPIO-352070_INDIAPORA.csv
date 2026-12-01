@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,352070 INDIAPORA,Total,116,154,146,201,226,189,160,356,104,134,144,91,2021
+2018,São Paulo,352070 INDIAPORA,BCG (BCG),2,1,1,7,0,2,5,2,0,3,0,0,23
+2018,São Paulo,352070 INDIAPORA,Febre Amarela (FA),28,20,14,8,4,8,7,8,8,6,7,2,120
+2018,São Paulo,352070 INDIAPORA,Hepatite A (HA),3,3,3,1,7,4,3,10,3,3,3,2,45
+2018,São Paulo,352070 INDIAPORA,Hepatite B (HB),3,8,15,62,37,6,19,25,7,25,25,4,236
+2018,São Paulo,352070 INDIAPORA,Influenza (INF),0,0,0,0,27,19,0,0,0,0,0,0,46
+2018,São Paulo,352070 INDIAPORA,Raiva - Cultivo Celular/Vero (RV),0,0,0,4,0,0,0,0,0,0,0,0,4
+2018,São Paulo,352070 INDIAPORA,Varicela,4,6,5,5,4,6,8,11,1,1,3,2,56
+2018,São Paulo,352070 INDIAPORA,Dupla Adulto (dT),23,32,29,54,59,32,23,26,19,22,25,14,358
+2018,São Paulo,352070 INDIAPORA,Poliomielite inativada (VIP),4,8,7,8,7,16,7,15,9,14,11,6,112
+2018,São Paulo,352070 INDIAPORA,Meningocócica Conjugada - C (MncC),7,13,15,7,9,14,19,7,10,12,11,15,139
+2018,São Paulo,352070 INDIAPORA,Oral Poliomielite (VOP),8,6,1,3,24,5,7,23,4,4,6,5,96
+2018,São Paulo,352070 INDIAPORA,Oral de Rotavírus Humano (VORH),4,6,4,6,5,12,6,13,6,5,8,6,81
+2018,São Paulo,352070 INDIAPORA,Pentavalente (DTP+HB+Hib) (PENTA),4,8,7,9,7,16,7,15,9,10,14,7,113
+2018,São Paulo,352070 INDIAPORA,Pneumocócica 10valente,4,12,11,11,8,15,11,16,7,8,10,10,123
+2018,São Paulo,352070 INDIAPORA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,2,0,0,0,0,1,0,0,0,0,3
+2018,São Paulo,352070 INDIAPORA,Tríplice Bacteriana (DTP),8,10,5,5,0,1,16,30,3,4,6,5,93
+2018,São Paulo,352070 INDIAPORA,Tríplice Viral (SCR),8,10,14,9,15,11,11,135,8,11,4,6,242
+2018,São Paulo,352070 INDIAPORA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,5,1,12,1,2,1,2,24
+2018,São Paulo,352070 INDIAPORA,HPV Quadrivalente - Feminino,5,5,4,0,3,7,6,2,1,2,2,0,37
+2018,São Paulo,352070 INDIAPORA,HPV Quadrivalente - Masculino,1,3,5,1,3,8,0,3,6,2,2,4,38
+2018,São Paulo,352070 INDIAPORA,dTpa,0,3,4,1,7,2,4,2,2,0,6,1,32

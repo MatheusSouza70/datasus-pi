@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352180 ITAI,Total,744,759,903,935,1547,981,880,802,817,925,870,830,10993
+2021,São Paulo,352180 ITAI,BCG (BCG),4,20,14,6,24,10,17,16,8,15,24,21,179
+2021,São Paulo,352180 ITAI,Febre Amarela (FA),62,88,72,128,107,85,76,71,59,99,67,62,976
+2021,São Paulo,352180 ITAI,Haemophilus influenzae tipo b (Hib),0,0,1,0,0,0,0,0,0,0,0,0,1
+2021,São Paulo,352180 ITAI,Hepatite A (HA),21,11,22,27,29,28,23,25,20,22,23,30,281
+2021,São Paulo,352180 ITAI,Hepatite B (HB),15,38,29,16,67,70,35,50,25,27,34,32,438
+2021,São Paulo,352180 ITAI,Hepatite B não soroconversão,0,0,1,1,0,0,0,0,0,0,0,0,2
+2021,São Paulo,352180 ITAI,Influenza (INF),0,0,0,9,273,44,1,0,0,1,0,0,328
+2021,São Paulo,352180 ITAI,Raiva - Cultivo Celular/Vero (RV),7,31,3,3,3,0,0,0,3,0,0,0,50
+2021,São Paulo,352180 ITAI,Varicela,35,28,45,81,75,49,39,42,31,57,49,52,583
+2021,São Paulo,352180 ITAI,Dupla Adulto (dT),43,63,42,44,142,151,66,81,45,80,63,44,864
+2021,São Paulo,352180 ITAI,Hexavalente (HX),0,0,0,0,0,2,1,2,0,3,0,3,11
+2021,São Paulo,352180 ITAI,Poliomielite inativada (VIP),72,63,95,55,95,60,72,54,82,53,75,61,837
+2021,São Paulo,352180 ITAI,Meningocócica Conjugada - C (MncC),88,70,81,75,76,71,67,68,73,73,60,68,870
+2021,São Paulo,352180 ITAI,Oral Poliomielite (VOP),26,21,47,84,75,50,40,45,35,56,51,50,580
+2021,São Paulo,352180 ITAI,Oral de Rotavírus Humano (VORH),48,40,60,32,60,37,49,34,54,37,45,49,545
+2021,São Paulo,352180 ITAI,Pentavalente (DTP+HB+Hib) (PENTA),70,60,95,55,96,59,71,54,83,52,74,61,830
+2021,São Paulo,352180 ITAI,Pneumocócica 10valente,84,72,87,61,87,59,75,57,82,61,63,54,842
+2021,São Paulo,352180 ITAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,0,1,2,3,1,1,0,6,16
+2021,São Paulo,352180 ITAI,Tríplice Bacteriana (DTP),34,26,44,83,71,48,41,43,33,56,52,52,583
+2021,São Paulo,352180 ITAI,Tríplice Viral (SCR),68,60,84,92,117,86,75,61,77,81,72,74,947
+2021,São Paulo,352180 ITAI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,1,0,0,0,0,0,0,0,0,1
+2021,São Paulo,352180 ITAI,HPV Quadrivalente - Feminino,13,23,15,18,44,24,26,16,20,34,18,19,270
+2021,São Paulo,352180 ITAI,HPV Quadrivalente - Masculino,8,7,18,18,34,17,20,15,18,26,32,15,228
+2021,São Paulo,352180 ITAI,dT/dTpa Gestante,8,2,14,14,17,1,30,24,23,26,21,29,209
+2021,São Paulo,352180 ITAI,Meningocócica ACWY135,15,15,18,14,29,28,26,15,21,39,27,18,265
+2021,São Paulo,352180 ITAI,dTpa,23,21,16,16,26,1,28,26,24,26,20,30,257

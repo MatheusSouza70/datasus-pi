@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,355350 TAPIRAI,Total,399,202,244,241,261,245,337,361,308,321,291,221,3431
+2018,São Paulo,355350 TAPIRAI,BCG (BCG),11,10,11,10,11,11,13,11,9,12,7,11,127
+2018,São Paulo,355350 TAPIRAI,Febre Amarela (FA),188,15,10,12,9,7,9,8,9,17,23,8,315
+2018,São Paulo,355350 TAPIRAI,Haemophilus influenzae tipo b (Hib),0,1,1,0,0,0,0,0,0,0,0,0,2
+2018,São Paulo,355350 TAPIRAI,Hepatite A (HA),2,3,6,4,5,9,14,5,16,19,10,10,103
+2018,São Paulo,355350 TAPIRAI,Hepatite B (HB),13,15,15,18,11,17,19,27,13,13,12,13,186
+2018,São Paulo,355350 TAPIRAI,Influenza (INF),0,0,0,0,1,0,0,0,0,0,0,0,1
+2018,São Paulo,355350 TAPIRAI,Varicela,5,8,6,12,10,8,17,0,1,0,0,0,67
+2018,São Paulo,355350 TAPIRAI,Dupla Adulto (dT),21,22,19,19,23,14,35,30,16,15,17,15,246
+2018,São Paulo,355350 TAPIRAI,Poliomielite inativada (VIP),29,16,22,19,19,27,22,36,27,32,37,24,310
+2018,São Paulo,355350 TAPIRAI,Meningocócica Conjugada - C (MncC),22,21,24,25,33,24,43,34,41,42,29,29,367
+2018,São Paulo,355350 TAPIRAI,Oral Poliomielite (VOP),10,3,11,5,8,7,19,27,12,15,14,10,141
+2018,São Paulo,355350 TAPIRAI,Oral de Rotavírus Humano (VORH),12,11,13,13,17,21,16,24,21,23,24,16,211
+2018,São Paulo,355350 TAPIRAI,Pentavalente (DTP+HB+Hib) (PENTA),34,17,22,20,19,27,22,36,27,34,39,24,321
+2018,São Paulo,355350 TAPIRAI,Pneumocócica 10valente,22,22,22,21,30,28,30,29,32,30,27,20,313
+2018,São Paulo,355350 TAPIRAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,0,2,3,0,0,1,0,0,0,0,7
+2018,São Paulo,355350 TAPIRAI,Tríplice Bacteriana (DTP),9,3,11,4,8,7,18,10,16,18,13,10,127
+2018,São Paulo,355350 TAPIRAI,Tríplice Viral (SCR),15,18,16,21,26,17,37,34,19,7,2,12,224
+2018,São Paulo,355350 TAPIRAI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,9,7,11,8,10,45
+2018,São Paulo,355350 TAPIRAI,HPV Quadrivalente - Feminino,0,4,9,8,8,2,5,11,27,14,9,3,100
+2018,São Paulo,355350 TAPIRAI,HPV Quadrivalente - Masculino,1,1,15,16,11,7,10,15,14,13,11,3,117
+2018,São Paulo,355350 TAPIRAI,dTpa,5,11,11,12,9,12,8,14,1,6,9,3,101

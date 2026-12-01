@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,353850 PIQUETE,Total,292,335,599,428,758,313,461,393,339,546,220,232,4916
+2020,São Paulo,353850 PIQUETE,BCG (BCG),0,0,0,0,3,6,2,1,0,0,0,1,13
+2020,São Paulo,353850 PIQUETE,Febre Amarela (FA),34,0,15,14,5,17,20,30,14,39,14,23,225
+2020,São Paulo,353850 PIQUETE,Hepatite A (HA),11,8,3,4,4,3,13,10,7,5,6,1,75
+2020,São Paulo,353850 PIQUETE,Hepatite B (HB),13,4,26,22,12,3,4,6,2,13,6,8,119
+2020,São Paulo,353850 PIQUETE,Influenza (INF),0,0,274,206,425,86,25,25,3,50,1,1,1096
+2020,São Paulo,353850 PIQUETE,Raiva - Cultivo Celular/Vero (RV),0,6,0,5,0,0,0,0,0,0,0,2,13
+2020,São Paulo,353850 PIQUETE,Varicela,12,0,17,0,17,1,15,14,20,23,18,3,140
+2020,São Paulo,353850 PIQUETE,Dupla Adulto (dT),37,36,36,15,38,12,34,27,35,52,24,32,378
+2020,São Paulo,353850 PIQUETE,Poliomielite inativada (VIP),17,20,27,20,36,31,27,19,37,35,28,30,327
+2020,São Paulo,353850 PIQUETE,Meningocócica Conjugada - C (MncC),25,25,31,20,28,23,32,25,23,38,17,22,309
+2020,São Paulo,353850 PIQUETE,Oral Poliomielite (VOP),15,10,13,11,24,11,21,10,11,23,6,3,158
+2020,São Paulo,353850 PIQUETE,Oral de Rotavírus Humano (VORH),10,13,18,16,19,22,20,13,30,20,18,15,214
+2020,São Paulo,353850 PIQUETE,Pentavalente (DTP+HB+Hib) (PENTA),30,32,34,28,37,28,29,18,42,33,28,29,368
+2020,São Paulo,353850 PIQUETE,Pneumocócica 10valente,16,4,18,17,23,23,31,25,28,35,17,25,262
+2020,São Paulo,353850 PIQUETE,Pneumocócica Polissacarídica 23 Valente (Pn23),0,4,9,0,1,0,3,0,1,1,0,0,19
+2020,São Paulo,353850 PIQUETE,Tríplice Acelular (DTPa),0,0,0,0,1,0,0,0,0,0,0,0,1
+2020,São Paulo,353850 PIQUETE,Tríplice Bacteriana (DTP),26,1,19,15,39,5,26,12,30,29,16,9,227
+2020,São Paulo,353850 PIQUETE,Tríplice Viral (SCR),24,124,29,16,24,20,133,119,33,58,5,10,595
+2020,São Paulo,353850 PIQUETE,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,5,2,2,0,0,1,4,14
+2020,São Paulo,353850 PIQUETE,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,1,1,0,0,0,0,0,0,2
+2020,São Paulo,353850 PIQUETE,HPV Quadrivalente - Feminino,8,18,20,6,9,4,5,13,15,27,4,5,134
+2020,São Paulo,353850 PIQUETE,HPV Quadrivalente - Masculino,2,7,1,1,6,1,6,2,1,24,1,3,55
+2020,São Paulo,353850 PIQUETE,dT/dTpa Gestante,5,9,0,2,2,3,0,2,0,4,0,2,29
+2020,São Paulo,353850 PIQUETE,Meningocócica ACWY135,0,0,0,0,1,1,2,7,3,28,7,1,50
+2020,São Paulo,353850 PIQUETE,dTpa,7,14,9,10,3,7,11,13,4,9,3,3,93

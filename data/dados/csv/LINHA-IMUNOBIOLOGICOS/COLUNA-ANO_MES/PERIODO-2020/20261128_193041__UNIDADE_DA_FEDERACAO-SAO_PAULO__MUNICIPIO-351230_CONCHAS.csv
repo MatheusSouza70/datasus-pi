@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,351230 CONCHAS,Total,797,557,626,373,332,401,502,400,398,471,270,320,5447
+2020,São Paulo,351230 CONCHAS,BCG (BCG),16,7,18,13,8,4,11,9,6,5,3,8,108
+2020,São Paulo,351230 CONCHAS,Febre Amarela (FA),63,80,61,23,28,45,46,36,26,63,25,15,511
+2020,São Paulo,351230 CONCHAS,Haemophilus influenzae tipo b (Hib),1,0,0,0,0,0,0,2,0,1,0,0,4
+2020,São Paulo,351230 CONCHAS,Hepatite A (HA),17,8,12,10,6,7,10,13,14,13,7,10,127
+2020,São Paulo,351230 CONCHAS,Hepatite B (HB),51,29,41,25,24,25,19,14,16,10,11,12,277
+2020,São Paulo,351230 CONCHAS,Hepatite B não soroconversão,2,1,0,0,2,0,1,0,0,0,0,0,6
+2020,São Paulo,351230 CONCHAS,Raiva - Cultivo Celular/Vero (RV),0,4,3,4,0,0,0,1,0,2,2,4,20
+2020,São Paulo,351230 CONCHAS,Varicela,39,21,19,17,12,17,26,24,22,37,16,16,266
+2020,São Paulo,351230 CONCHAS,Dupla Adulto (dT),63,53,65,36,29,34,36,19,20,30,19,27,431
+2020,São Paulo,351230 CONCHAS,Poliomielite inativada (VIP),58,37,46,29,27,34,46,34,27,20,23,20,401
+2020,São Paulo,351230 CONCHAS,Meningocócica Conjugada - C (MncC),69,49,67,24,32,32,34,34,32,32,14,27,446
+2020,São Paulo,351230 CONCHAS,Oral Poliomielite (VOP),38,22,13,9,0,20,32,24,22,35,16,17,248
+2020,São Paulo,351230 CONCHAS,Oral de Rotavírus Humano (VORH),40,30,26,23,19,22,28,20,17,11,14,17,267
+2020,São Paulo,351230 CONCHAS,Pentavalente (DTP+HB+Hib) (PENTA),86,37,46,29,26,33,45,34,29,19,24,20,428
+2020,São Paulo,351230 CONCHAS,Pneumocócica 10valente,70,37,43,30,33,31,39,38,35,20,19,24,419
+2020,São Paulo,351230 CONCHAS,Pneumocócica Polissacarídica 23 Valente (Pn23),1,1,0,4,0,1,2,0,0,1,0,0,10
+2020,São Paulo,351230 CONCHAS,Tríplice Acelular (DTPa),3,0,1,0,1,0,0,1,1,1,0,0,8
+2020,São Paulo,351230 CONCHAS,Tríplice Bacteriana (DTP),12,22,20,17,11,18,26,22,20,37,16,16,237
+2020,São Paulo,351230 CONCHAS,Tríplice Viral (SCR),108,65,83,46,37,44,61,54,58,53,33,40,682
+2020,São Paulo,351230 CONCHAS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1,0,1,1,1,0,0,0,0,0,1,0,5
+2020,São Paulo,351230 CONCHAS,HPV Quadrivalente - Feminino,20,17,19,8,8,7,14,4,11,22,10,15,155
+2020,São Paulo,351230 CONCHAS,HPV Quadrivalente - Masculino,17,21,26,6,4,5,6,3,10,19,5,5,127
+2020,São Paulo,351230 CONCHAS,dT/dTpa Gestante,11,8,8,6,7,6,2,4,8,5,1,8,74
+2020,São Paulo,351230 CONCHAS,Meningocócica ACWY135,0,0,0,7,10,10,14,6,16,30,10,11,114
+2020,São Paulo,351230 CONCHAS,dTpa,11,8,8,6,7,6,4,4,8,5,1,8,76

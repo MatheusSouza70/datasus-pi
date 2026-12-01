@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Minas Gerais,1º reforço,Total,65536,55167,63990,75051,66708,56534,63674,64653,56024,61476,57755,50103,736671
+2021,Minas Gerais,1º reforço,Febre Amarela (FA),725,584,512,770,794,609,827,664,480,753,472,444,7634
+2021,Minas Gerais,1º reforço,Haemophilus influenzae tipo b (Hib),2,3,6,5,6,1,2,1,3,2,0,1,32
+2021,Minas Gerais,1º reforço,Raiva - Cultivo Celular/Vero (RV),0,3,2,3,1,1,2,2,0,2,2,0,18
+2021,Minas Gerais,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,1,0,0,0,0,0,1
+2021,Minas Gerais,1º reforço,Dupla Adulto (dT),2318,2183,2173,2219,2971,2861,3554,2687,2275,2568,2189,2216,30214
+2021,Minas Gerais,1º reforço,Dupla Infantil (DT),0,0,0,2,1,0,0,5,0,1,0,1,10
+2021,Minas Gerais,1º reforço,Hexavalente (HX),134,143,111,68,56,70,87,72,77,49,71,80,1018
+2021,Minas Gerais,1º reforço,Poliomielite inativada (VIP),9,17,7,17,15,9,11,9,9,5,7,12,127
+2021,Minas Gerais,1º reforço,Meningocócica Conjugada - C (MncC),17328,15189,18334,20757,17757,15470,15594,15943,14592,14247,14194,12275,191680
+2021,Minas Gerais,1º reforço,Oral Poliomielite (VOP),15910,12707,15025,18448,16785,14184,16419,17195,14462,17473,15293,12650,186551
+2021,Minas Gerais,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),473,372,272,183,152,118,167,156,93,80,64,44,2174
+2021,Minas Gerais,1º reforço,Pneumocócica 10valente,932,823,964,991,838,762,753,806,818,665,661,625,9638
+2021,Minas Gerais,1º reforço,Pneumocócica 13 valente,390,336,349,307,300,328,382,394,484,448,399,307,4424
+2021,Minas Gerais,1º reforço,Tríplice Acelular (DTPa),65,69,122,199,53,53,64,46,43,45,44,47,850
+2021,Minas Gerais,1º reforço,Tríplice Bacteriana (DTP),17011,14547,17251,20451,18620,16332,18291,18586,16217,16174,15839,13274,202593
+2021,Minas Gerais,1º reforço,Penta inativada (DTPa/Hib/Vip),0,0,1,0,2,0,2,1,0,0,0,0,6
+2021,Minas Gerais,1º reforço,dT/dTpa Gestante,3682,3062,3289,3776,2921,1977,2599,2759,2240,3244,3079,2971,35599
+2021,Minas Gerais,1º reforço,Meningocócica ACWY135,315,269,270,264,276,330,372,427,350,341,332,324,3870
+2021,Minas Gerais,1º reforço,dTpa,5975,4637,5075,6361,4866,3154,4257,4550,3631,5093,4809,4588,56996
+2021,Minas Gerais,1º reforço,Meningocócica  B,267,223,227,230,294,275,290,350,250,286,300,244,3236

@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355120 SARUTAIA,Total,183,172,152,81,186,157,109,155,178,187,149,90,1799
+2020,São Paulo,355120 SARUTAIA,BCG (BCG),0,0,0,0,0,1,1,0,0,0,0,0,2
+2020,São Paulo,355120 SARUTAIA,Febre Amarela (FA),21,38,32,8,18,12,6,8,17,12,4,7,183
+2020,São Paulo,355120 SARUTAIA,Hepatite A (HA),7,2,3,0,8,7,1,10,6,5,5,2,56
+2020,São Paulo,355120 SARUTAIA,Hepatite B (HB),0,4,0,0,5,1,4,2,0,1,0,1,18
+2020,São Paulo,355120 SARUTAIA,Varicela,11,3,4,3,13,13,2,13,10,16,8,5,101
+2020,São Paulo,355120 SARUTAIA,Dupla Adulto (dT),10,16,21,12,22,12,8,15,20,32,9,7,184
+2020,São Paulo,355120 SARUTAIA,Poliomielite inativada (VIP),15,9,10,8,13,10,12,8,16,7,20,8,136
+2020,São Paulo,355120 SARUTAIA,Meningocócica Conjugada - C (MncC),12,25,19,8,14,17,12,18,13,17,9,16,180
+2020,São Paulo,355120 SARUTAIA,Oral Poliomielite (VOP),13,2,5,0,7,13,2,14,10,18,7,6,97
+2020,São Paulo,355120 SARUTAIA,Oral de Rotavírus Humano (VORH),10,5,5,5,7,8,12,7,10,4,12,6,91
+2020,São Paulo,355120 SARUTAIA,Pentavalente (DTP+HB+Hib) (PENTA),20,9,10,8,13,10,12,8,16,7,20,8,141
+2020,São Paulo,355120 SARUTAIA,Pneumocócica 10valente,16,11,10,7,16,12,19,9,15,9,17,7,148
+2020,São Paulo,355120 SARUTAIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,0,1,0,0,1,0,0,0,3
+2020,São Paulo,355120 SARUTAIA,Tríplice Bacteriana (DTP),6,3,5,3,13,13,2,13,11,17,7,5,98
+2020,São Paulo,355120 SARUTAIA,Tríplice Viral (SCR),20,16,13,5,27,14,8,13,17,14,16,5,168
+2020,São Paulo,355120 SARUTAIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,355120 SARUTAIA,HPV Quadrivalente - Feminino,10,12,4,4,4,2,3,4,0,8,7,2,60
+2020,São Paulo,355120 SARUTAIA,HPV Quadrivalente - Masculino,6,6,7,3,0,2,1,4,1,7,1,1,39
+2020,São Paulo,355120 SARUTAIA,dT/dTpa Gestante,3,5,2,2,3,4,2,4,6,4,3,2,40
+2020,São Paulo,355120 SARUTAIA,Meningocócica ACWY135,0,0,0,2,0,1,0,1,2,5,1,0,12
+2020,São Paulo,355120 SARUTAIA,dTpa,3,5,2,2,3,4,2,4,7,4,3,2,41

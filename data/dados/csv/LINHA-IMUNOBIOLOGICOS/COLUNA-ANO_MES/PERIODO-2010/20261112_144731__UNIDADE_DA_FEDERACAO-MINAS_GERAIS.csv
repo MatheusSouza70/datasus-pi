@@ -1,0 +1,53 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2010/Jan,2010/Fev,2010/Mar,2010/Abr,2010/Mai,2010/Jun,2010/Jul,2010/Ago,2010/Set,2010/Out,2010/Nov,2010/Dez,Total
+2010,Minas Gerais,Total,693606,657648,866520,2794367,1036498,2344979,820838,2269125,710513,720655,738599,666419,14319767
+2010,Minas Gerais,BCG (BCG),21783,21024,24956,22475,21310,22923,21229,20643,21790,20508,21016,19957,259614
+2010,Minas Gerais,Febre Amarela (FA),102660,87456,113892,184904,208721,151500,113920,113173,78476,67024,75538,65660,1362924
+2010,Minas Gerais,Febre Tifóide (FT),71,83,95,23,67,11,47,8,34,12,16,10,477
+2010,Minas Gerais,Haemophilus influenzae tipo b (Hib),204,187,220,386,209,292,272,285,161,91,61,78,2446
+2010,Minas Gerais,Hepatite A (HA),1600,1078,2031,686,1822,1189,2500,1087,2113,1053,594,536,16289
+2010,Minas Gerais,Hepatite B (HB),93222,86940,110062,131789,117681,106702,102860,106738,96567,102608,110058,96735,1261962
+2010,Minas Gerais,Hepatite B não soroconversão,0,0,0,0,0,409,187,96,1,4,0,0,697
+2010,Minas Gerais,Influenza (INF),949,685,1974,11197,25973,11875,13200,5853,3210,1001,601,725,77243
+2010,Minas Gerais,Influenza (Campanha) (INF),0,0,0,1829498,0,0,0,0,0,0,0,0,1829498
+2010,Minas Gerais,Influenza (Gestantes) (INF),0,0,153,37,8,6,5,14,13,50,5,8,299
+2010,Minas Gerais,Meningococo A/C (MnAC),27,35,0,8,25,14,2,0,0,0,0,0,111
+2010,Minas Gerais,Raiva - Cultivo Celular/Vero (RV),11040,9841,11345,10528,10706,10540,11425,12583,11644,10062,10807,10835,131356
+2010,Minas Gerais,Varicela,935,744,1564,436,1111,827,1850,1103,1947,1329,900,803,13549
+2010,Minas Gerais,Dupla Adulto (dT),95396,90625,120851,174102,189109,131235,114026,108500,95126,87832,93088,80417,1380307
+2010,Minas Gerais,Dupla Infantil (DT),14,15,12,0,1,5,16,0,60,4,14,3,144
+2010,Minas Gerais,Dupla Viral (rotina) (SR),3,1,37,0,1,1,1,14,0,0,17,0,75
+2010,Minas Gerais,Dupla Viral (mulheres idade fértil) (SR),132,168,205,175,190,1,2,0,0,5,1,0,879
+2010,Minas Gerais,Dupla Viral (homens) (SR),40,9,81,6,0,0,1,0,0,0,0,0,137
+2010,Minas Gerais,Hexavalente (HX),6,14,6,10,11,55,16,18,7,21,21,23,208
+2010,Minas Gerais,Poliomielite inativada (VIP),408,331,338,133,123,155,235,186,220,208,59,189,2585
+2010,Minas Gerais,Meningocócica Conjugada - C (MncC),72643,107401,79164,63694,62170,67631,61859,71816,59108,61385,63129,57924,827924
+2010,Minas Gerais,Oral Poliomielite (VOP),94348,79655,101209,84645,87326,102811,87722,110878,83268,86493,88370,80659,1087384
+2010,Minas Gerais,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,1368758,0,0,0,0,0,0,1368758
+2010,Minas Gerais,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,1375172,0,0,0,0,1375172
+2010,Minas Gerais,Oral de Rotavírus Humano (VORH),42732,36114,44433,38422,37223,45876,40863,46864,40543,38878,41343,37609,490900
+2010,Minas Gerais,Pentavalente (DTP+HB+Hib) (PENTA),248,216,516,165,394,239,380,169,381,233,95,222,3258
+2010,Minas Gerais,Pneumocócica 10valente,358,404,78486,88542,114666,121499,93386,88530,79375,97045,85436,82717,930444
+2010,Minas Gerais,Pneumocócica Conjugada 7 Valente (Pnc7),2611,1559,3620,2389,2171,2233,1722,1140,774,6996,371,344,25930
+2010,Minas Gerais,Pneumocócica Polissacarídica 23 Valente (Pn23),806,650,784,798,3015,4298,7262,1420,747,389,135,107,20411
+2010,Minas Gerais,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,3,1,7,42,53
+2010,Minas Gerais,Tetravalente (DTP/Hib) (TETRA),66666,55987,70036,58601,61769,67982,62823,73261,62272,64760,65554,59051,768762
+2010,Minas Gerais,Tríplice Acelular (DTPa),250,200,383,164,215,229,457,387,397,294,336,222,3534
+2010,Minas Gerais,Tríplice Bacteriana (DTP),38965,34037,45974,40950,40920,60797,37861,61069,31382,31674,33819,31661,489109
+2010,Minas Gerais,Tríplice Viral (SCR),43471,40076,51760,47484,47152,63307,42969,66490,39059,38421,44278,37571,562038
+2010,Minas Gerais,Imunoglobulina humana anti-Hepatite B (IGHAHB),46,49,60,66,67,97,86,78,69,81,85,43,827
+2010,Minas Gerais,Imunoglobulina humana anti-Rábica (IGHR),4,3,10,9,7,15,8,9,17,19,28,21,150
+2010,Minas Gerais,Imunoglobulina humana anti-Tetânica (IGHAT),53,28,33,35,21,24,74,32,27,67,76,84,554
+2010,Minas Gerais,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,1,3,10,0,0,2,34,45,59,78,19,14,265
+2010,Minas Gerais,Soro anti-Aracnídico (AC),72,76,145,111,148,88,76,64,54,55,91,56,1036
+2010,Minas Gerais,Soro anti-Botrópico (BO),621,697,925,791,1081,438,471,446,413,671,1002,977,8533
+2010,Minas Gerais,Soro anti-Botrópico-Crotálico (BC),39,80,50,9,18,42,27,25,36,19,68,5,418
+2010,Minas Gerais,Soro anti-Botrópico-Laquético (BL),4,10,39,40,4,8,0,13,6,7,25,18,174
+2010,Minas Gerais,Soro anti-Botulínico (BTU),0,1,0,0,0,0,0,6,0,0,0,0,7
+2010,Minas Gerais,Soro anti-Crotálico (CR),284,260,285,323,226,105,158,120,136,258,415,227,2797
+2010,Minas Gerais,Soro anti-Diftérico (SAD),0,1,0,0,0,7,0,0,4,0,0,0,12
+2010,Minas Gerais,Soro anti-Elapídico (LP),1,10,5,0,4,1,10,33,0,0,31,0,95
+2010,Minas Gerais,Soro anti-Escorpiônico (ES),432,421,377,282,440,359,368,419,423,520,578,405,5024
+2010,Minas Gerais,Soro anti-Latrodectus (LT),2,0,0,0,0,0,0,0,0,0,0,0,2
+2010,Minas Gerais,Soro anti-Loxocélico (LX),0,0,0,2,10,0,0,0,0,0,0,0,12
+2010,Minas Gerais,Soro anti-Rábico (RB),397,416,331,401,325,331,373,289,523,422,448,414,4670
+2010,Minas Gerais,Soro anti-Tetânico (SAT),62,58,63,51,58,62,55,49,68,77,64,47,714

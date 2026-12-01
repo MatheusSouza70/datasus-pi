@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352100 IPERO,Total,1282,889,1017,1051,1193,955,1153,1048,952,1032,1069,877,12518
+2021,São Paulo,352100 IPERO,BCG (BCG),2,2,4,3,4,2,4,6,5,3,7,5,47
+2021,São Paulo,352100 IPERO,Febre Amarela (FA),85,83,76,63,60,40,57,51,69,94,83,73,834
+2021,São Paulo,352100 IPERO,Hepatite A (HA),40,29,30,30,22,28,24,38,34,24,17,14,330
+2021,São Paulo,352100 IPERO,Hepatite B (HB),37,15,20,12,32,19,25,11,13,9,34,18,245
+2021,São Paulo,352100 IPERO,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,1,0,0,1
+2021,São Paulo,352100 IPERO,Influenza (INF),2,0,0,61,136,69,150,3,0,0,0,0,421
+2021,São Paulo,352100 IPERO,Raiva - Cultivo Celular/Vero (RV),4,0,2,1,0,1,0,0,0,0,0,0,8
+2021,São Paulo,352100 IPERO,Varicela,63,49,43,59,50,39,54,68,50,57,45,33,610
+2021,São Paulo,352100 IPERO,Dupla Adulto (dT),128,69,83,56,93,64,99,38,51,90,74,91,936
+2021,São Paulo,352100 IPERO,Poliomielite inativada (VIP),102,75,106,79,117,84,88,103,103,74,118,92,1141
+2021,São Paulo,352100 IPERO,Meningocócica Conjugada - C (MncC),103,79,99,100,105,71,83,93,96,88,101,90,1108
+2021,São Paulo,352100 IPERO,Oral Poliomielite (VOP),80,47,47,65,78,42,55,75,26,56,57,38,666
+2021,São Paulo,352100 IPERO,Oral de Rotavírus Humano (VORH),71,55,69,58,67,52,58,65,63,53,75,54,740
+2021,São Paulo,352100 IPERO,Pentavalente (DTP+HB+Hib) (PENTA),101,75,109,78,100,88,91,103,104,81,117,94,1141
+2021,São Paulo,352100 IPERO,Pneumocócica 10valente,110,93,105,92,47,113,90,94,101,89,108,60,1102
+2021,São Paulo,352100 IPERO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,1,2,0,1,1,1,2,2,4,15
+2021,São Paulo,352100 IPERO,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,0,1,0,0,0,1
+2021,São Paulo,352100 IPERO,Tríplice Bacteriana (DTP),91,53,55,70,84,45,56,84,58,58,54,40,748
+2021,São Paulo,352100 IPERO,Tríplice Viral (SCR),152,72,96,97,98,106,95,98,85,84,74,72,1129
+2021,São Paulo,352100 IPERO,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,0,2,3,0,5
+2021,São Paulo,352100 IPERO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,2,2,1,0,0,0,0,3,2,3,2,15
+2021,São Paulo,352100 IPERO,HPV Quadrivalente - Feminino,30,17,16,30,17,27,48,20,20,46,25,23,319
+2021,São Paulo,352100 IPERO,HPV Quadrivalente - Masculino,16,8,10,15,14,23,30,13,14,31,14,13,201
+2021,São Paulo,352100 IPERO,dT/dTpa Gestante,27,32,15,32,30,14,9,29,22,25,20,27,282
+2021,São Paulo,352100 IPERO,Meningocócica ACWY135,4,7,9,19,9,18,28,30,16,43,18,10,211
+2021,São Paulo,352100 IPERO,dTpa,34,27,20,29,28,10,8,25,17,20,20,24,262

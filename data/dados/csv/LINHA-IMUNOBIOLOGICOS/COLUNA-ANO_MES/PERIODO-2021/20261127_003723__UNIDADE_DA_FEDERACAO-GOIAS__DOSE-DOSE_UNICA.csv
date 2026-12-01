@@ -1,0 +1,12 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Goiás,Dose única,Total,9759,6505,7657,8193,11304,6621,6757,6595,6564,6219,6468,5444,88086
+2021,Goiás,Dose única,BCG (BCG),5187,4731,6236,6017,5525,5106,5381,5755,5989,5512,5950,4761,66150
+2021,Goiás,Dose única,BCG - Hanseníase (BCG),310,369,459,439,414,361,330,247,81,3,14,1,3028
+2021,Goiás,Dose única,Haemophilus influenzae tipo b (Hib),6,21,45,21,56,2,0,1,1,0,0,63,216
+2021,Goiás,Dose única,Influenza (INF),24,3,13,1309,4952,711,563,128,59,155,72,233,8222
+2021,Goiás,Dose única,Meningocócica Conjugada - C (MncC),86,80,66,116,132,111,160,115,93,157,91,60,1267
+2021,Goiás,Dose única,Pneumocócica 10valente,21,19,12,47,30,13,19,27,29,35,32,21,305
+2021,Goiás,Dose única,Pneumocócica 13 valente,1,0,1,0,3,75,46,58,59,35,43,31,352
+2021,Goiás,Dose única,Tríplice Viral (SCR),6,7,26,43,31,38,58,37,54,56,53,55,464
+2021,Goiás,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",4106,1262,770,182,149,185,176,183,176,256,196,194,7835
+2021,Goiás,Dose única,Meningocócica ACWY135,12,13,29,19,12,19,24,44,23,10,17,25,247

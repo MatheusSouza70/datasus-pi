@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352030 IGUAPE,Total,823,820,743,781,1250,822,890,843,791,737,916,672,10088
+2021,São Paulo,352030 IGUAPE,BCG (BCG),13,7,8,15,16,8,12,21,11,10,7,9,137
+2021,São Paulo,352030 IGUAPE,Febre Amarela (FA),66,51,49,48,57,50,53,61,68,56,99,45,703
+2021,São Paulo,352030 IGUAPE,Hepatite A (HA),24,27,15,15,32,24,30,27,26,13,25,13,271
+2021,São Paulo,352030 IGUAPE,Hepatite B (HB),16,22,31,17,33,37,22,29,26,26,29,20,308
+2021,São Paulo,352030 IGUAPE,Influenza (INF),0,0,0,47,284,58,25,8,2,2,0,0,426
+2021,São Paulo,352030 IGUAPE,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,1,0,0,0,0,0,1
+2021,São Paulo,352030 IGUAPE,Varicela,44,39,35,37,57,52,54,55,45,48,46,27,539
+2021,São Paulo,352030 IGUAPE,Dupla Adulto (dT),70,54,60,35,80,59,85,73,44,48,93,48,749
+2021,São Paulo,352030 IGUAPE,Poliomielite inativada (VIP),80,78,82,71,83,61,74,72,68,60,76,66,871
+2021,São Paulo,352030 IGUAPE,Meningocócica Conjugada - C (MncC),67,90,74,87,73,74,63,71,77,61,78,77,892
+2021,São Paulo,352030 IGUAPE,Oral Poliomielite (VOP),38,36,24,37,64,53,48,47,41,41,41,28,498
+2021,São Paulo,352030 IGUAPE,Oral de Rotavírus Humano (VORH),55,52,48,46,61,39,50,44,41,38,48,32,554
+2021,São Paulo,352030 IGUAPE,Pentavalente (DTP+HB+Hib) (PENTA),79,78,82,73,85,62,72,74,66,60,77,64,872
+2021,São Paulo,352030 IGUAPE,Pneumocócica 10valente,80,80,79,73,87,57,74,59,70,55,77,46,837
+2021,São Paulo,352030 IGUAPE,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,2,1,0,1,1,0,3,8
+2021,São Paulo,352030 IGUAPE,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,0,0,0,1,1
+2021,São Paulo,352030 IGUAPE,Tríplice Bacteriana (DTP),44,44,36,46,58,57,57,52,52,46,49,36,577
+2021,São Paulo,352030 IGUAPE,Tríplice Viral (SCR),66,79,45,56,67,71,65,60,73,55,77,65,779
+2021,São Paulo,352030 IGUAPE,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,7,0,0,0,0,0,0,0,7
+2021,São Paulo,352030 IGUAPE,"Tetraviral (sarampo, rubéola, caxumbae varicela)",6,3,0,0,5,2,5,6,4,2,3,1,37
+2021,São Paulo,352030 IGUAPE,HPV Quadrivalente - Feminino,12,30,22,26,25,21,31,29,17,40,31,22,306
+2021,São Paulo,352030 IGUAPE,HPV Quadrivalente - Masculino,11,10,10,15,18,16,22,16,20,27,15,18,198
+2021,São Paulo,352030 IGUAPE,dT/dTpa Gestante,18,14,15,12,21,5,14,12,11,13,12,21,168
+2021,São Paulo,352030 IGUAPE,Meningocócica ACWY135,15,13,11,12,11,9,17,16,18,21,22,12,177
+2021,São Paulo,352030 IGUAPE,dTpa,19,13,17,13,26,5,15,11,10,14,11,18,172

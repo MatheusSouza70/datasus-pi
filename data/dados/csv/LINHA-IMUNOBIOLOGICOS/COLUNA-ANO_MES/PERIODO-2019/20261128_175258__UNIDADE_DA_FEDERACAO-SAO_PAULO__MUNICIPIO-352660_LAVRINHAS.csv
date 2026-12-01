@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352660 LAVRINHAS,Total,278,202,247,194,205,128,232,231,315,256,174,94,2556
+2019,São Paulo,352660 LAVRINHAS,BCG (BCG),5,7,3,6,7,1,2,2,3,3,5,4,48
+2019,São Paulo,352660 LAVRINHAS,Febre Amarela (FA),7,9,21,23,17,14,13,6,7,27,6,9,159
+2019,São Paulo,352660 LAVRINHAS,Hepatite A (HA),10,4,4,5,3,4,8,5,11,10,9,3,76
+2019,São Paulo,352660 LAVRINHAS,Hepatite B (HB),9,8,4,9,10,1,4,5,13,14,10,11,98
+2019,São Paulo,352660 LAVRINHAS,Varicela,10,2,4,5,4,2,1,1,2,4,3,1,39
+2019,São Paulo,352660 LAVRINHAS,Dupla Adulto (dT),9,8,8,7,12,3,11,17,25,26,14,10,150
+2019,São Paulo,352660 LAVRINHAS,Hexavalente (HX),0,0,0,0,0,0,0,0,2,0,0,1,3
+2019,São Paulo,352660 LAVRINHAS,Poliomielite inativada (VIP),36,25,31,17,20,16,26,24,22,20,13,11,261
+2019,São Paulo,352660 LAVRINHAS,Meningocócica Conjugada - C (MncC),39,32,32,24,30,17,28,34,40,30,14,8,328
+2019,São Paulo,352660 LAVRINHAS,Oral Poliomielite (VOP),21,9,11,12,12,7,13,9,20,14,12,2,142
+2019,São Paulo,352660 LAVRINHAS,Oral de Rotavírus Humano (VORH),23,13,19,15,17,10,19,10,20,13,7,4,170
+2019,São Paulo,352660 LAVRINHAS,Pentavalente (DTP+HB+Hib) (PENTA),35,25,33,24,23,19,27,22,15,14,21,6,264
+2019,São Paulo,352660 LAVRINHAS,Pneumocócica 10valente,22,28,35,17,22,18,32,22,26,20,11,10,263
+2019,São Paulo,352660 LAVRINHAS,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,1,0,0,0,2
+2019,São Paulo,352660 LAVRINHAS,Tríplice Acelular (DTPa),0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,352660 LAVRINHAS,Tríplice Bacteriana (DTP),21,8,11,4,4,6,12,5,12,0,0,0,83
+2019,São Paulo,352660 LAVRINHAS,Tríplice Viral (SCR),16,14,13,8,12,7,24,56,69,46,42,11,318
+2019,São Paulo,352660 LAVRINHAS,"Tetraviral (sarampo, rubéola, caxumbae varicela)",6,2,3,7,3,2,4,6,2,0,0,0,35
+2019,São Paulo,352660 LAVRINHAS,HPV Quadrivalente - Feminino,1,5,9,4,6,0,1,4,12,8,4,0,54
+2019,São Paulo,352660 LAVRINHAS,HPV Quadrivalente - Masculino,2,2,5,3,3,1,4,1,7,4,1,0,33
+2019,São Paulo,352660 LAVRINHAS,dTpa,6,0,1,4,0,0,3,1,6,3,2,3,29

@@ -1,0 +1,47 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,Rondônia,Total,60829,57520,67056,140338,112147,277818,81253,271000,83895,67842,66432,54844,1340974
+2005,Rondônia,BCG (BCG),2821,2681,3808,2918,2996,2909,2810,2993,3052,2776,2873,2418,35055
+2005,Rondônia,Febre Amarela (FA),5577,6006,6802,9562,19935,14013,11476,15659,9497,6439,6499,4968,116433
+2005,Rondônia,Febre Tifóide (FT),0,1,2,0,0,5,0,0,0,0,0,0,8
+2005,Rondônia,Haemophilus influenzae tipo b (Hib),3,8,3,7,2,5,2,2,3,6,5,2,48
+2005,Rondônia,Hepatite A (HA),6,10,5,3,5,0,0,2,0,4,27,1,63
+2005,Rondônia,Hepatite B (HB),8943,8404,10408,11039,17483,20851,14791,19744,16076,13063,12312,10163,163277
+2005,Rondônia,Influenza (INF),94,0,25,825,4989,4899,2908,1588,669,1009,643,374,18023
+2005,Rondônia,Influenza (Campanha) (INF),0,0,0,68696,0,0,0,0,0,0,0,0,68696
+2005,Rondônia,Meningococo A/C (MnAC),0,0,0,0,0,0,0,1,0,1,0,0,2
+2005,Rondônia,Meningococo B/C (MnBC),0,0,0,0,0,0,1,0,0,0,0,0,1
+2005,Rondônia,Raiva Humana,0,0,13,0,0,0,0,0,0,0,0,0,13
+2005,Rondônia,Raiva - Cultivo Celular/Diplóide (RC),37,24,0,0,0,0,0,0,0,0,136,80,277
+2005,Rondônia,Raiva - Cultivo Celular/Vero (RV),1622,1440,1704,1774,1743,1823,1738,1953,2020,1887,1852,1772,21328
+2005,Rondônia,Varicela,0,1,13,1,35,65,48,21,17,11,7,63,282
+2005,Rondônia,Dupla Adulto (dT),9202,10896,11412,15726,26623,18963,16224,20684,16792,11522,11327,8670,178041
+2005,Rondônia,Dupla Viral (rotina) (SR),0,0,1,0,3,69,0,0,0,0,0,0,73
+2005,Rondônia,Dupla Viral (mulheres idade fértil) (SR),0,0,0,6,0,23,0,0,4,1,11,0,45
+2005,Rondônia,Poliomielite inativada (VIP),2,0,3,0,1,2,1,2,2,1,9,0,23
+2005,Rondônia,Meningocócica Conjugada - C (MncC),5,2,5,4,5,0,3,11,0,1,15,6,57
+2005,Rondônia,Oral Poliomielite (VOP),11199,9675,11103,9694,12149,18322,10292,16023,13313,10283,10114,8515,140682
+2005,Rondônia,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,163393,0,0,0,0,0,0,163393
+2005,Rondônia,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,161944,0,0,0,0,161944
+2005,Rondônia,Pneumocócica Conjugada 7 Valente (Pnc7),1,3,0,0,2,0,2,1,0,0,3,3,15
+2005,Rondônia,Pneumocócica Polissacarídica 23 Valente (Pn23),28,16,58,86,185,132,69,71,36,45,53,103,882
+2005,Rondônia,Tetravalente (DTP/Hib) (TETRA),8460,7159,8324,7183,7850,8300,7204,8892,7443,7767,7654,6529,92765
+2005,Rondônia,Tríplice Acelular (DTPa),6,6,5,4,2,1,5,9,3,5,4,4,54
+2005,Rondônia,Tríplice Bacteriana (DTP),3567,3115,3462,3588,6255,11098,4209,9120,5538,3519,3456,2852,59779
+2005,Rondônia,Tríplice Viral (SCR),3451,3169,4009,4040,6252,7078,4391,6289,4350,4183,3961,3627,54800
+2005,Rondônia,Imunoglobulina humana anti-Hepatite B (IGHAHB),11,12,17,12,9,16,9,11,7,10,22,13,149
+2005,Rondônia,Imunoglobulina humana anti-Rábica (IGHR),64,0,38,51,52,0,49,0,0,9,6,9,278
+2005,Rondônia,Imunoglobulina humana anti-Tetânica (IGHAT),3,0,0,1,6,0,1,1,0,0,0,0,12
+2005,Rondônia,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,1,0,0,0,2,0,0,1,1,0,0,5
+2005,Rondônia,Soro anti-Aracnídico (AC),4,1,1,2,4,10,12,1,5,2,13,0,55
+2005,Rondônia,Soro anti-Botrópico (BO),52,66,117,146,92,94,54,36,11,22,38,38,766
+2005,Rondônia,Soro anti-Botrópico-Crotálico (BC),6,0,3,13,2,3,2,0,0,1,1,3,34
+2005,Rondônia,Soro anti-Botrópico-Laquético (BL),9,4,66,44,33,17,22,10,75,3,34,82,399
+2005,Rondônia,Soro anti-Botulínico (BTU),0,0,0,4,0,0,0,0,0,0,0,0,4
+2005,Rondônia,Soro anti-Crotálico (CR),0,0,0,0,0,0,0,1,0,1,0,0,2
+2005,Rondônia,Soro anti-Diftérico (SAD),6,0,0,0,0,0,0,0,0,1,0,0,7
+2005,Rondônia,Soro anti-Elapídico (LP),0,0,10,0,0,0,0,0,5,0,0,10,25
+2005,Rondônia,Soro anti-Escorpiônico (ES),8,0,4,4,5,4,7,2,4,4,6,1,49
+2005,Rondônia,Soro anti-Laquético,0,0,0,1,2,0,0,1,0,12,0,0,16
+2005,Rondônia,Soro anti-Rábico (RB),79,50,146,102,118,101,122,117,120,141,169,149,1414
+2005,Rondônia,Soro anti-Tetânico (SAT),26,36,44,51,56,40,47,52,32,41,36,43,504
+2005,Rondônia,Ignorado,5537,4734,5445,4751,5253,5580,4754,5759,4820,5071,5146,4346,61196

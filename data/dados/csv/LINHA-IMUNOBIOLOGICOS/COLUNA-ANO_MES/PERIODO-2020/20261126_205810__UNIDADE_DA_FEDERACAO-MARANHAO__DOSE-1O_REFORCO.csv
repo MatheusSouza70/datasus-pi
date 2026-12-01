@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Maranhão,1º reforço,Total,30301,28243,25676,14791,18226,23656,29275,25984,25277,39059,23014,15835,299337
+2020,Maranhão,1º reforço,Febre Amarela (FA),1657,2875,2282,551,511,492,419,234,190,759,201,107,10278
+2020,Maranhão,1º reforço,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,1,0,0,0,0,0,1
+2020,Maranhão,1º reforço,Raiva - Cultivo Celular/Vero (RV),2,0,2,2,0,1,2,1,2,1,3,3,19
+2020,Maranhão,1º reforço,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,1,0,0,1
+2020,Maranhão,1º reforço,Dupla Adulto (dT),934,1185,1308,472,424,414,398,189,191,225,119,124,5983
+2020,Maranhão,1º reforço,Dupla Infantil (DT),1,3,3,0,1,1,3,1,0,1,1,1,16
+2020,Maranhão,1º reforço,Hexavalente (HX),1,0,0,0,0,0,0,0,1,2,2,1,7
+2020,Maranhão,1º reforço,Poliomielite inativada (VIP),1,5,3,0,0,2,1,2,1,2,2,1,20
+2020,Maranhão,1º reforço,Meningocócica Conjugada - C (MncC),7680,6446,5754,3534,4407,6299,7917,7616,7544,9624,6067,4290,77178
+2020,Maranhão,1º reforço,Oral Poliomielite (VOP),6660,5028,4350,2347,3622,4958,7392,6776,6475,14234,7118,4171,73131
+2020,Maranhão,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),102,96,54,16,26,54,68,56,37,51,36,24,620
+2020,Maranhão,1º reforço,Pneumocócica 10valente,1716,940,858,583,572,556,519,238,269,281,204,120,6856
+2020,Maranhão,1º reforço,Pneumocócica 13 valente,0,2,0,0,0,0,2,3,2,14,24,10,57
+2020,Maranhão,1º reforço,Tríplice Acelular (DTPa),26,24,16,21,5,17,29,13,11,5,3,6,176
+2020,Maranhão,1º reforço,Tríplice Bacteriana (DTP),6429,7844,7374,3843,5108,6710,8135,7052,6880,10569,5766,4160,79870
+2020,Maranhão,1º reforço,dT/dTpa Gestante,2090,1464,1460,1364,1384,1536,1485,1255,1374,1183,1196,1097,16888
+2020,Maranhão,1º reforço,Meningocócica ACWY135,0,0,0,0,0,3,6,7,9,24,31,19,99
+2020,Maranhão,1º reforço,dTpa,3002,2330,2212,2058,2166,2610,2895,2535,2288,2063,2218,1682,28059
+2020,Maranhão,1º reforço,Meningocócica  B,0,1,0,0,0,3,3,6,3,20,23,19,78

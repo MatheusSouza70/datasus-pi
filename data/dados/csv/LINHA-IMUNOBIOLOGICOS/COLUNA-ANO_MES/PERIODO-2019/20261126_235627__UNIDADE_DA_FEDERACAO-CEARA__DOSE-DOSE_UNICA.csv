@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Ceará,Dose única,Total,15213,14468,21220,37601,45796,29847,16498,14134,15310,13632,12827,11502,248048
+2019,Ceará,Dose única,BCG (BCG),11614,10294,10423,11048,10570,9041,8589,8439,8170,7509,7187,6084,108968
+2019,Ceará,Dose única,BCG - Hanseníase (BCG),171,94,81,86,100,96,274,94,107,88,203,281,1675
+2019,Ceará,Dose única,Febre Tifóide (FT),4,12,0,0,0,0,0,0,0,3,0,0,19
+2019,Ceará,Dose única,Haemophilus influenzae tipo b (Hib),0,5,6,3,1,12,8,5,3,5,3,0,51
+2019,Ceará,Dose única,Influenza (INF),67,17,9,11945,22259,8850,1518,208,126,288,230,77,45594
+2019,Ceará,Dose única,Meningococo A/C (MnAC),8,5,7,22,41,23,10,9,12,44,14,1,196
+2019,Ceará,Dose única,Meningocócica Conjugada - C (MncC),2737,3617,10353,11185,6838,5678,5007,4545,6190,5074,4554,4758,70536
+2019,Ceará,Dose única,Pneumocócica 10valente,132,109,89,133,116,105,123,139,96,112,105,73,1332
+2019,Ceará,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),9,95,71,124,124,71,101,63,69,65,73,1,866
+2019,Ceará,Dose única,Pneumocócica 13 valente,25,0,1,11,0,1,1,0,30,41,0,0,110
+2019,Ceará,Dose única,Tríplice Viral (SCR),1,7,1,5,5,39,19,78,267,164,325,89,1000
+2019,Ceará,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",445,213,153,3037,5742,5930,847,553,239,239,132,137,17667
+2019,Ceará,Dose única,Meningocócica ACWY135,0,0,26,2,0,1,1,1,1,0,1,1,34

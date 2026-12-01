@@ -1,0 +1,37 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Rio Grande do Sul,1ª dose,Total,107741,87935,104218,116497,110543,106447,146434,188831,105429,119189,109992,84318,1387574
+2018,Rio Grande do Sul,1ª dose,Febre Tifóide (FT),0,0,0,3,0,0,0,1,0,2,0,0,6
+2018,Rio Grande do Sul,1ª dose,Haemophilus influenzae tipo b (Hib),18,33,30,39,30,41,22,40,33,38,56,52,432
+2018,Rio Grande do Sul,1ª dose,Hepatite A (HA),11160,8304,9003,9985,9677,9991,14636,18531,9468,11711,10280,7398,130144
+2018,Rio Grande do Sul,1ª dose,Hepatite B (HB),8610,7588,10242,10697,8945,7787,9064,10452,7206,8439,7697,6747,103474
+2018,Rio Grande do Sul,1ª dose,Hepatite B não soroconversão,24,11,43,48,38,25,26,27,23,33,27,19,344
+2018,Rio Grande do Sul,1ª dose,Influenza (INF),1,0,4,65,284,193,87,22,4,1,2,0,663
+2018,Rio Grande do Sul,1ª dose,Raiva - Cultivo Celular/Vero (RV),147,116,140,139,200,125,140,162,109,163,154,116,1711
+2018,Rio Grande do Sul,1ª dose,Varicela,5911,3965,4718,4919,4586,3222,4320,4710,1863,2623,2023,1281,44141
+2018,Rio Grande do Sul,1ª dose,Dupla Adulto (dT),5278,4278,5040,5209,4956,3974,4893,6173,4070,5217,4544,3480,57112
+2018,Rio Grande do Sul,1ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,1,0,0,0,0,1
+2018,Rio Grande do Sul,1ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,2,0,0,0,0,0,2
+2018,Rio Grande do Sul,1ª dose,Hexavalente (HX),154,243,190,196,286,364,319,353,226,182,263,193,2969
+2018,Rio Grande do Sul,1ª dose,Poliomielite inativada (VIP),10515,8877,10458,10552,11173,11025,12461,12023,10069,12022,10672,9055,128902
+2018,Rio Grande do Sul,1ª dose,Meningocócica Conjugada - C (MncC),10470,8867,10188,10826,11136,9579,8525,9398,11236,12207,12277,10467,125176
+2018,Rio Grande do Sul,1ª dose,Oral Poliomielite (VOP),7,22,46,74,63,60,70,550,60,72,86,65,1175
+2018,Rio Grande do Sul,1ª dose,Oral de Rotavírus Humano (VORH),10442,8783,10816,11331,11049,10736,12137,11569,9853,11865,10478,8980,128039
+2018,Rio Grande do Sul,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),10250,7036,8302,13787,11927,11227,12649,12012,10096,12009,10768,9105,129168
+2018,Rio Grande do Sul,1ª dose,Pneumocócica 10valente,10546,8989,10730,10599,11272,10933,12359,11878,10106,12169,10782,9156,129519
+2018,Rio Grande do Sul,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),6,14,8,1,0,15,9,19,18,26,36,0,152
+2018,Rio Grande do Sul,1ª dose,Pneumocócica 13 valente,200,265,292,215,274,371,293,393,207,276,273,190,3249
+2018,Rio Grande do Sul,1ª dose,Tetravalente (DTP/Hib) (TETRA),7,6,2,8,1,2,4,0,0,0,0,0,30
+2018,Rio Grande do Sul,1ª dose,Tríplice Acelular (DTPa),35,55,39,42,34,47,23,48,29,44,51,39,486
+2018,Rio Grande do Sul,1ª dose,Tríplice Bacteriana (DTP),245,190,234,257,206,231,261,385,213,183,186,172,2763
+2018,Rio Grande do Sul,1ª dose,Tríplice Viral (SCR),15203,13147,14963,17039,14562,16009,40837,73406,21255,19346,19896,12002,277665
+2018,Rio Grande do Sul,1ª dose,Esq.Seq. VIP/VOP,21,16,0,0,0,0,0,0,0,0,0,0,37
+2018,Rio Grande do Sul,1ª dose,Penta inativada (DTPa/Hib/Vip),7,10,52,20,145,114,90,197,10,56,31,6,738
+2018,Rio Grande do Sul,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",11,17,29,31,33,31,47,35,29,45,46,39,393
+2018,Rio Grande do Sul,1ª dose,HPV Quadrivalente - Feminino,2960,2407,2914,3890,3443,4004,5199,6794,3546,4080,3419,1863,44519
+2018,Rio Grande do Sul,1ª dose,HPV Quadrivalente - Masculino,2928,2364,3213,4043,3645,3892,5527,6779,3567,3856,3497,1723,45034
+2018,Rio Grande do Sul,1ª dose,"HEPATITE A, B RECOMBINANTE",1,13,29,11,15,158,22,58,34,61,9,23,434
+2018,Rio Grande do Sul,1ª dose,Rotavírus pentavalente,120,163,114,137,140,160,212,281,138,136,166,106,1873
+2018,Rio Grande do Sul,1ª dose,Quadrupla viral,24,17,14,2,59,36,0,132,2,8,5,43,342
+2018,Rio Grande do Sul,1ª dose,Meningocócica ACWY135,9,57,96,69,40,87,138,150,111,103,109,94,1063
+2018,Rio Grande do Sul,1ª dose,HPV,8,0,0,2,0,0,0,0,0,0,0,0,10
+2018,Rio Grande do Sul,1ª dose,dTpa,2423,2082,2269,2261,2324,2008,2062,2252,1848,2216,2159,1904,25808

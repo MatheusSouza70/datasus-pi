@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,350640 BILAC,Total,240,179,191,184,157,207,227,337,281,322,154,92,2571
+2019,São Paulo,350640 BILAC,BCG (BCG),13,9,3,4,6,2,5,6,4,4,2,1,59
+2019,São Paulo,350640 BILAC,Febre Amarela (FA),11,7,9,6,7,10,8,11,8,11,5,0,93
+2019,São Paulo,350640 BILAC,Hepatite A (HA),10,8,7,5,3,2,7,8,5,8,4,3,70
+2019,São Paulo,350640 BILAC,Hepatite B (HB),14,21,13,25,21,16,20,16,23,21,12,10,212
+2019,São Paulo,350640 BILAC,Varicela,5,4,6,6,3,9,6,7,10,29,5,5,95
+2019,São Paulo,350640 BILAC,Dupla Adulto (dT),8,4,3,2,23,14,16,32,14,16,2,1,135
+2019,São Paulo,350640 BILAC,Hexavalente (HX),0,0,0,0,0,0,0,1,3,2,0,0,6
+2019,São Paulo,350640 BILAC,Poliomielite inativada (VIP),28,17,24,19,10,21,17,23,21,23,11,6,220
+2019,São Paulo,350640 BILAC,Meningocócica Conjugada - C (MncC),23,17,18,21,18,21,30,32,29,33,13,11,266
+2019,São Paulo,350640 BILAC,Oral Poliomielite (VOP),16,11,12,11,9,12,14,20,11,24,3,6,149
+2019,São Paulo,350640 BILAC,Oral de Rotavírus Humano (VORH),16,12,15,14,8,15,12,12,13,13,7,4,141
+2019,São Paulo,350640 BILAC,Pentavalente (DTP+HB+Hib) (PENTA),27,17,25,19,10,16,20,11,2,13,16,0,176
+2019,São Paulo,350640 BILAC,Pneumocócica 10valente,24,16,20,21,11,20,25,18,22,21,7,4,209
+2019,São Paulo,350640 BILAC,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,15,2,3,1,4,1,0,26
+2019,São Paulo,350640 BILAC,Tríplice Bacteriana (DTP),16,11,13,10,9,13,14,20,10,10,0,0,126
+2019,São Paulo,350640 BILAC,Tríplice Viral (SCR),12,9,7,10,5,13,24,95,84,61,56,28,404
+2019,São Paulo,350640 BILAC,"Tetraviral (sarampo, rubéola, caxumbae varicela)",10,7,7,6,6,2,3,0,0,0,0,0,41
+2019,São Paulo,350640 BILAC,HPV Quadrivalente - Feminino,2,2,4,2,2,2,1,7,7,17,5,3,54
+2019,São Paulo,350640 BILAC,HPV Quadrivalente - Masculino,1,2,2,2,5,4,2,10,9,10,4,6,57
+2019,São Paulo,350640 BILAC,Meningocócica ACWY135,0,0,1,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,350640 BILAC,dTpa,4,5,2,1,1,0,1,5,5,2,1,4,31

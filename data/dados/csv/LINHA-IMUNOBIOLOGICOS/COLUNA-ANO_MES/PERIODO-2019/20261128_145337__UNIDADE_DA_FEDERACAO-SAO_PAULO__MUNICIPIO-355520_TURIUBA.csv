@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,355520 TURIUBA,Total,66,41,160,76,88,132,180,67,139,117,107,67,1240
+2019,São Paulo,355520 TURIUBA,BCG (BCG),1,0,1,4,2,2,7,0,0,3,6,0,26
+2019,São Paulo,355520 TURIUBA,Febre Amarela (FA),2,0,11,0,4,3,1,4,2,8,6,2,43
+2019,São Paulo,355520 TURIUBA,Hepatite A (HA),2,0,2,1,2,2,2,4,4,6,0,6,31
+2019,São Paulo,355520 TURIUBA,Hepatite B (HB),2,1,8,3,4,1,9,1,10,0,4,3,46
+2019,São Paulo,355520 TURIUBA,Hepatite B não soroconversão,0,0,2,1,0,0,0,0,0,0,0,0,3
+2019,São Paulo,355520 TURIUBA,Raiva - Cultivo Celular/Vero (RV),1,1,0,0,0,0,0,0,1,0,6,0,9
+2019,São Paulo,355520 TURIUBA,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,São Paulo,355520 TURIUBA,Varicela,1,1,2,0,0,4,4,6,6,5,0,6,35
+2019,São Paulo,355520 TURIUBA,Dupla Adulto (dT),11,7,58,9,15,54,40,3,18,15,27,8,265
+2019,São Paulo,355520 TURIUBA,Poliomielite inativada (VIP),1,2,6,3,5,3,9,3,3,0,4,1,40
+2019,São Paulo,355520 TURIUBA,Meningocócica Conjugada - C (MncC),11,3,7,14,5,11,14,4,8,8,7,2,94
+2019,São Paulo,355520 TURIUBA,Oral Poliomielite (VOP),5,2,5,4,4,6,9,6,6,11,3,7,68
+2019,São Paulo,355520 TURIUBA,Oral de Rotavírus Humano (VORH),2,4,12,4,9,2,8,4,4,4,4,4,61
+2019,São Paulo,355520 TURIUBA,Pentavalente (DTP+HB+Hib) (PENTA),4,6,13,7,14,6,18,6,1,4,8,2,89
+2019,São Paulo,355520 TURIUBA,Pneumocócica 10valente,7,4,13,7,9,9,14,6,4,6,8,4,91
+2019,São Paulo,355520 TURIUBA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,13,2,20,3,0,4,42
+2019,São Paulo,355520 TURIUBA,Tríplice Bacteriana (DTP),2,1,4,2,1,4,4,6,6,13,0,0,43
+2019,São Paulo,355520 TURIUBA,Tríplice Viral (SCR),5,0,3,5,2,6,9,6,34,15,17,12,114
+2019,São Paulo,355520 TURIUBA,Esq.Seq. VIP/VOP,5,4,9,6,8,5,11,5,3,6,4,4,70
+2019,São Paulo,355520 TURIUBA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,0,2,1,0,0,0,0,0,0,0,0,5
+2019,São Paulo,355520 TURIUBA,HPV Quadrivalente - Feminino,2,0,0,1,1,6,2,0,0,4,0,1,17
+2019,São Paulo,355520 TURIUBA,HPV Quadrivalente - Masculino,0,1,0,2,1,2,4,0,8,2,1,0,21
+2019,São Paulo,355520 TURIUBA,dTpa,0,4,2,2,2,6,2,1,0,4,2,1,26

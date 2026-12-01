@@ -1,0 +1,19 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Rio de Janeiro,Dose,Total,20855,18338,19713,18844,19624,17277,9250,64621,18731,8311,8154,7396,231114
+2018,Rio de Janeiro,Dose,Febre Amarela (FA),98,100,34,15,13,30,1,11,16,3,2,12,335
+2018,Rio de Janeiro,Dose,Hepatite B (HB),19736,17351,18276,17816,18523,16239,8553,8557,8045,7859,7809,7092,155856
+2018,Rio de Janeiro,Dose,Dupla Viral (rotina) (SR),0,13,0,0,0,0,0,0,0,0,0,0,13
+2018,Rio de Janeiro,Dose,Tríplice Viral (SCR),679,558,1035,586,633,660,538,55977,10544,251,144,98,71703
+2018,Rio de Janeiro,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),28,20,44,82,59,57,0,0,0,0,0,0,290
+2018,Rio de Janeiro,Dose,Imunoglobulina humana anti-Rábica (IGHR),16,23,38,4,3,7,0,0,3,0,0,0,94
+2018,Rio de Janeiro,Dose,Imunoglobulina humana anti-Tetânica (IGHAT),35,51,28,28,13,13,0,0,0,0,0,0,168
+2018,Rio de Janeiro,Dose,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,2,12,1,0,43,18,0,0,0,0,0,0,76
+2018,Rio de Janeiro,Dose,Soro anti-Aracnídico (AC),14,7,7,9,9,6,10,0,24,3,0,0,89
+2018,Rio de Janeiro,Dose,Soro anti-Botrópico (BO),36,55,71,92,58,86,8,3,8,32,35,27,511
+2018,Rio de Janeiro,Dose,Soro anti-Botrópico-Crotálico (BC),8,0,0,12,0,0,0,0,0,0,0,0,20
+2018,Rio de Janeiro,Dose,Soro anti-Botrópico-Laquético (BL),4,0,0,0,0,0,0,0,0,0,0,0,4
+2018,Rio de Janeiro,Dose,Soro anti-Botulínico (BTU),0,0,1,0,1,0,0,0,3,0,0,0,5
+2018,Rio de Janeiro,Dose,Soro anti-Crotálico (CR),0,10,10,0,0,0,0,0,0,0,0,0,20
+2018,Rio de Janeiro,Dose,Soro anti-Escorpiônico (ES),22,19,6,17,47,25,5,0,0,2,4,0,147
+2018,Rio de Janeiro,Dose,Soro anti-Rábico (RB),170,114,159,169,203,129,134,73,85,161,159,166,1722
+2018,Rio de Janeiro,Dose,Soro anti-Tetânico (SAT),7,5,3,14,19,7,1,0,3,0,1,1,61

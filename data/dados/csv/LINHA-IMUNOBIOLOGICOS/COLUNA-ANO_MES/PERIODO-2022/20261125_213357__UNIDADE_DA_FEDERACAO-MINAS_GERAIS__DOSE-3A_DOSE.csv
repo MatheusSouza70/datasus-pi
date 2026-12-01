@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Minas Gerais,3ª dose,Total,48586,43029,54617,51161,63050,60412,61383,61674,52750,54256,57366,48666,656950
+2022,Minas Gerais,3ª dose,Haemophilus influenzae tipo b (Hib),2,3,4,0,1,2,5,1,5,11,22,15,71
+2022,Minas Gerais,3ª dose,Hepatite B (HB),7254,5489,6793,11414,12868,10451,9017,7707,5759,6448,9185,6752,99137
+2022,Minas Gerais,3ª dose,Hepatite B não soroconversão,80,94,126,120,111,129,139,137,109,148,171,158,1522
+2022,Minas Gerais,3ª dose,Raiva - Cultivo Celular/Vero (RV),294,249,328,327,388,373,383,427,396,378,368,341,4252
+2022,Minas Gerais,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,1,6,2,6,3,2,0,3,3,3,0,30
+2022,Minas Gerais,3ª dose,Dupla Adulto (dT),6671,5338,6897,7430,10139,9203,8583,7596,6330,5910,7183,5039,86319
+2022,Minas Gerais,3ª dose,Dupla Infantil (DT),5,0,1,0,0,0,0,0,0,0,0,0,6
+2022,Minas Gerais,3ª dose,Hexavalente (HX),509,442,514,607,432,391,471,808,576,654,448,641,6493
+2022,Minas Gerais,3ª dose,Poliomielite inativada (VIP),15899,14684,18745,14241,18396,18728,20139,21043,18453,19062,18840,16403,214633
+2022,Minas Gerais,3ª dose,Oral Poliomielite (VOP),44,33,58,35,42,31,43,661,296,84,61,50,1438
+2022,Minas Gerais,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),15918,14826,18912,14967,18486,19077,20521,20907,18531,19102,18852,16461,216560
+2022,Minas Gerais,3ª dose,Pneumocócica 10valente,63,66,72,82,54,53,71,80,48,46,22,43,700
+2022,Minas Gerais,3ª dose,Pneumocócica 13 valente,446,452,547,441,507,419,479,646,543,599,547,633,6259
+2022,Minas Gerais,3ª dose,Tetravalente (DTP/Hib) (TETRA),0,0,0,0,1,1,1,0,0,0,0,0,3
+2022,Minas Gerais,3ª dose,Tríplice Acelular (DTPa),6,6,18,0,3,7,6,6,6,15,19,13,105
+2022,Minas Gerais,3ª dose,Tríplice Bacteriana (DTP),32,10,26,27,25,21,25,34,12,24,27,22,285
+2022,Minas Gerais,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,1,3,3,3,1,2,2,0,1,16
+2022,Minas Gerais,3ª dose,HPV Quadrivalente - Feminino,102,93,114,123,127,132,106,126,101,121,118,114,1377
+2022,Minas Gerais,3ª dose,HPV Quadrivalente - Masculino,33,44,50,53,50,54,48,67,124,157,98,84,862
+2022,Minas Gerais,3ª dose,dT/dTpa Gestante,341,337,391,331,492,408,386,329,361,359,369,412,4516
+2022,Minas Gerais,3ª dose,"HEPATITE A, B RECOMBINANTE",0,0,0,0,0,0,0,0,1,0,0,0,1
+2022,Minas Gerais,3ª dose,Rotavírus pentavalente,248,217,280,278,247,215,220,309,286,310,304,358,3272
+2022,Minas Gerais,3ª dose,Meningocócica ACWY135,144,174,239,211,177,263,224,242,249,256,192,216,2587
+2022,Minas Gerais,3ª dose,HPV,0,0,0,0,0,2,0,0,0,0,0,0,2
+2022,Minas Gerais,3ª dose,dTpa,355,293,280,286,344,274,268,311,319,331,361,724,4146
+2022,Minas Gerais,3ª dose,Meningocócica  B,139,178,216,185,151,172,243,236,240,236,176,186,2358

@@ -1,0 +1,51 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2010/Jan,2010/Fev,2010/Mar,2010/Abr,2010/Mai,2010/Jun,2010/Jul,2010/Ago,2010/Set,2010/Out,2010/Nov,2010/Dez,Total
+2010,Amazonas,Total,166464,161654,213715,377209,228355,558016,169788,573615,187582,171534,188006,173725,3169663
+2010,Amazonas,BCG (BCG),7956,7765,8234,8055,7722,7201,7004,7707,7874,6925,7764,6737,90944
+2010,Amazonas,Febre Amarela (FA),15272,15367,24924,29071,30084,23910,18781,24501,20397,17933,18217,15524,253981
+2010,Amazonas,Febre Tifóide (FT),1,0,3,7,3,1,5,1,3,3,3,0,30
+2010,Amazonas,Haemophilus influenzae tipo b (Hib),11,12,15,30,12,6,12,12,1,0,3,0,114
+2010,Amazonas,Hepatite A (HA),37,140,120,140,158,142,96,124,69,73,174,62,1335
+2010,Amazonas,Hepatite B (HB),24540,26661,33960,33844,35047,29105,24936,30358,27519,25250,27386,23189,341795
+2010,Amazonas,Hepatite B não soroconversão,0,0,2,0,0,0,0,0,49,0,0,0,51
+2010,Amazonas,Influenza (INF),3830,0,236,1041,6234,3009,1365,922,520,469,2469,883,20978
+2010,Amazonas,Influenza (Campanha) (INF),0,0,0,156242,0,0,0,0,0,0,0,0,156242
+2010,Amazonas,Influenza (Gestantes) (INF),13,0,0,0,0,2,0,1,2,92,46,28,184
+2010,Amazonas,Meningococo A/C (MnAC),0,0,0,3,0,1,0,0,6,6,0,0,16
+2010,Amazonas,Raiva - Cultivo Celular/Vero (RV),1860,1669,1692,1914,1769,1611,1824,2030,1805,1520,1561,1615,20870
+2010,Amazonas,Varicela,210,227,1936,1428,1009,956,606,1067,1027,578,861,560,10465
+2010,Amazonas,Dupla Adulto (dT),25580,25326,36618,47095,46094,33875,27163,34723,32095,26609,27430,23257,385865
+2010,Amazonas,Dupla Infantil (DT),0,0,0,0,0,2,0,0,0,0,0,0,2
+2010,Amazonas,Dupla Viral (rotina) (SR),25,125,129,42,2,0,0,1,66,78,43,0,511
+2010,Amazonas,Dupla Viral (mulheres idade fértil) (SR),1750,1829,1834,862,34,0,0,0,15,8,0,0,6332
+2010,Amazonas,Dupla Viral (homens) (SR),675,963,853,510,23,0,0,0,2,2,3,0,3031
+2010,Amazonas,Hexavalente (HX),0,17,38,20,17,35,5,37,10,14,16,0,209
+2010,Amazonas,Poliomielite inativada (VIP),41,23,55,86,47,39,45,47,58,40,7,52,540
+2010,Amazonas,Meningocócica Conjugada - C (MncC),43,221,195,144,1,187,118,120,84,167,651,12075,14006
+2010,Amazonas,Oral Poliomielite (VOP),26543,25652,31434,28220,29208,34323,23815,33742,24455,22772,25379,23662,329205
+2010,Amazonas,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,350398,0,0,0,0,0,0,350398
+2010,Amazonas,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,352274,0,0,0,0,352274
+2010,Amazonas,Oral de Rotavírus Humano (VORH),10365,9170,10800,8991,6850,9325,8339,10211,8018,7022,9188,7483,105762
+2010,Amazonas,Pentavalente (DTP+HB+Hib) (PENTA),53,78,250,393,187,260,254,178,266,200,430,326,2875
+2010,Amazonas,Pneumocócica 10valente,0,0,0,557,685,2403,7165,12593,12766,13511,18545,17056,85281
+2010,Amazonas,Pneumocócica Conjugada 7 Valente (Pnc7),157,315,375,456,276,270,193,2,5,24,69,1,2143
+2010,Amazonas,Pneumocócica Polissacarídica 23 Valente (Pn23),1075,349,875,1187,1308,1542,2644,1101,387,300,307,92,11167
+2010,Amazonas,Pneumocócica 13 valente,0,0,0,0,0,0,0,0,0,90,0,0,90
+2010,Amazonas,Tetravalente (DTP/Hib) (TETRA),20011,18038,22030,19061,21295,19780,17382,21331,17897,17544,19018,15655,229042
+2010,Amazonas,Tríplice Acelular (DTPa),17,17,24,58,18,20,11,21,20,12,18,0,236
+2010,Amazonas,Tríplice Bacteriana (DTP),11723,12050,15288,16072,16614,17626,11298,17137,12075,11665,11676,10502,163726
+2010,Amazonas,Tríplice Viral (SCR),13549,14385,20339,20202,22240,20738,15571,22589,19236,17914,16077,14128,216968
+2010,Amazonas,Imunoglobulina humana anti-Hepatite B (IGHAHB),6,0,157,309,183,125,177,102,68,62,0,2,1191
+2010,Amazonas,Imunoglobulina humana anti-Rábica (IGHR),7,0,5,2,0,0,0,0,12,9,10,11,56
+2010,Amazonas,Imunoglobulina humana anti-Tetânica (IGHAT),1,0,1,3,1,0,0,0,0,0,0,0,6
+2010,Amazonas,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,6,11,9,7,6,10,8,18,0,0,75
+2010,Amazonas,Soro anti-Aracnídico (AC),13,8,10,30,21,44,51,17,10,0,4,9,217
+2010,Amazonas,Soro anti-Botrópico (BO),453,560,639,500,439,480,378,260,254,238,211,312,4724
+2010,Amazonas,Soro anti-Botrópico-Crotálico (BC),0,0,8,0,62,0,0,0,0,0,0,0,70
+2010,Amazonas,Soro anti-Botrópico-Laquético (BL),474,537,483,469,564,375,346,215,363,274,301,387,4788
+2010,Amazonas,Soro anti-Crotálico (CR),0,0,0,0,0,42,0,0,0,0,0,0,42
+2010,Amazonas,Soro anti-Diftérico (SAD),0,0,0,0,0,0,0,0,0,0,0,12,12
+2010,Amazonas,Soro anti-Elapídico (LP),15,0,0,10,0,0,0,0,0,0,0,20,45
+2010,Amazonas,Soro anti-Escorpiônico (ES),27,26,25,46,16,32,40,25,40,10,35,14,336
+2010,Amazonas,Soro anti-Lonomia (LN),5,0,0,0,0,0,0,0,0,0,0,0,5
+2010,Amazonas,Soro anti-Rábico (RB),97,113,118,89,111,107,126,121,100,91,93,66,1232
+2010,Amazonas,Soro anti-Tetânico (SAT),29,11,4,9,12,37,32,35,0,11,11,5,196

@@ -1,0 +1,32 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Distrito Federal,1ª dose,Total,37317,30651,33046,33855,40020,32207,38024,66005,44796,41997,35056,30185,463159
+2019,Distrito Federal,1ª dose,Febre Amarela (FA),0,0,0,0,0,1,0,0,2,1,3,0,7
+2019,Distrito Federal,1ª dose,Haemophilus influenzae tipo b (Hib),35,78,52,46,49,36,59,61,46,33,25,42,562
+2019,Distrito Federal,1ª dose,Hepatite A (HA),4067,3201,3429,3484,3744,2791,3684,3930,3331,4371,2528,2671,41231
+2019,Distrito Federal,1ª dose,Hepatite B (HB),2842,2806,3227,3621,4277,3423,3503,4807,4166,3836,3558,3008,43074
+2019,Distrito Federal,1ª dose,Hepatite B não soroconversão,139,145,139,157,164,121,180,204,169,199,109,78,1804
+2019,Distrito Federal,1ª dose,Influenza (INF),0,0,10,133,289,2,32,9,10,3,0,0,488
+2019,Distrito Federal,1ª dose,Raiva - Cultivo Celular/Vero (RV),154,142,158,142,162,152,153,184,141,158,184,174,1904
+2019,Distrito Federal,1ª dose,Varicela,671,401,546,794,989,316,526,628,506,905,249,26,6557
+2019,Distrito Federal,1ª dose,Dupla Adulto (dT),964,896,998,982,1248,936,967,2203,1758,1143,1072,929,14096
+2019,Distrito Federal,1ª dose,Hexavalente (HX),153,130,158,170,144,201,160,280,467,522,399,692,3476
+2019,Distrito Federal,1ª dose,Poliomielite inativada (VIP),3634,2809,2742,2578,3249,3080,3552,3251,2578,2861,2485,2305,35124
+2019,Distrito Federal,1ª dose,Meningocócica Conjugada - C (MncC),3604,3062,3035,3012,3169,2781,3540,3284,3077,2960,2424,2754,36702
+2019,Distrito Federal,1ª dose,Oral Poliomielite (VOP),7,3,3,15,22,4,24,21,18,12,8,1,138
+2019,Distrito Federal,1ª dose,Oral de Rotavírus Humano (VORH),3613,2797,3210,3031,3263,3079,3532,3277,2778,3005,2515,2636,36736
+2019,Distrito Federal,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3664,2815,2754,2608,3277,3090,3633,3029,455,2177,3089,260,30851
+2019,Distrito Federal,1ª dose,Pneumocócica 10valente,3685,2902,2749,2599,3422,3142,3642,3352,2900,3090,2583,2678,36744
+2019,Distrito Federal,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,Distrito Federal,1ª dose,Pneumocócica 13 valente,149,153,193,209,155,243,187,323,314,326,321,323,2896
+2019,Distrito Federal,1ª dose,Tríplice Acelular (DTPa),53,70,45,61,46,46,53,73,37,2,16,77,579
+2019,Distrito Federal,1ª dose,Tríplice Bacteriana (DTP),91,46,41,58,84,60,95,51,13,2,2,4,547
+2019,Distrito Federal,1ª dose,Tríplice Viral (SCR),6221,5833,5783,6490,7861,5778,6910,32466,18319,12626,10505,7476,126268
+2019,Distrito Federal,1ª dose,Esq.Seq. VIP/VOP,27,17,26,29,24,18,21,16,40,15,16,0,249
+2019,Distrito Federal,1ª dose,Penta inativada (DTPa/Hib/Vip),0,12,9,0,0,0,0,0,0,0,0,0,21
+2019,Distrito Federal,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",73,52,72,56,60,6,24,18,2,2,1,1,367
+2019,Distrito Federal,1ª dose,HPV Quadrivalente - Feminino,1405,898,1192,1388,1857,1136,1427,1918,1528,1535,814,877,15975
+2019,Distrito Federal,1ª dose,HPV Quadrivalente - Masculino,1336,804,1342,1376,1774,1073,1347,1845,1453,1429,691,796,15266
+2019,Distrito Federal,1ª dose,Rotavírus pentavalente,109,85,105,108,117,132,103,209,174,217,224,195,1778
+2019,Distrito Federal,1ª dose,Quadrupla viral,4,5,3,5,10,4,15,4,0,1,0,0,51
+2019,Distrito Federal,1ª dose,Meningocócica ACWY135,180,134,656,324,241,265,315,250,217,262,389,401,3634
+2019,Distrito Federal,1ª dose,dTpa,437,354,369,379,323,291,340,312,297,304,846,1781,6033

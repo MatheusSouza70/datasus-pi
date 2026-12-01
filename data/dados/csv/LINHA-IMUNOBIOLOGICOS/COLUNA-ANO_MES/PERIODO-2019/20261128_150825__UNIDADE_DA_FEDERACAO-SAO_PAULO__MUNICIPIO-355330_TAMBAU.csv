@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,355330 TAMBAU,Total,642,610,615,660,699,653,750,998,922,698,303,542,8092
+2019,São Paulo,355330 TAMBAU,BCG (BCG),19,21,30,23,26,27,26,23,21,24,0,13,253
+2019,São Paulo,355330 TAMBAU,Febre Amarela (FA),28,40,34,22,28,17,33,40,8,35,1,19,305
+2019,São Paulo,355330 TAMBAU,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,São Paulo,355330 TAMBAU,Hepatite A (HA),28,19,25,26,27,27,31,25,28,15,3,9,263
+2019,São Paulo,355330 TAMBAU,Hepatite B (HB),21,14,11,18,37,21,14,23,21,27,9,22,238
+2019,São Paulo,355330 TAMBAU,Hepatite B não soroconversão,0,3,1,2,3,2,1,0,3,4,7,1,27
+2019,São Paulo,355330 TAMBAU,Influenza (INF),0,0,0,1,0,0,1,0,0,0,0,0,2
+2019,São Paulo,355330 TAMBAU,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,2,0,0,0,0,0,2,4
+2019,São Paulo,355330 TAMBAU,Varicela,23,26,28,31,9,5,11,24,51,37,6,20,271
+2019,São Paulo,355330 TAMBAU,Dupla Adulto (dT),43,33,32,34,60,41,53,93,56,33,8,41,527
+2019,São Paulo,355330 TAMBAU,Poliomielite inativada (VIP),62,44,49,45,52,67,66,83,56,81,19,71,695
+2019,São Paulo,355330 TAMBAU,Meningocócica Conjugada - C (MncC),40,76,66,64,81,76,92,70,100,76,30,65,836
+2019,São Paulo,355330 TAMBAU,Oral Poliomielite (VOP),58,51,47,57,33,41,50,40,55,35,6,16,489
+2019,São Paulo,355330 TAMBAU,Oral de Rotavírus Humano (VORH),43,29,38,44,39,48,46,50,44,49,11,42,483
+2019,São Paulo,355330 TAMBAU,Pentavalente (DTP+HB+Hib) (PENTA),79,61,62,105,100,107,74,83,54,36,26,75,862
+2019,São Paulo,355330 TAMBAU,Pneumocócica 10valente,46,48,64,62,66,71,69,67,59,67,13,50,682
+2019,São Paulo,355330 TAMBAU,Pneumocócica Polissacarídica 23 Valente (Pn23),0,7,1,2,7,5,1,3,1,1,0,0,28
+2019,São Paulo,355330 TAMBAU,Tríplice Acelular (DTPa),0,0,0,0,0,1,0,1,6,0,0,0,8
+2019,São Paulo,355330 TAMBAU,Tríplice Bacteriana (DTP),32,44,32,0,0,6,46,42,18,4,0,0,224
+2019,São Paulo,355330 TAMBAU,Tríplice Viral (SCR),70,46,42,47,46,37,54,272,277,114,40,72,1117
+2019,São Paulo,355330 TAMBAU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",19,19,22,25,28,22,32,22,0,0,0,0,189
+2019,São Paulo,355330 TAMBAU,HPV Quadrivalente - Feminino,6,7,9,16,19,13,16,14,19,38,74,11,242
+2019,São Paulo,355330 TAMBAU,HPV Quadrivalente - Masculino,3,3,9,10,21,10,17,13,31,15,42,7,181
+2019,São Paulo,355330 TAMBAU,dTpa,22,19,13,26,17,7,17,9,14,7,8,6,165

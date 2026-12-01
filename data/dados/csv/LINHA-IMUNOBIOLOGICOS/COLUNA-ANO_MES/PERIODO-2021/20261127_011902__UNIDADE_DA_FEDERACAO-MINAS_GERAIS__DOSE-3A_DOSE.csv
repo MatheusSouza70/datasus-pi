@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Minas Gerais,3ª dose,Total,58760,46772,54376,50374,63365,55021,49329,53289,46524,48334,52823,48247,627214
+2021,Minas Gerais,3ª dose,Haemophilus influenzae tipo b (Hib),44,58,62,41,37,18,17,6,7,3,4,2,299
+2021,Minas Gerais,3ª dose,Hepatite B (HB),7871,5675,5920,5928,17179,13829,9806,7703,5393,6024,7838,8623,101789
+2021,Minas Gerais,3ª dose,Hepatite B não soroconversão,72,86,93,93,109,141,90,104,87,107,94,92,1168
+2021,Minas Gerais,3ª dose,Raiva - Cultivo Celular/Vero (RV),272,241,281,243,284,282,271,313,284,332,338,348,3489
+2021,Minas Gerais,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),4,0,1,2,1,3,1,0,1,1,3,2,19
+2021,Minas Gerais,3ª dose,Dupla Adulto (dT),8811,6673,6939,6904,10096,8873,7250,7569,5743,6806,6826,6470,88960
+2021,Minas Gerais,3ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,1,0,4,4,4,13
+2021,Minas Gerais,3ª dose,Hexavalente (HX),393,373,419,312,344,338,360,432,440,471,436,435,4753
+2021,Minas Gerais,3ª dose,Poliomielite inativada (VIP),18688,15243,18611,16746,16419,14754,14631,17428,16215,16093,17553,15219,197600
+2021,Minas Gerais,3ª dose,Oral Poliomielite (VOP),33,23,28,60,57,41,45,45,39,64,39,37,511
+2021,Minas Gerais,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),20216,16449,19683,17883,17037,15082,14989,17781,16413,16343,17814,15289,204979
+2021,Minas Gerais,3ª dose,Pneumocócica 10valente,164,92,118,150,108,80,95,106,79,88,68,51,1199
+2021,Minas Gerais,3ª dose,Pneumocócica 13 valente,354,314,356,291,263,305,338,366,392,394,425,367,4165
+2021,Minas Gerais,3ª dose,Tríplice Acelular (DTPa),54,73,83,69,43,33,44,18,17,4,15,6,459
+2021,Minas Gerais,3ª dose,Tríplice Bacteriana (DTP),17,17,20,45,39,30,38,26,19,39,37,36,363
+2021,Minas Gerais,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,1,0,1,0,3,0,0,0,0,0,5
+2021,Minas Gerais,3ª dose,HPV Quadrivalente - Feminino,131,109,129,189,140,142,130,109,97,123,114,112,1525
+2021,Minas Gerais,3ª dose,HPV Quadrivalente - Masculino,43,53,59,49,62,58,77,48,33,65,44,43,634
+2021,Minas Gerais,3ª dose,dT/dTpa Gestante,577,495,576,552,403,281,304,325,298,371,342,334,4858
+2021,Minas Gerais,3ª dose,Rotavírus pentavalente,167,174,212,169,172,146,175,171,195,226,230,202,2239
+2021,Minas Gerais,3ª dose,Meningocócica ACWY135,184,132,181,114,122,180,193,223,297,318,146,151,2241
+2021,Minas Gerais,3ª dose,dTpa,457,361,404,436,307,233,266,273,251,278,276,269,3811
+2021,Minas Gerais,3ª dose,Meningocócica  B,208,131,200,98,142,172,206,242,224,180,177,155,2135

@@ -1,0 +1,22 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Rio de Janeiro,1º reforço,Total,34940,31973,35110,33314,39008,37121,41645,63446,49454,47815,36777,32732,483335
+2022,Rio de Janeiro,1º reforço,Febre Amarela (FA),64,45,33,20,52,95,68,116,58,60,70,41,722
+2022,Rio de Janeiro,1º reforço,Haemophilus influenzae tipo b (Hib),1,11,10,4,3,12,8,5,14,0,7,8,83
+2022,Rio de Janeiro,1º reforço,Raiva - Cultivo Celular/Vero (RV),1,1,4,1,2,3,1,0,0,0,0,1,14
+2022,Rio de Janeiro,1º reforço,Dupla Adulto (dT),1787,1531,1975,1902,2352,1891,1998,2172,1891,2064,1814,1618,22995
+2022,Rio de Janeiro,1º reforço,Dupla Infantil (DT),8,6,2,3,8,10,6,12,10,0,1,4,70
+2022,Rio de Janeiro,1º reforço,Hexavalente (HX),39,27,23,22,27,34,25,39,44,71,38,37,426
+2022,Rio de Janeiro,1º reforço,Poliomielite inativada (VIP),33,43,41,60,68,114,152,177,121,104,59,50,1022
+2022,Rio de Janeiro,1º reforço,Meningocócica Conjugada - C (MncC),9394,8888,9650,9226,10668,9987,10779,14134,11570,11925,9480,8261,123962
+2022,Rio de Janeiro,1º reforço,Oral Poliomielite (VOP),9012,7850,8594,7978,9911,9623,11111,23395,16427,14623,9901,8384,136809
+2022,Rio de Janeiro,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),309,199,286,267,330,297,346,443,405,389,305,301,3877
+2022,Rio de Janeiro,1º reforço,Pneumocócica 10valente,1100,954,1142,1074,1102,896,1037,1378,1143,1111,826,761,12524
+2022,Rio de Janeiro,1º reforço,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,3,0,1,0,0,0,0,0,4
+2022,Rio de Janeiro,1º reforço,Pneumocócica 13 valente,143,118,159,163,178,199,231,249,219,253,209,221,2342
+2022,Rio de Janeiro,1º reforço,Tríplice Acelular (DTPa),13,10,23,18,31,24,18,20,21,12,5,33,228
+2022,Rio de Janeiro,1º reforço,Tríplice Bacteriana (DTP),9580,8632,8960,8488,9785,9966,11421,16144,12551,11735,9252,8016,124530
+2022,Rio de Janeiro,1º reforço,Penta inativada (DTPa/Hib/Vip),0,1,0,0,0,1,0,0,0,0,0,0,2
+2022,Rio de Janeiro,1º reforço,dT/dTpa Gestante,912,938,1138,1000,1057,902,921,1053,1046,1140,1054,1035,12196
+2022,Rio de Janeiro,1º reforço,Meningocócica ACWY135,179,193,192,234,229,276,279,322,328,543,342,319,3436
+2022,Rio de Janeiro,1º reforço,dTpa,2218,2373,2684,2643,3011,2571,2991,3501,3325,3453,3166,3374,35310
+2022,Rio de Janeiro,1º reforço,Meningocócica  B,147,153,194,211,191,220,252,286,281,332,248,268,2783

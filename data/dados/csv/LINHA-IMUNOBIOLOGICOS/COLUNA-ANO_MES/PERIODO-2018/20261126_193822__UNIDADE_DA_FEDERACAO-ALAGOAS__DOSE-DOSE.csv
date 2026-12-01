@@ -1,0 +1,19 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Alagoas,Dose,Total,4318,3834,4376,4677,4760,4296,4553,12899,3688,3933,3333,3503,58170
+2018,Alagoas,Dose,Febre Amarela (FA),3,0,0,1,1,8,5,1,0,0,2,0,21
+2018,Alagoas,Dose,Hepatite B (HB),3806,3323,3725,4033,3952,3756,3374,3550,2867,3322,2868,2596,41172
+2018,Alagoas,Dose,Tríplice Viral (SCR),202,90,235,113,281,134,661,8854,413,149,128,419,11679
+2018,Alagoas,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),81,45,52,42,42,0,65,81,58,71,67,35,639
+2018,Alagoas,Dose,Imunoglobulina humana anti-Rábica (IGHR),1,51,3,37,9,33,62,8,12,49,22,25,312
+2018,Alagoas,Dose,Imunoglobulina humana anti-Tetânica (IGHAT),50,49,56,81,77,57,89,35,17,69,76,86,742
+2018,Alagoas,Dose,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,2,0,0,0,0,0,0,5,5,0,0,12
+2018,Alagoas,Dose,Soro anti-Aracnídico (AC),6,17,5,0,4,0,7,8,7,0,10,19,83
+2018,Alagoas,Dose,Soro anti-Botrópico (BO),32,0,76,50,74,40,56,41,40,37,16,12,474
+2018,Alagoas,Dose,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,0,0,0,0,3,0,0,0,3
+2018,Alagoas,Dose,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,0,0,0,0,0,0,20,20
+2018,Alagoas,Dose,Soro anti-Crotálico (CR),0,7,20,0,10,0,0,46,10,44,0,0,137
+2018,Alagoas,Dose,Soro anti-Diftérico (SAD),0,0,0,21,0,0,0,15,0,0,0,0,36
+2018,Alagoas,Dose,Soro anti-Elapídico (LP),0,0,10,20,20,0,11,20,0,0,0,0,81
+2018,Alagoas,Dose,Soro anti-Escorpiônico (ES),24,7,43,2,14,12,17,11,20,28,21,6,205
+2018,Alagoas,Dose,Soro anti-Rábico (RB),103,212,56,187,152,175,171,128,139,63,56,21,1463
+2018,Alagoas,Dose,Soro anti-Tetânico (SAT),10,31,95,90,124,81,35,101,97,96,67,264,1091

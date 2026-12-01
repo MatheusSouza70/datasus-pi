@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Pernambuco,Dose única,Total,19413,17252,21683,26340,26926,21248,29369,32028,18601,18303,16463,14699,262325
+2018,Pernambuco,Dose única,BCG (BCG),12260,10909,11110,14364,12957,12339,11286,11345,10665,11474,10882,9330,138921
+2018,Pernambuco,Dose única,BCG - Hanseníase (BCG),158,105,70,87,93,61,54,148,56,166,82,157,1237
+2018,Pernambuco,Dose única,Febre Tifóide (FT),0,0,2,0,0,0,0,0,0,0,0,0,2
+2018,Pernambuco,Dose única,Haemophilus influenzae tipo b (Hib),8,0,0,0,6,1,0,16,0,19,2,1,53
+2018,Pernambuco,Dose única,Influenza (INF),730,137,145,808,4348,2758,9717,6606,1681,705,725,166,28526
+2018,Pernambuco,Dose única,Meningococo A/C (MnAC),10,7,34,29,23,5,22,15,6,0,0,3,154
+2018,Pernambuco,Dose única,Meningocócica Conjugada - C (MncC),3922,3561,7897,9414,7758,4633,6476,7927,4791,4430,3437,4157,68403
+2018,Pernambuco,Dose única,Pneumocócica 10valente,336,160,320,209,321,336,317,526,263,327,344,192,3651
+2018,Pernambuco,Dose única,Pneumocócica Polissacarídica 23 Valente (Pn23),33,45,64,84,307,249,190,173,89,75,38,13,1360
+2018,Pernambuco,Dose única,Pneumocócica 13 valente,8,0,0,0,0,0,0,0,0,0,0,0,8
+2018,Pernambuco,Dose única,Tríplice Viral (SCR),1,0,7,21,13,4,66,4033,158,21,4,3,4331
+2018,Pernambuco,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",1947,2328,2034,1324,1099,862,1241,1239,863,1059,929,659,15584
+2018,Pernambuco,Dose única,Meningocócica ACWY135,0,0,0,0,1,0,0,0,29,27,20,18,95

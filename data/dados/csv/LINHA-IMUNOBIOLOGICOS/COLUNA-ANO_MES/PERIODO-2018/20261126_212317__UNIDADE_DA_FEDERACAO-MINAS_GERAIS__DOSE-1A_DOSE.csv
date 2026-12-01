@@ -1,0 +1,33 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Minas Gerais,1ª dose,Total,350487,261721,272333,300197,327268,279224,365245,440590,279675,296173,241449,193660,3608022
+2018,Minas Gerais,1ª dose,Febre Tifóide (FT),4,1,2,0,1,2,5,0,3,2,2,2,24
+2018,Minas Gerais,1ª dose,Haemophilus influenzae tipo b (Hib),13,10,18,32,44,50,66,96,58,143,136,154,820
+2018,Minas Gerais,1ª dose,Hepatite A (HA),23648,15614,16954,17954,18910,19734,25604,29478,19078,23643,19541,16143,246301
+2018,Minas Gerais,1ª dose,Hepatite B (HB),51952,41395,36842,47357,62316,34903,31933,35673,24463,22812,18274,14768,422688
+2018,Minas Gerais,1ª dose,Hepatite B não soroconversão,159,66,121,15,0,0,3,124,0,0,0,5,493
+2018,Minas Gerais,1ª dose,Influenza (INF),7,5,1,57,116,56,64,157,49,17,20,2,551
+2018,Minas Gerais,1ª dose,Raiva - Cultivo Celular/Vero (RV),1087,892,930,907,931,948,1090,1134,1073,1168,1057,1123,12340
+2018,Minas Gerais,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,2,1,0,2,0,1,2,3,0,0,0,11
+2018,Minas Gerais,1ª dose,Varicela,22278,11797,15032,17483,19097,19490,26322,32814,19767,25878,20395,16620,246973
+2018,Minas Gerais,1ª dose,Dupla Adulto (dT),46084,33576,26837,27207,30643,19974,22692,30212,19114,18529,14462,10746,300076
+2018,Minas Gerais,1ª dose,Hexavalente (HX),286,173,232,225,316,381,425,416,354,449,477,471,4205
+2018,Minas Gerais,1ª dose,Poliomielite inativada (VIP),23349,18330,20162,20219,22588,23985,25324,24391,20075,24066,21167,17343,260999
+2018,Minas Gerais,1ª dose,Meningocócica Conjugada - C (MncC),22129,19291,20671,20586,22429,21727,24621,25642,20122,24307,21333,19073,261931
+2018,Minas Gerais,1ª dose,Oral Poliomielite (VOP),56,107,160,150,210,241,337,1284,263,238,164,155,3365
+2018,Minas Gerais,1ª dose,Oral de Rotavírus Humano (VORH),23123,17859,20745,21418,22609,23027,25104,24019,19787,23963,21127,17293,260074
+2018,Minas Gerais,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),23413,17967,18279,21282,23289,23973,25557,24511,20145,24175,21252,17398,261241
+2018,Minas Gerais,1ª dose,Pneumocócica 10valente,23348,18256,20188,20014,22843,23988,25318,24259,20160,24154,21278,17381,261187
+2018,Minas Gerais,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,1,0,0,0,0,0,2,1,0,4
+2018,Minas Gerais,1ª dose,Pneumocócica 13 valente,234,216,235,283,274,302,310,275,240,327,348,299,3343
+2018,Minas Gerais,1ª dose,Tríplice Acelular (DTPa),32,25,49,48,61,90,79,108,76,104,100,92,864
+2018,Minas Gerais,1ª dose,Tríplice Bacteriana (DTP),857,489,498,583,602,744,843,1084,686,637,472,451,7946
+2018,Minas Gerais,1ª dose,Tríplice Viral (SCR),48375,40216,47578,52583,49186,40610,98271,144834,67575,54028,37322,28200,708778
+2018,Minas Gerais,1ª dose,Esq.Seq. VIP/VOP,2,1,5,0,2,4,3,1,3,1,1,1,24
+2018,Minas Gerais,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,1,0,0,4,0,0,5
+2018,Minas Gerais,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",15,19,38,45,25,38,56,52,47,53,36,42,466
+2018,Minas Gerais,1ª dose,HPV Quadrivalente - Feminino,13497,7970,8581,10897,10450,8471,11356,15040,8993,9407,7375,4573,116610
+2018,Minas Gerais,1ª dose,HPV Quadrivalente - Masculino,18926,11328,11413,13762,13158,10019,13401,17827,11251,10587,7890,5041,144603
+2018,Minas Gerais,1ª dose,Rotavírus pentavalente,169,128,167,155,176,194,202,208,199,246,262,247,2353
+2018,Minas Gerais,1ª dose,Quadrupla viral,0,0,0,2,0,0,2,0,0,1,2,0,7
+2018,Minas Gerais,1ª dose,Meningocócica ACWY135,35,266,407,319,270,333,448,385,354,424,470,496,4207
+2018,Minas Gerais,1ª dose,dTpa,7409,5722,6187,6613,6720,5940,5807,6564,5737,6808,6485,5541,75533

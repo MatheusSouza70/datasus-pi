@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,351200 COLINA,Total,738,486,638,694,786,594,736,975,722,903,609,651,8532
+2019,São Paulo,351200 COLINA,BCG (BCG),29,12,18,17,26,15,13,13,22,12,17,24,218
+2019,São Paulo,351200 COLINA,Febre Amarela (FA),44,22,29,34,27,18,23,17,18,30,26,32,320
+2019,São Paulo,351200 COLINA,Hepatite A (HA),18,18,21,15,18,16,27,27,14,33,10,17,234
+2019,São Paulo,351200 COLINA,Hepatite B (HB),19,14,18,42,49,32,31,27,33,28,37,63,393
+2019,São Paulo,351200 COLINA,Hepatite B não soroconversão,0,0,0,0,1,0,0,0,0,0,0,2,3
+2019,São Paulo,351200 COLINA,Influenza (INF),0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,São Paulo,351200 COLINA,Raiva - Cultivo Celular/Vero (RV),0,5,3,0,0,2,0,0,0,0,2,0,12
+2019,São Paulo,351200 COLINA,Varicela,27,19,19,17,27,16,26,47,31,79,25,24,357
+2019,São Paulo,351200 COLINA,Dupla Adulto (dT),88,62,76,129,143,88,76,121,106,80,60,99,1128
+2019,São Paulo,351200 COLINA,Poliomielite inativada (VIP),63,39,53,42,50,44,60,46,37,53,45,40,572
+2019,São Paulo,351200 COLINA,Meningocócica Conjugada - C (MncC),85,49,64,71,68,64,62,70,71,109,76,87,876
+2019,São Paulo,351200 COLINA,Oral Poliomielite (VOP),43,28,41,33,44,32,54,55,31,77,26,21,485
+2019,São Paulo,351200 COLINA,Oral de Rotavírus Humano (VORH),32,27,38,30,34,31,38,36,35,36,28,37,402
+2019,São Paulo,351200 COLINA,Pentavalente (DTP+HB+Hib) (PENTA),62,39,51,42,51,44,59,0,0,37,51,0,436
+2019,São Paulo,351200 COLINA,Pneumocócica 10valente,67,39,54,50,57,49,59,54,54,51,43,57,634
+2019,São Paulo,351200 COLINA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,2,9,4,4,4,1,0,3,1,28
+2019,São Paulo,351200 COLINA,Tríplice Acelular (DTPa),0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,São Paulo,351200 COLINA,Tríplice Bacteriana (DTP),43,28,40,31,44,32,54,55,28,4,0,0,359
+2019,São Paulo,351200 COLINA,Tríplice Viral (SCR),54,38,36,74,63,55,80,352,199,206,98,82,1337
+2019,São Paulo,351200 COLINA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",16,13,21,16,18,16,26,9,0,0,0,0,135
+2019,São Paulo,351200 COLINA,HPV Quadrivalente - Feminino,16,14,22,21,19,12,18,15,20,26,24,29,236
+2019,São Paulo,351200 COLINA,HPV Quadrivalente - Masculino,21,10,22,16,21,12,15,15,14,32,29,26,233
+2019,São Paulo,351200 COLINA,dTpa,11,10,12,10,17,12,11,12,8,10,9,10,132

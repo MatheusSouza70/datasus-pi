@@ -1,0 +1,23 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,330455 Rio de Janeiro,3ª dose,Total,10846,9523,10712,9402,11094,11427,11534,12666,11565,13138,11804,10643,134354
+2022,330455 Rio de Janeiro,3ª dose,Haemophilus influenzae tipo b (Hib),0,2,3,5,2,5,7,6,7,1,4,2,44
+2022,330455 Rio de Janeiro,3ª dose,Hepatite B (HB),925,856,874,1000,1153,1131,943,923,845,1017,1061,916,11644
+2022,330455 Rio de Janeiro,3ª dose,Hepatite B não soroconversão,0,0,0,2,1,2,1,2,0,1,3,0,12
+2022,330455 Rio de Janeiro,3ª dose,Raiva - Cultivo Celular/Vero (RV),72,52,78,70,84,57,55,13,11,54,61,60,667
+2022,330455 Rio de Janeiro,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,1,1,0,0,0,0,0,0,0,0,0,2
+2022,330455 Rio de Janeiro,3ª dose,Dupla Adulto (dT),1055,943,1019,965,1149,1197,1150,1293,1084,1079,1033,924,12891
+2022,330455 Rio de Janeiro,3ª dose,Hexavalente (HX),70,87,111,114,123,113,112,137,121,293,98,155,1534
+2022,330455 Rio de Janeiro,3ª dose,Poliomielite inativada (VIP),4143,3582,4097,3318,4037,4217,4424,5028,4553,5104,4559,4051,51113
+2022,330455 Rio de Janeiro,3ª dose,Oral Poliomielite (VOP),39,30,18,26,29,31,34,45,42,32,29,14,369
+2022,330455 Rio de Janeiro,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4211,3621,4085,3455,4044,4210,4349,4773,4495,5157,4598,4079,51077
+2022,330455 Rio de Janeiro,3ª dose,Pneumocócica 10valente,20,30,21,29,35,40,28,25,24,45,20,32,349
+2022,330455 Rio de Janeiro,3ª dose,Pneumocócica 13 valente,53,59,85,101,94,92,86,106,81,79,76,115,1027
+2022,330455 Rio de Janeiro,3ª dose,Tríplice Acelular (DTPa),0,0,2,1,1,0,0,0,1,2,0,0,7
+2022,330455 Rio de Janeiro,3ª dose,Tríplice Bacteriana (DTP),22,18,20,30,40,41,38,31,34,22,15,8,319
+2022,330455 Rio de Janeiro,3ª dose,HPV Quadrivalente - Feminino,39,36,79,72,90,81,90,80,82,72,69,74,864
+2022,330455 Rio de Janeiro,3ª dose,HPV Quadrivalente - Masculino,17,26,24,24,34,28,40,31,34,36,39,40,373
+2022,330455 Rio de Janeiro,3ª dose,dT/dTpa Gestante,91,74,75,36,30,34,21,7,3,1,1,1,374
+2022,330455 Rio de Janeiro,3ª dose,Rotavírus pentavalente,40,46,67,88,75,72,68,73,68,58,58,87,800
+2022,330455 Rio de Janeiro,3ª dose,Meningocócica ACWY135,8,10,9,13,5,19,13,16,6,7,10,15,131
+2022,330455 Rio de Janeiro,3ª dose,dTpa,31,36,32,40,57,49,64,70,65,67,62,54,627
+2022,330455 Rio de Janeiro,3ª dose,Meningocócica  B,10,14,12,13,11,8,11,7,9,11,8,16,130

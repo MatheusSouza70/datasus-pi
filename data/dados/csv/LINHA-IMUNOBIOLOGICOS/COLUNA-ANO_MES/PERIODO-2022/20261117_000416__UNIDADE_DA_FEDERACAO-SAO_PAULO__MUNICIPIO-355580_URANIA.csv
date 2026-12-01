@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,355580 URANIA,Total,254,184,255,291,363,317,286,406,285,290,206,183,3320
+2022,São Paulo,355580 URANIA,BCG (BCG),7,9,5,7,8,14,11,8,8,7,6,2,92
+2022,São Paulo,355580 URANIA,Febre Amarela (FA),29,19,20,7,7,12,30,29,14,16,9,13,205
+2022,São Paulo,355580 URANIA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,1,0,0,1,0,2
+2022,São Paulo,355580 URANIA,Hepatite A (HA),7,6,5,4,8,4,6,11,8,9,2,2,72
+2022,São Paulo,355580 URANIA,Hepatite B (HB),2,2,3,6,10,15,10,10,8,13,11,8,98
+2022,São Paulo,355580 URANIA,Hepatite B não soroconversão,0,0,0,0,0,0,1,0,1,0,0,0,2
+2022,São Paulo,355580 URANIA,Influenza (INF),0,0,0,4,0,0,1,1,0,0,0,0,6
+2022,São Paulo,355580 URANIA,Raiva - Cultivo Celular/Vero (RV),1,0,0,0,0,0,1,0,1,3,2,1,9
+2022,São Paulo,355580 URANIA,Varicela,19,10,20,6,8,7,13,28,19,15,4,4,153
+2022,São Paulo,355580 URANIA,Dupla Adulto (dT),24,17,12,30,38,62,26,32,32,18,27,14,332
+2022,São Paulo,355580 URANIA,Poliomielite inativada (VIP),15,12,25,23,27,21,17,36,19,30,18,24,267
+2022,São Paulo,355580 URANIA,Meningocócica Conjugada - C (MncC),15,18,21,23,21,18,29,25,27,18,21,15,251
+2022,São Paulo,355580 URANIA,Oral Poliomielite (VOP),20,10,20,5,7,7,20,23,19,9,4,5,149
+2022,São Paulo,355580 URANIA,Oral de Rotavírus Humano (VORH),9,13,20,14,21,17,13,23,10,21,9,10,180
+2022,São Paulo,355580 URANIA,Pentavalente (DTP+HB+Hib) (PENTA),16,12,24,23,27,21,15,37,19,30,17,24,265
+2022,São Paulo,355580 URANIA,Pneumocócica 10valente,14,10,20,24,27,22,15,29,20,26,15,12,234
+2022,São Paulo,355580 URANIA,Pneumocócica Polissacarídica 23 Valente (Pn23),3,2,0,10,0,2,2,2,1,3,1,1,27
+2022,São Paulo,355580 URANIA,Tríplice Bacteriana (DTP),21,10,20,5,8,7,20,25,17,15,5,5,158
+2022,São Paulo,355580 URANIA,Tríplice Viral (SCR),14,12,11,80,112,55,15,26,20,19,13,17,394
+2022,São Paulo,355580 URANIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7,6,10,3,6,4,5,9,6,9,1,1,67
+2022,São Paulo,355580 URANIA,HPV Quadrivalente - Feminino,4,5,4,3,1,6,6,14,5,7,5,2,62
+2022,São Paulo,355580 URANIA,HPV Quadrivalente - Masculino,8,4,4,1,2,4,13,10,6,6,7,2,67
+2022,São Paulo,355580 URANIA,dT/dTpa Gestante,9,3,5,5,7,8,5,7,9,6,10,10,84
+2022,São Paulo,355580 URANIA,Meningocócica ACWY135,2,1,1,3,10,3,7,13,7,4,8,1,60
+2022,São Paulo,355580 URANIA,dTpa,8,3,5,5,8,8,5,7,9,6,10,10,84

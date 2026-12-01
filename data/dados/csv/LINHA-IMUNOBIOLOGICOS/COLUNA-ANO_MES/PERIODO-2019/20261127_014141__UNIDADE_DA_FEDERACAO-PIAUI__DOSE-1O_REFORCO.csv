@@ -1,0 +1,19 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Piauí,1º reforço,Total,19937,16833,15030,17399,18668,16659,20052,20132,18018,19019,13439,5833,201019
+2019,Piauí,1º reforço,Febre Amarela (FA),257,191,152,148,176,261,261,121,155,113,90,27,1952
+2019,Piauí,1º reforço,Haemophilus influenzae tipo b (Hib),0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,Piauí,1º reforço,Raiva - Cultivo Celular/Vero (RV),1,0,1,1,2,0,0,2,1,0,1,1,10
+2019,Piauí,1º reforço,Dupla Adulto (dT),2523,2352,2098,3090,3606,2857,3201,3372,4853,4058,3024,786,35820
+2019,Piauí,1º reforço,Dupla Infantil (DT),0,0,0,0,0,0,0,1,0,0,0,0,1
+2019,Piauí,1º reforço,Hexavalente (HX),0,0,0,0,0,0,0,0,1,0,0,0,1
+2019,Piauí,1º reforço,Poliomielite inativada (VIP),0,0,0,0,1,1,0,0,1,1,0,0,4
+2019,Piauí,1º reforço,Meningocócica Conjugada - C (MncC),4130,3512,3284,3901,3860,3398,4260,4075,3868,4301,3254,2105,43948
+2019,Piauí,1º reforço,Oral Poliomielite (VOP),3320,2771,2034,3022,2984,2643,3281,3639,3393,3932,2861,1658,35538
+2019,Piauí,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),739,738,868,531,703,743,672,562,333,286,435,74,6684
+2019,Piauí,1º reforço,Pneumocócica 10valente,3796,3039,2895,2984,3296,2932,3718,3568,3295,3533,1795,489,35340
+2019,Piauí,1º reforço,Pneumocócica 13 valente,7,2,5,0,0,0,0,3,0,14,6,11,48
+2019,Piauí,1º reforço,Tríplice Acelular (DTPa),16,3,4,7,14,13,18,20,4,0,0,6,105
+2019,Piauí,1º reforço,Tríplice Bacteriana (DTP),3154,2665,1922,2392,2216,2078,3261,2618,1322,724,382,177,22911
+2019,Piauí,1º reforço,Esq.Seq. VIP/VOP,140,137,62,150,110,52,82,6,6,181,129,79,1134
+2019,Piauí,1º reforço,Meningocócica ACWY135,6,2,7,0,2,0,0,2,0,5,5,8,37
+2019,Piauí,1º reforço,dTpa,1848,1421,1698,1172,1698,1681,1298,2143,786,1871,1457,412,17485

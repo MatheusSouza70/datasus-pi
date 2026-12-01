@@ -1,0 +1,36 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Mato Grosso,1ª dose,Total,60665,46276,52783,51861,52624,47721,57875,73554,48226,54725,47605,38844,632759
+2018,Mato Grosso,1ª dose,Febre Tifóide (FT),0,0,0,0,0,0,0,0,0,0,1,0,1
+2018,Mato Grosso,1ª dose,Haemophilus influenzae tipo b (Hib),0,1,3,1,0,2,2,5,1,2,1,2,20
+2018,Mato Grosso,1ª dose,Hepatite A (HA),4150,3233,3413,3627,3806,3645,5017,6321,3986,4691,4007,3290,49186
+2018,Mato Grosso,1ª dose,Hepatite B (HB),7944,6493,7468,6248,6390,5385,5609,6659,5501,5145,4980,4044,71866
+2018,Mato Grosso,1ª dose,Hepatite B não soroconversão,48,1,2,25,6,0,0,1,2,1,0,0,86
+2018,Mato Grosso,1ª dose,Influenza (INF),46,2,0,69,70,42,123,116,56,87,25,18,654
+2018,Mato Grosso,1ª dose,Raiva - Cultivo Celular/Vero (RV),292,193,292,151,180,132,150,176,171,224,214,88,2263
+2018,Mato Grosso,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,71,0,0,1,0,0,0,0,1,1,3,77
+2018,Mato Grosso,1ª dose,Varicela,3710,2780,3143,2249,1344,1009,1582,2403,1099,1644,1114,805,22882
+2018,Mato Grosso,1ª dose,Dupla Adulto (dT),8620,6374,6681,5783,6299,4909,5507,7279,5201,5251,4682,3757,70343
+2018,Mato Grosso,1ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,6,1,0,0,7
+2018,Mato Grosso,1ª dose,Dupla Viral (rotina) (SR),0,0,0,0,4,0,0,0,0,0,0,0,4
+2018,Mato Grosso,1ª dose,Hexavalente (HX),41,42,57,51,50,71,113,101,85,54,66,38,769
+2018,Mato Grosso,1ª dose,Poliomielite inativada (VIP),4766,3741,3924,3988,4495,4689,5136,4914,4086,4992,4283,3555,52569
+2018,Mato Grosso,1ª dose,Meningocócica Conjugada - C (MncC),4619,3952,3968,3932,4354,3899,3967,5028,3914,5142,4244,3458,50477
+2018,Mato Grosso,1ª dose,Oral Poliomielite (VOP),7,10,24,62,93,121,256,506,151,66,49,26,1371
+2018,Mato Grosso,1ª dose,Oral de Rotavírus Humano (VORH),4846,3574,3989,4122,4410,4526,4903,4687,4028,4802,4194,3490,51571
+2018,Mato Grosso,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4738,2758,3041,4774,4772,4925,5453,5020,4264,5179,4393,3580,52897
+2018,Mato Grosso,1ª dose,Pneumocócica 10valente,4898,3826,3846,3822,4447,4501,5005,4877,4059,5053,4372,3550,52256
+2018,Mato Grosso,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),1,2,0,7,32,45,25,9,3,8,6,0,138
+2018,Mato Grosso,1ª dose,Pneumocócica 13 valente,53,58,52,94,74,65,77,95,81,90,92,39,870
+2018,Mato Grosso,1ª dose,Tríplice Acelular (DTPa),2,0,2,5,8,3,4,5,3,5,2,5,44
+2018,Mato Grosso,1ª dose,Tríplice Bacteriana (DTP),267,151,194,242,263,253,483,564,280,344,277,208,3526
+2018,Mato Grosso,1ª dose,Tríplice Viral (SCR),7226,5548,7374,6980,6407,5999,10089,18543,6665,7087,6183,5157,93258
+2018,Mato Grosso,1ª dose,Esq.Seq. VIP/VOP,54,62,32,9,19,13,10,22,39,25,31,33,349
+2018,Mato Grosso,1ª dose,Penta inativada (DTPa/Hib/Vip),40,0,0,0,0,0,2,0,0,0,0,0,42
+2018,Mato Grosso,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,1,0,0,1,1,11,3,6,5,4,32
+2018,Mato Grosso,1ª dose,HPV Quadrivalente - Feminino,1636,1260,2120,2300,1986,1262,1741,2611,1814,1885,1641,1305,21561
+2018,Mato Grosso,1ª dose,HPV Quadrivalente - Masculino,1755,1279,2224,2478,2129,1407,1728,2509,1723,1826,1756,1525,22339
+2018,Mato Grosso,1ª dose,"HEPATITE A, B RECOMBINANTE",0,2,0,2,0,3,4,4,18,5,6,2,46
+2018,Mato Grosso,1ª dose,Rotavírus pentavalente,40,47,37,48,52,69,51,72,72,63,84,40,675
+2018,Mato Grosso,1ª dose,Quadrupla viral,5,5,4,16,17,8,27,54,35,47,19,0,237
+2018,Mato Grosso,1ª dose,Meningocócica ACWY135,0,7,11,2,2,16,20,54,31,33,12,14,202
+2018,Mato Grosso,1ª dose,dTpa,861,804,881,774,914,721,790,908,849,966,865,808,10141

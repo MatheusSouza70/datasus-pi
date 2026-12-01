@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,350030 AGUAI,Total,1308,993,1262,1504,1759,1377,1451,1524,1361,1568,1131,990,16228
+2019,São Paulo,350030 AGUAI,BCG (BCG),44,39,42,24,40,36,33,31,29,34,35,29,416
+2019,São Paulo,350030 AGUAI,Febre Amarela (FA),73,46,82,104,73,101,96,65,72,94,97,88,991
+2019,São Paulo,350030 AGUAI,Haemophilus influenzae tipo b (Hib),0,0,0,0,1,0,0,1,0,0,0,0,2
+2019,São Paulo,350030 AGUAI,Hepatite A (HA),37,22,32,38,50,39,50,40,37,42,26,26,439
+2019,São Paulo,350030 AGUAI,Hepatite B (HB),25,32,33,58,74,44,35,42,60,49,40,33,525
+2019,São Paulo,350030 AGUAI,Hepatite B não soroconversão,0,0,0,1,2,0,1,2,0,1,0,0,7
+2019,São Paulo,350030 AGUAI,Raiva - Cultivo Celular/Vero (RV),4,1,0,3,2,4,2,3,4,4,5,0,32
+2019,São Paulo,350030 AGUAI,Varicela,40,27,50,59,65,32,35,69,62,79,44,46,608
+2019,São Paulo,350030 AGUAI,Dupla Adulto (dT),114,93,98,200,258,194,159,211,170,179,109,138,1923
+2019,São Paulo,350030 AGUAI,Poliomielite inativada (VIP),116,92,108,98,115,96,126,107,100,99,84,86,1227
+2019,São Paulo,350030 AGUAI,Meningocócica Conjugada - C (MncC),157,106,157,149,176,141,154,178,136,172,115,99,1740
+2019,São Paulo,350030 AGUAI,Oral Poliomielite (VOP),69,50,68,90,114,69,82,70,71,70,43,45,841
+2019,São Paulo,350030 AGUAI,Oral de Rotavírus Humano (VORH),73,63,73,70,83,64,88,64,61,78,57,53,827
+2019,São Paulo,350030 AGUAI,Pentavalente (DTP+HB+Hib) (PENTA),186,94,132,189,177,167,128,99,4,98,111,28,1413
+2019,São Paulo,350030 AGUAI,Pneumocócica 10valente,116,107,118,120,125,92,123,106,96,112,81,77,1273
+2019,São Paulo,350030 AGUAI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,3,2,7,20,13,10,7,2,5,4,3,76
+2019,São Paulo,350030 AGUAI,Tríplice Acelular (DTPa),1,0,0,0,4,0,2,3,1,0,0,0,11
+2019,São Paulo,350030 AGUAI,Tríplice Bacteriana (DTP),8,59,40,1,56,0,40,16,0,0,0,0,220
+2019,São Paulo,350030 AGUAI,Tríplice Viral (SCR),96,79,118,143,165,170,146,317,365,333,201,173,2306
+2019,São Paulo,350030 AGUAI,Soro anti-Rábico (RB),5,0,0,0,0,0,0,0,0,0,0,0,5
+2019,São Paulo,350030 AGUAI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",35,18,22,28,48,38,47,4,0,0,0,0,240
+2019,São Paulo,350030 AGUAI,HPV Quadrivalente - Feminino,39,22,35,50,39,23,37,30,31,46,28,24,404
+2019,São Paulo,350030 AGUAI,HPV Quadrivalente - Masculino,37,16,27,34,42,30,33,33,27,43,22,17,361
+2019,São Paulo,350030 AGUAI,dTpa,33,24,25,38,30,24,24,26,33,30,29,25,341

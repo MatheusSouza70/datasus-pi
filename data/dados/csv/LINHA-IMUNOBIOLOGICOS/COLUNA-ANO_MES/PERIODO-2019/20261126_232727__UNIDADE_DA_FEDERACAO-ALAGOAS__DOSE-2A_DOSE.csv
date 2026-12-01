@@ -1,0 +1,31 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Alagoas,2ª dose,Total,38179,36940,34565,40245,41253,30630,43814,43298,42151,48118,41117,24909,465219
+2019,Alagoas,2ª dose,Haemophilus influenzae tipo b (Hib),1,22,12,23,18,15,20,13,14,13,12,3,166
+2019,Alagoas,2ª dose,Hepatite A (HA),67,38,62,43,33,9,35,60,46,41,29,19,482
+2019,Alagoas,2ª dose,Hepatite B (HB),3011,3050,2925,3375,4207,3245,4162,4090,4342,4676,3805,2007,42895
+2019,Alagoas,2ª dose,Hepatite B não soroconversão,3,9,10,6,51,18,20,18,15,22,7,4,183
+2019,Alagoas,2ª dose,Influenza (INF),59,23,18,19,23,199,2294,343,111,57,4,3,3153
+2019,Alagoas,2ª dose,Raiva - Cultivo Celular/Vero (RV),383,443,330,374,372,325,418,391,402,288,235,103,4064
+2019,Alagoas,2ª dose,Raiva - Cultivo Celular/Embrionário (RG),8,8,16,3,26,5,3,1,27,5,2,1,105
+2019,Alagoas,2ª dose,Varicela,2328,2398,2245,3786,4149,1900,2567,2837,2808,4528,2264,1428,33238
+2019,Alagoas,2ª dose,Dupla Adulto (dT),3203,3080,2464,3485,4131,2947,4069,3959,3595,4008,4287,2615,41843
+2019,Alagoas,2ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,1,0,0,1
+2019,Alagoas,2ª dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,Alagoas,2ª dose,Hexavalente (HX),21,16,10,10,6,3,11,22,14,18,13,41,185
+2019,Alagoas,2ª dose,Poliomielite inativada (VIP),4601,4308,3730,4143,3965,3345,4594,4176,4167,4252,3418,2529,47228
+2019,Alagoas,2ª dose,Meningocócica Conjugada - C (MncC),4581,4124,3929,3993,3984,3152,4615,3981,4109,4402,3348,2506,46724
+2019,Alagoas,2ª dose,Oral Poliomielite (VOP),23,43,25,52,40,13,40,42,42,45,48,35,448
+2019,Alagoas,2ª dose,Oral de Rotavírus Humano (VORH),4305,3925,3682,3786,3729,3155,4418,3882,3940,3951,3224,2372,44369
+2019,Alagoas,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4565,4433,3984,4146,4252,3407,4598,4227,2957,2930,3235,692,43426
+2019,Alagoas,2ª dose,Pneumocócica 10valente,4606,4268,3929,4032,4048,3272,4594,4253,4223,4376,3397,2647,47645
+2019,Alagoas,2ª dose,Pneumocócica 13 valente,38,30,17,19,7,4,8,26,18,35,29,31,262
+2019,Alagoas,2ª dose,Tríplice Acelular (DTPa),16,24,18,21,15,11,21,9,0,2,44,34,215
+2019,Alagoas,2ª dose,Tríplice Bacteriana (DTP),80,67,40,76,107,47,74,35,12,22,14,22,596
+2019,Alagoas,2ª dose,Tríplice Viral (SCR),3880,3936,3602,4259,4589,3138,4612,7878,8104,11224,11252,6131,72605
+2019,Alagoas,2ª dose,Esq.Seq. VIP/VOP,101,93,94,50,56,72,38,76,102,129,42,3,856
+2019,Alagoas,2ª dose,Penta inativada (DTPa/Hib/Vip),0,3,0,0,0,0,0,0,3,2,0,0,8
+2019,Alagoas,2ª dose,HPV Quadrivalente - Feminino,1036,1291,1709,2472,1752,1140,1235,1454,1614,1581,1273,899,17456
+2019,Alagoas,2ª dose,HPV Quadrivalente - Masculino,696,932,1395,1712,1326,881,974,1078,1193,1124,841,583,12735
+2019,Alagoas,2ª dose,Rotavírus pentavalente,33,25,13,9,6,5,8,21,12,29,25,25,211
+2019,Alagoas,2ª dose,Meningocócica ACWY135,35,17,10,1,15,2,5,6,14,22,12,17,156
+2019,Alagoas,2ª dose,dTpa,499,334,296,350,346,320,381,420,267,335,257,158,3963

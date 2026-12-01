@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Rio Grande do Sul,3ª dose,Total,34728,25265,22776,20848,27537,29496,35522,34120,29319,36172,31689,24614,352086
+2020,Rio Grande do Sul,3ª dose,Haemophilus influenzae tipo b (Hib),18,21,9,6,10,14,33,29,28,50,47,38,303
+2020,Rio Grande do Sul,3ª dose,Hepatite B (HB),4156,5348,3693,2314,3215,4003,4414,3853,2461,3351,3154,1892,41854
+2020,Rio Grande do Sul,3ª dose,Hepatite B não soroconversão,51,20,23,5,16,12,25,17,23,15,20,3,230
+2020,Rio Grande do Sul,3ª dose,Raiva - Cultivo Celular/Vero (RV),135,123,80,46,50,135,173,145,71,121,115,62,1256
+2020,Rio Grande do Sul,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),3,0,0,0,0,2,5,3,1,1,0,1,16
+2020,Rio Grande do Sul,3ª dose,Dupla Adulto (dT),2724,3150,2348,1708,2223,2535,3078,2207,1929,2352,2331,1542,28127
+2020,Rio Grande do Sul,3ª dose,Hexavalente (HX),533,418,357,241,436,342,352,381,381,368,402,395,4606
+2020,Rio Grande do Sul,3ª dose,Poliomielite inativada (VIP),11935,8389,7630,7331,9312,9323,11845,11963,10943,12633,11328,9389,122021
+2020,Rio Grande do Sul,3ª dose,Oral Poliomielite (VOP),192,69,56,46,57,54,56,45,31,475,171,29,1281
+2020,Rio Grande do Sul,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),13512,6339,7491,8063,10890,11844,13979,13907,12087,15212,12663,9972,135959
+2020,Rio Grande do Sul,3ª dose,Pneumocócica 10valente,156,167,129,131,182,137,316,198,48,189,83,23,1759
+2020,Rio Grande do Sul,3ª dose,Pneumocócica 13 valente,360,310,283,259,301,294,297,385,361,358,378,355,3941
+2020,Rio Grande do Sul,3ª dose,Tetravalente (DTP/Hib) (TETRA),1,0,0,0,0,0,0,0,0,0,0,0,1
+2020,Rio Grande do Sul,3ª dose,Tríplice Acelular (DTPa),21,23,25,30,45,26,68,66,36,56,61,45,502
+2020,Rio Grande do Sul,3ª dose,Tríplice Bacteriana (DTP),52,73,24,22,27,27,26,17,19,38,20,5,350
+2020,Rio Grande do Sul,3ª dose,HPV Quadrivalente - Feminino,137,155,75,89,90,106,112,114,89,96,106,86,1255
+2020,Rio Grande do Sul,3ª dose,HPV Quadrivalente - Masculino,48,72,38,30,55,41,42,48,35,33,37,44,523
+2020,Rio Grande do Sul,3ª dose,dT/dTpa Gestante,185,135,143,171,175,146,150,150,177,193,186,168,1979
+2020,Rio Grande do Sul,3ª dose,Rotavírus pentavalente,231,216,172,151,209,190,196,227,224,227,237,239,2519
+2020,Rio Grande do Sul,3ª dose,Meningocócica ACWY135,75,65,44,47,64,73,89,94,104,89,94,79,917
+2020,Rio Grande do Sul,3ª dose,dTpa,125,88,95,97,91,78,137,104,83,136,102,107,1243
+2020,Rio Grande do Sul,3ª dose,Meningocócica  B,78,84,61,61,89,114,129,167,188,179,154,140,1444

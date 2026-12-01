@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352950 MENDONCA,Total,259,208,255,294,294,222,256,263,269,205,193,154,2872
+2021,São Paulo,352950 MENDONCA,BCG (BCG),1,2,0,0,1,2,2,1,2,2,2,1,16
+2021,São Paulo,352950 MENDONCA,Febre Amarela (FA),26,15,23,21,16,14,14,23,28,14,14,14,222
+2021,São Paulo,352950 MENDONCA,Hepatite A (HA),6,4,10,3,6,2,9,12,9,5,2,4,72
+2021,São Paulo,352950 MENDONCA,Hepatite B (HB),12,9,12,11,14,17,11,4,4,6,4,1,105
+2021,São Paulo,352950 MENDONCA,Hepatite B não soroconversão,3,2,2,3,4,3,8,0,0,0,4,2,31
+2021,São Paulo,352950 MENDONCA,Influenza (INF),0,0,0,3,1,0,0,0,1,0,1,0,6
+2021,São Paulo,352950 MENDONCA,Raiva - Cultivo Celular/Vero (RV),1,0,3,1,5,0,0,0,0,0,0,0,10
+2021,São Paulo,352950 MENDONCA,Varicela,14,11,16,14,20,5,12,27,27,10,6,8,170
+2021,São Paulo,352950 MENDONCA,Dupla Adulto (dT),30,16,30,28,32,40,24,24,10,23,10,18,285
+2021,São Paulo,352950 MENDONCA,Poliomielite inativada (VIP),16,20,14,24,17,15,22,16,21,9,21,12,207
+2021,São Paulo,352950 MENDONCA,Meningocócica Conjugada - C (MncC),13,14,21,22,22,20,18,20,11,17,13,7,198
+2021,São Paulo,352950 MENDONCA,Oral Poliomielite (VOP),13,11,16,14,19,6,12,24,26,9,7,7,164
+2021,São Paulo,352950 MENDONCA,Oral de Rotavírus Humano (VORH),12,15,9,17,11,11,13,8,13,7,8,9,133
+2021,São Paulo,352950 MENDONCA,Pentavalente (DTP+HB+Hib) (PENTA),16,20,14,24,19,15,21,16,21,9,21,12,208
+2021,São Paulo,352950 MENDONCA,Pneumocócica 10valente,17,19,13,28,21,18,19,15,18,13,9,9,199
+2021,São Paulo,352950 MENDONCA,Pneumocócica Polissacarídica 23 Valente (Pn23),5,0,0,0,4,1,2,0,4,0,1,2,19
+2021,São Paulo,352950 MENDONCA,Tríplice Bacteriana (DTP),13,11,16,14,19,6,12,26,27,11,7,7,169
+2021,São Paulo,352950 MENDONCA,Tríplice Viral (SCR),32,24,37,31,37,26,31,32,23,23,28,20,344
+2021,São Paulo,352950 MENDONCA,HPV Quadrivalente - Feminino,5,1,4,6,5,6,6,3,3,14,2,5,60
+2021,São Paulo,352950 MENDONCA,HPV Quadrivalente - Masculino,5,3,5,6,3,7,7,2,6,9,5,1,59
+2021,São Paulo,352950 MENDONCA,dT/dTpa Gestante,7,5,4,7,6,2,4,5,4,5,6,5,60
+2021,São Paulo,352950 MENDONCA,Meningocócica ACWY135,4,2,3,5,5,5,5,1,5,12,6,5,58
+2021,São Paulo,352950 MENDONCA,dTpa,8,4,3,12,7,1,4,4,6,7,16,5,77

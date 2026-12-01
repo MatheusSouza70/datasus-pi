@@ -1,0 +1,16 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+L,Linha,Linha,linha,0,Região,"Região|SUBSTR(FATO.CO_UF,1,1)|1|territorio\br_regiao.cnv","SUBSTR(FATO.CO_UF,1,1)",1,territorio\br_regiao.cnv,False
+L,Linha,Linha,linha,1,Unidade da Federação,Unidade da Federação|FATO.CO_UF|1|territorio\br_uf.cnv,FATO.CO_UF,1,territorio\br_uf.cnv,False
+L,Linha,Linha,linha,2,Município,"Município|CONCAT(CONCAT(DISSEMINACAO.TB_TBN_MUNICIPIO.CO_MUNICIPIO, ' '), DISSEMINACAO.TB_TBN_MUNICIPIO.NO_MUNICIPIO)  where FATO.CO_MUNICIPIO= DISSEMINACAO.TB_TBN_MUNICIPIO.CO_MUNICIPIO","CONCAT(CONCAT(DISSEMINACAO.TB_TBN_MUNICIPIO.CO_MUNICIPIO, ' '), DISSEMINACAO.TB_TBN_MUNICIPIO.NO_MUNICIPIO)  where FATO.CO_MUNICIPIO= DISSEMINACAO.TB_TBN_MUNICIPIO.CO_MUNICIPIO",,,False
+L,Linha,Linha,linha,3,Capital,Capital|FATO.CO_MUNICIPIO|1|territorio\br_capital.cnv,FATO.CO_MUNICIPIO,1,territorio\br_capital.cnv,False
+L,Linha,Linha,linha,4,Região de Saúde (CIR),Região de Saúde (CIR)|FATO.CO_MUNICIPIO|1|territorio\br_regsaud.cnv,FATO.CO_MUNICIPIO,1,territorio\br_regsaud.cnv,False
+L,Linha,Linha,linha,5,Macrorregião de Saúde,Macrorregião de Saúde|FATO.CO_MUNICIPIO|1|territorio\br_macsaud.cnv,FATO.CO_MUNICIPIO,1,territorio\br_macsaud.cnv,False
+L,Linha,Linha,linha,6,Microrregião IBGE,Microrregião IBGE|FATO.CO_MUNICIPIO|1|territorio\br_micibge.cnv,FATO.CO_MUNICIPIO,1,territorio\br_micibge.cnv,False
+L,Linha,Linha,linha,7,Região Metropolitana - RIDE,Região Metropolitana - RIDE|FATO.CO_MUNICIPIO|1|territorio\br_regmetr.cnv,FATO.CO_MUNICIPIO,1,territorio\br_regmetr.cnv,False
+L,Linha,Linha,linha,8,Território da Cidadania,Território da Cidadania|FATO.CO_MUNICIPIO|1|territorio\br_terrcid.cnv,FATO.CO_MUNICIPIO,1,territorio\br_terrcid.cnv,False
+L,Linha,Linha,linha,9,Mesorregião PNDR,Mesorregião PNDR|FATO.CO_MUNICIPIO|1|territorio\br_pndr.cnv,FATO.CO_MUNICIPIO,1,territorio\br_pndr.cnv,False
+L,Linha,Linha,linha,10,Imunobiológicos,Imunobiológicos|FATO.CO_IMUNO|1|bd_pni\cnv\IMUNO.CNV,FATO.CO_IMUNO,1,bd_pni\cnv\IMUNO.CNV,False
+L,Linha,Linha,linha,11,Dose,Dose|DISSEMINACAO.TB_TBN_PNI_DOSE.DS_DOSE  where FATO.CO_DOSE = DISSEMINACAO.TB_TBN_PNI_DOSE.CO_DOSE,DISSEMINACAO.TB_TBN_PNI_DOSE.DS_DOSE  where FATO.CO_DOSE = DISSEMINACAO.TB_TBN_PNI_DOSE.CO_DOSE,,,False
+L,Linha,Linha,linha,12,Ano/mês,"Ano/mês|RPAD(FATO.CO_ANOMES,6,'0')|1|bd_pni\cnv\ANOMESC2.CNV","RPAD(FATO.CO_ANOMES,6,'0')",1,bd_pni\cnv\ANOMESC2.CNV,False
+L,Linha,Linha,linha,13,Ano,Ano|CO_ANO|1|BD_pni\CNV\ANO.CNV,CO_ANO,1,BD_pni\CNV\ANO.CNV,False
+L,Linha,Linha,linha,14,Faixa_Etária,Faixa_Etária|FATO.CO_FX_ETARIA|1|bd_pni\cnv\FXET.CNV,FATO.CO_FX_ETARIA,1,bd_pni\cnv\FXET.CNV,False

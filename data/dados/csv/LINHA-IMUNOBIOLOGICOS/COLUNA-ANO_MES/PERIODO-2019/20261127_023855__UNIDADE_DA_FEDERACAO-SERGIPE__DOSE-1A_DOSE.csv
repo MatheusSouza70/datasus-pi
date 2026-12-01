@@ -1,0 +1,30 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Sergipe,1ª dose,Total,36077,28972,29786,32619,36168,24155,34876,44539,42302,37106,47368,24916,418884
+2019,Sergipe,1ª dose,Haemophilus influenzae tipo b (Hib),0,4,9,10,6,3,4,8,9,4,9,6,72
+2019,Sergipe,1ª dose,Hepatite A (HA),2849,2291,2490,2490,2540,1665,2961,3089,2925,2948,1876,1368,29492
+2019,Sergipe,1ª dose,Hepatite B (HB),2779,2841,2548,2739,3685,1958,2708,3485,3567,3218,3773,1937,35238
+2019,Sergipe,1ª dose,Hepatite B não soroconversão,8,12,1,3,5,5,3,6,6,5,4,4,62
+2019,Sergipe,1ª dose,Influenza (INF),5,0,0,7,8,4,0,0,0,1,0,1,26
+2019,Sergipe,1ª dose,Raiva - Cultivo Celular/Vero (RV),96,88,72,88,101,47,74,77,97,69,80,74,963
+2019,Sergipe,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,1,1,0,2
+2019,Sergipe,1ª dose,Varicela,2926,2255,2482,2557,2665,1678,2950,3119,2985,2984,1874,1388,29863
+2019,Sergipe,1ª dose,Dupla Adulto (dT),3300,3071,2692,3327,4034,2406,3487,3562,3930,3391,4255,2330,39785
+2019,Sergipe,1ª dose,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,1,0,1
+2019,Sergipe,1ª dose,Hexavalente (HX),20,18,17,20,13,8,15,17,25,53,47,58,311
+2019,Sergipe,1ª dose,Poliomielite inativada (VIP),3135,2341,2555,2568,2767,2200,2927,2809,2485,2074,1913,1591,29365
+2019,Sergipe,1ª dose,Meningocócica Conjugada - C (MncC),3311,2604,2513,2555,2558,2068,3008,2752,2691,2495,2331,1984,30870
+2019,Sergipe,1ª dose,Oral Poliomielite (VOP),116,81,123,119,94,52,123,115,126,149,95,49,1242
+2019,Sergipe,1ª dose,Oral de Rotavírus Humano (VORH),3008,2242,2554,2561,2670,2164,2842,2660,2402,2020,1858,1496,28477
+2019,Sergipe,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3215,2363,2573,2585,2791,2241,2910,2793,2049,1738,2003,1169,28430
+2019,Sergipe,1ª dose,Pneumocócica 10valente,3180,2342,2521,2578,2760,2231,2918,2785,2473,2079,1917,1573,29357
+2019,Sergipe,1ª dose,Pneumocócica 13 valente,20,19,14,16,12,7,13,18,18,42,36,29,244
+2019,Sergipe,1ª dose,Tríplice Acelular (DTPa),7,0,9,10,5,1,3,7,10,0,7,7,66
+2019,Sergipe,1ª dose,Tríplice Bacteriana (DTP),266,249,294,301,345,258,469,446,340,133,33,24,3158
+2019,Sergipe,1ª dose,Tríplice Viral (SCR),5179,3950,4048,4215,4980,2930,4886,12783,12146,10159,22745,8022,96043
+2019,Sergipe,1ª dose,Esq.Seq. VIP/VOP,0,0,2,1,0,0,0,1,0,0,0,0,4
+2019,Sergipe,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7,9,14,1,0,0,9,0,0,0,0,0,40
+2019,Sergipe,1ª dose,HPV Quadrivalente - Feminino,933,760,780,1545,1644,829,1023,1181,1308,1376,887,625,12891
+2019,Sergipe,1ª dose,HPV Quadrivalente - Masculino,1048,847,883,1731,1801,913,1077,1281,1556,1489,928,582,14136
+2019,Sergipe,1ª dose,Rotavírus pentavalente,20,15,13,13,12,6,14,17,15,34,31,23,213
+2019,Sergipe,1ª dose,Meningocócica ACWY135,11,27,20,1,26,16,8,3,4,12,22,28,178
+2019,Sergipe,1ª dose,dTpa,638,543,559,578,646,465,444,1525,1135,632,642,548,8355

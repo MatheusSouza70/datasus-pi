@@ -1,0 +1,31 @@
+﻿periodo,filtro_capital,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,250750 João Pessoa,1ª dose,Total,6212,5920,7490,10096,9274,7654,9624,12507,13124,13635,11351,10155,117042
+2022,250750 João Pessoa,1ª dose,Febre Amarela (FA),522,574,622,521,502,530,852,1493,1903,1590,941,727,10777
+2022,250750 João Pessoa,1ª dose,Haemophilus influenzae tipo b (Hib),0,0,0,4,13,4,12,10,7,9,2,8,69
+2022,250750 João Pessoa,1ª dose,Hepatite A (HA),394,387,398,474,477,307,497,686,806,672,549,519,6166
+2022,250750 João Pessoa,1ª dose,Hepatite B (HB),452,836,1275,1535,1238,1104,1215,1480,1090,1140,1220,871,13456
+2022,250750 João Pessoa,1ª dose,Hepatite B não soroconversão,6,0,3,2,4,4,2,5,4,4,7,4,45
+2022,250750 João Pessoa,1ª dose,Influenza (INF),0,0,0,0,0,0,0,0,0,1,0,0,1
+2022,250750 João Pessoa,1ª dose,Raiva - Cultivo Celular/Vero (RV),33,22,37,2,9,14,12,15,9,8,8,10,179
+2022,250750 João Pessoa,1ª dose,Varicela,384,304,320,552,517,365,536,861,1005,863,706,582,6995
+2022,250750 João Pessoa,1ª dose,Dupla Adulto (dT),663,670,802,1740,1025,861,1413,1285,1149,1476,1174,1045,13303
+2022,250750 João Pessoa,1ª dose,Dupla Infantil (DT),0,0,0,1,0,0,0,0,0,1,0,0,2
+2022,250750 João Pessoa,1ª dose,Hexavalente (HX),15,6,22,8,17,43,19,13,13,18,21,21,216
+2022,250750 João Pessoa,1ª dose,Poliomielite inativada (VIP),505,400,528,482,549,542,615,711,687,808,894,970,7691
+2022,250750 João Pessoa,1ª dose,Meningocócica Conjugada - C (MncC),431,399,484,497,511,461,576,748,729,886,738,805,7265
+2022,250750 João Pessoa,1ª dose,Oral Poliomielite (VOP),21,17,22,37,35,24,48,190,427,273,122,80,1296
+2022,250750 João Pessoa,1ª dose,Oral de Rotavírus Humano (VORH),449,370,468,463,438,456,586,651,532,641,692,720,6466
+2022,250750 João Pessoa,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),487,404,515,486,555,531,573,673,718,807,905,962,7616
+2022,250750 João Pessoa,1ª dose,Pneumocócica 10valente,469,390,507,487,532,512,585,694,621,714,767,817,7095
+2022,250750 João Pessoa,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,5,47,37,50,28,37,39,49,73,27,392
+2022,250750 João Pessoa,1ª dose,Pneumocócica 13 valente,8,5,18,4,12,34,30,15,19,5,11,9,170
+2022,250750 João Pessoa,1ª dose,Tríplice Acelular (DTPa),2,1,0,0,0,0,0,0,1,2,0,1,7
+2022,250750 João Pessoa,1ª dose,Tríplice Bacteriana (DTP),69,43,66,121,111,65,113,216,433,407,329,287,2260
+2022,250750 João Pessoa,1ª dose,Tríplice Viral (SCR),749,682,847,1998,1968,1145,1012,1577,1541,1664,1226,875,15284
+2022,250750 João Pessoa,1ª dose,HPV Quadrivalente - Feminino,154,96,179,235,282,213,343,469,606,625,352,234,3788
+2022,250750 João Pessoa,1ª dose,HPV Quadrivalente - Masculino,105,43,64,95,127,102,247,316,486,625,292,209,2711
+2022,250750 João Pessoa,1ª dose,dT/dTpa Gestante,113,118,114,91,81,56,81,101,91,81,79,68,1074
+2022,250750 João Pessoa,1ª dose,Rotavírus pentavalente,3,3,15,3,2,19,14,5,7,2,4,6,83
+2022,250750 João Pessoa,1ª dose,Meningocócica ACWY135,10,5,12,3,4,21,19,22,8,12,7,15,138
+2022,250750 João Pessoa,1ª dose,dTpa,152,141,154,203,220,167,168,208,181,223,219,265,2301
+2022,250750 João Pessoa,1ª dose,Meningocócica  B,16,4,13,5,8,24,28,26,12,29,13,18,196

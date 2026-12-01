@@ -1,0 +1,27 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,355600 URUPES,Total,326,289,487,308,572,395,807,493,364,477,330,348,5196
+2022,São Paulo,355600 URUPES,BCG (BCG),2,0,2,0,7,30,47,7,12,15,6,11,139
+2022,São Paulo,355600 URUPES,Febre Amarela (FA),29,22,23,28,41,12,87,37,25,41,29,17,391
+2022,São Paulo,355600 URUPES,Hepatite A (HA),7,5,15,6,18,12,25,10,9,14,10,7,138
+2022,São Paulo,355600 URUPES,Hepatite B (HB),3,4,7,5,12,24,13,18,19,17,15,16,153
+2022,São Paulo,355600 URUPES,Hepatite B não soroconversão,0,3,0,0,3,0,1,6,0,0,0,0,13
+2022,São Paulo,355600 URUPES,Raiva - Cultivo Celular/Vero (RV),0,0,0,1,0,0,0,0,2,0,0,5,8
+2022,São Paulo,355600 URUPES,Varicela,20,12,25,16,38,17,37,27,22,26,19,17,276
+2022,São Paulo,355600 URUPES,Dupla Adulto (dT),23,26,48,15,51,23,41,26,24,26,19,24,346
+2022,São Paulo,355600 URUPES,Poliomielite inativada (VIP),39,26,49,23,40,39,62,45,21,34,19,33,430
+2022,São Paulo,355600 URUPES,Meningocócica Conjugada - C (MncC),25,34,36,38,35,30,50,32,35,21,33,24,393
+2022,São Paulo,355600 URUPES,Oral Poliomielite (VOP),18,12,21,15,36,18,40,26,22,21,17,15,261
+2022,São Paulo,355600 URUPES,Oral de Rotavírus Humano (VORH),24,17,36,18,25,21,21,29,11,21,13,20,256
+2022,São Paulo,355600 URUPES,Pentavalente (DTP+HB+Hib) (PENTA),39,26,49,23,42,39,125,45,20,35,20,33,496
+2022,São Paulo,355600 URUPES,Pneumocócica 10valente,22,17,36,32,36,31,39,44,17,31,26,30,361
+2022,São Paulo,355600 URUPES,Pneumocócica Polissacarídica 23 Valente (Pn23),1,0,25,0,4,2,1,2,0,3,2,0,40
+2022,São Paulo,355600 URUPES,Pneumocócica 13 valente,2,2,3,2,1,0,0,0,0,0,0,0,10
+2022,São Paulo,355600 URUPES,Tríplice Bacteriana (DTP),19,12,25,15,38,18,70,27,22,24,18,16,304
+2022,São Paulo,355600 URUPES,Tríplice Viral (SCR),28,36,51,31,54,34,90,45,29,50,35,33,516
+2022,São Paulo,355600 URUPES,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,8,0,0,0,0,0,8
+2022,São Paulo,355600 URUPES,HPV Quadrivalente - Feminino,3,1,4,7,37,9,17,23,8,18,10,7,144
+2022,São Paulo,355600 URUPES,HPV Quadrivalente - Masculino,4,4,4,11,17,2,9,13,19,39,14,13,149
+2022,São Paulo,355600 URUPES,dT/dTpa Gestante,7,12,10,3,6,13,7,9,12,6,6,6,97
+2022,São Paulo,355600 URUPES,Rotavírus pentavalente,0,0,0,2,0,0,0,0,0,0,0,0,2
+2022,São Paulo,355600 URUPES,Meningocócica ACWY135,3,6,6,8,24,7,8,12,23,24,9,10,140
+2022,São Paulo,355600 URUPES,dTpa,8,12,12,9,7,14,9,10,12,11,10,11,125

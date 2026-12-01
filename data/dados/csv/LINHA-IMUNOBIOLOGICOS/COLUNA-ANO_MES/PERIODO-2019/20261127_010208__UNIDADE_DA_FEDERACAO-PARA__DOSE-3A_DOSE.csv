@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Pará,3ª dose,Total,33206,27880,28815,28564,28700,25502,28735,27664,23230,27018,26482,16854,322650
+2019,Pará,3ª dose,Haemophilus influenzae tipo b (Hib),0,12,12,14,11,7,8,10,8,10,4,4,100
+2019,Pará,3ª dose,Hepatite B (HB),3697,3578,3820,4378,4495,3451,3408,3726,3915,5401,3902,2750,46521
+2019,Pará,3ª dose,Hepatite B não soroconversão,4,2,3,8,6,4,2,1,6,6,1,2,45
+2019,Pará,3ª dose,Raiva - Cultivo Celular/Vero (RV),58,81,65,63,75,73,82,99,69,87,138,57,947
+2019,Pará,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,1,0,0,0,0,0,0,0,1
+2019,Pará,3ª dose,Dupla Adulto (dT),2702,2710,2455,3140,3084,2575,2615,2433,3269,3909,2815,2039,33746
+2019,Pará,3ª dose,Dupla Infantil (DT),0,1,1,0,0,0,0,0,0,0,0,0,2
+2019,Pará,3ª dose,Hexavalente (HX),7,8,5,13,3,5,4,8,3,20,9,27,112
+2019,Pará,3ª dose,Poliomielite inativada (VIP),11531,9646,10031,9808,9635,8614,10544,10802,9828,10077,9419,6460,116395
+2019,Pará,3ª dose,Oral Poliomielite (VOP),111,99,96,74,96,72,93,101,95,131,58,45,1071
+2019,Pará,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),13673,10372,11135,9887,10030,9450,10787,8754,5114,6086,9079,4649,109016
+2019,Pará,3ª dose,Pneumocócica 10valente,142,195,146,151,181,143,208,210,213,214,185,116,2104
+2019,Pará,3ª dose,Pneumocócica 13 valente,25,38,27,26,10,26,5,12,6,21,18,35,249
+2019,Pará,3ª dose,Tetravalente (DTP/Hib) (TETRA),0,1,0,0,0,0,0,0,0,0,0,0,1
+2019,Pará,3ª dose,Tríplice Acelular (DTPa),17,16,9,14,9,9,11,11,9,1,0,8,114
+2019,Pará,3ª dose,Tríplice Bacteriana (DTP),108,78,69,47,64,62,80,68,63,43,14,10,706
+2019,Pará,3ª dose,Esq.Seq. VIP/VOP,1,4,5,0,0,0,0,0,0,0,0,0,10
+2019,Pará,3ª dose,HPV Quadrivalente - Feminino,55,77,104,97,83,80,46,50,72,81,56,30,831
+2019,Pará,3ª dose,HPV Quadrivalente - Masculino,36,27,23,43,44,29,28,26,22,27,18,13,336
+2019,Pará,3ª dose,Rotavírus pentavalente,26,26,21,27,6,17,2,7,6,21,18,21,198
+2019,Pará,3ª dose,Meningocócica ACWY135,19,34,18,16,8,24,2,1,0,0,0,0,122
+2019,Pará,3ª dose,dTpa,994,875,770,758,859,861,810,1345,532,883,748,588,10023

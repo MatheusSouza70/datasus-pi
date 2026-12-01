@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,352370 ITIRAPUA,Total,152,334,202,182,259,263,311,353,204,306,174,143,2883
+2020,São Paulo,352370 ITIRAPUA,BCG (BCG),4,7,1,11,10,3,7,7,10,4,8,3,75
+2020,São Paulo,352370 ITIRAPUA,Febre Amarela (FA),5,100,16,5,21,16,19,11,10,15,7,5,230
+2020,São Paulo,352370 ITIRAPUA,Hepatite A (HA),7,5,5,7,5,10,9,7,4,13,5,5,82
+2020,São Paulo,352370 ITIRAPUA,Hepatite B (HB),6,10,10,4,12,8,4,13,2,6,1,5,81
+2020,São Paulo,352370 ITIRAPUA,Influenza (INF),0,0,0,0,2,1,0,1,0,1,0,0,5
+2020,São Paulo,352370 ITIRAPUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,0,1,0,1,0,1,1,5
+2020,São Paulo,352370 ITIRAPUA,Varicela,8,11,9,10,15,16,18,11,5,19,6,8,136
+2020,São Paulo,352370 ITIRAPUA,Dupla Adulto (dT),4,44,25,14,24,25,30,37,17,26,7,9,262
+2020,São Paulo,352370 ITIRAPUA,Poliomielite inativada (VIP),13,14,16,18,23,21,23,27,21,19,22,15,232
+2020,São Paulo,352370 ITIRAPUA,Meningocócica Conjugada - C (MncC),22,47,24,8,15,21,26,30,20,26,16,6,261
+2020,São Paulo,352370 ITIRAPUA,Oral Poliomielite (VOP),8,10,9,8,12,17,14,15,7,20,6,6,132
+2020,São Paulo,352370 ITIRAPUA,Oral de Rotavírus Humano (VORH),9,7,8,12,17,18,16,18,15,9,15,12,156
+2020,São Paulo,352370 ITIRAPUA,Pentavalente (DTP+HB+Hib) (PENTA),13,14,15,18,23,21,23,29,21,19,22,15,233
+2020,São Paulo,352370 ITIRAPUA,Pneumocócica 10valente,17,9,18,17,22,26,24,29,21,19,19,12,233
+2020,São Paulo,352370 ITIRAPUA,Tríplice Bacteriana (DTP),8,10,9,8,16,16,18,11,6,20,6,6,134
+2020,São Paulo,352370 ITIRAPUA,Tríplice Viral (SCR),15,20,29,27,23,21,44,69,20,39,18,11,336
+2020,São Paulo,352370 ITIRAPUA,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,2,0,0,0,0,0,0,2
+2020,São Paulo,352370 ITIRAPUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",10,2,1,6,3,7,8,5,3,8,2,8,63
+2020,São Paulo,352370 ITIRAPUA,HPV Quadrivalente - Feminino,2,11,0,5,4,2,4,11,4,14,4,5,66
+2020,São Paulo,352370 ITIRAPUA,HPV Quadrivalente - Masculino,1,12,0,1,1,2,5,5,3,7,2,0,39
+2020,São Paulo,352370 ITIRAPUA,dT/dTpa Gestante,0,1,4,1,2,5,9,7,6,8,3,6,52
+2020,São Paulo,352370 ITIRAPUA,Meningocócica ACWY135,0,0,0,2,6,0,3,5,6,9,2,0,33
+2020,São Paulo,352370 ITIRAPUA,dTpa,0,0,3,0,2,5,6,5,2,5,2,5,35

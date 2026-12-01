@@ -1,0 +1,20 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Minas Gerais,1º reforço,Total,241247,154914,141831,146364,155650,133742,166285,211336,121878,135899,111488,93608,1814242
+2018,Minas Gerais,1º reforço,Febre Amarela (FA),20508,8082,3582,1314,1188,541,507,593,401,477,401,338,37932
+2018,Minas Gerais,1º reforço,Haemophilus influenzae tipo b (Hib),0,0,1,1,0,2,1,2,5,1,1,8,22
+2018,Minas Gerais,1º reforço,Raiva - Cultivo Celular/Vero (RV),10,6,6,4,8,3,6,3,6,3,5,5,65
+2018,Minas Gerais,1º reforço,Dupla Adulto (dT),115807,72471,58162,59150,68889,44529,58618,81032,46536,40673,28095,23433,697395
+2018,Minas Gerais,1º reforço,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,1,0,1
+2018,Minas Gerais,1º reforço,Poliomielite inativada (VIP),23,5,7,14,10,11,23,40,18,19,13,9,192
+2018,Minas Gerais,1º reforço,Meningocócica Conjugada - C (MncC),25844,18963,20608,22672,22306,22649,25646,30257,16246,20720,18744,16596,261251
+2018,Minas Gerais,1º reforço,Oral Poliomielite (VOP),22568,14430,15378,16249,17211,17999,24768,32423,16715,21455,17470,14739,231405
+2018,Minas Gerais,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),346,258,266,253,277,207,285,500,663,5033,3364,1248,12700
+2018,Minas Gerais,1º reforço,Pneumocócica 10valente,21581,16612,17966,19560,19376,20010,23039,27953,15313,18440,17244,14190,231284
+2018,Minas Gerais,1º reforço,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,2,0,0,0,0,0,0,0,0,0,2
+2018,Minas Gerais,1º reforço,Pneumocócica 13 valente,252,189,193,266,296,288,313,291,252,271,376,292,3279
+2018,Minas Gerais,1º reforço,Tríplice Acelular (DTPa),16,17,19,29,22,38,35,57,97,67,48,57,502
+2018,Minas Gerais,1º reforço,Tríplice Bacteriana (DTP),22778,14904,16235,16793,15918,18621,24293,28230,17336,18700,15938,14346,224092
+2018,Minas Gerais,1º reforço,Esq.Seq. VIP/VOP,3,2,1,0,3,4,4,4,2,2,2,1,28
+2018,Minas Gerais,1º reforço,Penta inativada (DTPa/Hib/Vip),0,0,1,4,0,0,8,0,0,7,2,2,24
+2018,Minas Gerais,1º reforço,Meningocócica ACWY135,3,41,172,169,74,95,117,108,89,99,159,93,1219
+2018,Minas Gerais,1º reforço,dTpa,11508,8934,9232,9886,10072,8745,8622,9843,8199,9932,9625,8251,112849

@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Paraná,1º reforço,Total,38536,35003,34486,41270,36402,32562,36867,40230,36295,37368,43161,36753,448933
+2021,Paraná,1º reforço,Febre Amarela (FA),1081,976,251,245,188,246,182,238,120,249,445,638,4859
+2021,Paraná,1º reforço,Haemophilus influenzae tipo b (Hib),16,15,4,2,5,5,0,16,0,0,2,0,65
+2021,Paraná,1º reforço,Raiva - Cultivo Celular/Vero (RV),5,3,1,0,1,2,1,0,2,3,1,5,24
+2021,Paraná,1º reforço,Dupla Adulto (dT),515,557,399,395,339,335,359,309,407,391,372,378,4756
+2021,Paraná,1º reforço,Dupla Infantil (DT),0,0,0,0,0,0,0,1,1,0,1,0,3
+2021,Paraná,1º reforço,Hexavalente (HX),211,220,103,113,98,82,92,96,107,95,91,89,1397
+2021,Paraná,1º reforço,Poliomielite inativada (VIP),22,28,5,6,13,4,6,31,6,5,15,3,144
+2021,Paraná,1º reforço,Meningocócica Conjugada - C (MncC),10690,10012,10440,12609,9937,9051,9558,10373,9480,8896,10222,7490,118758
+2021,Paraná,1º reforço,Oral Poliomielite (VOP),8464,7326,6719,8062,9895,9462,10917,10949,9814,11392,12044,8526,113570
+2021,Paraná,1º reforço,Pentavalente (DTP+HB+Hib) (PENTA),191,144,147,224,364,240,340,338,258,259,294,210,3009
+2021,Paraná,1º reforço,Pneumocócica 10valente,32,32,30,33,30,21,24,21,15,11,8,10,267
+2021,Paraná,1º reforço,Pneumocócica 13 valente,513,433,546,466,410,438,443,388,363,421,399,359,5179
+2021,Paraná,1º reforço,Tríplice Acelular (DTPa),45,47,25,25,20,12,11,32,14,16,17,11,275
+2021,Paraná,1º reforço,Tríplice Bacteriana (DTP),9895,9569,9619,12132,10252,9193,10904,11362,10142,9655,11374,8509,122606
+2021,Paraná,1º reforço,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,0,1,0,0,0,1
+2021,Paraná,1º reforço,dT/dTpa Gestante,2306,2000,2187,2392,1670,1104,1272,2072,1820,2134,2071,1898,22926
+2021,Paraná,1º reforço,Meningocócica ACWY135,549,465,497,483,409,426,457,409,337,350,397,359,5138
+2021,Paraná,1º reforço,dTpa,3609,2845,3134,3745,2462,1628,1921,3287,3127,3165,5080,7922,41925
+2021,Paraná,1º reforço,Meningocócica  B,392,331,379,338,309,313,380,308,281,326,328,346,4031

@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Roraima,1ª dose,Total,29356,21619,20689,20575,21598,11781,13767,18737,19270,30813,21545,18636,248386
+2019,Roraima,1ª dose,Febre Amarela (FA),0,1,1,0,1,0,0,1,0,139,1,1,145
+2019,Roraima,1ª dose,Haemophilus influenzae tipo b (Hib),0,2,5,5,4,4,1,6,6,1,5,1,40
+2019,Roraima,1ª dose,Hepatite A (HA),1700,1286,1398,1225,1341,631,855,961,1126,1526,1346,1116,14511
+2019,Roraima,1ª dose,Hepatite B (HB),3491,2757,2789,2643,3164,2499,2388,3102,3285,4138,1908,1686,33850
+2019,Roraima,1ª dose,Hepatite B não soroconversão,0,1,0,0,1,1,0,1,0,0,0,0,4
+2019,Roraima,1ª dose,Influenza (INF),115,21,53,57,249,15,4,1,2,1,0,0,518
+2019,Roraima,1ª dose,Raiva - Cultivo Celular/Vero (RV),31,12,15,17,15,16,17,18,12,24,24,26,227
+2019,Roraima,1ª dose,Varicela,589,485,443,391,375,154,309,273,264,298,262,290,4133
+2019,Roraima,1ª dose,Dupla Adulto (dT),5751,4325,3567,3787,3244,1384,1614,3526,3654,8028,5431,4304,48615
+2019,Roraima,1ª dose,Poliomielite inativada (VIP),1257,1110,1121,1138,1152,784,988,990,988,1121,1183,1015,12847
+2019,Roraima,1ª dose,Meningocócica Conjugada - C (MncC),1272,1061,1059,980,1149,744,919,1005,1046,1031,861,947,12074
+2019,Roraima,1ª dose,Oral Poliomielite (VOP),561,366,332,359,124,48,53,120,72,177,149,194,2555
+2019,Roraima,1ª dose,Oral de Rotavírus Humano (VORH),1200,853,997,831,821,677,884,849,814,912,994,838,10670
+2019,Roraima,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),1441,1359,1398,1295,1255,828,977,877,524,602,1110,334,12000
+2019,Roraima,1ª dose,Pneumocócica 10valente,1381,1063,1149,965,1111,852,1010,1024,1009,1071,1095,971,12701
+2019,Roraima,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),5,0,63,1,32,0,0,0,0,0,0,0,101
+2019,Roraima,1ª dose,Tríplice Acelular (DTPa),4,4,0,2,4,6,4,4,9,0,0,0,37
+2019,Roraima,1ª dose,Tríplice Bacteriana (DTP),645,184,146,134,109,35,41,247,192,187,55,42,2017
+2019,Roraima,1ª dose,Tríplice Viral (SCR),8326,5832,5010,5496,5768,2260,2933,4871,5327,10463,6234,5999,68519
+2019,Roraima,1ª dose,Esq.Seq. VIP/VOP,175,36,105,46,175,12,0,0,0,0,0,0,549
+2019,Roraima,1ª dose,HPV Quadrivalente - Feminino,575,322,363,501,550,302,266,275,359,457,326,347,4643
+2019,Roraima,1ª dose,HPV Quadrivalente - Masculino,428,242,276,353,478,274,236,256,315,345,281,333,3817
+2019,Roraima,1ª dose,dTpa,409,297,399,349,476,255,268,330,266,292,280,192,3813

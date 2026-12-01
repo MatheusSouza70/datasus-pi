@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,351950 IBIRAREMA,Total,270,217,179,190,276,181,204,232,172,236,209,134,2500
+2019,São Paulo,351950 IBIRAREMA,BCG (BCG),1,8,10,3,2,6,5,6,1,1,1,5,49
+2019,São Paulo,351950 IBIRAREMA,Febre Amarela (FA),15,18,11,17,12,2,8,9,6,20,15,15,148
+2019,São Paulo,351950 IBIRAREMA,Hepatite A (HA),15,4,1,4,10,7,7,10,2,10,5,3,78
+2019,São Paulo,351950 IBIRAREMA,Hepatite B (HB),2,9,11,12,8,4,1,1,4,6,13,3,74
+2019,São Paulo,351950 IBIRAREMA,Hepatite B não soroconversão,3,1,2,1,0,0,1,0,0,0,2,0,10
+2019,São Paulo,351950 IBIRAREMA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,2,2,0,0,5,9
+2019,São Paulo,351950 IBIRAREMA,Varicela,10,10,10,7,12,7,8,2,8,23,10,6,113
+2019,São Paulo,351950 IBIRAREMA,Dupla Adulto (dT),26,31,17,24,35,11,31,25,30,21,23,6,280
+2019,São Paulo,351950 IBIRAREMA,Poliomielite inativada (VIP),22,20,14,16,26,18,17,20,13,18,10,13,207
+2019,São Paulo,351950 IBIRAREMA,Meningocócica Conjugada - C (MncC),31,19,23,19,30,23,20,22,18,22,16,23,266
+2019,São Paulo,351950 IBIRAREMA,Oral Poliomielite (VOP),24,7,7,0,9,7,21,19,1,17,26,7,145
+2019,São Paulo,351950 IBIRAREMA,Oral de Rotavírus Humano (VORH),10,13,9,13,17,14,13,14,7,13,9,12,144
+2019,São Paulo,351950 IBIRAREMA,Pentavalente (DTP+HB+Hib) (PENTA),46,29,27,23,45,28,7,0,0,9,22,0,236
+2019,São Paulo,351950 IBIRAREMA,Pneumocócica 10valente,19,18,15,23,28,26,17,23,8,17,14,16,224
+2019,São Paulo,351950 IBIRAREMA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,2,0,1,0,0,3
+2019,São Paulo,351950 IBIRAREMA,Tríplice Bacteriana (DTP),0,0,0,0,1,3,15,2,0,0,0,0,21
+2019,São Paulo,351950 IBIRAREMA,Tríplice Viral (SCR),12,11,7,12,15,11,9,50,55,38,28,12,260
+2019,São Paulo,351950 IBIRAREMA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",13,0,0,1,7,6,9,9,0,0,0,0,45
+2019,São Paulo,351950 IBIRAREMA,HPV Quadrivalente - Feminino,10,3,4,8,7,3,11,9,4,7,7,4,77
+2019,São Paulo,351950 IBIRAREMA,HPV Quadrivalente - Masculino,5,10,3,3,6,2,2,4,10,4,1,1,51
+2019,São Paulo,351950 IBIRAREMA,dTpa,6,6,8,4,6,3,2,3,3,9,7,3,60

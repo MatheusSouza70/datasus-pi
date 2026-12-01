@@ -1,0 +1,32 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,353880 PIRAJU,Total,845,854,873,1014,1165,723,901,939,988,912,352,336,9902
+2021,São Paulo,353880 PIRAJU,BCG (BCG),36,23,50,28,24,21,21,19,29,25,25,16,317
+2021,São Paulo,353880 PIRAJU,Febre Amarela (FA),61,45,64,98,88,43,45,57,59,70,14,20,664
+2021,São Paulo,353880 PIRAJU,Hepatite A (HA),22,29,16,24,25,13,27,28,38,31,14,8,275
+2021,São Paulo,353880 PIRAJU,Hepatite B (HB),60,38,66,59,55,45,39,34,53,47,30,26,552
+2021,São Paulo,353880 PIRAJU,Hepatite B não soroconversão,0,0,0,0,0,0,0,1,1,0,0,0,2
+2021,São Paulo,353880 PIRAJU,Influenza (INF),0,0,0,0,27,2,0,0,0,0,0,0,29
+2021,São Paulo,353880 PIRAJU,Raiva - Cultivo Celular/Vero (RV),4,0,0,0,0,1,1,0,3,1,0,1,11
+2021,São Paulo,353880 PIRAJU,Varicela,36,44,38,55,69,35,38,63,58,61,17,14,528
+2021,São Paulo,353880 PIRAJU,Dupla Adulto (dT),74,77,51,75,86,67,51,62,83,75,19,17,737
+2021,São Paulo,353880 PIRAJU,Hexavalente (HX),3,2,4,3,0,2,2,2,2,0,1,4,25
+2021,São Paulo,353880 PIRAJU,Poliomielite inativada (VIP),66,74,80,75,87,56,94,68,84,59,36,30,809
+2021,São Paulo,353880 PIRAJU,Meningocócica Conjugada - C (MncC),85,66,84,75,74,82,78,101,71,60,26,34,836
+2021,São Paulo,353880 PIRAJU,Oral Poliomielite (VOP),18,30,32,44,78,35,43,37,49,67,15,10,458
+2021,São Paulo,353880 PIRAJU,Oral de Rotavírus Humano (VORH),36,47,55,45,65,42,59,44,48,37,26,18,522
+2021,São Paulo,353880 PIRAJU,Pentavalente (DTP+HB+Hib) (PENTA),65,72,79,75,89,55,93,69,84,60,35,31,807
+2021,São Paulo,353880 PIRAJU,Pneumocócica 10valente,62,81,80,72,99,64,91,81,66,58,31,27,812
+2021,São Paulo,353880 PIRAJU,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,0,0,0,1,0,0,1,0,2
+2021,São Paulo,353880 PIRAJU,Pneumocócica 13 valente,3,2,2,0,1,0,1,2,4,2,2,7,26
+2021,São Paulo,353880 PIRAJU,Tríplice Bacteriana (DTP),40,48,38,56,71,32,41,63,58,57,16,12,532
+2021,São Paulo,353880 PIRAJU,Tríplice Viral (SCR),80,89,70,79,76,50,71,76,73,60,19,25,768
+2021,São Paulo,353880 PIRAJU,Soro anti-Aracnídico (AC),0,0,0,0,0,0,0,0,2,0,0,0,2
+2021,São Paulo,353880 PIRAJU,Soro anti-Rábico (RB),4,0,0,0,0,0,0,0,18,0,0,3,25
+2021,São Paulo,353880 PIRAJU,"Tetraviral (sarampo, rubéola, caxumbae varicela)",3,3,1,5,3,3,6,4,5,5,1,0,39
+2021,São Paulo,353880 PIRAJU,HPV Quadrivalente - Feminino,17,18,10,35,37,17,26,28,26,42,4,6,266
+2021,São Paulo,353880 PIRAJU,HPV Quadrivalente - Masculino,15,8,7,30,30,14,17,19,15,32,1,8,196
+2021,São Paulo,353880 PIRAJU,dT/dTpa Gestante,19,20,16,16,16,13,10,23,18,15,3,2,171
+2021,São Paulo,353880 PIRAJU,Rotavírus pentavalente,0,0,0,0,0,0,1,2,2,1,2,4,12
+2021,São Paulo,353880 PIRAJU,Meningocócica ACWY135,15,13,11,48,40,14,31,27,17,28,5,7,256
+2021,São Paulo,353880 PIRAJU,dTpa,19,20,17,16,19,16,11,23,16,16,3,2,178
+2021,São Paulo,353880 PIRAJU,Meningocócica  B,2,5,2,1,6,1,4,5,6,3,6,4,45

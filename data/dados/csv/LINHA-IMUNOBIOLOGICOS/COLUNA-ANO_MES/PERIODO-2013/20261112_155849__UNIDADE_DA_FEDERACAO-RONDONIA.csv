@@ -1,0 +1,56 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2013/Jan,2013/Fev,2013/Mar,2013/Abr,2013/Mai,2013/Jun,2013/Jul,2013/Ago,2013/Set,2013/Out,2013/Nov,2013/Dez,Total
+2013,Rondônia,Total,80795,67473,73242,97942,117842,176519,317716,175473,134752,83249,77374,73310,1475687
+2013,Rondônia,BCG (BCG),2504,2123,2234,2564,2394,2480,2721,2386,2862,2438,2246,2371,29323
+2013,Rondônia,BCG - Hanseníase (BCG),79,149,89,155,213,106,140,203,146,495,141,71,1987
+2013,Rondônia,Febre Amarela (FA),7783,6708,7242,12251,14340,10863,11852,12223,9870,6984,6668,5933,112717
+2013,Rondônia,Haemophilus influenzae tipo b (Hib),3,1,1,0,1,2,1,4,2,1,5,0,21
+2013,Rondônia,Hepatite A (HA),27,18,8,2,17,8,43,30,40,159,31,17,400
+2013,Rondônia,Hepatite B (HB),8500,7833,8355,10827,13202,11165,15339,15712,14176,11914,10299,8744,136066
+2013,Rondônia,Hepatite B não soroconversão,0,6,10,10,2,0,719,711,498,602,405,319,3282
+2013,Rondônia,Influenza (INF),36,0,0,1,5000,14782,3338,2263,3141,2212,30,164,30967
+2013,Rondônia,Influenza (Campanha) (INF),0,0,0,508,10348,24980,106189,49694,7260,0,0,0,198979
+2013,Rondônia,Influenza (Gestantes) (INF),57,0,0,11,535,1701,8581,3682,481,92,1,0,15141
+2013,Rondônia,Meningococo A/C (MnAC),10,0,0,1,7,1,31,21,1,0,0,2,74
+2013,Rondônia,Raiva - Cultivo Celular/Vero (RV),1037,1171,1236,1363,1789,1449,1987,2007,1815,1846,1331,1225,18256
+2013,Rondônia,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,30,23,110,40,2,57,262
+2013,Rondônia,Varicela,35,11,20,11,43,18,31,56,56,81,27,2,391
+2013,Rondônia,Dupla Adulto (dT),10202,7676,10839,18833,18498,13371,19304,22061,16218,11198,11541,10429,170170
+2013,Rondônia,Dupla Infantil (DT),0,0,0,0,0,0,0,0,0,0,0,180,180
+2013,Rondônia,Hexavalente (HX),4,0,0,0,0,9,9,7,12,7,10,8,66
+2013,Rondônia,Poliomielite inativada (VIP),0,16,3,13,19,1,153,1,125,2,0,0,333
+2013,Rondônia,Meningocócica Conjugada - C (MncC),6960,6055,6017,7120,6744,6785,7305,7365,8439,6399,6206,6054,81449
+2013,Rondônia,Oral Poliomielite (VOP),1901,1822,1496,1965,1167,3696,1097,741,287,187,98,270,14727
+2013,Rondônia,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,37103,90936,0,0,0,0,0,128039
+2013,Rondônia,Oral de Rotavírus Humano (VORH),4754,3918,4056,4730,4659,4635,5097,4736,5603,4589,4578,4250,55605
+2013,Rondônia,Pentavalente (DTP+HB+Hib) (PENTA),7480,5800,6111,7348,6928,6862,7174,7585,8500,6874,7933,7078,85673
+2013,Rondônia,Pneumocócica 10valente,9543,7603,8390,9293,9333,9013,9960,9715,11324,8485,8267,8444,109370
+2013,Rondônia,Pneumocócica Polissacarídica 23 Valente (Pn23),34,21,42,84,352,104,79,72,91,95,194,27,1195
+2013,Rondônia,Pneumocócica 13 valente,0,0,0,0,0,0,17,11,2,24,47,12,113
+2013,Rondônia,Tetravalente (DTP/Hib) (TETRA),195,121,164,183,78,128,0,0,0,0,0,0,869
+2013,Rondônia,Tríplice Acelular (DTPa),47,2,6,3,22,8,40,15,68,7,6,61,285
+2013,Rondônia,Tríplice Bacteriana (DTP),5139,4242,3972,5634,6113,7677,6302,6624,8151,2616,1846,2392,60708
+2013,Rondônia,Tríplice Viral (SCR),5174,4919,5099,6099,6959,10279,9334,15821,21784,4917,4439,4167,98991
+2013,Rondônia,Imunoglobulina humana anti-Hepatite B (IGHAHB),15,17,16,14,20,9,10,18,20,20,7,21,187
+2013,Rondônia,Imunoglobulina humana anti-Rábica (IGHR),10,0,0,0,0,0,2,5,11,0,4,0,32
+2013,Rondônia,Imunoglobulina humana anti-Tetânica (IGHAT),0,1,2,0,0,0,0,1,18,0,1,1,24
+2013,Rondônia,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,10,0,0,0,0,1,0,0,11
+2013,Rondônia,Soro anti-Aracnídico (AC),19,5,9,14,17,9,16,4,0,2,5,7,107
+2013,Rondônia,Soro anti-Botrópico (BO),142,226,185,112,57,111,53,99,90,83,104,202,1464
+2013,Rondônia,Soro anti-Botrópico-Crotálico (BC),32,48,10,0,0,8,4,0,1,31,11,0,145
+2013,Rondônia,Soro anti-Botrópico-Laquético (BL),37,44,42,66,31,26,32,53,22,18,35,29,435
+2013,Rondônia,Soro anti-Botulínico (BTU),0,0,0,0,0,3,4,2,0,0,0,15,24
+2013,Rondônia,Soro anti-Crotálico (CR),4,8,0,0,0,1,35,0,0,0,0,0,48
+2013,Rondônia,Soro anti-Diftérico (SAD),0,0,0,0,39,0,0,0,0,0,0,0,39
+2013,Rondônia,Soro anti-Elapídico (LP),6,0,9,0,0,0,0,0,0,0,0,0,15
+2013,Rondônia,Soro anti-Escorpiônico (ES),7,20,14,15,12,17,39,35,13,16,34,14,236
+2013,Rondônia,Soro anti-Lonomia (LN),0,2,5,0,0,5,4,0,0,0,0,1,17
+2013,Rondônia,Soro anti-Rábico (RB),106,142,161,65,122,106,105,143,202,145,115,158,1570
+2013,Rondônia,Soro anti-Tetânico (SAT),54,85,46,49,93,53,74,67,60,64,71,46,762
+2013,Rondônia,Esq.Seq. VIP/VOP,8859,6660,7353,8598,8678,8945,8922,10898,12242,8362,8497,8855,106869
+2013,Rondônia,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,0,90,87,0,3,180
+2013,Rondônia,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,5,21,740,1967,1804,1437,5974
+2013,Rondônia,HPV Quadrivalente - Feminino,0,0,0,0,0,0,0,0,0,14,23,8,45
+2013,Rondônia,"HEPATITE A, B RECOMBINANTE",0,0,0,0,0,0,0,0,0,2,1,1,4
+2013,Rondônia,Rotavírus pentavalente,0,0,0,0,0,0,0,0,1,6,0,0,7
+2013,Rondônia,HPV,0,0,0,0,0,0,72,64,4,22,14,14,190
+2013,Rondônia,dTpa,0,0,0,0,0,0,530,294,176,145,297,221,1663

@@ -1,0 +1,31 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,São Paulo,352480 JALES,Total,1218,1097,1102,1464,1562,1317,1587,1431,1370,1467,1190,1129,15934
+2021,São Paulo,352480 JALES,BCG (BCG),28,29,39,28,32,26,31,22,42,33,19,22,351
+2021,São Paulo,352480 JALES,Febre Amarela (FA),126,107,100,145,131,93,118,145,115,173,107,80,1440
+2021,São Paulo,352480 JALES,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,1,0,0,0,1,0,0,2
+2021,São Paulo,352480 JALES,Hepatite A (HA),39,21,24,27,48,46,34,42,45,39,35,25,425
+2021,São Paulo,352480 JALES,Hepatite B (HB),33,24,19,26,46,87,63,58,35,35,40,93,559
+2021,São Paulo,352480 JALES,Hepatite B não soroconversão,2,0,4,5,2,0,1,2,1,4,1,0,22
+2021,São Paulo,352480 JALES,Influenza (INF),0,0,0,43,89,11,8,4,0,1,0,0,156
+2021,São Paulo,352480 JALES,Raiva - Cultivo Celular/Vero (RV),2,1,4,0,2,3,0,3,8,0,0,2,25
+2021,São Paulo,352480 JALES,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,1,0,0,0,0,1
+2021,São Paulo,352480 JALES,Varicela,58,52,44,89,100,82,63,70,77,104,77,39,855
+2021,São Paulo,352480 JALES,Dupla Adulto (dT),90,68,77,89,113,110,165,143,99,117,82,131,1284
+2021,São Paulo,352480 JALES,Poliomielite inativada (VIP),94,103,93,113,112,98,109,103,100,102,88,105,1220
+2021,São Paulo,352480 JALES,Meningocócica Conjugada - C (MncC),90,87,117,110,120,84,128,109,108,74,107,85,1219
+2021,São Paulo,352480 JALES,Oral Poliomielite (VOP),58,47,41,92,89,74,61,68,81,98,75,34,818
+2021,São Paulo,352480 JALES,Oral de Rotavírus Humano (VORH),60,64,62,71,46,78,78,77,60,69,63,67,795
+2021,São Paulo,352480 JALES,Pentavalente (DTP+HB+Hib) (PENTA),94,95,91,118,116,97,113,101,101,102,87,100,1215
+2021,São Paulo,352480 JALES,Pneumocócica 10valente,93,100,100,117,128,91,126,106,93,93,98,81,1226
+2021,São Paulo,352480 JALES,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,10,4,3,9,7,6,16,4,59
+2021,São Paulo,352480 JALES,Pneumocócica 13 valente,0,2,0,0,0,1,0,0,0,0,0,0,3
+2021,São Paulo,352480 JALES,Tríplice Acelular (DTPa),0,0,0,1,0,1,1,1,1,0,1,1,7
+2021,São Paulo,352480 JALES,Tríplice Bacteriana (DTP),68,54,43,90,93,76,59,65,84,99,71,37,839
+2021,São Paulo,352480 JALES,Tríplice Viral (SCR),132,107,137,154,136,130,183,172,164,110,114,97,1636
+2021,São Paulo,352480 JALES,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,2,0,0,0,2,0,0,0,4
+2021,São Paulo,352480 JALES,"Tetraviral (sarampo, rubéola, caxumbae varicela)",8,0,0,0,0,0,0,0,0,1,3,1,13
+2021,São Paulo,352480 JALES,HPV Quadrivalente - Feminino,35,35,23,30,42,25,64,33,33,59,26,36,441
+2021,São Paulo,352480 JALES,HPV Quadrivalente - Masculino,24,26,9,31,23,31,58,28,19,45,26,21,341
+2021,São Paulo,352480 JALES,dT/dTpa Gestante,24,25,28,29,26,21,21,19,34,24,17,20,288
+2021,São Paulo,352480 JALES,Meningocócica ACWY135,35,27,15,23,23,22,77,31,25,54,18,27,377
+2021,São Paulo,352480 JALES,dTpa,25,23,32,33,33,25,23,19,36,24,19,21,313

@@ -1,0 +1,15 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Bahia,Dose,Total,6942,5990,6434,7102,8236,7114,11510,138520,16014,7423,6260,5965,227510
+2018,Bahia,Dose,Febre Amarela (FA),9,8,5,47,31,32,33,45,13,12,11,28,274
+2018,Bahia,Dose,Hepatite B (HB),6824,5895,6355,6958,8089,7012,7401,6586,6404,7097,6038,5854,80513
+2018,Bahia,Dose,Tríplice Viral (SCR),70,43,42,74,77,44,4046,131872,9535,268,173,46,146290
+2018,Bahia,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,1,0,0,0,0,0,1,0,0,0,0,2
+2018,Bahia,Dose,Imunoglobulina humana anti-Rábica (IGHR),4,7,5,0,7,2,0,2,6,4,0,0,37
+2018,Bahia,Dose,Imunoglobulina humana anti-Tetânica (IGHAT),0,0,0,0,0,0,0,0,2,0,0,0,2
+2018,Bahia,Dose,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,0,0,2,0,0,0,0,0,0,0,2
+2018,Bahia,Dose,Soro anti-Aracnídico (AC),9,0,0,0,0,0,4,0,2,0,0,0,15
+2018,Bahia,Dose,Soro anti-Botrópico (BO),9,28,20,7,13,13,12,6,45,36,17,15,221
+2018,Bahia,Dose,Soro anti-Botrópico-Laquético (BL),0,0,0,0,12,0,0,0,0,0,0,0,12
+2018,Bahia,Dose,Soro anti-Escorpiônico (ES),9,6,1,2,0,5,8,0,3,5,2,3,44
+2018,Bahia,Dose,Soro anti-Rábico (RB),7,2,6,9,5,6,6,8,3,1,9,10,72
+2018,Bahia,Dose,Soro anti-Tetânico (SAT),1,0,0,5,0,0,0,0,1,0,10,9,26

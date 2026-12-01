@@ -1,0 +1,44 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2008/Jan,2008/Fev,2008/Mar,2008/Abr,2008/Mai,2008/Jun,2008/Jul,2008/Ago,2008/Set,2008/Out,2008/Nov,2008/Dez,Total
+2008,Espírito Santo,Total,194801,124255,118820,398326,137485,451737,124486,1586615,126317,111919,107011,96475,3578247
+2008,Espírito Santo,BCG (BCG),4087,4336,5022,4602,6093,4234,4112,3680,5110,4781,4300,3815,54172
+2008,Espírito Santo,Febre Amarela (FA),55356,15759,8910,8892,6723,6571,5678,9765,7213,4195,4156,3740,136958
+2008,Espírito Santo,Febre Tifóide (FT),0,0,0,1,0,0,1,0,0,0,0,0,2
+2008,Espírito Santo,Haemophilus influenzae tipo b (Hib),37,20,28,26,15,35,8,29,17,44,38,39,336
+2008,Espírito Santo,Hepatite A (HA),245,205,94,374,119,221,234,90,202,236,310,212,2542
+2008,Espírito Santo,Hepatite B (HB),23845,20024,20619,21402,20957,20209,20011,27041,24635,20335,18351,16538,253967
+2008,Espírito Santo,Influenza (INF),276,260,286,858,9533,11691,4978,2256,874,547,1105,298,32962
+2008,Espírito Santo,Influenza (Campanha) (INF),0,0,0,260813,0,0,0,0,0,0,0,0,260813
+2008,Espírito Santo,Influenza (Gestantes) (INF),1,0,0,0,1,0,0,0,0,0,0,1,3
+2008,Espírito Santo,Raiva - Cultivo Celular/Vero (RV),1445,1649,1547,1671,1471,1541,1758,1662,1508,1433,1489,1712,18886
+2008,Espírito Santo,Varicela,188,80,83,257,858,66,186,69,259,247,301,180,2774
+2008,Espírito Santo,Dupla Adulto (dT),38131,25313,25689,36862,34330,26730,25881,35825,31149,22184,21801,18404,342299
+2008,Espírito Santo,Dupla Infantil (DT),0,0,0,1,0,1,0,0,0,0,0,0,2
+2008,Espírito Santo,Dupla Viral (mulheres idade fértil campanha) (SR),0,0,0,0,0,0,0,591220,0,0,0,0,591220
+2008,Espírito Santo,Dupla Viral (homens campanha) (SR),0,0,0,0,0,0,0,560838,0,0,0,0,560838
+2008,Espírito Santo,Poliomielite inativada (VIP),64,33,29,61,46,43,44,40,52,60,59,61,592
+2008,Espírito Santo,Meningocócica Conjugada - C (MncC),251,112,86,105,216,97,255,57,317,373,1228,333,3430
+2008,Espírito Santo,Oral Poliomielite (VOP),18853,15572,15895,17152,16032,28724,17364,22084,14701,17774,16293,15782,216226
+2008,Espírito Santo,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,285391,0,0,0,0,0,0,285391
+2008,Espírito Santo,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,277982,0,0,0,0,277982
+2008,Espírito Santo,Oral de Rotavírus Humano (VORH),8622,7279,7617,8363,7777,8769,8711,9194,8221,8705,8129,7686,99073
+2008,Espírito Santo,Pentavalente (DTP+HB+Hib) (PENTA),80,23,17,86,62,22,69,1,71,76,98,76,681
+2008,Espírito Santo,Pneumocócica Conjugada 7 Valente (Pnc7),408,196,125,301,89,97,297,260,504,578,673,549,4077
+2008,Espírito Santo,Pneumocócica Polissacarídica 23 Valente (Pn23),72,81,75,499,636,588,232,217,161,161,176,267,3165
+2008,Espírito Santo,Tetravalente (DTP/Hib) (TETRA),13755,11361,12149,12825,12028,14206,12991,14482,12473,13801,12466,12200,154737
+2008,Espírito Santo,Tríplice Acelular (DTPa),78,34,14,43,73,48,59,56,49,63,80,71,668
+2008,Espírito Santo,Tríplice Bacteriana (DTP),8673,7161,6751,7841,7402,18657,8238,11779,7121,6679,6523,6045,102870
+2008,Espírito Santo,Tríplice Viral (SCR),19723,14118,13064,14301,12306,23182,12789,16689,11106,8774,8584,7510,162146
+2008,Espírito Santo,Tríplice Viral (homens campanha) (SCR),0,0,0,0,0,0,0,355,0,0,0,0,355
+2008,Espírito Santo,Tríplice Viral (mulheres idade fértil camp) (SCR),0,0,0,0,0,0,0,384,0,0,0,0,384
+2008,Espírito Santo,Imunoglobulina humana anti-Hepatite B (IGHAHB),19,21,30,15,19,19,12,30,17,27,16,28,253
+2008,Espírito Santo,Imunoglobulina humana anti-Rábica (IGHR),0,5,30,2,0,0,74,5,25,0,0,0,141
+2008,Espírito Santo,Imunoglobulina humana anti-Tetânica (IGHAT),2,4,3,2,5,1,2,1,0,0,0,5,25
+2008,Espírito Santo,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,0,4,13,0,0,5,11,6,30,3,19,91
+2008,Espírito Santo,Soro anti-Aracnídico (AC),13,10,0,16,9,7,22,11,10,13,10,1,122
+2008,Espírito Santo,Soro anti-Botrópico (BO),422,474,467,747,526,398,254,303,278,531,567,659,5626
+2008,Espírito Santo,Soro anti-Botrópico-Crotálico (BC),0,0,12,24,34,0,9,12,0,0,8,0,99
+2008,Espírito Santo,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,0,0,0,6,0,0,0,6
+2008,Espírito Santo,Soro anti-Crotálico (CR),0,0,0,0,0,0,0,0,0,0,0,6,6
+2008,Espírito Santo,Soro anti-Escorpiônico (ES),84,59,84,63,55,115,105,130,102,83,105,145,1130
+2008,Espírito Santo,Soro anti-Rábico (RB),61,47,73,97,63,66,100,46,125,179,132,82,1071
+2008,Espírito Santo,Soro anti-Tetânico (SAT),10,19,17,11,7,8,7,11,5,10,10,11,126

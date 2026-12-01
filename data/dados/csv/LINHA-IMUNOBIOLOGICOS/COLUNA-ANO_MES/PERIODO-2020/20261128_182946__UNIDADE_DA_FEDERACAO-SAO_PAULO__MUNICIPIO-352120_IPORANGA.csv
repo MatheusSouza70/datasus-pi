@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,352120 IPORANGA,Total,122,159,96,158,164,186,182,162,107,220,104,50,1710
+2020,São Paulo,352120 IPORANGA,BCG (BCG),0,1,1,0,2,0,1,0,0,0,0,0,5
+2020,São Paulo,352120 IPORANGA,Febre Amarela (FA),14,9,11,7,12,18,10,10,9,9,6,3,118
+2020,São Paulo,352120 IPORANGA,Hepatite A (HA),5,2,3,3,8,8,2,6,1,5,0,2,45
+2020,São Paulo,352120 IPORANGA,Hepatite B (HB),0,3,1,0,0,2,0,0,2,1,1,0,10
+2020,São Paulo,352120 IPORANGA,Varicela,5,6,6,9,13,19,6,13,5,10,1,2,95
+2020,São Paulo,352120 IPORANGA,Dupla Adulto (dT),13,23,10,14,17,12,15,14,14,28,10,1,171
+2020,São Paulo,352120 IPORANGA,Poliomielite inativada (VIP),7,11,3,25,7,12,16,11,10,14,14,6,136
+2020,São Paulo,352120 IPORANGA,Meningocócica Conjugada - C (MncC),11,18,14,7,18,7,19,13,6,17,8,9,147
+2020,São Paulo,352120 IPORANGA,Oral Poliomielite (VOP),10,6,5,9,16,20,6,13,3,9,2,2,101
+2020,São Paulo,352120 IPORANGA,Oral de Rotavírus Humano (VORH),4,11,1,11,6,9,11,5,8,5,9,2,82
+2020,São Paulo,352120 IPORANGA,Pentavalente (DTP+HB+Hib) (PENTA),7,13,5,25,7,12,16,11,10,14,14,6,140
+2020,São Paulo,352120 IPORANGA,Pneumocócica 10valente,6,12,6,15,9,12,19,7,10,15,12,4,127
+2020,São Paulo,352120 IPORANGA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,9,2,2,0,0,0,0,0,0,13
+2020,São Paulo,352120 IPORANGA,Tríplice Bacteriana (DTP),14,8,7,10,14,18,6,15,5,9,1,2,109
+2020,São Paulo,352120 IPORANGA,Tríplice Viral (SCR),10,17,13,3,5,7,16,27,10,15,4,6,133
+2020,São Paulo,352120 IPORANGA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",5,2,2,3,7,9,2,6,0,5,0,0,41
+2020,São Paulo,352120 IPORANGA,HPV Quadrivalente - Feminino,2,3,2,2,6,1,7,1,2,15,4,3,48
+2020,São Paulo,352120 IPORANGA,HPV Quadrivalente - Masculino,0,2,1,0,3,2,7,3,0,11,5,0,34
+2020,São Paulo,352120 IPORANGA,dT/dTpa Gestante,5,6,4,4,5,7,8,3,7,12,5,0,66
+2020,São Paulo,352120 IPORANGA,Meningocócica ACWY135,0,0,0,0,5,3,11,2,0,17,4,0,42
+2020,São Paulo,352120 IPORANGA,dTpa,4,6,1,2,2,6,4,2,5,9,4,2,47

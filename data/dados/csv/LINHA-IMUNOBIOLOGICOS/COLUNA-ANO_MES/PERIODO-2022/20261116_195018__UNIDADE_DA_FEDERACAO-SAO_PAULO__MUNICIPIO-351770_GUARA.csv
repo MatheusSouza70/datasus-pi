@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,São Paulo,351770 GUARA,Total,753,377,617,658,768,747,791,1064,603,598,610,390,7976
+2022,São Paulo,351770 GUARA,BCG (BCG),18,19,10,21,38,43,47,26,19,12,23,8,284
+2022,São Paulo,351770 GUARA,Febre Amarela (FA),76,20,45,37,55,63,73,109,39,35,48,30,630
+2022,São Paulo,351770 GUARA,Hepatite A (HA),26,9,17,20,22,25,16,20,18,18,17,12,220
+2022,São Paulo,351770 GUARA,Hepatite B (HB),25,26,21,79,76,46,46,36,23,26,30,26,460
+2022,São Paulo,351770 GUARA,Hepatite B não soroconversão,0,0,0,0,0,1,1,2,0,1,0,0,5
+2022,São Paulo,351770 GUARA,Influenza (INF),0,0,0,0,1,3,1,0,0,0,0,0,5
+2022,São Paulo,351770 GUARA,Raiva - Cultivo Celular/Vero (RV),0,5,12,7,3,6,0,2,5,6,2,9,57
+2022,São Paulo,351770 GUARA,Varicela,49,15,26,37,37,42,54,71,31,28,27,17,434
+2022,São Paulo,351770 GUARA,Dupla Adulto (dT),53,29,46,85,73,54,46,82,45,43,33,28,617
+2022,São Paulo,351770 GUARA,Hexavalente (HX),0,0,0,1,1,0,1,2,2,0,2,1,10
+2022,São Paulo,351770 GUARA,Poliomielite inativada (VIP),57,28,60,28,49,55,48,68,51,53,57,30,584
+2022,São Paulo,351770 GUARA,Meningocócica Conjugada - C (MncC),53,43,47,36,57,47,56,66,54,48,49,31,587
+2022,São Paulo,351770 GUARA,Oral Poliomielite (VOP),49,14,27,38,39,39,56,71,29,30,30,27,449
+2022,São Paulo,351770 GUARA,Oral de Rotavírus Humano (VORH),38,13,38,23,23,38,34,42,34,32,37,21,373
+2022,São Paulo,351770 GUARA,Pentavalente (DTP+HB+Hib) (PENTA),58,28,62,34,44,58,48,70,50,52,57,28,589
+2022,São Paulo,351770 GUARA,Pneumocócica 10valente,45,30,57,37,42,57,53,74,51,46,56,28,576
+2022,São Paulo,351770 GUARA,Pneumocócica Polissacarídica 23 Valente (Pn23),2,2,8,1,3,5,3,0,0,18,0,2,44
+2022,São Paulo,351770 GUARA,Tríplice Bacteriana (DTP),50,15,25,38,42,42,56,72,30,28,33,26,457
+2022,São Paulo,351770 GUARA,Tríplice Viral (SCR),65,45,65,72,90,74,57,83,63,61,57,21,753
+2022,São Paulo,351770 GUARA,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,0,0,0,0,1,0,0,0,0,0,1
+2022,São Paulo,351770 GUARA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7,2,3,4,10,6,7,1,0,0,4,12,56
+2022,São Paulo,351770 GUARA,HPV Quadrivalente - Feminino,28,1,9,10,23,16,17,58,9,18,3,6,198
+2022,São Paulo,351770 GUARA,HPV Quadrivalente - Masculino,18,3,3,11,13,9,21,42,10,9,8,6,153
+2022,São Paulo,351770 GUARA,dT/dTpa Gestante,10,13,17,13,9,6,15,14,15,10,15,6,143
+2022,São Paulo,351770 GUARA,Meningocócica ACWY135,15,3,3,12,8,6,17,39,9,14,7,7,140
+2022,São Paulo,351770 GUARA,dTpa,11,14,16,14,10,6,17,14,16,10,15,8,151

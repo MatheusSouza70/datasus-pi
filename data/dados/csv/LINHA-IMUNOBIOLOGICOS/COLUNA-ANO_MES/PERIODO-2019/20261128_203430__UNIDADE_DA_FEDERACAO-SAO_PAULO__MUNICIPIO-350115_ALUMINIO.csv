@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,350115 ALUMINIO,Total,766,592,595,742,800,666,768,829,830,894,708,507,8697
+2019,São Paulo,350115 ALUMINIO,BCG (BCG),3,8,10,5,8,3,1,0,0,0,0,0,38
+2019,São Paulo,350115 ALUMINIO,Febre Amarela (FA),67,63,70,62,77,96,90,11,64,105,81,35,821
+2019,São Paulo,350115 ALUMINIO,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,0,0,0,0,1,1
+2019,São Paulo,350115 ALUMINIO,Hepatite A (HA),24,14,13,16,19,5,21,18,25,27,16,14,212
+2019,São Paulo,350115 ALUMINIO,Hepatite B (HB),28,27,25,27,42,23,23,50,34,46,31,32,388
+2019,São Paulo,350115 ALUMINIO,Raiva - Cultivo Celular/Vero (RV),6,0,0,0,3,1,0,0,0,0,0,0,10
+2019,São Paulo,350115 ALUMINIO,Varicela,16,15,10,24,25,8,18,35,35,48,31,37,302
+2019,São Paulo,350115 ALUMINIO,Dupla Adulto (dT),87,60,82,75,86,95,100,95,66,68,96,91,1001
+2019,São Paulo,350115 ALUMINIO,Hexavalente (HX),0,0,0,0,0,0,0,1,0,1,0,0,2
+2019,São Paulo,350115 ALUMINIO,Poliomielite inativada (VIP),67,50,56,55,56,56,47,60,59,69,54,39,668
+2019,São Paulo,350115 ALUMINIO,Meningocócica Conjugada - C (MncC),88,66,58,85,101,73,93,89,106,76,60,40,935
+2019,São Paulo,350115 ALUMINIO,Oral Poliomielite (VOP),41,27,25,45,44,12,41,44,48,46,26,39,438
+2019,São Paulo,350115 ALUMINIO,Oral de Rotavírus Humano (VORH),40,30,29,39,42,47,43,42,33,37,34,24,440
+2019,São Paulo,350115 ALUMINIO,Pentavalente (DTP+HB+Hib) (PENTA),67,50,56,59,58,56,68,39,0,49,93,0,595
+2019,São Paulo,350115 ALUMINIO,Pneumocócica 10valente,65,48,39,67,68,68,66,50,40,76,51,40,678
+2019,São Paulo,350115 ALUMINIO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,1,6,3,5,4,5,0,5,6,1,37
+2019,São Paulo,350115 ALUMINIO,Tríplice Acelular (DTPa),0,0,0,0,1,0,0,0,0,0,0,0,1
+2019,São Paulo,350115 ALUMINIO,Tríplice Bacteriana (DTP),42,27,22,41,43,12,36,23,0,0,0,0,246
+2019,São Paulo,350115 ALUMINIO,Tríplice Viral (SCR),47,45,41,39,49,57,62,218,243,193,107,80,1181
+2019,São Paulo,350115 ALUMINIO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",24,12,14,18,19,5,20,0,0,0,1,0,113
+2019,São Paulo,350115 ALUMINIO,HPV Quadrivalente - Feminino,23,16,13,32,23,23,15,20,38,22,9,8,242
+2019,São Paulo,350115 ALUMINIO,HPV Quadrivalente - Masculino,21,9,16,20,22,15,14,14,28,17,12,13,201
+2019,São Paulo,350115 ALUMINIO,dTpa,10,24,15,27,11,6,6,15,11,9,0,13,147

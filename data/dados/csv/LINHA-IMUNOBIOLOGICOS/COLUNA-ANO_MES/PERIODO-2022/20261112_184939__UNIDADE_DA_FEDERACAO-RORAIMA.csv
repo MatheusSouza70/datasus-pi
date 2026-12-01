@@ -1,0 +1,45 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Roraima,Total,58676,48359,60046,47874,50115,44464,44816,57826,54464,51827,49125,43916,611508
+2022,Roraima,BCG (BCG),1023,854,911,898,1044,1052,1115,1008,1052,1004,1089,1064,12114
+2022,Roraima,BCG - Hanseníase (BCG),0,0,0,0,0,5,0,0,0,0,1,0,6
+2022,Roraima,Febre Amarela (FA),7080,5562,6903,5292,5650,5164,4698,7111,6914,6036,5983,5122,71515
+2022,Roraima,Haemophilus influenzae tipo b (Hib),0,1,6,1,6,7,3,6,4,3,6,12,55
+2022,Roraima,Hepatite A (HA),1310,1129,1357,1052,874,869,930,1231,1098,1187,1114,941,13092
+2022,Roraima,Hepatite B (HB),6998,5823,7173,5680,6162,5432,4898,6876,6559,6035,5662,4650,71948
+2022,Roraima,Hepatite B não soroconversão,7,3,1,3,6,0,4,2,5,0,0,0,31
+2022,Roraima,Influenza (INF),6,15,12,23,37,53,71,56,25,16,16,13,343
+2022,Roraima,Raiva - Cultivo Celular/Vero (RV),68,48,64,57,46,36,61,69,69,49,38,64,669
+2022,Roraima,Varicela,2177,1761,1945,1584,1390,1309,1557,1936,1710,1776,1640,1340,20125
+2022,Roraima,Dupla Adulto (dT),7830,6127,8174,6079,6927,5522,5146,6416,7142,6096,5996,4609,76064
+2022,Roraima,Dupla Infantil (DT),1,2,0,0,0,0,1,0,0,0,0,0,4
+2022,Roraima,Hexavalente (HX),22,29,29,39,26,37,24,31,25,37,12,15,326
+2022,Roraima,Poliomielite inativada (VIP),3072,2854,3417,2751,2864,2851,3066,3230,2841,2898,2637,2580,35061
+2022,Roraima,Meningocócica Conjugada - C (MncC),2862,2730,3347,2804,2778,2378,2925,3256,2996,2927,2787,2552,34342
+2022,Roraima,Oral Poliomielite (VOP),1808,1324,1570,1378,1276,1155,1449,1822,1479,1618,1484,1594,17957
+2022,Roraima,Oral de Rotavírus Humano (VORH),1521,1414,1781,1403,1301,1281,1468,1466,1260,1403,1155,1295,16748
+2022,Roraima,Pentavalente (DTP+HB+Hib) (PENTA),3231,3017,3691,2980,3049,2989,3143,3357,3072,3067,2789,2754,37139
+2022,Roraima,Pneumocócica 10valente,2819,2588,3319,2734,2632,2417,2631,3041,2743,2826,2496,2402,32648
+2022,Roraima,Pneumocócica Polissacarídica 23 Valente (Pn23),24,87,108,40,168,142,158,309,253,182,141,71,1683
+2022,Roraima,Pneumocócica 13 valente,18,18,20,21,16,26,28,30,21,41,34,31,304
+2022,Roraima,Tríplice Acelular (DTPa),2,0,5,4,4,3,8,1,8,4,17,2,58
+2022,Roraima,Tríplice Bacteriana (DTP),2236,1719,1993,1752,1534,1246,1531,2238,1888,1859,1578,1889,21463
+2022,Roraima,Tríplice Viral (SCR),10329,8588,10770,8238,9254,7667,6869,9863,9635,8960,8586,6757,105516
+2022,Roraima,Imunoglobulina humana anti-Hepatite B (IGHAHB),2,1,2,0,0,2,0,0,0,2,3,4,16
+2022,Roraima,Imunoglobulina humana anti-Rábica (IGHR),6,4,7,7,22,6,9,4,7,3,6,4,85
+2022,Roraima,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,1,0,0,0,0,0,0,0,0,0,0,1
+2022,Roraima,Soro anti-Aracnídico (AC),0,4,3,10,0,0,0,0,1,2,0,0,20
+2022,Roraima,Soro anti-Botrópico (BO),0,0,4,0,6,21,17,35,25,0,6,12,126
+2022,Roraima,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,0,0,0,0,1,0,0,4,5
+2022,Roraima,Soro anti-Botrópico-Laquético (BL),0,0,0,0,0,0,0,0,18,0,0,0,18
+2022,Roraima,Soro anti-Crotálico (CR),8,0,0,0,0,12,0,0,0,0,20,0,40
+2022,Roraima,Soro anti-Rábico (RB),3,0,4,0,0,2,2,4,6,0,1,3,25
+2022,Roraima,Soro anti-Tetânico (SAT),0,0,0,0,0,0,0,2,0,0,0,0,2
+2022,Roraima,"Tetraviral (sarampo, rubéola, caxumbae varicela)",35,40,41,45,46,37,42,43,40,74,109,489,1041
+2022,Roraima,HPV Quadrivalente - Feminino,1270,742,973,895,830,686,805,1328,1010,964,909,869,11281
+2022,Roraima,HPV Quadrivalente - Masculino,940,500,651,555,566,505,529,928,753,929,965,903,8724
+2022,Roraima,dT/dTpa Gestante,258,243,322,310,308,348,297,365,328,326,385,346,3836
+2022,Roraima,Rotavírus pentavalente,10,13,13,20,11,25,18,25,17,27,24,22,225
+2022,Roraima,Meningocócica ACWY135,983,456,581,518,536,428,521,861,635,653,611,667,7450
+2022,Roraima,HPV,0,0,0,2,0,2,0,0,2,0,0,0,6
+2022,Roraima,dTpa,690,641,833,673,709,731,739,838,783,781,787,802,9007
+2022,Roraima,Meningocócica  B,27,21,16,26,37,18,53,38,39,42,38,34,389

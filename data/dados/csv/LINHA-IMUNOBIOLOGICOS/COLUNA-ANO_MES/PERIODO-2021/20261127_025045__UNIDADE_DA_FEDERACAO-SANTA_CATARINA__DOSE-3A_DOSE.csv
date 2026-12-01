@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Santa Catarina,3ª dose,Total,25004,21398,22777,22391,26607,22739,23419,24148,21783,23714,25086,20372,279438
+2021,Santa Catarina,3ª dose,Haemophilus influenzae tipo b (Hib),23,13,15,7,4,3,3,0,0,0,0,0,68
+2021,Santa Catarina,3ª dose,Hepatite B (HB),2308,2144,2175,2534,5815,4015,3209,2759,2230,2720,3656,2946,36511
+2021,Santa Catarina,3ª dose,Hepatite B não soroconversão,81,55,75,94,104,92,91,81,88,149,125,97,1132
+2021,Santa Catarina,3ª dose,Raiva - Cultivo Celular/Vero (RV),56,57,42,77,43,38,41,56,46,47,50,54,607
+2021,Santa Catarina,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,1,1,1,0,1,0,0,1,0,0,0,5
+2021,Santa Catarina,3ª dose,Dupla Adulto (dT),3513,3563,3545,3903,6035,4675,5297,4563,4109,5206,4782,3808,52999
+2021,Santa Catarina,3ª dose,Hexavalente (HX),399,307,362,293,295,315,298,388,374,367,428,389,4215
+2021,Santa Catarina,3ª dose,Poliomielite inativada (VIP),8069,6550,7311,6769,6383,6040,6513,7407,6698,6805,7196,5805,81546
+2021,Santa Catarina,3ª dose,Oral Poliomielite (VOP),91,73,101,71,55,55,75,63,55,65,50,46,800
+2021,Santa Catarina,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),9008,7517,7953,7588,6856,6381,6843,7652,6916,7097,7471,5971,87253
+2021,Santa Catarina,3ª dose,Pneumocócica 10valente,37,24,19,41,21,16,26,18,14,19,12,13,260
+2021,Santa Catarina,3ª dose,Pneumocócica 13 valente,302,201,245,178,215,261,245,282,318,278,302,288,3115
+2021,Santa Catarina,3ª dose,Tríplice Acelular (DTPa),34,21,17,14,5,5,4,0,2,1,2,3,108
+2021,Santa Catarina,3ª dose,Tríplice Bacteriana (DTP),14,20,12,23,10,11,10,15,25,22,30,15,207
+2021,Santa Catarina,3ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,0,0,1,0,0,1,2
+2021,Santa Catarina,3ª dose,HPV Quadrivalente - Feminino,70,61,57,64,54,72,58,64,76,74,64,70,784
+2021,Santa Catarina,3ª dose,HPV Quadrivalente - Masculino,36,30,36,39,31,44,41,24,41,32,31,30,415
+2021,Santa Catarina,3ª dose,dT/dTpa Gestante,302,229,218,207,182,153,144,168,166,182,196,187,2334
+2021,Santa Catarina,3ª dose,Rotavírus pentavalente,165,117,170,118,127,163,165,179,212,192,225,204,2037
+2021,Santa Catarina,3ª dose,Meningocócica ACWY135,131,102,98,87,109,145,114,142,137,127,133,146,1471
+2021,Santa Catarina,3ª dose,dTpa,272,227,239,227,191,171,167,194,201,242,231,216,2578
+2021,Santa Catarina,3ª dose,Meningocócica  B,93,86,86,56,72,83,75,93,73,89,102,83,991

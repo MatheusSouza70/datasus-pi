@@ -1,0 +1,51 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2009/Jan,2009/Fev,2009/Mar,2009/Abr,2009/Mai,2009/Jun,2009/Jul,2009/Ago,2009/Set,2009/Out,2009/Nov,2009/Dez,Total
+2009,Santa Catarina,Total,227964,196115,224835,783464,323828,699820,214706,204453,660914,194525,207254,157826,4095704
+2009,Santa Catarina,BCG (BCG),8525,7145,7935,7563,6784,6315,7882,7174,7454,7026,6603,5295,85701
+2009,Santa Catarina,Febre Amarela (FA),9549,7261,6141,61363,46431,17715,9954,6153,6449,5431,5389,7865,189701
+2009,Santa Catarina,Febre Tifóide (FT),11,3,5,15,1,5,0,3,3,3,2,2,53
+2009,Santa Catarina,Haemophilus influenzae tipo b (Hib),201,157,103,35,66,66,245,234,223,221,163,252,1966
+2009,Santa Catarina,Hepatite A (HA),2307,7971,629,355,309,502,485,601,779,553,547,489,15527
+2009,Santa Catarina,Hepatite B (HB),31554,27611,32929,28620,31759,29669,30602,29958,30756,29170,30040,22900,355568
+2009,Santa Catarina,Hepatite B não soroconversão,0,42,0,0,0,9,0,0,0,0,0,0,51
+2009,Santa Catarina,Influenza (INF),249,353,5831,12990,57373,27650,9259,7272,2825,1626,813,518,126759
+2009,Santa Catarina,Influenza (Campanha) (INF),0,0,0,497210,0,0,0,0,0,0,0,0,497210
+2009,Santa Catarina,Influenza (Gestantes) (INF),0,1,1,8,44,10,10,5,0,0,1,4,84
+2009,Santa Catarina,Meningococo A/C (MnAC),1,6,5,2,0,9,7,2,2,0,4,0,38
+2009,Santa Catarina,Raiva - Cultivo Celular/Vero (RV),1229,1080,1206,1116,975,930,1124,1027,1055,1191,1162,1052,13147
+2009,Santa Catarina,Varicela,386,398,2063,2577,771,1146,351,415,477,500,564,382,10030
+2009,Santa Catarina,Dupla Adulto (dT),39837,38105,40192,59667,58283,40229,44154,38722,41554,39040,43968,30409,514160
+2009,Santa Catarina,Dupla Infantil (DT),3,1,0,0,0,2,0,0,1,1,0,2,10
+2009,Santa Catarina,Dupla Viral (rotina) (SR),48,33,20,41,44,30,26,37,36,78,96,56,545
+2009,Santa Catarina,Dupla Viral (mulheres idade fértil) (SR),2240,2017,2245,1652,783,342,473,300,324,232,396,316,11320
+2009,Santa Catarina,Dupla Viral (homens) (SR),379,277,386,456,258,167,161,295,520,376,419,257,3951
+2009,Santa Catarina,Hexavalente (HX),49,13,110,39,14,66,39,38,99,100,94,28,689
+2009,Santa Catarina,Poliomielite inativada (VIP),331,268,316,186,267,239,225,307,324,272,276,322,3333
+2009,Santa Catarina,Meningocócica Conjugada - C (MncC),990,714,1022,725,864,740,907,942,849,1003,1091,1069,10916
+2009,Santa Catarina,Oral Poliomielite (VOP),32570,24739,30530,26252,27877,31412,26233,27973,31161,26285,27374,20357,332763
+2009,Santa Catarina,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,433936,0,0,0,0,0,0,433936
+2009,Santa Catarina,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,0,432566,0,0,0,432566
+2009,Santa Catarina,Oral de Rotavírus Humano (VORH),16067,11781,14807,13384,13916,14196,13547,14024,13474,13739,13799,10490,163224
+2009,Santa Catarina,Pentavalente (DTP+HB+Hib) (PENTA),269,109,203,129,91,145,171,146,193,147,157,92,1852
+2009,Santa Catarina,Pneumocócica Conjugada 7 Valente (Pnc7),1952,1383,1653,1288,1387,1453,1368,1248,1988,2026,1962,1655,19363
+2009,Santa Catarina,Pneumocócica Polissacarídica 23 Valente (Pn23),485,539,675,2003,5786,1677,1755,1664,1326,920,890,1014,18734
+2009,Santa Catarina,Tetravalente (DTP/Hib) (TETRA),25323,18663,23379,20064,20977,22195,20099,21030,22383,20560,21106,15646,251425
+2009,Santa Catarina,Tríplice Acelular (DTPa),380,228,301,241,312,242,322,384,288,302,298,337,3635
+2009,Santa Catarina,Tríplice Bacteriana (DTP),14488,12723,14494,12585,13962,24600,13003,12602,21837,11914,12712,9006,173926
+2009,Santa Catarina,Tríplice Viral (SCR),20698,19052,20785,18371,20006,28861,18425,17366,26176,17180,21972,16531,245423
+2009,Santa Catarina,Imunoglobulina humana anti-Hepatite B (IGHAHB),29,37,58,52,64,31,32,36,48,49,103,112,651
+2009,Santa Catarina,Imunoglobulina humana anti-Rábica (IGHR),6,4,3,5,3,1,6,33,6,1,15,20,103
+2009,Santa Catarina,Imunoglobulina humana anti-Tetânica (IGHAT),156,100,92,199,137,50,38,45,45,54,81,86,1083
+2009,Santa Catarina,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,7,0,0,0,10,37,26,10,2,6,60,18,176
+2009,Santa Catarina,Soro anti-Aracnídico (AC),69,126,96,47,40,27,27,22,73,101,154,165,947
+2009,Santa Catarina,Soro anti-Botrópico (BO),280,233,252,165,78,37,49,48,75,173,316,190,1896
+2009,Santa Catarina,Soro anti-Botrópico-Crotálico (BC),25,10,10,0,0,0,0,0,0,0,1,0,46
+2009,Santa Catarina,Soro anti-Botrópico-Laquético (BL),0,0,0,2,0,1,0,0,0,0,0,0,3
+2009,Santa Catarina,Soro anti-Crotálico (CR),0,0,10,3,4,0,0,0,0,0,0,4,21
+2009,Santa Catarina,Soro anti-Diftérico (SAD),0,0,0,0,0,0,8,0,0,0,0,0,8
+2009,Santa Catarina,Soro anti-Elapídico (LP),1,0,0,0,0,0,0,5,0,0,0,1,7
+2009,Santa Catarina,Soro anti-Escorpiônico (ES),7,2,4,0,0,0,0,0,0,3,11,4,31
+2009,Santa Catarina,Soro anti-Lonomia (LN),89,39,53,32,21,1,0,0,0,10,10,76,331
+2009,Santa Catarina,Soro anti-Loxocélico (LX),40,50,16,16,15,1,5,13,12,10,3,0,181
+2009,Santa Catarina,Soro anti-Rábico (RB),156,107,142,102,111,95,117,66,104,149,186,134,1469
+2009,Santa Catarina,Soro anti-Tetânico (SAT),130,103,100,131,82,122,105,174,145,151,171,215,1629
+2009,Santa Catarina,Ignorado,16848,12631,16033,13773,13923,14859,13466,14079,15282,13922,14245,10455,169516

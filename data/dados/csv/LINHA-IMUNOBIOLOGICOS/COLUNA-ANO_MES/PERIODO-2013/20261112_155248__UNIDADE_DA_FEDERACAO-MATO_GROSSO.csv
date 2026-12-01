@@ -1,0 +1,57 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2013/Jan,2013/Fev,2013/Mar,2013/Abr,2013/Mai,2013/Jun,2013/Jul,2013/Ago,2013/Set,2013/Out,2013/Nov,2013/Dez,Total
+2013,Mato Grosso,Total,121617,139069,145343,154827,272015,364644,494574,261957,250956,183045,168177,154464,2710688
+2013,Mato Grosso,BCG (BCG),4916,4580,4302,4426,4591,4368,4384,4475,5191,4514,4472,4067,54286
+2013,Mato Grosso,BCG - Hanseníase (BCG),80,255,191,167,186,132,298,237,269,334,252,233,2634
+2013,Mato Grosso,Febre Amarela (FA),9806,13212,13788,15357,21356,18114,18287,18308,21870,16357,14484,11219,192158
+2013,Mato Grosso,Febre Tifóide (FT),0,0,0,0,0,0,0,1,0,0,0,0,1
+2013,Mato Grosso,Haemophilus influenzae tipo b (Hib),36,19,22,34,26,18,34,20,16,26,17,19,287
+2013,Mato Grosso,Hepatite A (HA),179,129,170,196,179,145,182,216,144,174,151,133,1998
+2013,Mato Grosso,Hepatite B (HB),15248,17247,18347,20566,22598,23407,25167,27722,30476,27808,23488,18532,270606
+2013,Mato Grosso,Hepatite B não soroconversão,0,0,0,0,0,0,1064,1627,795,474,680,306,4946
+2013,Mato Grosso,Influenza (INF),586,649,375,875,9062,4833,11063,10253,6362,2098,952,1155,48263
+2013,Mato Grosso,Influenza (Campanha) (INF),0,0,0,2081,82118,115316,129447,22855,0,0,0,4573,356390
+2013,Mato Grosso,Influenza (Gestantes) (INF),75,103,7,61,4443,7370,9345,2648,820,637,415,723,26647
+2013,Mato Grosso,Meningococo A/C (MnAC),0,1,0,0,0,0,0,2,1,1,0,1,6
+2013,Mato Grosso,Raiva - Cultivo Celular/Vero (RV),1720,2077,2285,2137,2507,2210,2178,2089,2336,2194,2349,1844,25926
+2013,Mato Grosso,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,22,6,28,31,16,10,113
+2013,Mato Grosso,Varicela,162,215,163,156,126,166,161,487,279,350,412,214,2891
+2013,Mato Grosso,Dupla Adulto (dT),16002,20507,21618,25345,34658,27905,39521,35192,39443,35309,33109,25729,354338
+2013,Mato Grosso,Dupla Infantil (DT),0,0,0,9,0,0,0,0,0,0,0,0,9
+2013,Mato Grosso,Dupla Viral (rotina) (SR),0,1,2,0,1,2,0,0,0,0,0,0,6
+2013,Mato Grosso,Hexavalente (HX),51,0,59,68,74,0,67,109,70,72,104,104,778
+2013,Mato Grosso,Poliomielite inativada (VIP),363,281,261,299,190,214,176,373,230,110,61,80,2638
+2013,Mato Grosso,Meningocócica Conjugada - C (MncC),10772,12470,11956,11591,11889,12829,13413,16002,16934,13131,12090,11094,154171
+2013,Mato Grosso,Oral Poliomielite (VOP),4990,4386,4312,3356,3401,8410,1644,2106,884,541,311,270,34611
+2013,Mato Grosso,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,51145,150300,5820,0,0,0,1055,208320
+2013,Mato Grosso,Oral de Rotavírus Humano (VORH),7258,7736,8105,7648,8051,8393,9118,10548,10366,8593,8329,7510,101655
+2013,Mato Grosso,Pentavalente (DTP+HB+Hib) (PENTA),10062,10453,11844,11485,12331,13196,13771,16554,16223,13213,13163,11806,154101
+2013,Mato Grosso,Pneumocócica 10valente,14408,15320,15353,14729,15408,17201,17243,20717,22006,17116,16251,14955,200707
+2013,Mato Grosso,Pneumocócica Conjugada 7 Valente (Pnc7),0,0,0,18,0,0,0,0,0,0,0,0,18
+2013,Mato Grosso,Pneumocócica Polissacarídica 23 Valente (Pn23),89,213,112,144,337,287,304,356,213,292,307,224,2878
+2013,Mato Grosso,Pneumocócica 13 valente,58,0,0,62,70,0,70,87,60,60,0,76,543
+2013,Mato Grosso,Tetravalente (DTP/Hib) (TETRA),1114,626,503,232,320,199,0,0,0,0,0,0,2994
+2013,Mato Grosso,Tríplice Acelular (DTPa),33,56,44,65,42,38,87,116,57,65,44,43,690
+2013,Mato Grosso,Tríplice Bacteriana (DTP),5628,7134,7321,7661,8254,11674,10622,12751,15400,6609,5821,4885,103760
+2013,Mato Grosso,Tríplice Viral (SCR),7364,9065,11068,12657,14766,20672,17398,26967,34241,11755,9881,7589,183423
+2013,Mato Grosso,Imunoglobulina humana anti-Hepatite B (IGHAHB),10,11,8,22,24,8,15,15,19,22,9,17,180
+2013,Mato Grosso,Imunoglobulina humana anti-Rábica (IGHR),1,0,0,0,0,15,0,0,0,0,5,0,21
+2013,Mato Grosso,Imunoglobulina humana anti-Tetânica (IGHAT),1,0,0,0,2,0,0,1,0,0,0,0,4
+2013,Mato Grosso,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,0,1,0,0,1,0,18,15,38,61,23,10,167
+2013,Mato Grosso,Soro anti-Aracnídico (AC),31,28,19,8,54,41,44,7,20,4,2,5,263
+2013,Mato Grosso,Soro anti-Botrópico (BO),391,385,503,363,442,301,381,196,260,310,311,328,4171
+2013,Mato Grosso,Soro anti-Botrópico-Crotálico (BC),33,60,51,78,86,56,34,44,53,36,81,33,645
+2013,Mato Grosso,Soro anti-Botrópico-Laquético (BL),98,50,32,46,58,34,41,34,35,13,34,15,490
+2013,Mato Grosso,Soro anti-Botulínico (BTU),0,0,0,0,0,0,0,0,0,0,1,0,1
+2013,Mato Grosso,Soro anti-Crotálico (CR),29,27,16,19,35,40,34,24,0,0,41,40,305
+2013,Mato Grosso,Soro anti-Diftérico (SAD),0,0,0,0,2,0,0,1,0,0,0,0,3
+2013,Mato Grosso,Soro anti-Elapídico (LP),15,0,4,11,0,0,4,10,0,0,0,0,44
+2013,Mato Grosso,Soro anti-Escorpiônico (ES),67,99,77,71,128,77,111,84,88,93,59,41,995
+2013,Mato Grosso,Soro anti-Rábico (RB),165,180,170,192,169,137,277,142,145,276,203,153,2209
+2013,Mato Grosso,Soro anti-Tetânico (SAT),162,134,92,130,140,82,184,117,123,209,183,101,1657
+2013,Mato Grosso,Esq.Seq. VIP/VOP,9418,11359,12019,12256,13690,15609,17097,21712,24188,16927,16300,22072,192647
+2013,Mato Grosso,Penta inativada (DTPa/Hib/Vip),0,0,0,0,0,0,14,20,1,0,4,1,40
+2013,Mato Grosso,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,42,139,568,2563,2547,2392,8251
+2013,Mato Grosso,HPV Quadrivalente - Feminino,0,0,0,0,0,0,0,0,71,0,0,0,71
+2013,Mato Grosso,Rotavírus pentavalente,0,0,0,0,0,0,47,0,3,45,93,85,273
+2013,Mato Grosso,HPV,196,0,144,206,200,0,412,406,0,0,260,344,2168
+2013,Mato Grosso,dTpa,0,0,0,0,0,0,453,346,630,622,862,378,3291

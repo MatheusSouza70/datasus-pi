@@ -1,0 +1,24 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,350370 ARIRANHA,Total,356,354,362,328,455,434,431,644,590,291,316,282,4843
+2019,São Paulo,350370 ARIRANHA,BCG (BCG),0,0,0,0,0,1,0,1,1,1,1,1,6
+2019,São Paulo,350370 ARIRANHA,Febre Amarela (FA),14,18,24,8,23,13,12,12,6,10,21,16,177
+2019,São Paulo,350370 ARIRANHA,Hepatite A (HA),6,4,4,5,10,9,7,6,4,6,7,3,71
+2019,São Paulo,350370 ARIRANHA,Hepatite B (HB),9,23,27,26,57,68,69,91,59,22,22,77,550
+2019,São Paulo,350370 ARIRANHA,Influenza (INF),0,0,0,3,1,1,0,0,0,0,0,0,5
+2019,São Paulo,350370 ARIRANHA,Raiva - Cultivo Celular/Vero (RV),4,0,0,0,0,0,0,0,0,2,2,0,8
+2019,São Paulo,350370 ARIRANHA,Varicela,19,16,16,12,15,3,7,14,11,10,10,7,140
+2019,São Paulo,350370 ARIRANHA,Dupla Adulto (dT),59,90,68,66,99,113,84,112,110,44,49,56,950
+2019,São Paulo,350370 ARIRANHA,Poliomielite inativada (VIP),26,17,26,26,22,20,12,19,24,13,15,12,232
+2019,São Paulo,350370 ARIRANHA,Meningocócica Conjugada - C (MncC),37,38,26,27,30,33,36,35,38,22,29,17,368
+2019,São Paulo,350370 ARIRANHA,Oral Poliomielite (VOP),21,15,19,16,23,13,13,14,12,11,11,8,176
+2019,São Paulo,350370 ARIRANHA,Oral de Rotavírus Humano (VORH),19,8,18,16,14,18,13,12,16,10,14,14,172
+2019,São Paulo,350370 ARIRANHA,Pentavalente (DTP+HB+Hib) (PENTA),26,17,26,24,25,19,11,1,0,11,30,0,190
+2019,São Paulo,350370 ARIRANHA,Pneumocócica 10valente,35,23,26,27,26,21,21,21,22,20,23,21,286
+2019,São Paulo,350370 ARIRANHA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,19,4,3,0,2,0,1,0,29
+2019,São Paulo,350370 ARIRANHA,Pneumocócica 13 valente,0,0,0,1,0,0,0,0,0,0,0,0,1
+2019,São Paulo,350370 ARIRANHA,Tríplice Bacteriana (DTP),21,15,19,17,20,13,15,14,12,11,12,8,177
+2019,São Paulo,350370 ARIRANHA,Tríplice Viral (SCR),35,28,29,28,41,46,102,273,240,88,58,33,1001
+2019,São Paulo,350370 ARIRANHA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",2,3,4,5,9,9,7,1,0,0,1,0,41
+2019,São Paulo,350370 ARIRANHA,HPV Quadrivalente - Feminino,7,15,11,9,6,9,5,7,13,3,3,1,89
+2019,São Paulo,350370 ARIRANHA,HPV Quadrivalente - Masculino,8,6,8,5,4,12,7,9,14,5,4,4,86
+2019,São Paulo,350370 ARIRANHA,dTpa,8,18,11,7,11,9,7,2,6,2,3,4,88

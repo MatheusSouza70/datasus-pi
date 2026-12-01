@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,351940 IBIRA,Total,522,500,472,523,431,345,445,1411,397,429,596,271,6342
+2019,São Paulo,351940 IBIRA,BCG (BCG),0,0,1,2,2,0,0,7,2,3,4,0,21
+2019,São Paulo,351940 IBIRA,Febre Amarela (FA),23,31,25,22,12,19,19,19,11,16,29,15,241
+2019,São Paulo,351940 IBIRA,Hepatite A (HA),7,12,14,9,9,6,17,13,9,16,13,2,127
+2019,São Paulo,351940 IBIRA,Hepatite B (HB),21,16,13,38,32,20,12,13,18,19,40,14,256
+2019,São Paulo,351940 IBIRA,Influenza (INF),0,0,0,0,1,3,0,0,0,0,0,0,4
+2019,São Paulo,351940 IBIRA,Raiva - Cultivo Celular/Vero (RV),0,1,1,0,0,0,0,0,0,0,0,2,4
+2019,São Paulo,351940 IBIRA,Varicela,10,25,11,13,8,2,10,38,18,26,23,8,192
+2019,São Paulo,351940 IBIRA,Dupla Adulto (dT),81,82,70,115,52,62,62,82,70,27,90,50,843
+2019,São Paulo,351940 IBIRA,Poliomielite inativada (VIP),32,29,40,28,41,32,39,31,25,40,26,27,390
+2019,São Paulo,351940 IBIRA,Meningocócica Conjugada - C (MncC),57,60,56,54,38,56,45,53,44,37,48,27,575
+2019,São Paulo,351940 IBIRA,Oral Poliomielite (VOP),25,31,23,25,25,9,39,39,28,31,18,9,302
+2019,São Paulo,351940 IBIRA,Oral de Rotavírus Humano (VORH),25,19,27,22,31,20,20,20,13,25,21,23,266
+2019,São Paulo,351940 IBIRA,Pentavalente (DTP+HB+Hib) (PENTA),39,31,63,32,45,17,21,1,0,48,70,3,370
+2019,São Paulo,351940 IBIRA,Pneumocócica 10valente,51,37,49,46,48,39,41,40,29,44,40,31,495
+2019,São Paulo,351940 IBIRA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,5,1,0,10,4,3,4,1,1,1,0,30
+2019,São Paulo,351940 IBIRA,Tríplice Bacteriana (DTP),23,29,3,23,23,11,38,20,0,0,0,0,170
+2019,São Paulo,351940 IBIRA,Tríplice Viral (SCR),27,34,28,35,17,14,19,979,90,63,137,37,1480
+2019,São Paulo,351940 IBIRA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7,2,9,9,9,6,16,0,0,0,0,0,58
+2019,São Paulo,351940 IBIRA,HPV Quadrivalente - Feminino,37,16,15,13,6,2,6,15,20,8,9,2,149
+2019,São Paulo,351940 IBIRA,HPV Quadrivalente - Masculino,32,27,12,9,5,10,11,13,9,10,9,4,151
+2019,São Paulo,351940 IBIRA,dTpa,25,13,11,28,17,13,27,24,10,15,18,17,218

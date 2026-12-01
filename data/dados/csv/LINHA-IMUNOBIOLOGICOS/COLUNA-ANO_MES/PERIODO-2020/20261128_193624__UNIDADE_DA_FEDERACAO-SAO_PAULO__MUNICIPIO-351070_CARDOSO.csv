@@ -1,0 +1,26 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,351070 CARDOSO,Total,569,566,444,356,418,372,468,1070,458,403,506,260,5890
+2020,São Paulo,351070 CARDOSO,BCG (BCG),2,0,1,0,0,0,3,2,2,2,0,1,13
+2020,São Paulo,351070 CARDOSO,Febre Amarela (FA),41,117,45,37,36,29,18,38,36,32,53,18,500
+2020,São Paulo,351070 CARDOSO,Hepatite A (HA),9,7,9,8,9,7,10,6,11,4,8,5,93
+2020,São Paulo,351070 CARDOSO,Hepatite B (HB),75,50,45,19,42,26,19,72,37,26,27,19,457
+2020,São Paulo,351070 CARDOSO,Hepatite B não soroconversão,0,1,0,0,0,0,0,0,0,1,0,0,2
+2020,São Paulo,351070 CARDOSO,Influenza (INF),0,0,0,1,0,0,5,2,0,0,0,0,8
+2020,São Paulo,351070 CARDOSO,Raiva - Cultivo Celular/Vero (RV),2,0,0,4,1,2,3,3,4,3,0,3,25
+2020,São Paulo,351070 CARDOSO,Varicela,25,12,20,23,21,22,22,24,18,17,21,9,234
+2020,São Paulo,351070 CARDOSO,Dupla Adulto (dT),62,65,57,31,65,40,57,149,68,50,72,22,738
+2020,São Paulo,351070 CARDOSO,Poliomielite inativada (VIP),33,22,24,25,30,27,25,26,21,25,26,22,306
+2020,São Paulo,351070 CARDOSO,Meningocócica Conjugada - C (MncC),46,57,43,27,34,29,29,28,24,19,35,23,394
+2020,São Paulo,351070 CARDOSO,Oral Poliomielite (VOP),27,7,20,20,13,20,22,34,24,22,22,12,243
+2020,São Paulo,351070 CARDOSO,Oral de Rotavírus Humano (VORH),23,16,16,18,15,16,14,21,17,14,15,15,200
+2020,São Paulo,351070 CARDOSO,Pentavalente (DTP+HB+Hib) (PENTA),37,25,27,26,36,29,28,34,18,26,26,23,335
+2020,São Paulo,351070 CARDOSO,Pneumocócica 10valente,38,31,24,26,18,30,23,31,23,21,30,19,314
+2020,São Paulo,351070 CARDOSO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,1,10,2,1,2,2,0,4,0,0,22
+2020,São Paulo,351070 CARDOSO,Tríplice Bacteriana (DTP),33,16,23,21,26,25,24,29,21,15,21,11,265
+2020,São Paulo,351070 CARDOSO,Tríplice Viral (SCR),66,69,60,38,37,37,123,481,83,71,69,23,1157
+2020,São Paulo,351070 CARDOSO,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,1,0,0,0,0,0,1
+2020,São Paulo,351070 CARDOSO,HPV Quadrivalente - Feminino,14,29,10,4,10,6,10,33,15,14,19,7,171
+2020,São Paulo,351070 CARDOSO,HPV Quadrivalente - Masculino,14,25,16,3,7,8,6,11,9,10,19,5,133
+2020,São Paulo,351070 CARDOSO,dT/dTpa Gestante,9,8,1,6,3,4,3,6,0,2,5,6,53
+2020,São Paulo,351070 CARDOSO,Meningocócica ACWY135,0,0,0,3,4,10,12,27,22,21,31,9,139
+2020,São Paulo,351070 CARDOSO,dTpa,13,9,2,6,9,4,9,11,5,4,7,8,87

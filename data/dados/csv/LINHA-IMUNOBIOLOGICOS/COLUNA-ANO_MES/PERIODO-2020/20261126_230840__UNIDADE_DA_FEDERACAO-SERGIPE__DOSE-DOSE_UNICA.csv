@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,Sergipe,Dose única,Total,3329,5598,5511,3578,4519,3202,3544,4863,2395,4384,2485,2349,45757
+2020,Sergipe,Dose única,BCG (BCG),2181,2366,2504,2129,2393,2441,2657,2512,2032,1926,1934,2235,27310
+2020,Sergipe,Dose única,BCG - Hanseníase (BCG),7,27,4,1,2,0,0,19,7,6,4,4,81
+2020,Sergipe,Dose única,Haemophilus influenzae tipo b (Hib),8,7,0,0,1,1,0,1,0,1,0,0,19
+2020,Sergipe,Dose única,Influenza (INF),2,9,789,743,1533,403,556,2006,86,238,82,5,6452
+2020,Sergipe,Dose única,Meningocócica Conjugada - C (MncC),1002,3079,2143,629,507,284,232,192,153,598,115,30,8964
+2020,Sergipe,Dose única,Pneumocócica 10valente,34,23,18,27,26,19,25,35,31,57,27,14,336
+2020,Sergipe,Dose única,Tríplice Viral (SCR),12,18,15,9,12,7,18,21,12,1394,247,13,1778
+2020,Sergipe,Dose única,"Tetraviral (sarampo, rubéola, caxumbae varicela)",75,64,35,39,40,46,49,76,62,106,76,44,712
+2020,Sergipe,Dose única,Meningocócica ACWY135,8,5,3,1,5,1,7,1,12,58,0,4,105

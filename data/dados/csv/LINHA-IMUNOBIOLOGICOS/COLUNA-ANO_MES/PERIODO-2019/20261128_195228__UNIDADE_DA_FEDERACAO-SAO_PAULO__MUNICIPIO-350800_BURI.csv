@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,350800 BURI,Total,910,1836,773,1001,1096,719,959,1096,942,913,750,551,11546
+2019,São Paulo,350800 BURI,BCG (BCG),4,3,5,3,3,5,2,3,0,0,0,0,28
+2019,São Paulo,350800 BURI,Febre Amarela (FA),68,708,86,75,56,39,52,44,17,68,39,24,1276
+2019,São Paulo,350800 BURI,Hepatite A (HA),28,22,16,26,34,19,30,27,29,35,34,28,328
+2019,São Paulo,350800 BURI,Hepatite B (HB),14,29,16,25,47,24,23,33,23,30,20,17,301
+2019,São Paulo,350800 BURI,Hepatite B não soroconversão,0,0,0,0,0,2,0,0,0,0,0,2,4
+2019,São Paulo,350800 BURI,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,0,0,4,1,0,0,0,5
+2019,São Paulo,350800 BURI,Varicela,54,67,20,27,40,20,48,48,40,50,39,33,486
+2019,São Paulo,350800 BURI,Dupla Adulto (dT),41,161,48,114,113,55,69,90,98,80,61,30,960
+2019,São Paulo,350800 BURI,Poliomielite inativada (VIP),112,73,86,81,98,76,111,91,77,73,66,52,996
+2019,São Paulo,350800 BURI,Meningocócica Conjugada - C (MncC),101,145,105,124,133,101,109,120,63,86,60,59,1206
+2019,São Paulo,350800 BURI,Oral Poliomielite (VOP),51,68,36,54,73,37,50,34,32,91,36,37,599
+2019,São Paulo,350800 BURI,Oral de Rotavírus Humano (VORH),62,50,51,63,68,54,74,47,51,47,37,36,640
+2019,São Paulo,350800 BURI,Pentavalente (DTP+HB+Hib) (PENTA),112,73,101,126,121,75,113,92,36,23,119,43,1034
+2019,São Paulo,350800 BURI,Pneumocócica 10valente,94,83,64,109,105,80,107,87,77,75,54,61,996
+2019,São Paulo,350800 BURI,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,7,0,0,1,0,0,1,0,9
+2019,São Paulo,350800 BURI,Tríplice Bacteriana (DTP),51,70,18,10,49,39,54,48,50,60,0,1,450
+2019,São Paulo,350800 BURI,Tríplice Viral (SCR),59,49,21,60,53,31,78,235,277,156,134,91,1244
+2019,São Paulo,350800 BURI,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,9,16,27,33,18,0,0,0,0,0,0,103
+2019,São Paulo,350800 BURI,HPV Quadrivalente - Feminino,13,99,34,22,21,16,12,22,31,7,11,15,303
+2019,São Paulo,350800 BURI,HPV Quadrivalente - Masculino,13,102,37,36,25,13,10,42,21,9,10,6,324
+2019,São Paulo,350800 BURI,dTpa,33,25,13,19,17,15,17,28,19,23,29,16,254

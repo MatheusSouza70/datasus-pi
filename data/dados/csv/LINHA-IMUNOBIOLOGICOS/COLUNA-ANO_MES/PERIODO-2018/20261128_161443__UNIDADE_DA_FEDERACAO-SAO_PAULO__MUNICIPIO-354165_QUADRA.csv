@@ -1,0 +1,21 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,354165 QUADRA,Total,147,48,40,36,107,43,83,116,65,80,36,45,846
+2018,São Paulo,354165 QUADRA,BCG (BCG),2,1,0,0,0,0,1,0,1,0,0,0,5
+2018,São Paulo,354165 QUADRA,Febre Amarela (FA),2,1,3,2,7,2,2,1,4,1,3,1,29
+2018,São Paulo,354165 QUADRA,Hepatite A (HA),3,1,0,0,1,1,3,3,4,6,0,1,23
+2018,São Paulo,354165 QUADRA,Hepatite B (HB),8,2,1,3,17,3,7,5,2,3,0,3,54
+2018,São Paulo,354165 QUADRA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,1,0,0,0,0,0,0,0,1
+2018,São Paulo,354165 QUADRA,Varicela,3,0,1,0,4,1,5,1,1,0,0,1,17
+2018,São Paulo,354165 QUADRA,Dupla Adulto (dT),42,1,1,7,16,7,13,13,5,8,0,6,119
+2018,São Paulo,354165 QUADRA,Poliomielite inativada (VIP),10,11,5,6,8,5,6,9,5,10,7,5,87
+2018,São Paulo,354165 QUADRA,Meningocócica Conjugada - C (MncC),13,4,9,3,10,5,7,12,10,8,7,7,95
+2018,São Paulo,354165 QUADRA,Oral Poliomielite (VOP),4,3,0,0,5,1,4,7,4,4,0,0,32
+2018,São Paulo,354165 QUADRA,Oral de Rotavírus Humano (VORH),6,5,3,4,6,4,4,8,5,7,4,5,61
+2018,São Paulo,354165 QUADRA,Pentavalente (DTP+HB+Hib) (PENTA),11,11,5,6,8,5,6,9,5,10,7,5,88
+2018,São Paulo,354165 QUADRA,Pneumocócica 10valente,10,5,6,4,10,4,8,13,7,4,7,5,83
+2018,São Paulo,354165 QUADRA,Tríplice Bacteriana (DTP),5,1,1,0,3,2,3,6,5,6,0,2,34
+2018,São Paulo,354165 QUADRA,Tríplice Viral (SCR),10,0,3,0,5,1,8,10,2,3,1,1,44
+2018,São Paulo,354165 QUADRA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,0,5,4,6,0,1,16
+2018,São Paulo,354165 QUADRA,HPV Quadrivalente - Feminino,6,0,0,0,1,1,2,4,0,2,0,0,16
+2018,São Paulo,354165 QUADRA,HPV Quadrivalente - Masculino,11,1,1,0,1,1,3,6,1,0,0,1,26
+2018,São Paulo,354165 QUADRA,dTpa,1,1,1,1,4,0,1,4,0,2,0,1,16

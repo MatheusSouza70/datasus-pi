@@ -1,0 +1,2 @@
+﻿filter_id,filter_label,param_name,kind,position,text,value_raw,code,ref,extra,is_all
+I,Medidas,Incremento,medida,0,Doses_aplicadas,Doses_aplicadas|QT_DOSE,QT_DOSE,,,False

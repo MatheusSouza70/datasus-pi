@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,353600 PARAPUA,Total,466,384,331,556,530,503,492,591,685,522,362,232,5654
+2019,São Paulo,353600 PARAPUA,BCG (BCG),9,8,9,10,12,10,7,3,13,5,6,12,104
+2019,São Paulo,353600 PARAPUA,BCG - Hanseníase (BCG),0,0,1,0,0,0,0,0,0,0,0,0,1
+2019,São Paulo,353600 PARAPUA,Febre Amarela (FA),27,10,14,16,24,17,23,15,14,29,11,14,214
+2019,São Paulo,353600 PARAPUA,Hepatite A (HA),11,5,7,7,7,9,9,12,5,9,12,6,99
+2019,São Paulo,353600 PARAPUA,Hepatite B (HB),39,57,36,195,179,108,70,61,72,105,59,46,1027
+2019,São Paulo,353600 PARAPUA,Influenza (INF),0,0,0,2,25,12,0,0,0,0,0,0,39
+2019,São Paulo,353600 PARAPUA,Raiva - Cultivo Celular/Vero (RV),0,0,0,0,0,4,0,0,4,0,0,2,10
+2019,São Paulo,353600 PARAPUA,Varicela,17,7,7,6,8,11,15,19,15,18,18,9,150
+2019,São Paulo,353600 PARAPUA,Dupla Adulto (dT),80,95,58,111,118,80,70,100,167,89,35,26,1029
+2019,São Paulo,353600 PARAPUA,Hexavalente (HX),0,1,0,1,0,0,0,0,1,0,1,0,4
+2019,São Paulo,353600 PARAPUA,Poliomielite inativada (VIP),35,23,24,26,11,28,25,35,23,19,21,12,282
+2019,São Paulo,353600 PARAPUA,Meningocócica Conjugada - C (MncC),40,30,38,33,27,34,52,39,53,41,23,24,434
+2019,São Paulo,353600 PARAPUA,Oral Poliomielite (VOP),20,13,16,11,8,15,33,30,10,20,24,12,212
+2019,São Paulo,353600 PARAPUA,Oral de Rotavírus Humano (VORH),21,15,9,15,9,21,17,26,11,12,11,4,171
+2019,São Paulo,353600 PARAPUA,Pentavalente (DTP+HB+Hib) (PENTA),35,23,24,27,14,27,27,39,25,2,49,0,292
+2019,São Paulo,353600 PARAPUA,Pneumocócica 10valente,33,30,27,30,17,33,41,42,25,26,22,13,339
+2019,São Paulo,353600 PARAPUA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,1,1,0,0,0,1,0,2,4,0,0,9
+2019,São Paulo,353600 PARAPUA,Tríplice Bacteriana (DTP),22,11,14,10,14,18,25,28,8,2,5,0,157
+2019,São Paulo,353600 PARAPUA,Tríplice Viral (SCR),29,24,23,34,26,21,45,98,196,100,41,32,669
+2019,São Paulo,353600 PARAPUA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",6,6,8,7,6,9,10,4,2,1,4,2,65
+2019,São Paulo,353600 PARAPUA,HPV Quadrivalente - Feminino,13,9,3,3,8,12,4,3,11,10,9,4,89
+2019,São Paulo,353600 PARAPUA,HPV Quadrivalente - Masculino,10,6,6,6,7,7,11,12,17,11,4,6,103
+2019,São Paulo,353600 PARAPUA,dTpa,19,10,6,6,10,27,7,25,11,19,7,8,155

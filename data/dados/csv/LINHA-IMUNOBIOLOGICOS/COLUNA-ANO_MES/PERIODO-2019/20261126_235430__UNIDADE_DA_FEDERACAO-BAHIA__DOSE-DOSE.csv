@@ -1,0 +1,11 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,Bahia,Dose,Total,7655,7115,6589,7006,7163,5800,7081,20181,28864,34682,14663,7935,154734
+2019,Bahia,Dose,Febre Amarela (FA),0,62,0,0,5,0,0,0,16,0,2,0,85
+2019,Bahia,Dose,Hepatite B (HB),7580,6974,6503,6929,7089,5757,6969,6132,6761,6094,4973,3659,75420
+2019,Bahia,Dose,Dupla Viral (rotina) (SR),0,0,0,0,0,0,0,0,0,1,0,1,2
+2019,Bahia,Dose,Tríplice Viral (SCR),53,76,85,77,69,41,112,14049,22087,28587,9688,4268,79192
+2019,Bahia,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),0,0,1,0,0,0,0,0,0,0,0,0,1
+2019,Bahia,Dose,Soro anti-Botrópico (BO),16,0,0,0,0,1,0,0,0,0,0,7,24
+2019,Bahia,Dose,Soro anti-Crotálico (CR),4,0,0,0,0,0,0,0,0,0,0,0,4
+2019,Bahia,Dose,Soro anti-Escorpiônico (ES),2,0,0,0,0,0,0,0,0,0,0,0,2
+2019,Bahia,Dose,Soro anti-Rábico (RB),0,3,0,0,0,1,0,0,0,0,0,0,4

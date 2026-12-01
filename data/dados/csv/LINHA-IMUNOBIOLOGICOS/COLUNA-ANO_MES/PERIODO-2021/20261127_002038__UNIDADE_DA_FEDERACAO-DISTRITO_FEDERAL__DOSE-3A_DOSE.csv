@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Distrito Federal,3ª dose,Total,7912,6464,8157,7096,8909,7273,6809,6320,6203,6548,6353,6746,84790
+2021,Distrito Federal,3ª dose,Haemophilus influenzae tipo b (Hib),23,31,4,3,1,3,0,0,2,1,1,1,70
+2021,Distrito Federal,3ª dose,Hepatite B (HB),715,563,631,665,1447,1168,1026,637,610,565,622,800,9449
+2021,Distrito Federal,3ª dose,Hepatite B não soroconversão,15,21,17,22,27,43,40,25,39,22,18,22,311
+2021,Distrito Federal,3ª dose,Raiva - Cultivo Celular/Vero (RV),45,36,22,29,46,40,33,31,24,26,41,32,405
+2021,Distrito Federal,3ª dose,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,1,0,0,0,1,0,1,1,4
+2021,Distrito Federal,3ª dose,Dupla Adulto (dT),337,242,334,290,470,352,364,258,253,310,226,300,3736
+2021,Distrito Federal,3ª dose,Hexavalente (HX),231,235,237,188,226,158,172,193,176,199,229,223,2467
+2021,Distrito Federal,3ª dose,Poliomielite inativada (VIP),2792,2280,3024,2632,2958,2487,2306,2295,2284,2443,2310,2390,30201
+2021,Distrito Federal,3ª dose,Oral Poliomielite (VOP),1,0,1,0,2,0,2,0,5,5,2,0,18
+2021,Distrito Federal,3ª dose,Pentavalente (DTP+HB+Hib) (PENTA),2903,2322,3092,2696,3047,2480,2357,2349,2315,2464,2304,2375,30704
+2021,Distrito Federal,3ª dose,Pneumocócica 10valente,6,1,6,8,6,3,4,4,5,9,7,12,71
+2021,Distrito Federal,3ª dose,Pneumocócica 13 valente,273,248,244,169,228,163,168,173,162,170,225,215,2438
+2021,Distrito Federal,3ª dose,Tríplice Acelular (DTPa),38,22,14,3,4,1,0,0,1,0,0,0,83
+2021,Distrito Federal,3ª dose,Tríplice Bacteriana (DTP),3,0,0,0,1,2,0,2,2,0,1,1,12
+2021,Distrito Federal,3ª dose,HPV Quadrivalente - Feminino,96,75,95,80,91,96,56,69,89,77,93,78,995
+2021,Distrito Federal,3ª dose,HPV Quadrivalente - Masculino,45,32,43,37,29,27,30,19,32,27,26,30,377
+2021,Distrito Federal,3ª dose,dT/dTpa Gestante,74,58,94,60,71,48,43,50,36,60,31,46,671
+2021,Distrito Federal,3ª dose,Rotavírus pentavalente,212,190,174,129,172,119,134,137,128,120,165,160,1840
+2021,Distrito Federal,3ª dose,Meningocócica ACWY135,39,45,48,29,31,34,25,25,14,16,14,23,343
+2021,Distrito Federal,3ª dose,dTpa,25,13,30,16,21,16,9,14,5,12,14,13,188
+2021,Distrito Federal,3ª dose,Meningocócica  B,39,50,47,40,30,33,40,39,20,22,23,24,407

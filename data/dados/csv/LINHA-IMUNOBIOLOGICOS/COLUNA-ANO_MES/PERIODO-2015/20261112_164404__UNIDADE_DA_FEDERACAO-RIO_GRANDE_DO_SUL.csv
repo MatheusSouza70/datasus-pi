@@ -1,0 +1,53 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2015/Jan,2015/Fev,2015/Mar,2015/Abr,2015/Mai,2015/Jun,2015/Jul,2015/Ago,2015/Set,2015/Out,2015/Nov,2015/Dez,Total
+2015,Rio Grande do Sul,Total,364414,319915,492957,398984,384641,350584,398206,662851,384850,366514,342902,291908,4758726
+2015,Rio Grande do Sul,BCG (BCG),13486,12419,13880,13222,12096,12801,12979,13488,11518,11708,10719,11153,149469
+2015,Rio Grande do Sul,BCG - Hanseníase (BCG),0,26,16,24,41,6,44,21,64,2,132,69,445
+2015,Rio Grande do Sul,Febre Amarela (FA),16741,13020,18759,14524,11928,12984,19277,66870,21892,19750,20977,17954,254676
+2015,Rio Grande do Sul,Febre Tifóide (FT),5,1,6,4,1,2,1,4,1,1,1,1,28
+2015,Rio Grande do Sul,Haemophilus influenzae tipo b (Hib),7,4,0,0,1,0,0,150,166,133,120,95,676
+2015,Rio Grande do Sul,Hepatite A (HA),12649,11412,13881,11159,10653,10403,12330,23247,9075,9170,9064,7074,140117
+2015,Rio Grande do Sul,Hepatite B (HB),35991,35647,45102,39350,36981,32513,35291,33338,31226,27845,24654,16783,394721
+2015,Rio Grande do Sul,Hepatite B não soroconversão,590,519,861,527,535,382,738,680,477,373,322,213,6217
+2015,Rio Grande do Sul,Influenza (INF),275,21,10,11713,26818,10183,11045,7608,1499,1069,1282,2715,74238
+2015,Rio Grande do Sul,Influenza (Gestantes) (INF),93,6,0,144,85,147,219,335,300,294,239,148,2010
+2015,Rio Grande do Sul,Meningococo A/C (MnAC),32,19,261,28,69,58,185,590,65,46,16,20,1389
+2015,Rio Grande do Sul,Raiva - Cultivo Celular/Vero (RV),3201,2345,1235,1940,2050,1584,1998,2117,2041,1631,1082,533,21757
+2015,Rio Grande do Sul,Raiva - Cultivo Celular/Embrionário (RG),52,130,55,37,31,62,4,0,0,77,48,0,496
+2015,Rio Grande do Sul,Varicela,688,571,750,666,533,633,553,652,321,312,2318,1865,9862
+2015,Rio Grande do Sul,Dupla Adulto (dT),50040,45308,53992,46599,50192,42037,42704,41866,35363,35486,34324,26670,504581
+2015,Rio Grande do Sul,Dupla Infantil (DT),1,0,7,5,0,1,0,1,0,0,0,0,15
+2015,Rio Grande do Sul,Dupla Viral (rotina) (SR),0,0,186,0,0,0,0,0,0,0,0,0,186
+2015,Rio Grande do Sul,Hexavalente (HX),308,371,346,285,334,345,367,418,236,447,72,19,3548
+2015,Rio Grande do Sul,Poliomielite inativada (VIP),12476,10456,13975,13390,13525,16623,18372,29791,17008,17440,17600,16028,196684
+2015,Rio Grande do Sul,Meningocócica Conjugada - C (MncC),32716,28037,33771,30082,30990,31514,41445,96647,29914,30723,30897,27576,444312
+2015,Rio Grande do Sul,Oral Poliomielite (VOP),12992,11440,15673,13558,15304,15479,20426,65717,16551,17685,18899,16918,240642
+2015,Rio Grande do Sul,Oral de Rotavírus Humano (VORH),22629,18753,23012,21688,21168,23577,24364,28577,20797,21631,20488,18661,265345
+2015,Rio Grande do Sul,Pentavalente (DTP+HB+Hib) (PENTA),34692,28796,35810,31375,31434,34128,37033,48980,31296,34108,33322,30820,411794
+2015,Rio Grande do Sul,Pneumocócica 10valente,44271,37563,45113,40104,40310,42792,47745,64923,38756,40767,41109,36945,520398
+2015,Rio Grande do Sul,Pneumocócica Polissacarídica 23 Valente (Pn23),278,138,301,330,1200,452,787,441,287,157,143,100,4614
+2015,Rio Grande do Sul,Pneumocócica 13 valente,329,454,433,496,302,378,427,505,452,461,385,260,4882
+2015,Rio Grande do Sul,Tríplice Acelular (DTPa),8070,7053,9189,8648,8288,6854,7011,6587,12344,12956,13986,14404,115390
+2015,Rio Grande do Sul,Tríplice Bacteriana (DTP),15468,14115,18338,15866,18306,14920,19058,64010,14392,13227,14432,11615,233747
+2015,Rio Grande do Sul,Tríplice Viral (SCR),14658,13821,18353,15833,15573,13759,17042,32516,12408,12241,14853,13959,195016
+2015,Rio Grande do Sul,Imunoglobulina humana anti-Hepatite B (IGHAHB),49,11,20,4,11,4,17,11,32,9,8,11,187
+2015,Rio Grande do Sul,Imunoglobulina humana anti-Rábica (IGHR),50,22,52,9,13,16,2,7,2,6,10,18,207
+2015,Rio Grande do Sul,Imunoglobulina humana anti-Tetânica (IGHAT),11,5,16,2,4,2,10,6,3,5,3,19,86
+2015,Rio Grande do Sul,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,23,1,0,12,23,1,10,17,0,10,5,1,103
+2015,Rio Grande do Sul,Soro anti-Aracnídico (AC),12,40,13,1,26,5,1,15,1,16,36,41,207
+2015,Rio Grande do Sul,Soro anti-Botrópico (BO),128,292,288,163,40,81,51,130,101,134,187,212,1807
+2015,Rio Grande do Sul,Soro anti-Botrópico-Crotálico (BC),20,0,0,0,4,0,0,0,14,0,0,0,38
+2015,Rio Grande do Sul,Soro anti-Crotálico (CR),8,1,0,8,0,0,0,50,0,22,0,5,94
+2015,Rio Grande do Sul,Soro anti-Diftérico (SAD),0,0,0,0,0,1,0,0,0,0,0,0,1
+2015,Rio Grande do Sul,Soro anti-Escorpiônico (ES),0,10,0,0,0,0,0,0,0,0,0,0,10
+2015,Rio Grande do Sul,Soro anti-Lonomia (LN),2,10,11,1,9,0,0,0,1,11,0,5,50
+2015,Rio Grande do Sul,Soro anti-Loxocélico (LX),0,5,10,0,0,0,5,10,0,5,17,27,79
+2015,Rio Grande do Sul,Soro anti-Rábico (RB),31,66,47,42,61,48,30,36,29,36,39,58,523
+2015,Rio Grande do Sul,Soro anti-Tetânico (SAT),7,19,38,18,13,20,11,20,23,1,34,8,212
+2015,Rio Grande do Sul,Esq.Seq. VIP/VOP,21992,18691,21942,18465,19280,16037,15634,12634,9781,10413,9340,8070,182279
+2015,Rio Grande do Sul,Penta inativada (DTPa/Hib/Vip),156,169,169,179,140,133,183,214,148,54,89,24,1658
+2015,Rio Grande do Sul,"Tetraviral (sarampo, rubéola, caxumbae varicela)",7319,6579,6877,6289,6286,6098,7894,17000,7560,7579,6034,5692,91207
+2015,Rio Grande do Sul,HPV Quadrivalente - Feminino,1488,1295,99544,41901,9689,3337,2687,2520,58112,38142,15455,5022,279192
+2015,Rio Grande do Sul,HPV Quadrivalente - Masculino,18,20,227,67,78,21,56,20,513,248,65,23,1356
+2015,Rio Grande do Sul,"HEPATITE A, B RECOMBINANTE",17,25,18,25,19,16,13,16,8,7,13,13,190
+2015,Rio Grande do Sul,Rotavírus pentavalente,95,133,176,179,197,137,157,66,73,76,83,61,1433
+2015,Rio Grande do Sul,HPV,250,76,194,22,0,10,0,0,0,0,0,0,552

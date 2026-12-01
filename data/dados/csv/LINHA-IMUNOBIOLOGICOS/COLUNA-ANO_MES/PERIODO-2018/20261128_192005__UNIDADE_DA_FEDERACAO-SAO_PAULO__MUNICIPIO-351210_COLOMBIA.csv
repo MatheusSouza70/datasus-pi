@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,São Paulo,351210 COLOMBIA,Total,464,277,341,301,268,223,319,671,175,264,233,162,3698
+2018,São Paulo,351210 COLOMBIA,BCG (BCG),4,5,6,6,11,5,7,12,9,6,5,7,83
+2018,São Paulo,351210 COLOMBIA,Febre Amarela (FA),91,45,11,20,1,11,7,9,8,7,13,4,227
+2018,São Paulo,351210 COLOMBIA,Hepatite A (HA),6,6,11,13,6,8,11,11,7,10,3,5,97
+2018,São Paulo,351210 COLOMBIA,Hepatite B (HB),16,16,14,11,3,4,4,8,4,1,4,1,86
+2018,São Paulo,351210 COLOMBIA,Influenza (INF),0,0,0,0,26,0,0,0,0,0,0,0,26
+2018,São Paulo,351210 COLOMBIA,Raiva - Cultivo Celular/Vero (RV),2,0,0,0,0,0,4,0,0,0,1,1,8
+2018,São Paulo,351210 COLOMBIA,Varicela,8,5,93,21,17,15,17,34,2,11,9,7,239
+2018,São Paulo,351210 COLOMBIA,Dupla Adulto (dT),77,57,26,30,19,16,27,25,6,12,13,9,317
+2018,São Paulo,351210 COLOMBIA,Poliomielite inativada (VIP),39,15,17,20,17,27,27,66,20,32,30,16,326
+2018,São Paulo,351210 COLOMBIA,Meningocócica Conjugada - C (MncC),33,23,25,29,33,25,38,40,20,32,31,28,357
+2018,São Paulo,351210 COLOMBIA,Oral Poliomielite (VOP),14,16,21,20,17,14,19,39,9,15,12,6,202
+2018,São Paulo,351210 COLOMBIA,Oral de Rotavírus Humano (VORH),18,8,12,18,11,14,18,23,18,25,20,9,194
+2018,São Paulo,351210 COLOMBIA,Pentavalente (DTP+HB+Hib) (PENTA),39,14,17,20,16,27,27,35,20,32,30,16,293
+2018,São Paulo,351210 COLOMBIA,Pneumocócica 10valente,41,17,22,24,19,17,32,33,21,32,23,18,299
+2018,São Paulo,351210 COLOMBIA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,5,0,0,1,0,0,0,0,6
+2018,São Paulo,351210 COLOMBIA,Tríplice Bacteriana (DTP),15,16,21,19,20,13,16,39,9,15,12,6,201
+2018,São Paulo,351210 COLOMBIA,Tríplice Viral (SCR),33,18,25,30,17,11,54,270,10,18,12,18,516
+2018,São Paulo,351210 COLOMBIA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,0,0,0,1,7,5,2,2,1,18
+2018,São Paulo,351210 COLOMBIA,HPV Quadrivalente - Feminino,13,5,8,5,5,5,3,11,2,5,3,4,69
+2018,São Paulo,351210 COLOMBIA,HPV Quadrivalente - Masculino,8,6,6,10,11,5,5,4,4,2,3,2,66
+2018,São Paulo,351210 COLOMBIA,dTpa,7,5,6,5,14,6,2,4,1,7,7,4,68

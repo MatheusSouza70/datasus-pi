@@ -1,0 +1,23 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,Dose,Total,32981,30828,33181,31405,33671,36559,184989,375913,113102,87739,56036,49181,1065585
+2019,São Paulo,Dose,Febre Amarela (FA),48,155,45,244,75,45,74,40,27,38,139,80,1010
+2019,São Paulo,Dose,Hepatite B (HB),31187,28412,31097,28816,30445,28614,28993,26363,24032,21911,20000,19704,319574
+2019,São Paulo,Dose,Dupla Viral (rotina) (SR),0,0,0,0,1,0,0,0,0,1,0,0,2
+2019,São Paulo,Dose,Tríplice Viral (SCR),1319,1963,1795,2160,3021,7739,155739,349289,88860,65438,35665,29254,742242
+2019,São Paulo,Dose,Imunoglobulina humana anti-Hepatite B (IGHAHB),24,18,13,9,14,18,10,11,13,14,11,1,156
+2019,São Paulo,Dose,Imunoglobulina humana anti-Rábica (IGHR),47,5,8,0,8,5,5,0,0,0,6,0,84
+2019,São Paulo,Dose,Imunoglobulina humana anti-Tetânica (IGHAT),36,34,43,2,45,38,43,45,47,65,52,2,452
+2019,São Paulo,Dose,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,12,29,10,0,4,3,6,5,16,19,15,1,120
+2019,São Paulo,Dose,Soro anti-Aracnídico (AC),42,38,7,12,17,15,23,12,11,6,15,24,222
+2019,São Paulo,Dose,Soro anti-Botrópico (BO),44,32,95,49,4,41,22,31,0,101,42,23,484
+2019,São Paulo,Dose,Soro anti-Botrópico-Crotálico (BC),7,15,0,6,0,0,0,0,0,0,8,0,36
+2019,São Paulo,Dose,Soro anti-Botrópico-Laquético (BL),70,0,6,0,0,0,0,0,0,0,0,0,76
+2019,São Paulo,Dose,Soro anti-Botulínico (BTU),3,22,12,7,0,0,3,0,0,0,9,0,56
+2019,São Paulo,Dose,Soro anti-Crotálico (CR),7,15,0,5,0,4,0,5,6,0,8,25,75
+2019,São Paulo,Dose,Soro anti-Diftérico (SAD),0,0,0,2,0,0,0,0,0,0,0,0,2
+2019,São Paulo,Dose,Soro anti-Elapídico (LP),0,0,0,10,0,10,0,0,0,0,0,0,20
+2019,São Paulo,Dose,Soro anti-Escorpiônico (ES),49,21,23,12,12,14,33,33,46,61,48,59,411
+2019,São Paulo,Dose,Soro anti-Lonomia (LN),10,0,5,0,0,0,0,0,0,0,0,0,15
+2019,São Paulo,Dose,Soro anti-Loxocélico (LX),0,0,0,0,0,0,0,0,0,5,0,0,5
+2019,São Paulo,Dose,Soro anti-Rábico (RB),47,53,6,49,8,2,21,67,43,53,15,7,371
+2019,São Paulo,Dose,Soro anti-Tetânico (SAT),29,16,16,22,17,11,17,12,1,27,3,1,172

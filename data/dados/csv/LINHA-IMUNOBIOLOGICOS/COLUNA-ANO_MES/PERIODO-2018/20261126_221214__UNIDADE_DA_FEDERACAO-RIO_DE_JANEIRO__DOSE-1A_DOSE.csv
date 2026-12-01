@@ -1,0 +1,36 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Rio de Janeiro,1ª dose,Total,236708,177108,211016,236805,251884,291897,196990,241702,165145,171437,153511,121758,2455961
+2018,Rio de Janeiro,1ª dose,Febre Tifóide (FT),0,1,0,0,0,12,0,0,0,0,0,0,13
+2018,Rio de Janeiro,1ª dose,Haemophilus influenzae tipo b (Hib),2,25,41,78,53,81,24,29,33,51,41,25,483
+2018,Rio de Janeiro,1ª dose,Hepatite A (HA),19961,12531,15944,16254,17069,34937,14830,18252,12631,14192,12413,9545,198559
+2018,Rio de Janeiro,1ª dose,Hepatite B (HB),26471,20551,23784,24286,26502,24390,14735,16953,14380,14262,11060,9480,226854
+2018,Rio de Janeiro,1ª dose,Hepatite B não soroconversão,450,303,632,346,773,461,347,239,239,202,118,82,4192
+2018,Rio de Janeiro,1ª dose,Influenza (INF),166,4,2,635,800,757,383,1753,494,353,300,227,5874
+2018,Rio de Janeiro,1ª dose,Raiva - Cultivo Celular/Vero (RV),4191,3323,3759,3638,3680,3538,1440,1194,1392,1688,1645,1460,30948
+2018,Rio de Janeiro,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),24,1,6,19,34,33,47,2,3,3,3,2,177
+2018,Rio de Janeiro,1ª dose,Varicela,14887,8109,10571,18141,20314,30965,15946,20576,13238,15328,15378,10906,194359
+2018,Rio de Janeiro,1ª dose,Dupla Adulto (dT),20424,17523,20033,19602,24594,18899,15740,18268,14527,15337,12316,11214,208477
+2018,Rio de Janeiro,1ª dose,Dupla Infantil (DT),2,0,3,2,0,0,0,1,0,0,1,1,10
+2018,Rio de Janeiro,1ª dose,Dupla Viral (rotina) (SR),0,0,0,9,0,0,0,0,0,0,0,0,9
+2018,Rio de Janeiro,1ª dose,Hexavalente (HX),496,224,454,324,241,824,38,66,45,72,179,50,3013
+2018,Rio de Janeiro,1ª dose,Poliomielite inativada (VIP),19398,16213,19151,20112,20176,20777,14075,15232,12304,14841,13575,10859,196713
+2018,Rio de Janeiro,1ª dose,Meningocócica Conjugada - C (MncC),19388,16562,18195,18328,20381,19543,12420,13580,13488,15729,13751,11948,193313
+2018,Rio de Janeiro,1ª dose,Oral Poliomielite (VOP),217,126,144,181,234,435,1014,3676,1050,703,534,471,8785
+2018,Rio de Janeiro,1ª dose,Oral de Rotavírus Humano (VORH),20120,17283,20609,21041,20802,21425,13929,14564,12261,14834,13565,10806,201239
+2018,Rio de Janeiro,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),20402,14056,13155,24439,23439,23173,15453,16114,13342,15905,14263,11133,204874
+2018,Rio de Janeiro,1ª dose,Pneumocócica 10valente,20346,17465,20279,21032,20963,21631,14805,15723,12608,15408,17067,11111,208438
+2018,Rio de Janeiro,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),183,84,199,255,1669,1286,23,92,18,36,23,12,3880
+2018,Rio de Janeiro,1ª dose,Pneumocócica 13 valente,514,267,445,336,265,989,35,83,53,76,212,59,3334
+2018,Rio de Janeiro,1ª dose,Tríplice Acelular (DTPa),88,59,88,98,119,55,33,29,34,52,33,25,713
+2018,Rio de Janeiro,1ª dose,Tríplice Bacteriana (DTP),428,333,435,557,548,579,1261,1724,829,568,968,828,9058
+2018,Rio de Janeiro,1ª dose,Tríplice Viral (SCR),24000,16745,23441,26314,27339,46355,43233,64929,26586,18968,15181,12724,345815
+2018,Rio de Janeiro,1ª dose,Esq.Seq. VIP/VOP,324,352,652,707,853,817,549,359,260,266,231,229,5599
+2018,Rio de Janeiro,1ª dose,Penta inativada (DTPa/Hib/Vip),89,38,251,59,114,106,2,6,5,9,2,0,681
+2018,Rio de Janeiro,1ª dose,"Tetraviral (sarampo, rubéola, caxumbae varicela)",0,0,0,3,3,5,21,12,16,18,37,29,144
+2018,Rio de Janeiro,1ª dose,HPV Quadrivalente - Feminino,10264,5651,7292,8389,9072,7939,7607,8654,6781,5341,3953,3158,84101
+2018,Rio de Janeiro,1ª dose,HPV Quadrivalente - Masculino,8822,5170,6540,7082,7183,6385,6607,7156,5757,4138,3167,2515,70522
+2018,Rio de Janeiro,1ª dose,"HEPATITE A, B RECOMBINANTE",36,92,150,111,68,321,5,1,3,0,14,1,802
+2018,Rio de Janeiro,1ª dose,Rotavírus pentavalente,388,248,534,223,157,803,27,56,35,53,170,36,2730
+2018,Rio de Janeiro,1ª dose,Quadrupla viral,165,86,176,146,144,451,9,20,4,6,19,0,1226
+2018,Rio de Janeiro,1ª dose,Meningocócica ACWY135,1,3,21,16,9,14,33,31,60,76,121,98,483
+2018,Rio de Janeiro,1ª dose,dTpa,4461,3680,4030,4042,4286,3911,2319,2328,2669,2922,3171,2724,40543

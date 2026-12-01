@@ -1,0 +1,42 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2005/Jan,2005/Fev,2005/Mar,2005/Abr,2005/Mai,2005/Jun,2005/Jul,2005/Ago,2005/Set,2005/Out,2005/Nov,2005/Dez,Total
+2005,Amazonas,Total,143753,139823,161628,311003,212548,637807,196026,615956,200793,167702,177842,160650,3125531
+2005,Amazonas,BCG (BCG),7944,8008,8741,9603,11191,10153,10002,10555,9270,8723,8338,7873,110401
+2005,Amazonas,Febre Amarela (FA),12358,13069,17821,19642,29793,25579,23332,21232,18567,19080,16846,15887,233206
+2005,Amazonas,Haemophilus influenzae tipo b (Hib),2,0,0,0,166,0,3,3,0,3,0,6,183
+2005,Amazonas,Hepatite A (HA),3,0,0,0,0,0,0,2,0,10,0,8,23
+2005,Amazonas,Hepatite B (HB),23844,23578,30127,29193,33628,36684,30848,34041,31320,27434,30604,25522,356823
+2005,Amazonas,Influenza (INF),1483,849,0,2719,5977,7810,4288,9880,5135,888,1632,6823,47484
+2005,Amazonas,Influenza (Campanha) (INF),0,0,0,133016,0,0,0,0,0,0,0,0,133016
+2005,Amazonas,Raiva Humana,0,0,3,1,0,0,8,0,0,0,0,0,12
+2005,Amazonas,Raiva - Cultivo Celular/Vero (RV),915,957,1013,835,840,1002,679,1189,1079,1827,1329,938,12603
+2005,Amazonas,Varicela,253,205,75,189,140,137,117,17,112,44,595,197,2081
+2005,Amazonas,Dupla Adulto (dT),22774,24064,27105,31580,39896,41453,38982,40046,38764,32242,35270,26468,398644
+2005,Amazonas,Dupla Viral (rotina) (SR),19,283,50,53,30,0,0,0,0,0,0,32,467
+2005,Amazonas,Dupla Viral (mulheres idade fértil) (SR),37,3,35,0,0,0,0,0,0,0,0,11,86
+2005,Amazonas,Poliomielite inativada (VIP),19,0,0,0,0,216,17,7,0,16,3,11,289
+2005,Amazonas,Meningocócica Conjugada - C (MncC),0,0,0,0,0,0,5,11,0,0,0,0,16
+2005,Amazonas,Oral Poliomielite (VOP),23845,24399,25071,27750,25725,41075,24579,43691,27001,23289,25683,24613,336721
+2005,Amazonas,Oral Poliomielite 1ª etapa campanha  (VOP),0,0,0,0,0,386676,0,0,0,0,0,0,386676
+2005,Amazonas,Oral Poliomielite 2ª etapa campanha  (VOP),0,0,0,0,0,0,0,367887,0,0,0,0,367887
+2005,Amazonas,Pentavalente (DTP+HB+Hib) (PENTA),0,0,6,0,0,0,0,1,0,0,0,1,8
+2005,Amazonas,Pneumocócica Conjugada 7 Valente (Pnc7),8,0,0,0,0,0,12,11,50,8,0,7,96
+2005,Amazonas,Pneumocócica Polissacarídica 23 Valente (Pn23),2071,5,125,1550,1714,1358,1730,241,261,86,69,324,9534
+2005,Amazonas,Tetravalente (DTP/Hib) (TETRA),17850,16350,18629,18264,18474,22504,18847,22642,18951,17480,17491,17320,224802
+2005,Amazonas,Tríplice Acelular (DTPa),2,0,0,0,0,0,4,4,0,1,0,1,12
+2005,Amazonas,Tríplice Bacteriana (DTP),7894,8235,8563,11023,13434,23271,11546,20257,14449,8760,10049,8706,146187
+2005,Amazonas,Tríplice Viral (SCR),10460,8879,11721,13478,19246,24537,18433,29463,22319,14927,18156,14123,205742
+2005,Amazonas,Imunoglobulina humana anti-Hepatite B (IGHAHB),3,0,0,0,0,0,7,0,0,36,0,14,60
+2005,Amazonas,Imunoglobulina humana anti-Rábica (IGHR),0,0,0,0,0,0,0,0,2,7,4,0,13
+2005,Amazonas,Imunoglobulina humana anti-Tetânica (IGHAT),0,4,0,0,0,0,0,2,1137,972,6,2,2123
+2005,Amazonas,Imunoglobulina humana anti-Varicela Zóster (IGHVZ,7,0,0,0,0,0,0,0,0,18,0,3,28
+2005,Amazonas,Soro anti-Aracnídico (AC),3,2,1,6,7,9,1,4,4,2,4,0,43
+2005,Amazonas,Soro anti-Botrópico (BO),94,125,161,140,114,114,100,71,74,360,118,97,1568
+2005,Amazonas,Soro anti-Botrópico-Crotálico (BC),8,1,4,1,0,0,2,2,5,6,0,2,31
+2005,Amazonas,Soro anti-Botrópico-Laquético (BL),28,11,6,10,34,30,36,22,14,93,13,18,315
+2005,Amazonas,Soro anti-Crotálico (CR),2,0,0,0,4,2,4,0,0,0,0,0,12
+2005,Amazonas,Soro anti-Elapídico (LP),5,0,1,6,2,1,0,1,1,0,0,0,17
+2005,Amazonas,Soro anti-Escorpiônico (ES),9,3,9,4,19,7,3,2,8,4,6,1,75
+2005,Amazonas,Soro anti-Laquético,2,1,1,1,3,0,0,2,2,6,1,0,19
+2005,Amazonas,Soro anti-Rábico (RB),0,0,0,0,0,0,0,17,2,0,0,3,22
+2005,Amazonas,Soro anti-Tetânico (SAT),0,0,0,0,0,0,0,0,0,1,0,0,1
+2005,Amazonas,Ignorado,11811,10792,12360,11939,12111,15189,12441,14653,12266,11379,11625,11639,148205

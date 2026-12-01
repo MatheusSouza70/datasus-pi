@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2020/Jan,2020/Fev,2020/Mar,2020/Abr,2020/Mai,2020/Jun,2020/Jul,2020/Ago,2020/Set,2020/Out,2020/Nov,2020/Dez,Total
+2020,São Paulo,355090 SAO SIMAO,Total,467,504,386,85,174,117,368,540,595,509,836,328,4909
+2020,São Paulo,355090 SAO SIMAO,BCG (BCG),10,4,1,0,1,1,21,6,6,1,0,7,58
+2020,São Paulo,355090 SAO SIMAO,Febre Amarela (FA),16,63,48,4,0,4,23,29,15,14,38,34,288
+2020,São Paulo,355090 SAO SIMAO,Haemophilus influenzae tipo b (Hib),1,0,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,355090 SAO SIMAO,Hepatite A (HA),18,12,12,2,2,0,2,6,13,7,18,10,102
+2020,São Paulo,355090 SAO SIMAO,Hepatite B (HB),13,25,6,1,10,3,6,9,13,11,9,6,112
+2020,São Paulo,355090 SAO SIMAO,Raiva - Cultivo Celular/Vero (RV),0,1,0,0,0,0,0,0,0,0,0,0,1
+2020,São Paulo,355090 SAO SIMAO,Varicela,27,18,17,10,5,2,16,22,25,24,34,12,212
+2020,São Paulo,355090 SAO SIMAO,Dupla Adulto (dT),45,52,35,3,32,18,45,22,28,46,98,25,449
+2020,São Paulo,355090 SAO SIMAO,Poliomielite inativada (VIP),35,24,18,6,12,14,38,40,39,20,47,22,315
+2020,São Paulo,355090 SAO SIMAO,Meningocócica Conjugada - C (MncC),45,54,25,5,19,8,29,41,37,16,52,30,361
+2020,São Paulo,355090 SAO SIMAO,Oral Poliomielite (VOP),36,18,21,9,5,2,18,32,27,26,46,11,251
+2020,São Paulo,355090 SAO SIMAO,Oral de Rotavírus Humano (VORH),11,15,11,2,9,10,24,26,20,8,27,17,180
+2020,São Paulo,355090 SAO SIMAO,Pentavalente (DTP+HB+Hib) (PENTA),36,23,18,6,12,14,38,41,37,20,46,22,313
+2020,São Paulo,355090 SAO SIMAO,Pneumocócica 10valente,31,25,18,4,11,10,31,43,36,14,50,29,302
+2020,São Paulo,355090 SAO SIMAO,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,2,0,0,0,0,0,0,0,2
+2020,São Paulo,355090 SAO SIMAO,Tríplice Acelular (DTPa),0,3,0,0,0,0,1,0,0,1,3,0,8
+2020,São Paulo,355090 SAO SIMAO,Tríplice Bacteriana (DTP),37,17,21,10,5,2,18,31,26,26,48,10,251
+2020,São Paulo,355090 SAO SIMAO,Tríplice Viral (SCR),51,80,94,13,11,4,23,137,208,176,194,60,1051
+2020,São Paulo,355090 SAO SIMAO,HPV Quadrivalente - Feminino,21,26,11,3,6,9,7,14,20,28,29,5,179
+2020,São Paulo,355090 SAO SIMAO,HPV Quadrivalente - Masculino,22,32,10,1,4,1,9,4,8,25,44,7,167
+2020,São Paulo,355090 SAO SIMAO,dT/dTpa Gestante,7,6,10,3,10,3,4,13,9,0,9,10,84
+2020,São Paulo,355090 SAO SIMAO,Meningocócica ACWY135,0,0,0,0,7,9,11,11,10,44,22,0,114
+2020,São Paulo,355090 SAO SIMAO,dTpa,5,6,10,3,11,3,4,13,18,2,22,11,108

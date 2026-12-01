@@ -1,0 +1,25 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_municipio,Imunobiológicos,2019/Jan,2019/Fev,2019/Mar,2019/Abr,2019/Mai,2019/Jun,2019/Jul,2019/Ago,2019/Set,2019/Out,2019/Nov,2019/Dez,Total
+2019,São Paulo,352350 ITATINGA,Total,547,543,493,511,609,438,626,561,597,956,991,400,7272
+2019,São Paulo,352350 ITATINGA,BCG (BCG),26,16,18,18,9,13,17,13,19,4,9,4,166
+2019,São Paulo,352350 ITATINGA,Febre Amarela (FA),40,27,31,27,22,18,41,25,15,43,63,28,380
+2019,São Paulo,352350 ITATINGA,Haemophilus influenzae tipo b (Hib),0,0,0,0,0,0,0,1,0,0,1,0,2
+2019,São Paulo,352350 ITATINGA,Hepatite A (HA),22,22,14,21,32,19,23,14,20,32,18,9,246
+2019,São Paulo,352350 ITATINGA,Hepatite B (HB),20,26,37,20,24,47,36,33,27,77,108,41,496
+2019,São Paulo,352350 ITATINGA,Hepatite B não soroconversão,0,0,0,0,0,0,0,0,0,1,0,1,2
+2019,São Paulo,352350 ITATINGA,Raiva - Cultivo Celular/Vero (RV),3,3,0,0,0,0,0,0,0,0,0,0,6
+2019,São Paulo,352350 ITATINGA,Varicela,5,23,17,35,4,0,24,23,28,63,29,14,265
+2019,São Paulo,352350 ITATINGA,Dupla Adulto (dT),8,15,15,7,21,28,16,28,35,69,100,54,396
+2019,São Paulo,352350 ITATINGA,Poliomielite inativada (VIP),59,69,62,48,83,43,73,69,50,71,69,24,720
+2019,São Paulo,352350 ITATINGA,Meningocócica Conjugada - C (MncC),90,59,60,67,60,57,80,58,71,71,93,43,809
+2019,São Paulo,352350 ITATINGA,Oral Poliomielite (VOP),27,23,17,39,36,20,23,23,30,63,31,15,347
+2019,São Paulo,352350 ITATINGA,Oral de Rotavírus Humano (VORH),35,42,38,34,56,30,45,54,25,50,50,12,471
+2019,São Paulo,352350 ITATINGA,Pentavalente (DTP+HB+Hib) (PENTA),61,70,62,48,84,42,73,68,50,69,81,38,746
+2019,São Paulo,352350 ITATINGA,Pneumocócica 10valente,68,69,57,58,79,50,82,47,56,80,62,23,731
+2019,São Paulo,352350 ITATINGA,Pneumocócica Polissacarídica 23 Valente (Pn23),0,0,0,0,1,0,0,0,0,0,0,0,1
+2019,São Paulo,352350 ITATINGA,Tríplice Acelular (DTPa),0,0,0,0,0,0,0,1,1,0,0,0,2
+2019,São Paulo,352350 ITATINGA,Tríplice Bacteriana (DTP),25,23,17,39,37,20,23,23,30,63,15,0,315
+2019,São Paulo,352350 ITATINGA,Tríplice Viral (SCR),34,54,46,45,30,32,69,70,124,154,178,64,900
+2019,São Paulo,352350 ITATINGA,"Tetraviral (sarampo, rubéola, caxumbae varicela)",21,0,0,4,31,18,0,0,0,0,0,0,74
+2019,São Paulo,352350 ITATINGA,HPV Quadrivalente - Feminino,1,2,1,0,0,0,1,3,5,17,29,8,67
+2019,São Paulo,352350 ITATINGA,HPV Quadrivalente - Masculino,1,0,0,0,0,0,0,4,6,22,25,10,68
+2019,São Paulo,352350 ITATINGA,dTpa,1,0,1,1,0,1,0,4,5,7,30,12,62

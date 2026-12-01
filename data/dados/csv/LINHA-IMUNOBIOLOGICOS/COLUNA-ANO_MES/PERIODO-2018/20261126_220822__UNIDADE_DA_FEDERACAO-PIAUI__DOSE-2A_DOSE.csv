@@ -1,0 +1,28 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2018/Jan,2018/Fev,2018/Mar,2018/Abr,2018/Mai,2018/Jun,2018/Jul,2018/Ago,2018/Set,2018/Out,2018/Nov,2018/Dez,Total
+2018,Piauí,2ª dose,Total,36014,26141,30035,32228,29889,26192,31963,37785,31972,34442,30508,21179,368348
+2018,Piauí,2ª dose,Haemophilus influenzae tipo b (Hib),4,4,9,7,13,12,23,25,19,17,9,16,158
+2018,Piauí,2ª dose,Hepatite A (HA),0,0,0,7,6,3,2,3,1,3,3,3,31
+2018,Piauí,2ª dose,Hepatite B (HB),2013,1609,1650,1816,1882,1691,1745,1798,1588,1683,1541,1205,20221
+2018,Piauí,2ª dose,Hepatite B não soroconversão,0,1,0,0,3,1,1,0,0,0,0,0,6
+2018,Piauí,2ª dose,Influenza (INF),16,6,0,1,18,61,131,92,28,7,1,0,361
+2018,Piauí,2ª dose,Raiva - Cultivo Celular/Vero (RV),187,196,193,95,150,104,101,161,136,122,130,116,1691
+2018,Piauí,2ª dose,Varicela,759,1088,1379,1978,2146,1043,2497,3006,2562,2601,2370,1504,22933
+2018,Piauí,2ª dose,Dupla Adulto (dT),2426,1776,1937,2161,2192,1954,1949,2092,1821,2061,1974,1299,23642
+2018,Piauí,2ª dose,Dupla Infantil (DT),6,0,0,0,0,0,0,0,0,0,0,0,6
+2018,Piauí,2ª dose,Hexavalente (HX),0,0,1,1,0,0,2,1,0,9,6,2,22
+2018,Piauí,2ª dose,Poliomielite inativada (VIP),4140,2798,3194,3421,3129,3095,3492,3831,3413,3916,3096,2343,39868
+2018,Piauí,2ª dose,Meningocócica Conjugada - C (MncC),4123,3137,3269,3530,3284,3194,3225,3029,3419,3284,3690,2751,39935
+2018,Piauí,2ª dose,Oral Poliomielite (VOP),1,6,10,10,17,9,9,296,53,10,6,2,429
+2018,Piauí,2ª dose,Oral de Rotavírus Humano (VORH),4288,2854,3209,3514,3150,2865,3522,3575,3421,3952,3317,2421,40088
+2018,Piauí,2ª dose,Pentavalente (DTP+HB+Hib) (PENTA),4467,2923,3076,3666,3339,3234,3767,4098,3618,4011,3459,2469,42127
+2018,Piauí,2ª dose,Pneumocócica 10valente,4450,2996,3384,3590,3315,3268,3565,3826,3575,4043,3418,2518,41948
+2018,Piauí,2ª dose,Pneumocócica 13 valente,1,1,0,0,1,0,1,6,2,6,9,3,30
+2018,Piauí,2ª dose,Tríplice Acelular (DTPa),7,5,9,7,10,16,19,23,22,17,10,9,154
+2018,Piauí,2ª dose,Tríplice Bacteriana (DTP),77,51,51,81,74,77,94,203,111,55,52,35,961
+2018,Piauí,2ª dose,Tríplice Viral (SCR),4675,3228,3287,3443,3137,2788,4656,8249,4126,4698,4231,2614,49132
+2018,Piauí,2ª dose,Esq.Seq. VIP/VOP,190,129,124,142,149,156,160,150,180,147,79,130,1736
+2018,Piauí,2ª dose,HPV Quadrivalente - Feminino,1596,1208,1841,1783,1551,1011,1233,1430,1606,1682,1425,752,17118
+2018,Piauí,2ª dose,HPV Quadrivalente - Masculino,2125,1858,3128,2632,1994,1272,1441,1478,1968,1751,1312,704,21663
+2018,Piauí,2ª dose,Rotavírus pentavalente,0,0,1,0,0,0,2,5,2,4,8,3,25
+2018,Piauí,2ª dose,Meningocócica ACWY135,0,0,0,0,0,1,1,3,4,6,5,5,25
+2018,Piauí,2ª dose,dTpa,463,267,283,343,329,337,325,405,297,357,357,275,4038

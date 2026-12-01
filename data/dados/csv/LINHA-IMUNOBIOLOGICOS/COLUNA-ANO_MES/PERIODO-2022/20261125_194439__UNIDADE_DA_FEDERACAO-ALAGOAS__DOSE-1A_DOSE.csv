@@ -1,0 +1,35 @@
+﻿periodo,filtro_unidade_da_federacao,filtro_dose,Imunobiológicos,2022/Jan,2022/Fev,2022/Mar,2022/Abr,2022/Mai,2022/Jun,2022/Jul,2022/Ago,2022/Set,2022/Out,2022/Nov,2022/Dez,Total
+2022,Alagoas,1ª dose,Total,45685,44688,48688,44955,61153,53585,62381,71199,54729,50248,50508,42340,630159
+2022,Alagoas,1ª dose,Febre Amarela (FA),4317,4817,5132,3800,3094,3989,6207,10711,6800,5857,6179,5138,66041
+2022,Alagoas,1ª dose,Haemophilus influenzae tipo b (Hib),35,22,10,2,0,19,3,3,16,16,23,9,158
+2022,Alagoas,1ª dose,Hepatite A (HA),3250,3245,3264,2886,4060,3691,4526,5443,4119,3718,3657,3194,45053
+2022,Alagoas,1ª dose,Hepatite B (HB),1963,1763,2086,2135,3087,2347,3045,2649,2382,2054,2220,1979,27710
+2022,Alagoas,1ª dose,Hepatite B não soroconversão,4,10,10,12,10,7,10,8,7,8,4,5,95
+2022,Alagoas,1ª dose,Influenza (INF),1,1,0,27,82,76,77,37,28,11,9,2,351
+2022,Alagoas,1ª dose,Raiva - Cultivo Celular/Vero (RV),78,94,88,83,67,54,53,72,67,55,53,67,831
+2022,Alagoas,1ª dose,Raiva - Cultivo Celular/Embrionário (RG),1,0,1,0,1,0,0,1,2,2,0,0,8
+2022,Alagoas,1ª dose,Varicela,3085,3415,3120,2790,4137,3326,4281,5674,3986,3843,3407,2257,43321
+2022,Alagoas,1ª dose,Dupla Adulto (dT),2777,2730,3047,3404,4983,3926,4604,4632,3847,3309,3494,2779,43532
+2022,Alagoas,1ª dose,Dupla Infantil (DT),0,0,1,3,0,0,0,0,1,0,0,0,5
+2022,Alagoas,1ª dose,Hexavalente (HX),69,78,67,54,69,61,90,116,81,140,76,91,992
+2022,Alagoas,1ª dose,Poliomielite inativada (VIP),3843,3485,4070,2891,5715,5660,5730,4645,3579,3450,3400,2854,49322
+2022,Alagoas,1ª dose,Meningocócica Conjugada - C (MncC),3823,3455,3963,3263,3794,3689,4451,4545,3720,3479,3416,2846,44444
+2022,Alagoas,1ª dose,Oral Poliomielite (VOP),37,27,43,56,30,26,43,314,72,47,32,16,743
+2022,Alagoas,1ª dose,Oral de Rotavírus Humano (VORH),3615,3210,3869,3191,3322,3334,4380,4323,3313,3262,3162,2689,41670
+2022,Alagoas,1ª dose,Pentavalente (DTP+HB+Hib) (PENTA),3873,3471,4090,3437,5580,5685,5742,4499,3581,3431,3393,2883,49665
+2022,Alagoas,1ª dose,Pneumocócica 10valente,3785,3394,4001,3423,3974,4028,4534,4419,3552,3361,3351,2823,44645
+2022,Alagoas,1ª dose,Pneumocócica Polissacarídica 23 Valente (Pn23),93,82,167,40,47,42,95,61,89,35,49,55,855
+2022,Alagoas,1ª dose,Pneumocócica 13 valente,60,54,51,44,53,50,47,65,53,73,48,72,670
+2022,Alagoas,1ª dose,Tríplice Acelular (DTPa),5,4,0,11,3,6,1,0,0,4,3,0,37
+2022,Alagoas,1ª dose,Tríplice Bacteriana (DTP),257,279,271,242,197,213,265,408,232,208,216,155,2943
+2022,Alagoas,1ª dose,Tríplice Viral (SCR),4520,5081,4552,7210,10745,7114,6940,6953,5530,5071,5172,4265,73153
+2022,Alagoas,1ª dose,Penta inativada (DTPa/Hib/Vip),0,0,0,1,0,0,0,2,0,0,0,0,3
+2022,Alagoas,1ª dose,HPV Quadrivalente - Feminino,1122,804,1043,1060,2007,1185,1580,3509,2308,1687,1656,1301,19262
+2022,Alagoas,1ª dose,HPV Quadrivalente - Masculino,761,504,689,732,1392,837,1083,2889,2516,2327,2433,2020,18183
+2022,Alagoas,1ª dose,dT/dTpa Gestante,2168,2427,2606,2143,2519,2275,2424,2784,2575,2541,2664,2307,29433
+2022,Alagoas,1ª dose,"HEPATITE A, B RECOMBINANTE",0,0,0,1,0,1,0,0,0,0,0,0,2
+2022,Alagoas,1ª dose,Rotavírus pentavalente,36,39,48,32,44,39,38,51,38,55,37,55,512
+2022,Alagoas,1ª dose,Meningocócica ACWY135,78,55,62,52,54,47,51,46,62,74,81,84,746
+2022,Alagoas,1ª dose,HPV,0,0,0,0,0,0,0,0,0,2,0,0,2
+2022,Alagoas,1ª dose,dTpa,1952,2087,2277,1877,2028,1791,2014,2271,2098,2053,2190,2305,24943
+2022,Alagoas,1ª dose,Meningocócica  B,77,55,60,53,59,67,67,69,75,75,83,89,829

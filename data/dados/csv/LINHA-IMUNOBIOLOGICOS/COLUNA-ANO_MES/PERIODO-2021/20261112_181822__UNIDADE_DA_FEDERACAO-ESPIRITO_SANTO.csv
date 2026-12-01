@@ -1,0 +1,46 @@
+﻿periodo,filtro_unidade_da_federacao,Imunobiológicos,2021/Jan,2021/Fev,2021/Mar,2021/Abr,2021/Mai,2021/Jun,2021/Jul,2021/Ago,2021/Set,2021/Out,2021/Nov,2021/Dez,Total
+2021,Espírito Santo,Total,156774,121789,138775,146461,150901,145544,154354,140429,136833,154147,167059,143910,1756976
+2021,Espírito Santo,BCG (BCG),3923,3562,4335,4056,4458,4073,3890,3749,3862,3741,3712,3383,46744
+2021,Espírito Santo,BCG - Hanseníase (BCG),8,11,8,6,1,7,8,7,16,15,17,17,121
+2021,Espírito Santo,Febre Amarela (FA),13665,10757,10430,11409,11699,10206,11191,9935,9036,12591,16114,12096,139129
+2021,Espírito Santo,Haemophilus influenzae tipo b (Hib),84,67,68,26,43,17,1,2,1,0,1,4,314
+2021,Espírito Santo,Hepatite A (HA),4114,3181,3473,4278,4139,3693,3750,3655,3864,4016,3845,3563,45571
+2021,Espírito Santo,Hepatite B (HB),9369,7424,8636,7158,9684,10956,10414,9347,8335,8959,9670,9588,109540
+2021,Espírito Santo,Hepatite B não soroconversão,309,212,281,249,301,320,345,313,301,233,292,333,3489
+2021,Espírito Santo,Influenza (INF),11,2,9,965,347,172,314,62,24,23,11,73,2013
+2021,Espírito Santo,Raiva - Cultivo Celular/Vero (RV),212,210,260,252,289,251,229,304,282,316,299,287,3191
+2021,Espírito Santo,Raiva - Cultivo Celular/Embrionário (RG),0,0,0,0,0,0,0,0,0,0,1,0,1
+2021,Espírito Santo,Varicela,6671,5393,5821,8164,7738,6644,6814,6680,6616,7711,8610,6703,83565
+2021,Espírito Santo,Dupla Adulto (dT),15871,11066,12195,8914,12999,14753,16712,13593,11641,15283,15585,16858,165470
+2021,Espírito Santo,Dupla Infantil (DT),0,2,0,2,1,0,2,0,9,3,1,2,22
+2021,Espírito Santo,Dupla Viral (rotina) (SR),0,0,0,0,0,1,0,0,0,1,0,0,2
+2021,Espírito Santo,Hexavalente (HX),771,516,445,377,399,376,475,474,431,489,481,524,5758
+2021,Espírito Santo,Poliomielite inativada (VIP),11955,9115,11157,11025,11425,10805,10856,11002,11180,10702,11259,9670,130151
+2021,Espírito Santo,Meningocócica Conjugada - C (MncC),12246,9388,10627,11731,11634,10719,10948,10589,10972,10436,10947,9346,129583
+2021,Espírito Santo,Oral Poliomielite (VOP),5338,4331,4814,7987,7139,5771,5847,5856,5742,7665,7779,6092,74361
+2021,Espírito Santo,Oral de Rotavírus Humano (VORH),7456,5606,7104,7030,7243,7186,7047,7067,7240,6705,6964,5987,82635
+2021,Espírito Santo,Pentavalente (DTP+HB+Hib) (PENTA),12315,9332,11408,11305,11682,11013,11029,11087,11339,10875,11426,9861,132672
+2021,Espírito Santo,Pneumocócica 10valente,11179,8789,10875,11780,11671,11038,10847,10939,10806,10388,10776,9244,128332
+2021,Espírito Santo,Pneumocócica Polissacarídica 23 Valente (Pn23),1378,5,125,77,233,281,355,448,850,509,522,617,5400
+2021,Espírito Santo,Pneumocócica 13 valente,792,600,771,680,759,683,721,708,689,698,702,733,8536
+2021,Espírito Santo,Tríplice Acelular (DTPa),107,53,39,45,12,12,17,21,14,10,16,29,375
+2021,Espírito Santo,Tríplice Bacteriana (DTP),8830,6902,6796,10779,9578,7577,7571,7251,7009,8375,9411,7357,97436
+2021,Espírito Santo,Tríplice Viral (SCR),12167,9519,11400,11057,11126,10882,11774,10745,10551,11588,11569,11000,133378
+2021,Espírito Santo,Imunoglobulina humana anti-Hepatite B (IGHAHB),2,5,4,3,1,0,1,2,3,1,2,2,26
+2021,Espírito Santo,Imunoglobulina humana anti-Rábica (IGHR),17,4,11,1,6,4,13,7,15,8,7,22,115
+2021,Espírito Santo,Imunoglobulina humana anti-Tetânica (IGHAT),1,0,0,0,0,0,0,0,0,0,0,0,1
+2021,Espírito Santo,Soro anti-Aracnídico (AC),3,0,2,4,5,4,8,0,4,0,0,10,40
+2021,Espírito Santo,Soro anti-Botrópico (BO),8,6,6,12,34,9,0,6,4,12,19,16,132
+2021,Espírito Santo,Soro anti-Botrópico-Crotálico (BC),0,0,0,0,0,0,1,0,0,0,0,0,1
+2021,Espírito Santo,Soro anti-Botrópico-Laquético (BL),0,0,3,0,0,0,0,0,0,0,0,0,3
+2021,Espírito Santo,Soro anti-Escorpiônico (ES),0,0,0,8,5,0,0,0,0,3,0,0,16
+2021,Espírito Santo,Soro anti-Rábico (RB),21,20,19,10,22,18,28,15,23,55,9,12,252
+2021,Espírito Santo,Soro anti-Tetânico (SAT),2,1,2,1,1,1,0,1,0,1,0,0,10
+2021,Espírito Santo,"Tetraviral (sarampo, rubéola, caxumbae varicela)",91,61,42,33,44,36,60,50,65,38,72,94,686
+2021,Espírito Santo,HPV Quadrivalente - Feminino,3548,2891,4014,3136,3929,3759,5236,3608,3454,5220,6569,4355,49719
+2021,Espírito Santo,HPV Quadrivalente - Masculino,3229,2532,2807,2053,2621,3264,4923,3236,2500,4845,6323,4097,42430
+2021,Espírito Santo,dT/dTpa Gestante,3447,3163,3289,3699,2453,2826,2883,2344,2858,3207,3178,3092,36439
+2021,Espírito Santo,Rotavírus pentavalente,465,349,471,385,391,379,384,379,348,378,378,409,4716
+2021,Espírito Santo,Meningocócica ACWY135,2793,2963,2874,2863,3292,4066,5893,3831,3109,5043,6433,4496,47656
+2021,Espírito Santo,dTpa,3587,3049,3363,4104,2646,2993,2984,2413,2984,3304,3366,3224,38017
+2021,Espírito Santo,Meningocócica  B,789,702,791,797,851,749,783,703,656,700,693,714,8928
